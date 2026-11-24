@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <path id="petal" d="M 128.00,106.40 C 147.20,71.96 148.16,35.55 128.00,8.00 C 107.84,35.55 108.80,71.96 128.00,106.40 Z" fill="#FFD21E"/>
+  </defs>
+  <circle cx="128" cy="128" r="128" fill="#1E4FA8"/>
+  <g>
+    <use href="#petal" transform="rotate(0.0 128 128)"/>
+    <use href="#petal" transform="rotate(30.0 128 128)"/>
+    <use href="#petal" transform="rotate(60.0 128 128)"/>
+    <use href="#petal" transform="rotate(90.0 128 128)"/>
+    <use href="#petal" transform="rotate(120.0 128 128)"/>
+    <use href="#petal" transform="rotate(150.0 128 128)"/>
+    <use href="#petal" transform="rotate(180.0 128 128)"/>
+    <use href="#petal" transform="rotate(210.0 128 128)"/>
+    <use href="#petal" transform="rotate(240.0 128 128)"/>
+    <use href="#petal" transform="rotate(270.0 128 128)"/>
+    <use href="#petal" transform="rotate(300.0 128 128)"/>
+    <use href="#petal" transform="rotate(330.0 128 128)"/>
+  </g>
+  <ellipse cx="128" cy="128" rx="36.00" ry="48.00" fill="#E03A2E"/>
+</svg>
