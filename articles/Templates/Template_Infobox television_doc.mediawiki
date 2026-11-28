@@ -1,0 +1,1221 @@
+{{This|television programs|the infobox for specific models of televisions|Template:Infobox product}}
+{{Documentation subpage}}
+{{High-use}}
+{{Auto italic title|italic_title}}
+{{Auto short description}}
+{{Template shortcut|Infobox TV}}
+{{Lua|Module:Check for conflicting parameters|Module:Check for unknown parameters|Module:Delink|Module:Infobox/dates|Module:InfoboxImage|Module:Infobox television|Module:Infobox television disambiguation check|Module:String2|Module:Unstrip}}
+{{Uses TemplateStyles|Template:Infobox television/styles.css}}
+
+{{tlb|Infobox television}} is used to create an [[WP:Infobox|infobox]] which summarizes the main information of a particular television or internet program and can also be used for television films.
+
+== Usage ==
+{{ {{PAGENAMETDOC}}
+| italic_title         = no
+| image                = Example-serious.jpg
+| image_upright        = 1.1
+| image_alt            = Alt text for image
+| caption              = {{var|caption}}
+| alt_name             = {{var|alt_name}}
+| native_name          = {{var|native_name}}
+| genre                = {{var|genre}}
+| creator              = {{var|creator}}
+| based_on             = {{var|based_on}}
+| inspired_by          = {{var|inspired_by}}
+| developer            = {{var|developer}}
+| showrunner           = {{var|showrunner}}
+| writer               = {{var|writer}}
+| screenplay           = {{var|screenplay}}
+| story                = {{var|story}}
+| director             = {{var|director}}
+| editor               = {{var|editor}}
+| creative_director    = {{var|creative_director}}
+| presenter            = {{var|presenter}}
+| starring             = {{var|starring}}
+| judges               = {{var|judges}}
+| voices               = {{var|voices}}
+| narrator             = {{var|narrator}}
+| theme_music_composer = {{var|theme_music_composer}}
+| open_theme           = {{var|open_theme}}
+| end_theme            = {{var|end_theme}}
+| composer             = {{var|composer}}
+| country              = {{var|country}}
+| language             = {{var|language}}
+| num_seasons          = {{var|num_seasons}}
+| num_series           = {{var|num_series}}
+| num_episodes         = {{var|num_episodes}}
+| list_episodes        = Template:Infobox television
+| executive_producer   = {{var|executive_producer}}
+| producer             = {{var|producer}}
+| news_editor          = {{var|news_editor}}
+| location             = {{var|location}}
+| cinematography       = {{var|cinematography}}
+| animator             = {{var|animator}}
+| camera               = {{var|camera}}
+| runtime              = {{var|runtime}}
+| company              = {{var|company}}
+| budget               = {{var|budget}}
+| network              = {{var|network}}
+| first_aired          = {{var|first_aired}} ({{var|released}})
+| last_aired           = {{var|last_aired}}
+| related              = {{var|related}}
+}}
+
+===Short===
+<section begin=infobox />
+<syntaxhighlight lang="wikitext" style="overflow: auto;">
+{{Infobox television
+| image                = 
+| image_alt            = 
+| caption              = 
+| alt_name             = 
+| genre                = 
+| creator              = 
+| showrunner           = 
+| writer               = 
+| screenplay           = 
+| teleplay             = 
+| story                = 
+| director             = 
+| presenter            = 
+| starring             = 
+| theme_music_composer = 
+| music                = 
+| open_theme           = 
+| end_theme            = 
+| composer             = 
+| country              = 
+| language             = 
+| num_seasons          = 
+| num_series           = 
+| num_episodes         = 
+| list_episodes        = 
+| runtime              = 
+| company              = 
+| network              = 
+| first_aired          = 
+| last_aired           = 
+}}
+</syntaxhighlight>
+<section end=infobox />
+
+===Full===
+<syntaxhighlight lang="wikitext" style="overflow: auto;">
+{{Infobox television
+| image                = 
+| image_size           = 
+| image_upright        = 
+| image_alt            = 
+| caption              = 
+| alt_name             = 
+| native_name          = <!-- {{Infobox name module|language|title}} or {{Infobox name module|title}} -->
+| genre                = <!-- Must be reliably sourced -->
+| creator              = 
+| based_on             = <!-- {{Based on|title of the original work|creator of the original work|additional creator(s), if necessary}} -->
+| inspired_by          = <!-- {{Based on|title of the original work|creator of the original work|additional creator(s), if necessary}} -->
+| developer            = 
+| showrunner           = 
+| writer               = 
+| screenplay           = <!-- Only use without |teleplay= -->
+| teleplay             = <!-- Only use without |screenplay= -->
+| story                = 
+| director             = 
+| creative_director    = 
+| presenter            = <!-- Organized by broadcast credit order, with new main cast added to the end of the list -->
+| starring             = <!-- Organized by broadcast credit order, with new main cast added to the end of the list -->
+| judges               = <!-- Organized by broadcast credit order, with new main cast added to the end of the list -->
+| voices               = <!-- Organized by broadcast credit order, with new main cast added to the end of the list -->
+| narrator             = <!-- Only use without |announcer= -->
+| announcer            = <!-- Only use without |narrator= -->
+| theme_music_composer = 
+| music                = 
+| open_theme           = 
+| end_theme            = 
+| composer             = 
+| country              = 
+| language             = 
+| num_seasons          = <!-- Increment when new seasons begin. Only use without |num_series= -->
+| num_series           = <!-- Increment when new series begin. Only use without |num_seasons= -->
+| num_episodes         = <!-- Value is incremented when new episodes become available -->
+| num_specials         = 
+| list_episodes        = 
+| executive_producer   = 
+| producer             = 
+| news_editor          = <!-- Content editor or editors of a current affairs/political show such as Newsnight. -->
+| location             = <!-- Nation the series was primarily filmed in, if different from the nation of origin. -->
+| cinematography       = 
+| animator             = <!-- Person(s) who served as animators, not animation houses, companies, etc. -->
+| editor               = <!-- Film or video editors -->
+| camera               = <!-- Either Single-camera or Multi-camera -->
+| runtime              = <!-- Reliable source required -->
+| company              = <!-- Production companies only -->
+| budget               = 
+| network              = 
+| released             = <!-- {{Start date|YYYY|MM|DD}}. Only use without |first_aired= -->
+| first_aired          = <!-- {{Start date|YYYY|MM|DD}}. Only use without |released= -->
+| last_aired           = <!-- {{End date|YYYY|MM|DD}} -->
+| related              = <!-- To be used only for remakes, spin-offs, and adaptations -->
+}}
+</syntaxhighlight>
+
+=== Maintenance ===
+If you encounter a usage of the template which you want to quickly restore to the above standard, use {{tlx|Infobox television/subst|subst=y}}.
+
+{{clear}}
+
+== Parameters ==
+* Link people only if they have articles.
+* For most of the fields below, if there are multiple entries, separate them using {{tl|Plainlist}} or {{tl|Unbulleted list}}.
+* For fields that feature people as part of a team that use "&" and "and" crediting, each person should be listed individually.
+* When adding data to fields, do not use small text as this reduces the size of the text to below 85% of the page font size. See [[Wikipedia:Manual of Style/Accessibility#Text]] for more information.
+* Do not add additional text, such as years, seasons, or individual episodes, that explains when a person was part of the show
+
+{| class="wikitable"
+|+ Infobox television parameters and basic guidelines
+! scope="col" | Parameter
+! scope="col" | Explanation
+|-
+<!----------General---------->
+! scope="row" | italic_title
+| A "no" value will disable the automatic italicization of the article's name. This parameter should not be used most of the time.
+|-
+! scope="row" | name
+| The name of the television program, film or miniseries, defaults to the page name. Need not be used if the name is the same as the article title as the infobox handles this automatically. If set, use the full name and do not wikilink it.
+|-
+! scope="row" | image
+| [[Help:Files|A suitable image]] relevant to the show. The image does not need to be wikilinked and should exclude "File:" e.g. <code><nowiki>Example.png</nowiki></code> Typically the image will be the series' title card, although this is not mandated. Free content should be used where available.
+|-
+! scope="row" | image_size
+| Width of the image in pixels, excluding "px". If not specified the image width defaults to the value explained in {{para|image_upright}}. The size should not be set greater than 300px.
+|-
+! scope="row" | image_upright
+| Use of this parameter is preferred to using {{para|image_size}}, as it allows [[Wikipedia:Autosizing images|auto-sizing of images]] according to user preferences. The size should not be set to a value that would result in an image width greater than 300px. See [[#Calculating "image_upright"|help below]] for guidance on determining the value to be used. Parameter defaults to 1.
+|-
+! scope="row" | image_alt
+| Alt text, as required by [[MOS:ALT]]. Per [[Wikipedia:Manual of Style/Accessibility/Alternative text for images#Basics|guideline]], the text must be plain text (no HTML or wiki markup such as Wikilinks) and without line breaks.
+|-
+! scope="row" | caption
+| A caption explaining the image. An image of the title card including the title logo, or the logo only, of the show does not need a caption.
+|-
+! scope="row" | image_class
+| 
+|-
+! scope="row" | alt_name
+| An alternative name by which the television program is known.
+|-
+! scope="row" | native_name
+| Insert the native title using the {{tl|Infobox name module}} template if it is different from the displayed title; please visit that template's page for full instructions. This parameter is for the native title only, i.e. it should not be used to add translated titles to the infobox. Example: {{nowrap|<code><nowiki>{{Infobox name module|ta|பாசமலர்}}</nowiki></code>}} will display the Tamil native name in the infobox – "ta" is the [[ISO 639|ISO 639 code]] for Tamil.
+|-
+! scope="row" | genre
+| The genre of the show. Examples listed at [[Television genre|Film and television genres]]. Link if an article is available. Genres must be reliably sourced.
+|-
+! scope="row" | creator
+| The show's creator or creators. This should be used over {{para|developer}} if the show is based on original material i.e. ''[[Lost (2004 TV series)|Lost]]'' or ''[[Law & Order]]'', unless a reliable source attributes a person with the title "creator".
+|-
+! scope="row" | based_on
+| Insert the title of the source material and the name(s) of the source material writer(s). Use {{tl|based on}} or similar formatting where possible. Use this field if a series is based on previously produced or published material, such as films, books, plays, articles, old screenplays etc, and is explicitly credited as such. Do not use this field where the source material is ambiguous or cannot be reliably sourced. If a work was inspired by another, use {{para|inspired_by}}.
+|-
+! scope="row" | inspired_by
+| Insert the title of the source material that inspired the series and the name(s) of the source material's writer(s). Use {{tl|based on}} or similar formatting where possible. Use this field if a series is inspired by previously produced or published material, such as films, books, plays, articles, old screenplays etc, and is explicitly credited as such. Do not use this field where the source material is ambiguous or cannot be reliably sourced. If a work was based on another, use {{para|based_on}}.
+|- 
+! scope="row" | developer
+| The show's developer or developers. This should be used over {{para|creator}} if the show is based on non-original material i.e. ''[[The Walking Dead (TV series)|The Walking Dead]]'' or ''[[Smallville]]'', unless a reliable source attributes a person with the title {{para|developer}}.
+|-
+! scope="row" | showrunner
+| The show's [[showrunner]] or showrunners. Only to be used when a reliable source can verify that this position is used on a particular series.
+|-
+! scope="row" | writer
+| The show's writer or writers. Do not use if the show has many (5+) writers.
+|-
+! scope="row" | {{Unbulleted list|screenplay|teleplay}}
+| Used for television films. Insert the name(s) of the screenplay writer(s). Use this field instead of the normal writer field if films divide writing credits between screenplay and story writers. In addition, link each writer to their appropriate article if possible. If "Teleplay by" credit is used, use {{para|teleplay}}.
+|-
+! scope="row" | story
+| Used for television films. Insert the name(s) of the story writer(s). Use this field instead of the normal writer field if films divide writing credits between screenplay and story writers. In addition, link each writer to their appropriate article if possible.
+|-
+! scope="row" | director
+| The show's [[Film director|director]].
+|-
+! scope="row" | creative_director
+| The show's [[creative director]].
+|-
+! scope="row" | {{Unbulleted list|presenter}}
+| The show's presenters or hosts. Presenters are listed in original credit order followed by order in which new presenters joined the show.
+|-
+! scope="row" | starring
+| The show's starring cast. Cast are listed in original credit order followed by order in which new cast joined the show. Character names should not be included.
+|-
+! scope="row" | judges
+| If the show involves judges, list them here. Judges are listed in original credit order followed by order in which new judges joined the show.
+|-
+! scope="row" | voices
+| Any voice artists used in the show. Cast are listed in original credit order followed by order in which new cast joined the show. Character names should not be included.
+|-
+! scope="row" | narrator
+| The show's credited [[narrator]](s) (if applicable). Cannot be used with {{para|announcer}}.
+|-
+! scope="row" | announcer
+| The show's credited announcer(s) (if applicable), such as those for a game show or talk show. Cannot be used with {{para|narrator}}.
+|-
+! scope="row" | theme_music_composer
+| The name of the composer of the show's theme music. For non-theme music composer, use {{para|composer}}.
+|-
+! scope="row" | music
+| The name of the composer of the show's music. For the theme music composer, use {{para|theme_music_composer}}. Do not use if {{para|theme_music_composer}} is set; use {{para|composer}} instead.
+|-
+! scope="row" | open_theme
+| The name of the opening theme for the show.
+|-
+! scope="row" | end_theme
+| The name of the ending theme for the show.
+|-
+! scope="row" | composer
+| The principal composer or composers providing incidental music for the show's episodes.
+|-
+! scope="row" | country
+| The show's country or countries of origin. Do not use flag icons, as this places an unnecessary emphasis on nationality – see [[MOS:INFOBOXFLAG]] for a detailed rationale. Do not link major countries, e.g., <nowiki>[[</nowiki>[[United States]]<nowiki>]]</nowiki>, per [[WP:OVERLINK]].<!--amended March 2022: [[Template_talk:Infobox_television#Linking_language]]-->
+|-
+! scope="row" | language
+| The original language or languages of the show. Do not link major languages, e.g., <nowiki>[[</nowiki>[[English language]]<nowiki>|English]]</nowiki>, per [[WP:OVERLINK]].<!--amended March 2022: [[Template_talk:Infobox_television#Linking_language]]-->
+|-
+! scope="row" | {{Unbulleted list|num_seasons|num_series}}
+| The number of seasons (US) or series (UK) produced. Use one or the other, not both. The parameter should only be incremented once the first episode of that season or series has aired, or if a [[Wikipedia:Reliable sources|reliable source]] confirms production has commenced. An [[Wikipedia:Citing sources|inline citation]] is required if the total number of seasons produced is greater than the number aired.
+|-
+! scope="row" | {{Unbulleted list|num_episodes|num_specials}}
+| The number of episodes or specials released. This parameter should only be incremented when new episodes or specials air. An [[Wikipedia:Citing sources|inline citation]] is required if the total number of episodes produced is greater than the number aired, such as in the case of a show being cancelled.
+|-
+! scope="row" | list_episodes
+| If a Wikipedia "List of" article exists for the show's episodes, put its {{strong|name}} here.
+* Do not use a link (i.e. do not include <code>[[ ]]</code>)
+* Do not enter the {{strong|number}} of episodes here, use {{para|num_episodes}} for that
+* Do not link to sections in the article (i.e. do not use <code>#Episodes</code>) per [[MOS:INFOBOXPURPOSE]]
+|-
+<!----------Production-specific---------->
+! scope="col" colspan="2" style="text-align: center;" | Production-specific
+|-
+! scope="row" | executive_producer
+| The executive producer(s) of the show. This should not be used for writers on the series' writing staff who receive "co-executive producer" credits, which are not the same as executive producers.
+|-
+! scope="row" | producer
+| The producer(s) of the show. This generally should be for individuals who receive either "Produced by" or "Producer" credit in a series' main opening or on-end credits (typically credited between executive producers and [[Below-the-line (filmmaking)|below-the-line]] creative head credits). This role and credit generally refers to the series' [[line producer]]; see the [[Producers Guild of America]] [https://producersguild.org/code-of-credits-episodic-television-scripted/#line-producer-produced-by guide to television credits] for more information. Note that this field should not be used for low-level writers on the series' writing staff who can receive credits such as "producer", "co-producer", or "supervising producer", nor starring actors who are granted creative producer credit.
+|-
+! scope="row" | news_editor
+| This field should be used to indicate the senior reporter who oversees the writing of news and magazine video content for a current affairs or political show such as [[Newsnight]].
+|-
+! scope="row" | location
+| Production location, i.e. where the show was primarily shot. Leave blank if same as country of origin above.
+|-
+! scope="row" | cinematography
+| The director of [[cinematography]] or lead [[cameraman]].
+|-
+! scope="row" | animator
+| The person(s) who served as animators of the show. Note: animation houses or other sub-contractors hired to perform production work should not be included here.
+|-
+! scope="row" | editor
+| The [[Film editing|film editor(s)]] or [[Video editing|video editor(s)]].
+|-
+! scope="row" | camera
+| Either [[Single-camera setup|Single-camera]] or [[Multiple-camera setup|Multi-camera]].
+|-
+! scope="row" | runtime
+| Episode duration. Should not include commercials and should be approximated, e.g. "22–26 minutes" for most half-hour shows.
+|-
+! scope="row" | company
+| The names of the production company or companies that funded or organized series production. Note: sub-contractors hired to perform production work, e.g. animation houses, special effects studios, post-production facilities etc. should not be included here, as this may create confusion about the nation(s) of origin. Instead, use sourced prose in the article's Production section to explain these details.
+|-
+! scope="row" | budget
+| Used for television films. The budget of the television film or miniseries.
+|-
+<!----------Broadcast-specific---------->
+! scope="col" colspan="2" style="text-align: center;" | Broadcast-specific
+|-
+! scope="row" id="network" | network
+| The original network(s) or [[streaming media]] services (such as [[Netflix]]) on which the show first appeared in the country of origin. Use links if articles are available.
+|-
+! scope="row" id="released" | released
+| The date the show first aired on its original network or streaming media site. This should be used for one-off programs such as television films, television plays, and specials or for shows that released all of their episodes at the same time. Only insert the date after it has happened. The parameter is not restricted to a "premiere" date. In the event a program airs a full "preview" episode on TV in advance of a premiere, that date should be used instead. Do not use this field to list dates for [[Spinoff (media)|spin-offs]]. Use {{tl|Start date}} (e.g. {{tlx|Start date|1981|2|26}}) so that the date is included in the template's [[hCalendar]] microformat, and is properly formatted according to a reader's Wikipedia date and time [[Special:Preferences|preferences]]. Add {{para|df|y}} if the article [[WP:DATERET|uses]] the dmy date format.
+|-
+! scope="row" id="first aired" | first_aired
+| The date the show first aired its first episode on its original network or streaming media site. Only insert the date after it has happened. The parameter is not restricted to a "premiere" date. In the event a program airs a full "preview" episode on TV in advance of a premiere, that date should be used instead. Separate [[pilot episodes]] do not count as a premiere date. Do not use this field to list dates for [[Spin-off (media)|spin-offs]]. Use {{tl|Start date}} (e.g. {{tlx|Start date|1981|2|26}}) so that the date is included in the template's [[hCalendar]] microformat, and is properly formatted according to a reader's Wikipedia date and time [[Special:Preferences|preferences]]. Add {{para|df|y}} if the article [[WP:DATERET|uses]] the dmy date format.
+|-
+! scope="row" id="last aired" | last_aired
+| The date the show first aired its last episode on its original network or streaming media site. Use "present" if the show is ongoing or renewed and {{tl|End date}} if the show has ended. Insert the last episode's date only after it has happened. In some cases, the fate of a program might be uncertain, for example if there are no announcements that a show has been renewed. If such a program has not aired a new episode in 12 months, "present" can be changed to the date the last episode aired, using {{tl|End date}}. This does not imply the series has been cancelled, rather that the program "last aired" on that date. This is to prevent programs from being listed as "present" in perpetuity. In the event that a program resumes airing after a long hiatus, such as more than 12 months between episodes or cancellation and subsequent renewal, the date template can be replaced with "present" to reflect the current status of the program.
+|-
+! scope="row" | network[2-8]
+| If the show was canceled and revived or moved to another network, or the network was rebranded, use the additional parameters. See [[#network]] for additional information.
+|-
+! scope="row" | released[2-8]
+| If the show was canceled and revived or moved to another network, or the network was rebranded, use the additional parameters. See [[#released]] for additional information.
+|-
+! scope="row" | first_aired[2-8]
+| If the show was canceled and revived or moved to another network, or the network was rebranded, use the additional parameters. See [[#first aired]] for additional information.
+|-
+! scope="row" | last_aired[2-8]
+| If the show was canceled and revived or moved to another network, or the network was rebranded, use the additional parameters. See [[#last aired]] for additional information.
+|-
+<!----------Related---------->
+! scope="col" colspan="2" style="text-align: center;" | Related
+|-
+! scope="row" | related
+| Related TV shows, i.e. remakes, spin-offs, adaptations for different audiences, etc. For example, [[The Office (British TV series)|''The Office'' (British TV series)]] and [[The Office (American TV series)|''The Office'' (American TV series)]]; ''[[The Upper Hand]]'' and ''[[Who's the Boss?]]''; etc. Note that simply sharing crossover episodes does not make series related. Links to larger franchises may also be helpful to include, such as [[Law & Order (franchise)|''Law & Order'' (franchise)]] or [[List of Marvel Cinematic Universe television series (Marvel Studios)]].
+|}
+
+===Deprecated parameters===
+The "External links" parameters ({{para|website}}, {{para|website_title}}, {{para|production_website}}, and {{para|production_website_title}}) were removed from the infobox in March 2022 ([[Template talk:Infobox television/Archive 13#Website parameters|discussion]]). If the website is useful and is not already present in the article's "External links" section, it should be added there.
+
+The {{para|distributor}} parameter was removed from the infobox in March 2023 ([[Template talk:Infobox television/Archive 14#Distributor parameter: is it needed?|discussion]]).
+
+The "Chronology" parameters ({{para|preceded_by}} and {{para|followed_by}}) were removed from the infobox in March 2023 ([[Template talk:Infobox television/Archive 14#Deleting some Chronology parameters|discussion]]). Further clarifying of related and successive series or franchises is better discussed elsewhere in the article, such as its lead, within the body of the article or a "See also" section, or in a related navbox, and should be added or moved to those locations if needed. The parameter {{para|related}} remains in the infobox to also be utilized, while the heading was adjusted from "Chronology" to "Related".
+
+The "Picture format" and "Audio format" parameters ({{para|picture_format}} and {{para|audio_format}}) were removed from the infobox in August 2023 ([[Template talk:Infobox television/Archive 14#Remove "Picture format" and "audio format"|discussion]]).
+
+=== Controlling line-breaking in embedded bulletless lists ===
+Template {{tlx|nbsp}} may be used with {{tlx|wbr}} and {{tlx|nowrap}} to control line-breaking in bulletless lists embedded in the infobox (e.g. cast and other credits lists), to prevent wrapped long entries from being confused with multiple entries. See [[Template:Wbr/doc#Controlling line-breaking in infoboxes]] for details.
+{{#section:Template:Infobox Australian place/doc|image_upright}}
+
+=== TemplateData ===
+{{Collapse top|title=[[Wikipedia:TemplateData|TemplateData]] documentation used by [[Wikipedia:VisualEditor|VisualEditor]] and other tools}}
+{{TemplateData header|noheader=1}}
+<templatedata>
+{
+	"description": "Infobox used on articles about television and web programs.",
+	"params": {
+		"italic_title": {
+			"label": "Italic title",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "A \"no\" value will disable the automatic italicization of the article. This parameter should not be used most of the time."
+		},
+		"name": {
+			"label": "Television program name",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The name of the television program, film or miniseries, defaults to the page name. Should not be used if the name is the same as the article title as the infobox handles this automatically. If set, use the full name and do not wikilink it."
+		},
+		"image": {
+			"label": "Image",
+			"type": "wiki-file-name",
+			"required": false,
+			"suggested": true,
+			"deprecated": false,
+			"description": "An image relevant to the show."
+		},
+		"image_size": {
+			"label": "Image size",
+			"type": "number",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Width of the image in pixels, excluding \"px\". If not specified the image width defaults to the value explained in \"image_upright\". The size should not be set greater than 300px."
+		},
+		"image_upright": {
+			"label": "Image upright",
+			"type": "number",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Use of this parameter is preferred to using \"image_size\", as it allows auto-sizing of images according to user preferences. The size should not be set to a value that would result in an image width greater than 300px. See help below for guidance on determining the value to be used."
+		},
+		"image_alt": {
+			"label": "Image alt",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Alt text, as required by MOS:ALT. Per guideline, the text must be plain text (no HTML or wiki markup such as Wikilinks) and without line breaks.",
+			"aliases": [
+				"alt"
+			]
+		},
+		"caption": {
+			"label": "Image caption",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "A caption explaining the image."
+		},
+		"image_class": {
+			"label": "Image class",
+			"type": "line",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"suggestedvalues": [
+				"skin-invert"
+			]
+		},
+		"alt_name": {
+			"label": "Additional show names",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "An alternative name by which the television program is known."
+		},
+		"native_name": {
+			"label": "Native name",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Native title. Should only be used, if the native title differs from the common film title."
+		},
+		"genre": {
+			"label": "Genre",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The genre of the show. Examples listed at Film and television genres."
+		},
+		"creator": {
+			"label": "Creator",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The show's creator or creators."
+		},
+		"based_on": {
+			"label": "Based on",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The title of the source material and the name(s) of the source material writer(s). Use this field if a series is based on previously produced or published material, such as films, books, plays, articles, old screenplays etc, and is explicitly credited as such. Do not use this field where the source material is ambiguous or cannot be reliably sourced. If a work was inspired by another, use inspired_by."
+		},
+		"inspired_by": {
+			"label": "Inspired by",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The title of the source material that inspired the series and the name(s) of the source material's writer(s). Use this field if a series is inspired by previously produced or published material, such as films, books, plays, articles, old screenplays etc, and is explicitly credited as such. Do not use this field where the source material is ambiguous or cannot be reliably sourced. If a work was based on another, use based_on."
+		},
+		"developer": {
+			"label": "Developer",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The show's developer or developers."
+		},
+		"showrunner": {
+			"label": "Showrunner",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The show's showrunner or showrunners"
+		},
+		"writer": {
+			"label": "Writer",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The show's writer or writers."
+		},
+		"screenplay": {
+			"label": "Screenplay",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Used for television films. Insert the name(s) of the screenplay writer(s). Use this field instead of the normal writer field if films divide writing credits between screenplay and story writers.",
+			"aliases": [
+				"teleplay"
+			]
+		},
+		"story": {
+			"label": "Story",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Used for television films. Insert the name(s) of the story writer(s). Use this field instead of the normal writer field if films divide writing credits between screenplay and story writers."
+		},
+		"director": {
+			"label": "Director",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The show's director."
+		},
+		"creative_director": {
+			"label": "Creative director",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The show's creative director."
+		},
+		"presenter": {
+			"label": "Presenter",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The show's presenters.",
+			"aliases": [
+				"host"
+			]
+		},
+		"starring": {
+			"label": "Starring",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The show's starring cast."
+		},
+		"judges": {
+			"label": "Judges",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "If the show involves judges, list them here."
+		},
+		"voices": {
+			"label": "Voice actors",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Any voice artists used in the show."
+		},
+		"narrator": {
+			"label": "Narrators",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The show's credited narrator(s) (if applicable)."
+		},
+		"announcer": {
+			"label": "Announcer",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The show's credited announcer(s) (if applicable), such as those for a game show or talk show."
+		},
+		"theme_music_composer": {
+			"label": "Theme music composer",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The name of the composer of the show's theme music. For non-theme music composer, use |music=."
+		},
+		"music": {
+			"label": "Music composer",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The name of the composer of the show's music. For the theme music composer, use |theme_music_composer=."
+		},
+		"open_theme": {
+			"label": "Opening theme",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The name of the opening theme for the show."
+		},
+		"end_theme": {
+			"label": "Ending theme",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The name of the ending theme for the show."
+		},
+		"composer": {
+			"label": "Composer",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The principal composer or composers providing incidental music for the show's episodes."
+		},
+		"country": {
+			"label": "Country",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The show's country of origin."
+		},
+		"language": {
+			"label": "Language",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The original language or languages of the show."
+		},
+		"num_seasons": {
+			"label": "Number of seasons",
+			"type": "number",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The number of seasons (US) or series (UK) produced.",
+			"aliases": [
+				"num_series"
+			]
+		},
+		"num_episodes": {
+			"label": "Number of episodes",
+			"type": "number",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The number of episodes released.",
+			"aliases": [
+				"num_specials"
+			]
+		},
+		"list_episodes": {
+			"label": "List of episodes article",
+			"type": "wiki-page-name",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The show's List of episodes article."
+		},
+		"executive_producer": {
+			"label": "Executive producer",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The executive producer(s) of the show."
+		},
+		"producer": {
+			"label": "Producer",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The producer(s) of the show who receive either \"Produced by\" or \"Producer\" credit in a series' main opening or on-end credits."
+		},
+		"news_editor": {
+			"label": "News editor",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Content editor or editors of a current affairs or political show"
+		},
+		"location": {
+			"label": "Location",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The production location."
+		},
+		"cinematography": {
+			"label": "Cinematographer",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The director of cinematography or lead cameraman."
+		},
+		"animator": {
+			"label": "Animator",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The animator or animators of the show."
+		},
+		"editor": {
+			"label": "Editor",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The editor or editors."
+		},
+		"camera": {
+			"label": "Camera setup",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Either Single-camera or Multi-camera."
+		},
+		"runtime": {
+			"label": "Run time",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Episode duration. Should not include commercials and should be approximated, e.g. \"22–26 minutes\" for most half-hour shows."
+		},
+		"company": {
+			"label": "Company",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The names of the production company or companies that funded/organized series production.",
+			"aliases": [
+				"studio"
+			]
+		},
+		"budget": {
+			"label": "Budget",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Used for television films. The budget of the television film or miniseries."
+		},
+		"network": {
+			"label": "Network",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The original network(s) on which the show first appeared in the country of origin. Use links if articles are available.",
+			"aliases": [
+				"channel"
+			]
+		},
+		"released": {
+			"label": "Released",
+			"type": "date",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The date the show first aired on its original network or streaming media site. Do not use this field to list dates for spin-offs."
+		},
+		"first_aired": {
+			"label": "First aired date",
+			"type": "date",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The date the show first aired its first episode on its original network or streaming media site. Do not use this field to list dates for spin-offs."
+		},
+		"last_aired": {
+			"label": "Last aired date",
+			"type": "date",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "The date the show first aired its last episode on its original network or streaming media site. Use \"present\" if the show is ongoing or renewed and {{End date}} if the show is ended."
+		},
+		"network2": {
+			"label": "Network2",
+			"inherits": "network",
+			"aliases": [
+				"channel2"
+			]
+		},
+		"released2": {
+			"label": "Released2",
+			"inherits": "released"
+		},
+		"first_aired2": {
+			"label": "First aired date2",
+			"inherits": "first_aired"
+		},
+		"last_aired2": {
+			"label": "Last aired date2",
+			"inherits": "last_aired"
+		},
+		"network3": {
+			"label": "Network3",
+			"inherits": "network",
+			"aliases": [
+				"channel3"
+			]
+		},
+		"released3": {
+			"label": "Released3",
+			"inherits": "released"
+		},
+		"first_aired3": {
+			"label": "First aired date3",
+			"inherits": "first_aired"
+		},
+		"last_aired3": {
+			"label": "Last aired date3",
+			"inherits": "last_aired"
+		},
+		"network4": {
+			"label": "Network4",
+			"inherits": "network",
+			"aliases": [
+				"channel4"
+			]
+		},
+		"released4": {
+			"label": "Released4",
+			"inherits": "released"
+		},
+		"first_aired4": {
+			"label": "First aired date4",
+			"inherits": "first_aired"
+		},
+		"last_aired4": {
+			"label": "Last aired date4",
+			"inherits": "last_aired"
+		},
+		"network5": {
+			"label": "Network5",
+			"inherits": "network",
+			"aliases": [
+				"channel5"
+			]
+		},
+		"released5": {
+			"label": "Released5",
+			"inherits": "released"
+		},
+		"first_aired5": {
+			"label": "First aired date5",
+			"inherits": "first_aired"
+		},
+		"last_aired5": {
+			"label": "Last aired date5",
+			"inherits": "last_aired"
+		},
+		"network6": {
+			"label": "Network6",
+			"inherits": "network",
+			"aliases": [
+				"channel6"
+			]
+		},
+		"released6": {
+			"label": "Released6",
+			"inherits": "released"
+		},
+		"first_aired6": {
+			"label": "First aired date6",
+			"inherits": "first_aired"
+		},
+		"last_aired6": {
+			"label": "Last aired date6",
+			"inherits": "last_aired"
+		},
+		"network7": {
+			"label": "Network7",
+			"inherits": "network",
+			"aliases": [
+				"channel7"
+			]
+		},
+		"released7": {
+			"label": "Released7",
+			"inherits": "released"
+		},
+		"first_aired7": {
+			"label": "First aired date7",
+			"inherits": "first_aired"
+		},
+		"last_aired7": {
+			"label": "Last aired date7",
+			"inherits": "last_aired"
+		},
+		"network8": {
+			"label": "Network8",
+			"inherits": "network",
+			"aliases": [
+				"channel8"
+			]
+		},
+		"released8": {
+			"label": "Released8",
+			"inherits": "released"
+		},
+		"first_aired8": {
+			"label": "First aired date8",
+			"inherits": "first_aired"
+		},
+		"last_aired8": {
+			"label": "Last aired date8",
+			"inherits": "last_aired"
+		},
+		"related": {
+			"label": "Related",
+			"type": "wiki-page-name",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Related TV shows, i.e. remakes, spin-offs, adaptations for different audiences, etc."
+		}
+	},
+	"format": "\n{{_\n| ____________________ = _\n}}\n",
+	"paramOrder": [
+		"italic_title",
+		"name",
+		"image",
+		"image_size",
+		"image_upright",
+		"image_alt",
+		"caption",
+		"image_class",
+		"alt_name",
+		"native_name",
+		"genre",
+		"creator",
+		"based_on",
+		"inspired_by",
+		"developer",
+		"showrunner",
+		"writer",
+		"screenplay",
+		"story",
+		"director",
+		"creative_director",
+		"presenter",
+		"starring",
+		"judges",
+		"voices",
+		"narrator",
+		"announcer",
+		"theme_music_composer",
+		"music",
+		"open_theme",
+		"end_theme",
+		"composer",
+		"country",
+		"language",
+		"num_seasons",
+		"num_episodes",
+		"list_episodes",
+		"executive_producer",
+		"producer",
+		"news_editor",
+		"location",
+		"cinematography",
+		"animator",
+		"editor",
+		"camera",
+		"runtime",
+		"company",
+		"budget",
+		"network",
+		"released",
+		"first_aired",
+		"last_aired",
+		"network2",
+		"released2",
+		"first_aired2",
+		"last_aired2",
+		"network3",
+		"released3",
+		"first_aired3",
+		"last_aired3",
+		"network4",
+		"released4",
+		"first_aired4",
+		"last_aired4",
+		"network5",
+		"released5",
+		"first_aired5",
+		"last_aired5",
+		"network6",
+		"released6",
+		"first_aired6",
+		"last_aired6",
+		"network7",
+		"released7",
+		"first_aired7",
+		"last_aired7",
+		"network8",
+		"released8",
+		"first_aired8",
+		"last_aired8",
+		"related"
+	]
+}
+</templatedata>
+{{Collapse bottom}}
+
+== Example ==
+{{Hatnote|Example taken from [[House (TV series)]]}}
+{{Infobox television
+| italic_title         = no
+| name                 = House
+| image                = House logo.svg
+| alt_name             = ''House, M.D.''
+| genre                = {{Plainlist|
+* [[Medical drama]]
+* [[Black comedy]]
+}}
+| creator              = [[David Shore]]
+| showrunner           = David Shore
+| starring             = {{Plainlist|
+* [[Hugh Laurie]]
+* [[Lisa Edelstein]]
+* [[Omar Epps]]
+* [[Robert Sean Leonard]]
+* [[Jennifer Morrison]]
+* [[Jesse Spencer]]
+* [[Peter Jacobson]]
+* [[Kal Penn]]
+* [[Olivia Wilde]]
+* [[Amber Tamblyn]]
+* [[Odette Annable]]
+* [[Charlyne Yi]]
+}}
+| open_theme           = {{Theme song|"[[Teardrop (song)|Teardrop]]"|[[Massive Attack]]}}
+| composer             = {{Plainlist|
+* Jason Derlatka
+* Jon Ehrlich
+}}
+| country              = United States
+| language             = English
+| num_seasons          = 8
+| num_episodes         = 177
+| list_episodes        = List of House episodes
+| executive_producer   = {{Plainlist|
+* [[Paul Attanasio]]
+* [[Katie Jacobs]]
+* David Shore
+* [[Bryan Singer]]
+* Thomas L. Moran
+* [[Russel Friend]]
+* [[Garrett Lerner]]
+* [[Greg Yaitanes]]
+* [[Hugh Laurie]]
+}}
+| cinematography       = {{Plainlist|
+* [[Newton Thomas Sigel]]
+* Walt Lloyd
+* [[Roy H. Wagner]]
+* [[Gale Tattersall]]
+* Tony Gaudioz
+}}
+| runtime              = 41–49 minutes
+| company              = {{Plainlist|
+* [[Heel and Toe Films]]
+* [[Shore Z Productions]]
+* [[Bad Hat Harry Productions]]
+* [[NBC Universal Television Studio]]
+* [[Universal Media Studios]]
+}}
+| network              = [[Fox Broadcasting Company|Fox]]
+| first_aired          = {{Start date|2004|11|16}}
+| last_aired           = {{End date|2012|5|21}}
+| related              = {{Plainlist|
+* ''[[Nurse Jeffrey]]''
+* ''[[Doctor Richter|Dr. Tyrsa]]''
+}}
+}}
+
+<syntaxhighlight lang="wikitext" style="overflow: auto;">
+{{Infobox television
+| image                = House logo.svg
+| alt_name             = ''House, M.D.''
+| genre                = {{Plainlist|
+* [[Medical drama]]
+* [[Black comedy]]
+}}
+| creator              = [[David Shore]]
+| showrunner           = David Shore
+| starring             = {{Plainlist|
+* [[Hugh Laurie]]
+* [[Lisa Edelstein]]
+* [[Omar Epps]]
+* [[Robert Sean Leonard]]
+* [[Jennifer Morrison]]
+* [[Jesse Spencer]]
+* [[Peter Jacobson]]
+* [[Kal Penn]]
+* [[Olivia Wilde]]
+* [[Amber Tamblyn]]
+* [[Odette Annable]]
+* [[Charlyne Yi]]
+}}
+| open_theme           = {{Theme song|"[[Teardrop (song)|Teardrop]]"|[[Massive Attack]]}}
+| composer             = {{Plainlist|
+* Jason Derlatka
+* Jon Ehrlich
+}}
+| country              = United States
+| language             = English
+| num_seasons          = 8
+| num_episodes         = 177
+| list_episodes        = List of House episodes
+| executive_producer   = {{Plainlist|
+* [[Paul Attanasio]]
+* [[Katie Jacobs]]
+* David Shore
+* [[Bryan Singer]]
+* Thomas L. Moran
+* [[Russel Friend]]
+* [[Garrett Lerner]]
+* [[Greg Yaitanes]]
+* [[Hugh Laurie]]
+}}
+| cinematography       = {{Plainlist|
+* [[Newton Thomas Sigel]]
+* Walt Lloyd
+* [[Roy H. Wagner]]
+* [[Gale Tattersall]]
+* Tony Gaudioz
+}}
+| runtime              = 41–49 minutes
+| company              = {{Plainlist|
+* [[Heel and Toe Films]]
+* [[Shore Z Productions]]
+* [[Bad Hat Harry Productions]]
+* [[NBC Universal Television Studio]]
+* [[Universal Media Studios]]
+}}
+| network              = [[Fox Broadcasting Company|Fox]]
+| first_aired          = {{Start date|2004|11|16}}
+| last_aired           = {{End date|2012|5|21}}
+| related              = {{Plainlist|
+* ''[[Nurse Jeffrey]]''
+* ''[[Doctor Richter|Dr. Tyrsa]]''
+}}
+}}
+</syntaxhighlight>
+{{clear}}
+
+== Microformat ==
+{{UF-hcal}}
+
+== Tracking categories ==
+<section begin=Tracking/>
+* {{Category link with count|Pages using infobox television with flag icon}}
+* {{Category link with count|Pages using infobox television with image-related values without an image}}
+* {{Category link with count|Pages using infobox television with incorrectly formatted values}}
+* {{Category link with count|Pages using infobox television with list episodes parameter using self-link}}
+* {{Category link with count|Pages using infobox television with non-matching title}}
+* {{Category link with count|Pages using infobox television with manual displaytitle}}
+* {{Category link with count|Pages using infobox television with missing dates}}
+* {{Category link with count|Pages using infobox television with nonstandard dates}}
+* {{Category link with count|Pages using infobox television with unknown parameters}}
+* {{Category link with count|Pages using infobox television with unlinked values}}
+* {{Category link with count|Pages using infobox television with unnecessary manual displaytitle}}
+* {{Category link with count|Pages using infobox television with unnecessary name parameter}}
+* {{Category link with count|Television articles with incorrect naming style}}
+<section end=Tracking/>
+{{Film- and television-related infobox templates}}
+
+<includeonly>
+{{Sandbox other||
+[[Category:Television infobox templates|Television]]
+[[Category:Infobox templates using Wikidata]]
+[[Category:Templates that add a tracking category]]
+}}</includeonly>

@@ -1,8 +1,8 @@
 {{Short description|Style of official portraiture used in Okaiken}}
 {{Infobox art movement
 | name = Sanese Official Portraiture<br>三國公式肖像画 / 三國公式写真
-| image = [[File:Banri Kaieda.png|250px]]
-| caption = A modern Sanese Official Portrait of politician Banri Kaieda, demonstrating the classic crossed-arms pose and painterly digital finish.
+| image = [[File:Kousuke Ikazaki Official Portrait.png|250px]]
+| caption = The official portrait of Prime Minister Kousuke Ikazaki (2026), the flagship example of the style — the crossed-arms stance, chiaroscuro lighting, and painterly digital finish.
 | location = [[Okami]], [[Okaiken]]
 | influences = ''Terumasa's Ambition'' (video game series), traditional martial portraiture
 | majorfigures = Okaiken Ministry of Information, various state-sanctioned photographers
@@ -35,6 +35,43 @@ This is then offloaded to Firefly, where the prompt is:
 {{Quote|A hyper-realistic digital painting, of the subject reference at [AGE]; the subject is [GENDER] of japanese descent. [BUILD] build. Full portrait with shoulders fully shown. Subject reference wears [CLOTHING]. Posed in a 3/4 stance with arms crossed. Stern, neutral expression making direct eye contact. Art style mimics smooth, heavy oil paintings from grand strategy games like Nobunaga's Ambition, soft edges. Dramatic directional lighting, plain neutral grey studio gradient background. 
 }}
 
+===May 2026===
+====Part 1: The Flow Blueprint (The Initial Portrait Base)====
+''This step establishes the master photographic facial identity and features.''
+
+{{Quote|A formal studio passport photograph, centered and directly front-facing, isolated against a solid, flat, evenly lit plain white background. A [AGE]-year-old Japanese [GENDER] [JOB TYPE] with [FACIAL DESCRIPTION]. [FACIAL HAIR]. [HAIR]. Subject exhibits a confident, authoritative neutral gaze looking directly into the camera lens. Shot on a high-resolution 85mm portrait lens with pristine clarity, capturing realistic skin micro-textures, individual hair strands, and natural skin pores. Even three-point studio lighting with zero harsh shadows or ambient grading on the backdrop.}}
+
+====Part 2: The Firefly Blueprint (The Grand Strategy Transformation)====
+''This step uses the generated output of Part 1 as an attached subject reference.''
+
+{{Quote|Masterpiece digital oil painting illustration, grand strategy character portrait style in the aesthetic theme of Nobunaga's Ambition. This illustration accurately translates the face, bone structure, and specific facial features of the attached subject reference image from Part 1 into a stylized character portrait. The subject is rendered at [AGE]; a [GENDER] of Japanese descent with a [BUILD] build. Full portrait composition with shoulders and upper chest fully visible. The subject wears [CLOTHING] and is posed in a structured 3/4 stance with arms tightly crossed. Severe, unsmiling neutral expression making fierce, direct eye contact. Heavy, smooth impasto brushstrokes with soft blended edges. Dramatic side chiaroscuro directional lighting creating rich volumetric depth, isolated against a plain neutral grey studio gradient backdrop.}}
+
+====Part 3: The Firefly Blueprint (The Full-Body Triptych Turnaround)====
+''This step uses the generated output of Part 2 as an attached subject reference to scale into a full photographic sheet.''
+
+{{Quote|Full-body triptych turnaround sheet, three views: front, 3/4 profile, back. Aligned proportions, solid pure white background. DSLR photography, 50mm lens, sharp focus, flat studio lighting, no shadows. Maintains exact face and [BUILD] build from attached subject reference. Age [AGE], Japanese [GENDER]. Wearing [OUTFIT]. Severe neutral expression.}}
+
+===September 2026===
+In September 2026, the ''National Guide'' was updated again following the Ministry of Information's adoption of the GPT-Image-2.5 pipeline. The May workflow was retained but reorganized into a three-tier system — a fast draft pass (''Flare'') for the photographic base, a standard reference pass (''Sunburst'') for the painterly transformation and most photographic styles, and a premium archival pass (''GPT Image 2.0'') reserved for environmental portraiture and correction work, where scene density demands the expanded instruction capacity. Sunburst's tighter subject preservation keeps the face consistent between stages.
+
+====Part 1: The Flare Blueprint (The Photographic Base)====
+''Run on Flare — the fast draft pass. The base is the identity anchor and is never published. Prompts are kept lean, with age, build, and face front-loaded.''
+{{Quote|A formal studio portrait photograph, centered and directly front-facing, isolated against a solid, flat, evenly lit plain white background. A [AGE]-year-old Japanese [GENDER] with a [BUILD] build. [HAIR]. [FACIAL DESCRIPTION]. Subject exhibits a [stern / severe / composed] neutral gaze looking directly into the camera lens. Wearing [CLOTHING]. Shot on a high-resolution 85mm portrait lens with pristine clarity, capturing realistic skin micro-textures, individual hair strands, and natural skin pores. Even three-point studio lighting with zero harsh shadows.}}
+
+====Part 2: The Sunburst Blueprint (The Grand Strategy Transformation)====
+''Run on Sunburst with the Part 1 output attached as subject reference — the standard pass. This is the published portrait.''
+{{Quote|Masterpiece digital oil painting illustration, grand strategy character portrait style in the aesthetic theme of Nobunaga's Ambition. This illustration accurately translates the face, bone structure, and specific facial features of the attached subject reference image into a stylized character portrait. The subject is a [AGE]-year-old [GENDER] of Japanese descent with a [BUILD] build. Full portrait composition with shoulders and upper chest fully visible. The subject wears [CLOTHING] and is posed in a structured 3/4 or forward-facing stance with arms tightly crossed. Severe, unsmiling neutral expression making fierce, direct eye contact. Heavy, smooth impasto brushstrokes with soft blended edges. Dramatic side chiaroscuro directional lighting creating rich volumetric depth, isolated against a plain neutral grey studio gradient backdrop.}}
+
+====Part 3: The Sunburst Blueprint (The Full-Body Triptych Turnaround)====
+''Optional — run on Sunburst with the Part 1 output attached as subject reference, for full-body records.''
+{{Quote|Full-body triptych turnaround sheet, three views: front, 3/4 profile, back. Aligned proportions, solid pure white background. DSLR photography, 50mm lens, sharp focus, flat studio lighting, no shadows. Maintains exact face and [BUILD] build from attached subject reference. Age [AGE], Japanese [GENDER]. Wearing [OUTFIT]. Severe neutral expression.}}
+
+====Part 4: The GPT 2.0 Blueprint (The Environmental Portrait)====
+''Escalation pass — run on GPT Image 2.0 with the Part 1 output attached as subject reference. Reserved for environmental portraiture, where the subject is photographed within their actual workspace and the scene specification exceeds what the standard passes can hold. Priced accordingly, the pass is used sparingly — typically for ministry hallways, archival releases, and subjects whose office tells the story of their role.''
+{{Quote|An environmental portrait photograph showing the subject in their actual workspace or setting. This image accurately preserves the exact facial identity, bone structure, and proportions of the attached subject reference. The subject is a [AGE]-year-old [GENDER] of Japanese descent with a [BUILD] build. [HAIR]. [FACIAL DESCRIPTION]. Wearing [ATTIRE — context-appropriate to setting]. The subject is positioned within their environment — a minister at their desk with papers and flags, an athlete in a training hall with equipment visible, a scholar surrounded by books. The setting tells the story of their role. Posed naturally, direct or slight off-camera eye contact. Natural or mixed lighting appropriate to the space, shallow depth of field separating subject from background. Editorial magazine style.}}
+
+The pipeline's advantage over the May 2026 single-model workflow is subject preservation: because the painterly pass is a reference-based edit rather than a fresh generation, the published portrait is guaranteed to resemble the same person across an entire administration's worth of official releases — the consistency the style has always demanded but, before 2026, could only achieve through laborious manual retouching.
+
 == History and Evolution ==
 === Imperial Era Origins ===
 The roots of the Sanese style can be traced back to the late 19th and early 20th centuries, when Okaiken began modernizing its military and government. Early portraits of state leaders, such as the portrait of [[Juichi Miyazaki]], utilized heavy oil paints to depict subjects in full military regalia. These early paintings established the cultural expectation that an official must look stern, heavily decorated, and formidable, with an emphasis on rich, dark colors and intense facial expressions.
@@ -48,6 +85,8 @@ Politicians and public relations firms in the capital of [[Okami]] realized that
 Today, almost all cabinet members, high-ranking officers in the Okaiken Armed Forces, and CEOs of major Sanese conglomerates utilize this style for their official press releases and [[Main Page|TALOD Wiki]] pages. 
 
 The modern Sanese Official Portrait typically features the subject in a sharply tailored, dark business suit with a solid or subtly patterned tie. Despite the modern attire, the digital processing ensures they carry the same visual weight as a feudal lord in armor or a 19th-century general. The crossed-arms motif has become so standard that political commentators in Okaiken often analyze the tightness of a politician's folded arms to gauge their political positioning.
+
+The first portrait produced under the September 2026 pipeline was that of Prime Minister [[Kousuke Ikazaki]], whose crossed-arms pose was noted by the ''[[Okami Times]]'' as "the tightest in post-Restoration history."
 
 == Okaiken National Portrait Gallery ==
 
@@ -109,6 +148,7 @@ File:Kurosawa_off.png|[[Toshiro Kurosawa]]
 File:Sadazaku_Tanizaki.png|[[Sadakazu Tanizaki]]
 File:Sho Aoyagi.png|[[Sho Aoyagi]]
 File:Honda_Shigetsuma.png|[[Honda Shigetsuma|Shigetsuma Honda]]
+File:Kousuke Ikazaki.png|[[Kousuke Ikazaki]]
 </gallery>
 
 ===Historical Figures===
@@ -191,6 +231,29 @@ File:Kizan Toshiaki 2024.png|[[Kizan Toshiaki]], chairman and CEO of [[Kizan Sys
 ===Sports===
 <gallery>
 File:Himura_Basketball.png|[[Taiga Himura]], basketball player
+File:Himura_2.png|[[Taiga Himura]], basketball player
+1M Soccer.png|Kenzo Sato
+2M.png|Daiki Enomoto
+3M.png|Genki Muro
+4M.png|Takeru Iwano 
+5M.png|Kazuki Ota
+6M.png|Issei Kawada 
+7M.png|Ryotaro Shima
+8M.png|Toshio Kaneko
+9M.png|Tadaoki Kawabe
+10M.png|Keisuke Honda
+11M.png|Ryuichi Koga
+12M.png|Nobu Matsui
+14M.png|Yuki Kagawa
+17M.png|Sota Hino
+18M.png|Makoto Ito
+20M.png|Takumi Ueda
+23M.png|Koshiro Abe
+47M.png|Shinji Goya
+55M.png|"Jumbo" Ota
+81M.png|Eiji Miyamoto
+91M.png|Jiro Tanaka
+99M.png|Shohei Saito
 </gallery>
 
 == See also ==

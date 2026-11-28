@@ -1,0 +1,81 @@
+{{#if:{{Has short description}} |<!--Do nothing--> |{{main other|{{#invoke:Type in location|main|Shopping mall|{{{location|}}}}}}}}}{{Infobox
+|child = {{#ifeq:{{{embed|}}}|yes|yes}}
+|bodyclass  = vcard
+|titleclass = fn org
+
+|title      = {{#ifeq:{{{embed|}}}|yes|'''Shopping mall details'''|{{if empty|{{{name|}}}|<includeonly>{{PAGENAMEBASE}}</includeonly>}}}}
+|subheader  = {{#if:{{{native_name|}}}|<span class="nickname" {{#if:{{{native_name_lang|}}}|lang="{{{native_name_lang}}}"}}>{{{native_name}}}</span>}}
+
+|image      = {{#invoke:InfoboxImage|InfoboxImage|image={{{logo|}}}|size={{if empty|{{{logo_width|}}}|{{{logo_size|}}}}}|sizedefault=frameless|upright={{{logo_upright|.5}}}|alt={{{logo_alt|{{if empty|{{{name|}}}|<includeonly>{{PAGENAMEBASE}}</includeonly>}} logo}}}|class=notpageimage}}
+|image2     = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|alt={{{image_alt|}}}|sizedefault=frameless|upright={{{upright|1}}}|size={{if empty|{{{image_width|}}}|{{{image_size|}}}}}|class=pageimage}}
+|caption2   = {{{caption|}}}
+|image3     = {{#if:{{{pushpin_map|}}}|{{Location map|{{{pushpin_map|}}}
+|alt = {{{pushpin_map_alt|}}}
+|coordinates = {{{coordinates|}}}
+|float = center
+|mark = {{if empty|{{{pushpin_mark|}}}|Red pog.svg}}
+|marksize = 7
+|label = {{{pushpin_label|}}}
+|relief = {{{pushpin_relief|}}}
+|border = infobox
+|caption = {{if empty|{{{pushpin_map_caption|}}}|Location within {{#invoke:Location map|data|{{{pushpin_map|}}}|name}}}}
+|width = {{{pushpin_mapsize|}}}
+}}}}
+|caption3   = {{#if:{{{pushpin_map|}}}||{{{map_caption|}}}}}
+|label1    = Location
+|data1     = {{{location|}}}
+|class1    = label
+|label2    = Coordinates
+|data2     = {{#if:{{{coordinates|}}}|{{#invoke:Coordinates|coordinsert|{{{coordinates}}}|type:landmark}} }}
+|label3    = Address
+|data3     = {{{address|}}}
+|label4    = Opened
+|data4     = {{{opening_date|}}}
+|label5    = Renovated
+|data5     = {{{renovated_date|}}}
+|label6    = Closed
+|data6     = {{{closing_date|}}}
+|label7    = Demolished
+|data7     = {{{demolished_date|}}}
+|label8    = Previous names
+|data8     = {{{previous_names|}}}
+|label9    = Developer
+|data9     = {{{developer|}}}
+|label10   = Management
+|data10    = {{if empty|{{{manager|}}}|{{{management|}}}}}
+|label11   = Owner
+|data11    = {{{owner|}}}
+|label12   = Architect
+|data12    = {{{architect|}}}
+|label13   = Structural engineer
+|data13    = {{{structural_engineer|}}}
+|label14   = Landscape architect
+|data14    = {{{landscape_architect|}}}
+|label15   = Stores
+|data15    = {{{number_of_stores|}}}
+|class15   = note
+|label16   = [[Anchor store|Anchor tenants]]
+|data16    = {{{number_of_anchors|}}}
+|label17   = [[Gross leasable area|Floor&nbsp;area]]
+|data17    = {{{floor_area|}}}
+|class17   = note
+|label18   = Total floor area
+|data18    = {{{total_floor_area|}}}
+|class18   = note
+|label19   = Retail floor area
+|data19    = {{{retail_floor_area|}}}
+|class19   = note
+|label20   = Floors
+|data20    = {{{floors|}}}
+|label21   = Parking
+|data21    = {{{parking|}}}
+|label22   = Public transit
+|data22    = {{if empty|{{{publictransit|}}}|{{{public_transit|}}}}}
+|label23   = Website
+|data23    = {{{website|}}}
+|header24  = {{{embedded|}}}
+|below     = {{{footnotes|}}}
+}}<!--
+-->{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox shopping mall with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox shopping mall]] with unknown parameter "_VALUE_"|ignoreblank=y| address | architect | caption | closing_date | coordinates | demolished_date | developer | embed | embedded | floor_area | floors | footnotes | image | image_alt | image_size | image_width | landscape_architect | location | logo | logo_alt | logo_size | logo_upright | logo_width | management | manager | map_caption | name | native_name | native_name_lang | number_of_anchors | number_of_stores | opening_date | owner | parking | previous_names | public_transit | publictransit | pushpin_label | pushpin_map | pushpin_map_alt | pushpin_map_caption | pushpin_mapsize | pushpin_mark | pushpin_relief | renovated_date | retail_floor_area | structural_engineer | total_floor_area | upright | website }}<noinclude>
+{{Documentation}}
+</noinclude>

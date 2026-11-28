@@ -1,0 +1,94 @@
+{{Infobox building
+| name                = Yagikoshu Data Corridor
+| native_name         = 八木甲州データ回廊
+| native_name_lang    = ja
+| image               = Yagikoshu Data Corridor exterior.png
+| image_caption       = Exterior of the subterranean and surface complex of the Yagikoshu Data Corridor nestled in the southern volcanic valley
+| building_type       = Subterranean and surface high-density data center
+| architectural_style = Brutalist industrial and subterranean bunker
+| structural_system   = Reinforced seismic concrete, deep-rock cavern anchoring
+| location            = [[Minamiise]], [[Kagami Prefecture]], [[Yagikoshu|Island of Yagikoshu]]
+| address             = Southern Okai Mountain Valley Route 1
+| location_country    = [[Okaiken]]
+| owner               = Imperial Ministry of Communications and Satori Technological Trust
+| management          = Satori AI Operations and Infrastructural Command
+| coordinates         = {{coord|22|43|15|S|167|40|42|E|type:landmark|display=inline,title}}
+| groundbreaking_date = 14 May 1998
+| completion_date     = 22 November 2004
+| opened_date         = 12 April 2005
+| cost                = ε412 billion (initial phase)
+| client              = Imperial Government of Okaiken
+| material            = Steel, seismic basaltic concrete, copper-mesh EMI shielding
+| pushpin_map         = Okaiken
+| pushpin_relief      = 1
+| pushpin_map_caption = Location of the Yagikoshu Data Corridor within Okaiken
+}}
+
+The '''Yagikoshu Data Corridor''' ({{nihongo2|八木島データ回廊}}, ''Yagikoshu Dēta Kairō'') is the primary high-density, mission-critical computational facility and data center on the island of [[Yagikoshu]], within [[Kagami Prefecture]], [[Imperial Kingdom of Okaiken|Okaiken]]. Situated in the rugged, volcanic interior of the [[Minamiise]] municipality, the heavily fortified industrial and subterranean complex serves as the central physical anchor for the [[Satori (cybernetics)|Satori]] system, the nationwide cybernetic and artificial intelligence framework that governs Okaiken civil aviation, municipal logistics, telecommunications, and strategic economic planning.
+
+Constructed between 1998 and 2004 through a joint initiative between the Imperial Ministry of Communications and the Satori Technological Trust, the facility was engineered to withstand severe seismic activity, volcanic events, and external security disruptions while harnessing Yagikoshu's natural geographic resources. By drawing upon high-altitude river catchments for continuous thermal heat exchange and nearby volcanic fields for off-grid geothermal electricity, the complex operates as a self-sustaining computational fortress. The site comprises sprawling surface support yards alongside deep-rock subterranean vaults excavated directly into the island's basaltic mountain spine.
+
+== Background and site selection ==
+=== The need for centralization ===
+Prior to the late 1990s, the computational and digital routing infrastructure of Okaiken was distributed across several coastal metropolitan centers on [[Harujima]] and [[Ishijima]]. As the automated, real-time processing demands of the nationwide Satori architecture expanded throughout the decade, this decentralized topology encountered severe operational bottlenecks in inter-island bandwidth latency, thermal dissipation, and vulnerability to maritime typhoons. In late 1997, the Cabinet of Okaiken ratified the Data Corridor Initiative, mandating the establishment of a unified, geologically stable inland sanctuary capable of housing the core neural weights and archival ledgers of the Satori network.
+
+=== Geographic advantages of Yagikoshu ===
+The island of Yagikoshu, the third largest landmass in the Okaiken archipelago, was selected by ministry engineers over competing sites in central Harujima due to a convergence of hydrological, energetic, and geological advantages within Kagami Prefecture. The interior highland rivers of Yagikoshu, fed year-round by mountain snowmelt and heavy orographic precipitation, supply an uninterrupted volume of cold freshwater essential for industrial heat exchangers. Specifically, the municipal territory of Minamiise sits directly below the upper reaches of the [[Hinomae]] and Kamugawa river basins, allowing engineers to divert low-temperature alpine runoff through gravity-fed conduits without relying on energy-intensive mechanical chillers.
+
+Beyond hydrology, Yagikoshu's active volcanic belt, anchored by the nearby Mount Ryūshutsu massif, offers abundant high-enthalpy steam reservoirs suitable for baseload geothermal power generation, complemented by steep valley gradients that already supported regional hydroelectric dams. Furthermore, placing the complex inside the deep basaltic formations of the southern interior isolated the hardware from coastal storm surges, salt-air corrosion, and unauthorized physical intrusion, while maintaining direct land connectivity to neighboring municipalities across the island.
+
+== Construction and engineering ==
+=== Phase I: Subterranean excavation (1998–2000) ===
+Groundbreaking for the Yagikoshu Data Corridor took place on 14 May 1998, initiating the largest civilian rock-excavation project in the history of Kagami Prefecture. Over a twenty-eight-month period, tunneling consortia extracted more than 1.8 million cubic meters of dense volcanic basalt and metamorphic rock to carve out the facility's underground core, designated in engineering blueprints as the Lower Gallery. Utilizing tunnel-boring machines and controlled micro-blasting, crews hollowed out ten parallel subterranean vaults buried 150 meters beneath the valley floor. Each vault measures 180 meters in length, 24 meters in width, and 12 meters in height. To guarantee structural survival during major tectonic shifts, the caverns were lined with steel-reinforced seismic concrete on elastomeric base-isolation bearings and enveloped in a continuous, multi-layered copper mesh that acts as a facility-wide Faraday cage against electromagnetic interference.
+
+=== Phase II: Surface and thermal systems (2000–2003) ===
+With the underground halls stabilized, construction shifted between 2000 and 2003 to the surface support compounds and closed-loop hydrological works. Engineers constructed a reinforced intake weir along the upper Hinomae River catchment, routing cold mountain water through dual-stage sediment filtration galleries and high-pressure intake shafts down to the subterranean heat exchangers. Rather than exposing the server racks directly to raw river water, the corridor employs a decoupled plate-heat-exchanger architecture in which a sealed internal deionized-water loop transfers waste heat from the optical processors to the external river-water loop. After absorbing thermal energy from the vaults, the warmed river water ascends to surface aeration basins and natural-draft cooling towers before returning to the downstream channel at strictly regulated ambient temperatures.
+
+{| class="wikitable" style="width:100%; text-align:left;"
+|+ Engineering and Resource Specifications of the Yagikoshu Data Corridor
+|-
+! System !! Component Specification !! Capacity / Rating !! Primary Resource / Source
+|-
+| style="vertical-align:top;" | Power Generation || Dedicated Geothermal and Hydroelectric Links || 340 MW continuous (with 72-hour backup) || Minamiise Geothermal Field and Kamugawa Hydro Plant
+|-
+| style="vertical-align:top;" | Cooling Infrastructure || Closed-loop river water-exchange and chilled-air cooling || 84,000 m³ of river flow daily || Upper Hinomae River Catchment
+|-
+| style="vertical-align:top;" | Structural Defense || Subterranean Vaults (Deep Basalt Caverns) || Zone-IV Seismic Base Isolation || Basaltic bedrock (150 m underground)
+|-
+| style="vertical-align:top;" | Data Core || High-density Satori optical processors and storage || Exabyte-scale non-volatile array || Multi-branch fiber optics routing via Route 1
+|}
+
+=== Phase III: Network integration (2003–2004) ===
+The final phase of construction integrated the isolated mountain complex into the broader Okaiken telecommunications backbone. Between 2003 and late 2004, telecommunications crews laid thousands of kilometers of armored, multi-core optical fiber through deep-trench conduits across Yagikoshu. To prevent single-point severance during landslides or earthquakes, primary trunk lines were routed along two independent terrestrial rights-of-way, following the reinforced viaducts of Route 1 of the Okaiken Highways system and the utility tunnels of the Minami Yagikoshu Shinkansen corridor, before connecting to submarine cable landing stations linking Yagikoshu to Harujima and Ishijima. Following six months of thermal stress testing and neural synchronization, the facility formally commenced full operations on 12 April 2005.
+
+== Architecture and layout ==
+=== Surface installations ===
+[[File:Yagikoshu Data Corridor cooling complex.png|thumb|left|300px|The Cooling Complex on the eastern flank of the surface estate, where retention basins and hyperboloid stacks vent plumes of condensed water vapor]]
+The above-ground footprint of the Yagikoshu Data Corridor spans a terraced valley compound characterized by severe, windowless brutalist concrete forms designed to blend into the surrounding grey basalt cliffs. The northern sector of the surface yard is occupied by the Administrative and Security Block, which houses the primary network operations center, engineering offices, and multi-tiered biometric security checkpoints that control access to the subterranean freight elevators. Immediately south of the administrative perimeter lies the Substation and Power Courtyard, a dense industrial grid of step-down transformers, high-voltage switchgear, and rotary uninterruptible power supply flywheels that balance electrical loads coming from the Kagami Prefectural grid and the dedicated Minamiise Geothermal Field. The eastern flank of the surface estate is dominated by the Cooling Complex, where concrete retention basins and hyperboloid cooling stacks vent plumes of condensed water vapor into the mountain air.
+
+=== Subterranean vaults ===
+[[File:Yagikoshu Data Corridor server hall.png|thumb|right|300px|High-density server vaults within Hall B of the Lower Gallery, featuring climate-control and networking infrastructure running national Satori architecture]]
+Located 150 meters below the surface yard and reachable only through blast-hardened vertical shafts and vehicular service tunnels, the Lower Gallery forms the operational heart of the Satori hardware ecosystem. The ten main caverns, designated Server Halls A through J, maintain positively pressurized, low-humidity atmospheres housing rows of custom liquid-cooled optical and silicon server cabinets. Hot-aisle and cold-aisle containment plenums channel chilled air driven by the alpine water exchangers directly across the processor blades, while overhead optical busways carry petabits of internal traffic between storage nodes and neural inference clusters. Parallel utility galleries running perpendicular to the main server halls contain solid-state battery banks, redundant diesel-turbine generators vented to the mountain ridge, and automated inert-gas fire suppression reservoirs designed to extinguish electrical fires within seconds without damaging sensitive circuitry.
+
+== Resource use and regional impact ==
+=== Energy and grid integration ===
+At peak computational load, the Yagikoshu Data Corridor draws up to 340 megawatts of continuous electrical power, making it the single largest industrial power consumer in southern Yagikoshu. To prevent the facility from destabilizing domestic electricity supplies across Kagami Prefecture, the Satori Technological Trust funded a comprehensive expansion of the Minamiise Geothermal Field alongside high-capacity transmission upgrades connecting to the Kamugawa hydroelectric station. Under a revenue-sharing compact signed with the prefectural government in 2001, surplus geothermal electricity and captured low-grade waste heat from the corridor's secondary cooling loops are piped to municipal district-heating networks and agricultural greenhouses in neighboring communities.
+
+=== Environmental monitoring ===
+Because the facility's thermal management relies heavily on water diverted from the upper Hinomae watershed, operations are governed by strict hydrological covenants enforced by the Kagami Prefectural Environmental Bureau and municipal authorities in Minamiise and Hinomae. Discharge water exiting the surface aeration basins may not exceed natural river temperatures by more than 1.5 degrees Celsius, a threshold established to protect native cold-water trout populations and prevent thermal disruption to downstream paddy irrigation in the fertile Hinomae valley. Automated telemetry buoys positioned along the river course broadcast real-time water temperature, dissolved oxygen, and pH readings to public municipal dashboards.
+
+== See also ==
+* [[Yagikoshu]]
+* [[Kagami Prefecture]]
+* [[Minamiise]]
+* [[Hinomae]]
+* [[Satori (cybernetics)]]
+
+== References ==
+{{Reflist}}
+
+[[Category:Infrastructure in Kagami Prefecture]]
+[[Category:Buildings and structures in Yagikoshu]]
+[[Category:Technology in Okaiken]]
+[[Category:Underground structures in Okaiken]]
+[[Category:Data centers]]

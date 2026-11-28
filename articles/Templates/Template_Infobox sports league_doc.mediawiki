@@ -1,0 +1,597 @@
+{{Documentation subpage}}
+<!-- Please place categories where indicated at the bottom of this page and interwikis at Wikidata (see [[Wikipedia:Wikidata]]) -->
+{{High-use}}
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Check for unknown parameters}}
+
+== Usage ==
+{{Parameter names example | alt | association | broadcaster | caption | ceo | champ_season | champion | champions | classification | coed | color | commissioner | competitors | confed_cup | confederation | conference | continent | continents | coo | countries | country | current | current_season | current_season2 | current_shield | current_shield_season | director | division | divisions | domestic_cup | fame | feeds | first | folded | font_color | footnotes | formerly | founded | founder | game | general_manager | headquarters | last | last_season | league | level | logo | logo_size | logo_upright | map | map_alt | map_caption | map_size | map_upright | mens | mls_cup_champs | mls_cup_season | most_mlscups | most_prems | most_recent | most_shields | most_titles | motto | name | organiser | owner | prem_season | premiers | president | promotion | pyramid | qualification | region | related_comps | relegation | replaced | shield_champs | shield_season | since | singles | sponsor | sport | sports | streaming | subdivision | subdivisions | teams | title | titles | titles_label | tournament_format | upcoming_season | venue | website | womens }}
+
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+{{Infobox sports league
+| title                 = 
+| current_season        = <!-- do not wikilink -->
+| current_season2       = <!-- do not wikilink -->
+| last_season           = <!-- do not wikilink -->
+| upcoming_season       = <!-- do not wikilink; replace with current_season at the start of the new season -->
+| logo                  = 
+| logo_size             = <!-- use a format of ##px, such as 120px, but upright parameter preferred -->
+| logo_upright          = <!-- 1 is default, but smaller amounts like .7 are common -->
+| alt                   = 
+| caption               = 
+| formerly              = 
+| association           = 
+| conference            = 
+| league                = 
+| classification        = 
+| sport                 = <!-- does not need to be wikilinked. This parameter is also
+used to help automatically switch the "current_season" image to be more specific
+to replace the generic current event image (see below). Currently supports:
+American football, athletics, Australian rules football, baseball, basketball, boxing, cricket, cue sports, curling, cycling, esports, golf, gymnastics, hockey, lacrosse,
+motorsports, netball, Olympics, poker, pro wrestling, rugby, soccer, softball,
+speed skating, squash, swimming, table tennis, tennis, volleyball.-->
+| game                  = 
+| founded               = 
+| founder               = 
+| first                 = 
+| folded                = 
+| replaced              = 
+| owner                 = 
+| ceo                   = <!-- chief executive officer -->
+| coo                   = <!-- chief operating officer -->
+| director              = 
+| president             = 
+| general_manager       = 
+| commissioner          = 
+| since                 = 
+| administrator         = 
+| organizer             = <!--     * please use only one -->
+| organiser             = <!--     * of these two parameters -->
+| fame                  = <!-- what the league is famous for...the "claim to fame"...avoid use if possible -->
+| motto                 = 
+| sports                = 
+| mens                  = 
+| womens                = 
+| coed                  = 
+| division              = 
+| subdivision           = <!-- or | subdivisions = -->
+| divisions             = 
+| teams                 = 
+| singles               = 
+| competitors           = 
+| country               = <!-- or | countries = -->
+| headquarters          = 
+| region                = 
+| venue                 = 
+| confederation         = <!-- or | continent = or | continents = -->
+| titles_label          = 
+| titles                = 
+| champion              = <!-- or | champions = -->
+| champ_season          = 
+| most_titles           = 
+| premiers              = 
+| prem_season           = 
+| most_prems            = 
+| mls_cup_champs        = 
+| mls_cup_season        = 
+| shield_champs         = 
+| shieldseason          = 
+| current_shield        = 
+| current_shield_season = 
+| most_mlscups          = 
+| most_shields          = 
+| qualification         = 
+| broadcaster           = 
+| streaming             = 
+| sponsor               = 
+| feeds                 = 
+| pyramid               = 
+| level                 = 
+| promotion             = 
+| relegation            = 
+| domestic_cup          = 
+| confed_cup            = 
+| related_comps         = 
+| tournament_format     = 
+| website               = 
+| color                 = 
+| font_color            = 
+| map                   = 
+| map_alt               = 
+| map_caption           = 
+| map_size              = 
+| map_upright           = 
+| footnotes             = 
+| current               = <!-- wikilink to current season article to put icon and link at the bottom of the infobox -->
+}}</syntaxhighlight>
+
+The <code>ceo</code> parameter displays "Chief Executive Officer".
+The <code>coo</code> parameter displays "Chief Operating Officer".
+
+==Images used for the current season link ==
+''See [[Template:Current sports event icon]].''
+
+===Image uprights===
+Two parameters are provided for image uprights:
+* {{para|logo_upright}}
+* {{para|map_upright}}
+See [[MOS:UPRIGHT]] for more information.
+
+==Tracking categories==
+{{Infobox tracking cats
+}}
+
+==TemplateData==
+{{TemplateData header}}
+<templatedata>
+{
+	"params": {
+		"title": {
+			"label": "Title",
+			"description": "Name of the league.",
+			"type": "string",
+			"required": true
+		},
+		"current_season": {
+			"label": "Current season",
+			"description": "Do not wikilink.",
+			"type": "string",
+			"suggested": true
+		},
+		"last_season": {
+			"label": "Last season",
+			"description": "Do not wikilink.",
+			"type": "string",
+			"suggested": true
+		},
+		"upcoming_season": {
+			"label": "Upcoming season",
+			"description": "Do not wikilink. Replace with current_season at the start of the new season.",
+			"type": "string",
+			"suggested": true
+		},
+		"current_season2": {
+			"label": "Current season 2",
+			"description": "Do not wikilink.",
+			"type": "string"
+		},
+		"logo": {
+			"label": "Logo",
+			"example": "abc.jpg",
+			"type": "wiki-file-name",
+			"suggested": true
+		},
+		"logo_size": {
+			"label": "Logo size",
+			"example": "100px",
+			"type": "string"
+		},
+		"logo_upright": {
+			"label": "Logo_upright",
+			"type": "string"
+		},
+		"map": {
+			"label": "Map",
+			"example": "abc.jpg",
+			"type": "wiki-file-name",
+			"suggested": true
+		},
+		"map_alt": {
+			"label": "Map_alt",
+			"type": "string"
+		},
+		"map_caption": {
+			"label": "Map_caption",
+			"type": "string"
+		},
+		"map_size": {
+			"label": "Map size",
+			"example": "100px",
+			"type": "string"
+		},
+		"map_upright": {
+			"label": "Map_upright",
+			"type": "string"
+		},
+		"sport": {
+			"label": "Sport",
+			"description": "Does not need to be wikilinked. This parameter is also used to help automatically switch the \"current_season\" image to be more specific to replace the generic current event image.",
+			"example": "Baseball",
+			"type": "string",
+			"suggested": true
+		},
+		"formerly": {
+			"label": "Former",
+			"description": "Former name(s) for the sports league.",
+			"type": "string"
+		},
+		"game": {
+			"label": "Game",
+			"description": "For non-sporting leagues.",
+			"example": "Chess",
+			"type": "string"
+		},
+		"league": {
+			"label": "League",
+			"description": "For the league that the conference or division is a part of.",
+			"example": "[[National Football League]]",
+			"type": "string"
+		},
+		"conference": {
+			"label": "Conference",
+			"description": "For the Conference that the division is a part of.",
+			"example": "[[American Football Conference]]",
+			"type": "string"
+		},
+		"founder": {
+			"label": "Founder",
+			"description": "Name of founder."
+		},
+		"inaugural": {
+			"label": "Inaugural season",
+			"type": "string",
+			"suggested": true
+		},
+		"folded": {
+			"label": "Folded",
+			"description": "Year the league folded or ended.",
+			"type": "string"
+		},
+		"replaced": {
+			"label": "Replaced"
+		},
+		"administrator": {
+			"label": "Administrator",
+			"description": "Name of the league's administrator.",
+			"type": "string"
+		},
+		"owner": {
+			"label": "Owner",
+			"description": "Name of the league's owner.",
+			"type": "string"
+		},
+		"ceo": {
+			"label": "CEO",
+			"description": "Name of the league's Chief Executive Officer.",
+			"type": "string"
+		},
+		"coo": {
+			"label": "COO",
+			"description": "Name of the league's Chief Operating Officer.",
+			"type": "string"
+		},
+		"director": {
+			"label": "Director",
+			"description": "Name of the league's Director."
+		},
+		"president": {
+			"label": "President",
+			"description": "Name of the league's President."
+		},
+		"commissioner": {
+			"label": "Commissioner",
+			"description": "Name of the league's Commissioner.",
+			"type": "string"
+		},
+		"organizer": {
+			"aliases": [
+				"organiser"
+			],
+			"label": "Organizing body",
+			"description": "Name of the organizing body. Use either American English or British English for a specific label in the infobox.",
+			"type": "string"
+		},
+		"fame": {
+			"label": "Claim to fame",
+			"description": "What the league is famous for, its \"claim to fame\". Avoid use if possible.",
+			"type": "string"
+		},
+		"motto": {
+			"label": "Motto",
+			"description": "The league's motto.",
+			"type": "string"
+		},
+		"divisions": {
+			"label": "Divisions"
+		},
+		"teams": {
+			"label": "Teams",
+			"description": "Number of teams in the league. Not for a list of teams.",
+			"type": "number",
+			"suggested": true
+		},
+		"singles": {
+			"label": "Singles"
+		},
+		"competitors": {
+			"label": "Competitors",
+			"description": "Number of competitors. Not for a list of competitors."
+		},
+		"country": {
+			"label": "Country",
+			"type": "string",
+			"description": "Country the league is held in. Per WP:INFOBOXFLAG, avoid adding flag icons."
+		},
+		"headquarters": {
+			"label": "Headquarters",
+			"description": "Location of headquarters.",
+			"type": "string"
+		},
+		"region": {
+			"label": "Region",
+			"description": "Region of league.",
+			"type": "string"
+		},
+		"venue": {
+			"label": "Venue"
+		},
+		"confed": {
+			"label": "Confederation",
+			"type": "string"
+		},
+		"continents": {
+			"label": "Continents",
+			"description": "Continents which are part of the league.",
+			"type": "string"
+		},
+		"continent": {
+			"label": "Continent",
+			"description": "Continent which is part of the league.",
+			"type": "string"
+		},
+		"champion": {
+			"label": "Champion",
+			"description": "Most recent or last champion.",
+			"type": "string",
+			"suggested": true
+		},
+		"champions": {
+			"label": "Champions",
+			"description": "Most recent or last champions.",
+			"type": "string"
+		},
+		"champ_season": {
+			"label": "Season (for most recent or last champion)",
+			"description": "Season the most recent or last champion won in.",
+			"type": "string",
+			"suggested": true
+		},
+		"most_champs": {
+			"label": "Most titles (player)",
+			"description": "Name of player who won the most titles.",
+			"type": "string",
+			"suggested": true
+		},
+		"classification": {
+			"label": "Classification",
+			"description": "Classification level of the league."
+		},
+		"qualification": {
+			"label": "Qualification"
+		},
+		"TV": {
+			"aliases": [
+				"tv",
+				"broadcaster"
+			],
+			"label": "Broadcaster(s)"
+		},
+		"streaming": {
+			"label": "Streaming partner(s)"
+		},
+		"sponsor": {
+			"label": "Sponsor(s)"
+		},
+		"level": {
+			"label": "Level"
+		},
+		"pyramid": {
+			"label": "Pyramid"
+		},
+		"levels": {
+			"label": "Levels"
+		},
+		"promotion": {
+			"label": "Promotion to"
+		},
+		"relegation": {
+			"label": "Relegation to"
+		},
+		"domestic_cup": {
+			"label": "Domestic cup(s)"
+		},
+		"confed_cup": {
+			"label": "International cup(s)"
+		},
+		"related_comps": {
+			"label": "Related competitions"
+		},
+		"tournament_format": {
+			"label": "Tournament format",
+			"type": "string"
+		},
+		"website": {
+			"label": "Official website"
+		},
+		"current": {
+			"label": "Current season (bottom)",
+			"description": "Wikilink to current season article to put icon and link at the bottom of the infobox."
+		},
+		"footnotes": {
+			"label": "Footnotes",
+			"type": "string"
+		},
+		"countries": {
+			"label": "Countries",
+			"description": "Countries which are part of the league. Per WP:INFOBOXFLAG, avoid adding flag icons.",
+			"type": "string"
+		},
+		"founded": {
+			"label": "Founded",
+			"description": "Date (or year) and location the league was founded.",
+			"type": "string",
+			"suggested": true
+		},
+		"caption": {
+			"label": "Caption",
+			"type": "string"
+		},
+		"name": {},
+		"color": {},
+		"font_color": {},
+		"image": {},
+		"alt": {
+			"label": "Alt text",
+			"description": "Alt text for logo or image"
+		},
+		"association": {},
+		"since": {},
+		"sports": {},
+		"mens": {},
+		"womens": {},
+		"coed": {},
+		"division": {},
+		"subdivision": {},
+		"subdivisions": {},
+		"titles_label": {},
+		"titles": {},
+		"premiers": {},
+		"prem_season": {},
+		"most_prems": {
+			"label": "Most premierships (club)",
+			"description": "Name of club that won the most premierships.",
+			"type": "string"
+		},
+		"current_shield": {},
+		"current_shield_season": {},
+		"most_mlscups": {},
+		"most_shields": {},
+		"feeds": {},
+		"dissolved": {},
+		"first": {},
+		"most_recent": {},
+		"last": {},
+		"general_manager": {},
+		"shield_season": {},
+		"shield_champs": {},
+		"mls_cup_season": {},
+		"mls_cup_champs": {}
+	},
+	"paramOrder": [
+		"title",
+		"current_season",
+		"current_season2",
+		"last_season",
+		"upcoming_season",
+		"logo",
+		"logo_size",
+		"logo_upright",
+		"caption",
+		"map",
+		"map_alt",
+		"map_caption",
+		"map_size",
+		"map_upright",
+		"sport",
+		"game",
+		"league",
+		"conference",
+		"classification",
+		"formerly",
+		"founded",
+		"founder",
+		"inaugural",
+		"folded",
+		"replaced",
+		"administrator",
+		"organizer",
+		"owner",
+		"ceo",
+		"coo",
+		"director",
+		"president",
+		"commissioner",
+		"fame",
+		"motto",
+		"divisions",
+		"teams",
+		"singles",
+		"competitors",
+		"headquarters",
+		"region",
+		"venue",
+		"country",
+		"countries",
+		"confed",
+		"continents",
+		"continent",
+		"champion",
+		"champions",
+		"champ_season",
+		"most_champs",
+		"qualification",
+		"TV",
+		"streaming",
+		"sponsor",
+		"level",
+		"pyramid",
+		"levels",
+		"promotion",
+		"relegation",
+		"domestic_cup",
+		"confed_cup",
+		"related_comps",
+		"tournament_format",
+		"website",
+		"current",
+		"footnotes",
+		"name",
+		"color",
+		"font_color",
+		"image",
+		"alt",
+		"association",
+		"since",
+		"sports",
+		"mens",
+		"womens",
+		"coed",
+		"division",
+		"subdivision",
+		"subdivisions",
+		"titles_label",
+		"titles",
+		"premiers",
+		"prem_season",
+		"most_prems",
+		"mls_cup_champs",
+		"mls_cup_season",
+		"shield_champs",
+		"shield_season",
+		"current_shield",
+		"current_shield_season",
+		"most_mlscups",
+		"most_shields",
+		"feeds",
+		"dissolved",
+		"first",
+		"most_recent",
+		"last",
+		"general_manager"
+	],
+	"format": "{{_\n| _______________ = _\n}}\n",
+	"description": "Infobox for sports leagues."
+}
+</templatedata>
+
+==See also==
+* {{tl|infobox basketball league}}
+* {{tl|infobox football league}}
+* {{tl|infobox hockey league}}
+* {{tl|infobox rugby league}}
+
+<includeonly>{{Sandbox other||
+<!-- Categories below this line, please; interwikis at Wikidata -->
+[[Category:Sports infobox templates|League]]
+[[Category:Templates that add a tracking category]]
+
+}}</includeonly>

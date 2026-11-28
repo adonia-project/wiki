@@ -1,0 +1,72 @@
+{{Short description|Sinchewese peer-to-peer secure messaging application}}
+{{Infobox software
+| name               = Linq
+| logo               =
+| logo_size          =
+| screenshot         =
+| caption            =
+| developer          = [[Linq Technologies]]
+| released           = {{start date and age|2020|4|9|df=y}}
+| latest release     = 4.2
+| latest release date = {{start date and age|2026|7|30|df=y}}
+| operating system   = {{w|iOS}}, {{w|Android (operating system)|Android}}, {{w|Windows}}, {{w|macOS}}, {{w|Linux}}
+| platform           =
+| size               =
+| language           = [[Zong language|Zong]], [[Mercian language|Mercian]], [[Volisanian language|Volisanian]], [[Sanese language|Sanese]], and 24 others
+| genre              = {{w|Instant messaging}}, {{w|Peer-to-peer}} {{w|file sharing}}
+| license            = Proprietary (client); {{w|source-available}} protocol
+| website            = {{URL|linq.sch}}
+}}
+
+'''Linq''' is a {{w|peer-to-peer}} secure messaging application developed by [[Linq Technologies]], a software company based in [[Huyatsipa]], [[Kayahachin]], [[Sinchew]]. The application provides encrypted messaging, voice calls, and file transfer without central servers: messages and files are exchanged directly between devices, with no intermediate copy retained by the developer. Linq also operates in a local mesh mode, in which devices relay traffic to one another over {{w|Bluetooth}} and {{w|Wi-Fi Direct}} without any connection to the wider internet.
+
+The application is used in Sinchew, among Sinchewese communities abroad, and in regions where network infrastructure is unreliable or subject to state control. Linq received international attention in September 2026, when the [[Front for the Liberation of Ukumfenguza]] used it to distribute the recorded orders of General [[Oskar Wörner]] documenting the authorization of the [[Mzinti attack]].
+
+== History ==
+
+=== Development and launch ===
+
+Linq was developed by [[Linq Technologies]], a company founded in [[Huyatsipa]] in 2016 by Lîm Chheng-hô, a communications engineer formerly employed at a Sinchewese telecommunications equipment manufacturer. The company's stated purpose was to build messaging software that did not depend on central infrastructure, on the argument that server-based messaging systems placed the contents and the metadata of private communication under the control of the operating company and, by extension, of whatever authority could compel that company.
+
+The application was released on 9 April 2020. Its early users were concentrated in Sinchew, where the company's marketing emphasised data ownership rather than political dissent. Growth in the first two years was modest.
+
+=== Growth (2022–2025) ===
+
+Linq's user base expanded after 2022, driven by two factors. The first was the addition of the local mesh mode in version 2.0 (2022), which allowed devices to exchange messages without any internet connection. The second was adoption in regions with damaged or controlled network infrastructure, where the mesh mode allowed communication to continue where conventional messaging services were unavailable. By 2025 the application had several million users, concentrated in Sinchew, the Sinchewese diaspora, and conflict-affected regions of Kaftia.
+
+The mesh mode was taken up by diaspora and relief organisations, which used it to maintain contact in areas where telecommunications networks had been destroyed. Its use in these settings was reported in AC humanitarian assessments from 2023 onward.
+
+== Technology ==
+
+Linq's architecture has no central servers. Devices establish direct {{w|end-to-end encryption|end-to-end encrypted}} sessions with one another, exchanging messages and files over the internet when available and over local mesh relays when it is not. The developer retains no copy of message contents and no record of which devices have communicated. The session protocol is published in a source-available reference implementation; the client applications are proprietary.
+
+The local mesh mode forwards traffic between devices over Bluetooth and Wi-Fi Direct, so that a message can reach a recipient several hops away without any of the intermediate devices having access to its contents. The mode imposes limits on file size and range, and its throughput falls with the number of relay hops.
+
+Because no central server exists, the service cannot be blocked by disabling a domain or seizing hosting infrastructure, and the developer cannot comply with a warrant to produce message contents. The company publishes a transparency report of the requests it receives and states that no request can be fulfilled beyond the contents of that report.
+
+== Use in the Wolffrean War ==
+
+{{main|Wolffrean War}}
+
+Both sides in the [[Wolffrean War]] adopted Linq after the collapse of much of the country's telecommunications infrastructure. The [[Front for the Liberation of Ukumfenguza]] used the application for communication between dispersed units and between units and the movement's external supporters, and its mesh mode was used in the interior where no network coverage remained. Wolffrean government forces used the application for the same reasons, and the government in [[Blumenaue]] has not prohibited it, having concluded that its own forces depend on it.
+
+The application came to international attention on 18 September 2026, when the FLU distributed the recorded orders of General [[Oskar Wörner]] — captured by FLU units on 14 September 2026 — to AC investigators, technical experts, and news organisations through Linq. The recordings documented the authorization of the [[Mzinti attack]] and identified the order as issued with the approval of President [[Frej Junge]] and Staatsrat [[Merten Kruse-Essert]]. The distribution was conducted through the application's file transfer and mesh functions, and the recipients' ability to verify the files' provenance was limited by the architecture that had protected their transmission. The recordings formed the principal evidence for [[Adonian Community Resolution 4934]], adopted on 25 September 2026.
+
+== Reception and controversy ==
+
+Linq's architecture has drawn regulatory attention in several countries. Because the developer cannot produce message contents or metadata, the application falls outside the interception frameworks that apply to server-based messaging services, and interior ministries in several AC member states have proposed restrictions on its distribution. No AC-wide measure has been adopted; [[Adonian Community Resolution 4934]] directed AC member states to cooperate with the [[Adonian Court of Justice]] in other respects and did not address the application.
+
+The application's use by armed movements and by criminal networks — including the illicit drug economy of [[Wolffrea]] — has been cited in these debates. The company's position, stated by Lîm Chheng-hô in 2025, is that the application is a neutral communications tool, that its legitimate uses in disaster and conflict settings are extensive, and that the inability of the developer to read user communications is the product's defining feature rather than a defect.
+
+== See also ==
+
+* [[Mzinti attack]]
+* [[Adonian Community Resolution 4934]]
+* [[Wolffrean War]]
+* [[Huyatsipa]]
+
+[[Category:Sinchew]]
+[[Category:Mobile software]]
+[[Category:Instant messaging]]
+[[Category:Wolffrean War]]
+[[Category:2020 software]]

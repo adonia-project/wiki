@@ -1,0 +1,46 @@
+<includeonly>{{Short description|Football tournament|noreplace}}</includeonly>{{Infobox
+| bodyclass = football
+| title     = {{if empty|{{{name|}}}|{{{title|}}}|{{PAGENAMEBASE}}}}
+| image     = {{#invoke:InfoboxImage|InfoboxImage|image={{if empty|{{{image|}}}|{{{logo|}}}}}|size={{{imagesize|}}}|alt={{{alt|}}}| upright={{{upright|}}}}} 
+| caption   = {{{caption|}}}
+| label1    = {{#if:{{{American|}}}|Organizer(s)|Organiser(s)}}
+| data1     = {{if empty|{{{organiser|}}}|{{{organisers|}}}}}
+| label2    = Founded
+| data2     = {{{founded|}}}
+| label3    = Abolished
+| data3     = {{{abolished|}}}
+| label4    = Region
+| data4     = {{if empty|{{{region|}}}|{{{continent|}}}}}
+| label5    = Teams
+| data5     = {{if empty|{{{number of teams|}}}|{{{teams|}}}}}
+| label6    = Qualifier for
+| data6     = {{{qualifier for|}}}
+| label7    = Related competitions
+| data7     = {{{related comps|}}}
+| label8    = Domestic cup{{pluralize from text|{{{domestic cup|}}}|likely=(s)|plural=s}}
+| data8     = {{{domestic cup|}}}
+| label9    = International cup{{pluralize from text|{{{confed cup|}}}|likely=(s)|plural=s}}
+| data9     = {{{confed cup|}}}
+| label10   = {{#if:{{{abolished|}}}|Last|Current}} {{#if:{{{American|}}}|champion{{pluralize from text|{{if empty|{{{current champions|}}}|{{{champion|}}}}}|likely=(s)|plural=s}}|champions}}
+| data10    = {{if empty|{{{current champions|}}}|{{{champion|}}}}}
+| label11   = Most championships
+| data11    = {{if empty|{{{most successful team|}}} | {{{most successful club|}}} | {{{most champs|}}} }}
+| label12   = Broadcaster{{pluralize from text|{{{broadcasters|}}}|likely=(s)|plural=s}}
+| data12    = {{{broadcasters|}}}
+| label13   = Motto
+| data13    = {{{motto|}}}
+| label14   = Website
+| data14    = {{{website|}}}
+| data15    = {{#if:{{{current|}}}{{{current_season|}}}|[[Image:Soccerball current event.svg|33px|alt=|link=]] ''{{if empty|{{{current|}}}|{{{current_season|}}}}}''}}
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox football tournament with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox football tournament]] with unknown parameter "_VALUE_"|ignoreblank=y| abolished | alt | American | broadcasters | caption | champion | confed cup | continent | current | current champions | current_season | domestic cup | founded | image | imagesize | logo | most champs | most successful club | most successful team | motto | name | number of teams | organiser | organisers | qualifier for | region | related comps | teams | title | upright | website }}{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox football tournament]]
+| cat = {{main other|Category:Pages using infobox football tournament with conflicting parameters}}
+| image; logo 
+| organiser; organisers 
+| region; continent 
+| number of teams; teams 
+| current champions; champion 
+| most successful team; most successful club; most champs 
+| current; current_season 
+}}<noinclude>{{documentation}}<!-- Add cats and interwikis to the /doc subpage, not here! -->
+</noinclude>

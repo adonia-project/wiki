@@ -1,0 +1,383 @@
+<!-- WIKI_TITLE: Oka-Pass -->
+{{Short description|National contactless transit smart card and electronic toll collection system of Okaiken}}
+{{Use mdy dates}}
+{{Infobox
+| bodystyle      = width:26em;
+| titlestyle     = background:#2e1f6b; color:#ffffff; padding:6px 8px;
+| above          = Oka-Pass
+| abovestyle     = background:#2e1f6b; color:#ffffff; font-size:125%; font-weight:bold; padding:6px 8px;
+| subheader      = {{nihongo||オカパス|Oka-Pasu}}
+| subheaderstyle = background:#eef2ff; color:#1e293b; font-size:95%; padding:3px 8px;
+| image          = [[File:Oka-Pass_Logo.png|240px|Oka-Pass official logo]]
+| caption        = Official Oka-Pass emblem and wordmark
+| image2         = [[File:Oka-Pass_Card.png|240px|Oka-Pass dual-interface transit IC and expressway ETC smart card]]
+| caption2       = Standard Oka-Pass smart card featuring a left-side gold ISO 7816 contact chip (with directional insertion arrow) for expressway OBU readers and 13.56&nbsp;MHz Type-F NFC for transit faregates
+| headerstyle    = background:#d8d2f2; color:#1c1245; font-weight:bold;
+| labelstyle     = width:38%;
+
+| header1        = Overview
+| label2         = Type
+| data2          = [[w:Electronic toll collection|Multi-lane free-flow ETC]] & [[w:Contactless smart card|contactless transit smart card]]
+| label3         = Country
+| data3          = [[Okaiken]]
+| label4         = Regulators
+| data4          = {{Plainlist|
+* [[Ministry of Land, Infrastructure, Transport and Tourism (Okaiken)|MLIT]] (Road, Railway & Maritime Bureaus)
+* [[Digital Agency (Okaiken)|Digital Agency]] (resilience & compliance, since 2026)
+}}
+| label5         = Operators
+| data5          = {{Plainlist|
+* [[Okaiken Jidosha]] (OJ Group)
+* [[Okaiken Railways Group]] (OR)
+* [[Okaiken Long-Distance Ferry Association]]
+* Municipal & private transit bureaus (50+ cities)
+}}
+| label6         = Introduced
+| data6          = {{Plainlist|
+* 2001 (OK-IC rail & transit smart card)
+* 2008 (statutory expressway mandate)
+* 2012–2015 (MLFF gantry conversion)
+* 2019 (Mobile Oka-Pass)
+* July 8, 2026 (DSA-compliant federated core)
+}}
+| label7         = Governing statutes
+| data7          = {{Plainlist|
+* ''[[Digital Infrastructure Act]] of 2008''
+* ''Digital Privacy Act of 2019''
+* ''[[Digital Sovereignty Act (Okaiken)|Digital Sovereignty Act]]'' (2026)
+}}
+
+| header10       = Technical specifications
+| label11        = Expressway RF
+| data11         = 5.775–5.845&nbsp;GHz Active [[w:Dedicated short-range communications|DSRC]] (<code>OK-DSRC-5800</code>; 4.096&nbsp;Mbps QPSK/ASK)
+| label12        = Transit card RF
+| data12         = 13.56&nbsp;MHz Type-F [[w:Near-field communication|NFC]] (ISO/IEC 18092 / <code>OK-IC</code>)
+| label13        = Enforcement sensors
+| data13         = Dual-spectrum 850&nbsp;nm IR [[w:Automatic number-plate recognition|ANPR]] & 3D scanning [[w:Lidar|LiDAR]] (±15&nbsp;mm)
+| label14        = Cryptography
+| data14         = Mutual [[w:Elliptic Curve Digital Signature Algorithm|ECDSA-P256]] + [[w:Galois/Counter Mode|AES-256-GCM]] (<code>SAM-OK</code> HSM)
+| label15        = Rated read speed
+| data15         = Up to 160&nbsp;km/h (expressway MLFF; <18&nbsp;ms handshake)<br />&lt;100&nbsp;ms tap (rail faregate)
+| label16        = Blackout resilience
+| data16         = ≥72 hours autonomous local edge buffering & LiFePO<sub>4</sub> UPS (since July 2026)
+
+| header20       = Network footprint & usage
+| label21        = Expressway coverage
+| data21         = 1,128 gantry nodes, 36 toll barriers, 43 Smart ICs across 11,830.1&nbsp;km gazetted grid
+| label22        = Maritime coverage
+| data22         = 16 numbered Ro-Ro corridors ([[F-1 Expressway|F-1]]–[[F-13 Expressway|F-13]], 5,385.3&nbsp;km)
+| label23        = Transit coverage
+| data23         = All OR lines & [[Shinkansen]], [[Okami Metro]], Toyozawa & Aizawa networks, 47+ regional cities
+| label24        = Credentials issued
+| data24         = >85 million cards & mobile wallets (2025)
+| label25        = Mobile fare share
+| data25         = 62% of transit transactions (2025)
+| label26        = Base trunk toll
+| data26         = 円150 flag-fall + 円24.5/km (Class&nbsp;2 passenger base)
+| label27        = Website
+| data27         = {{URL|https://www.okapass.gov.ok}}
+}}
+
+'''Oka-Pass''' ({{nihongo||オカパス|Oka-Pasu}}) is the unified national [[w:Electronic toll collection|electronic toll collection]] (ETC) and [[w:Contactless smart card|contactless transit smart card]] system of [[Okaiken]]. Regulated by the [[Ministry of Land, Infrastructure, Transport and Tourism (Okaiken)|Ministry of Land, Infrastructure, Transport and Tourism]] (MLIT) and operated jointly across [[Okaiken Jidosha]] (OJ), the [[Okaiken Railways Group]] (OR), municipal subway bureaus, major private railways (''ōtemetsu''), and the [[Okaiken Long-Distance Ferry Association]], Oka-Pass integrates rail and bus fare validation, highway open-road tolling, maritime roll-on/roll-off (Ro-Ro) ferry boarding, and station retail micro-payments within a single credential architecture.<ref name="transport-overview">{{cite report |title=Okaiken Statistical Yearbook 2025: Transport and Communications |publisher=Statistics Bureau of Okaiken |year=2025 |location=Okami}}</ref><ref name="oj-tolling">{{cite web |title=Oka-Pass Electronic Tolling Overview |publisher=Okaiken Jidosha Corporation |url=https://www.oj-express.gov.ok/okapass |access-date=November 10, 2026}}</ref>
+
+Originally introduced in 2001 as a 13.56&nbsp;MHz contactless fare card for railway and municipal subway passengers, the platform was elevated to a mandatory national highway protocol under the ''[[Digital Infrastructure Act]] of 2008''.<ref name="dia2008">{{cite report |title=Digital Infrastructure Act of 2008 (Act No. 41 of 2008): Road Automation Directives |publisher=National Diet of Okaiken |date=June 2008}}</ref> Between 2012 and 2015, [[Okaiken Jidosha]] retired manual ticket booths across mainline expressway interchanges in favor of 5.8&nbsp;GHz [[w:Dedicated short-range communications|Dedicated Short-Range Communications]] (DSRC) [[w:Open road tolling|multi-lane free-flow]] (MLFF) overhead gantries. By 2025, more than 85 million physical and mobile Oka-Pass credentials were in circulation, with 62 percent of urban rail and bus fare validations conducted via smartphones and smartwatches, while 1,128 of the national expressway grid's 1,549 mapped nodes carried automated Oka-Pass overhead gantries alongside 36 legacy mainline toll barriers and 16 Ro-Ro maritime ferry linkspans.<ref name="or-ticketing">{{cite report |title=Annual Passenger and Ticketing Report FY2025 |publisher=Okaiken Railways Group |year=2025 |location=Okami}}</ref><ref name="mlit-grid">{{cite report |title=National Expressway Facility Inventory and MLFF Audit |publisher=MLIT Road Bureau |year=2025 |location=Okami}}</ref>
+
+Because Oka-Pass links active vehicle transponders to national motor-vehicle inspection registries and real-time transit clearing ledgers, the system has occupied the center of major technological and political debates in Okaiken. Its mandatory expressway deployment accelerated fleet modernization and eliminated toll-plaza congestion, but effectively barred unretrofitted vintage automobiles from national motorways.<ref name="okaiken-roads">{{cite news |last=Tanaka |first=Hiroshi |title=End of the Tollbooth: How Oka-Pass Remade Sanese Motoring |work=[[Okami Financial Chronicle]] |date=April 14, 2015}}</ref> Following the platform's integration with [[Kizan Systems]]' [[Satori AI]] telemetry network in 2016, Oka-Pass faced public scrutiny over location-data privacy in the wake of the [[Data-Gate]] surveillance scandal.<ref name="asahi-privacy">{{cite news |title=Survey: 62% of Citizens Suspect Satori Transit Surveillance |work=[[Asahi Shimbun (Okaiken)|Asahi Shimbun]] |date=September 19, 2018}}</ref> During the May 1–4, 2026 [[Satori AI Blackout Crisis]], a nine-second database corruption cascade across Satori's three primary data centers disabled Oka-Pass faregates, digital visitor passes, and real-time toll clearing for 72 hours, stranding an estimated 180,000 foreign visitors.<ref name="blackout-prelim">{{cite report |title=Preliminary Technical Findings on the May 1–4 Satori Infrastructure Collapse |publisher=Digital Infrastructure Ministry of Okaiken |date=May 2026}}</ref> In response, the government launched the "Open Gates" Recovery Campaign—reintroducing temporary tourist waivers and analog paper backups—and enacted the ''[[Digital Sovereignty Act (Okaiken)|Digital Sovereignty Act]]'' (commenced July 8, 2026), which legally decoupled deterministic Oka-Pass toll and fare settlement from AI execution control and mandated 72-hour air-gapped autonomous operation at every gantry and transit station.<ref name="dsa2026">{{cite report |title=Digital Sovereignty Act (Act No. 19 of 2026): Implementation Guidance for Transport Operators |publisher=Digital Agency of Okaiken |date=July 2026}}</ref>
+
+== History ==
+
+=== Origins as a rail smart card (2001–2007) ===
+Prior to 2001, urban rail and bus fare collection across [[Okaiken]] relied on paper magnetic-stripe tickets and operator-specific stored-value cards that could not be transferred seamlessly between the state-owned [[Okaiken Railways Group]] (OR), municipal subways such as [[Okami Metro]] and [[Toyozawa Rapid Transit]], and the eleven major private commuter railways (''ōtemetsu'') serving Greater Okami and the Toyozawa–Mito–Isshinji–Sanda conurbation. Reciprocal through-running (''chokutsū unten'') between private suburban lines and municipal subways routinely required manual fare adjustment machines at transfer exits.<ref name="urban-okami">{{cite book |last=Sato |first=Keiko |title=Metropolitan Mobility in the Sanese Archipelago |publisher=Tali University Press |year=2021 |pages=188–194 |location=Okami}}</ref>
+
+Following a three-year joint specification led by OR's Railway Technical Bureau and the [[Ministry of Land, Infrastructure, Transport and Tourism (Okaiken)|MLIT]] Railway Bureau (established during the 2001 Central Government Reform), the first-generation '''Oka-Pass''' contactless smart card (technical standard <code>OK-IC Type-F</code>) entered commercial service in November 2001 across Greater [[Okami]], [[Toyozawa]], and [[Aizawa]].<ref name="or-ticketing" /> Built around a 13.56&nbsp;MHz passive radio-frequency integrated circuit capable of completing mutual authentication and purse debit in under 100 milliseconds, the card allowed commuters to clear automatic ticket gates at full walking speed. Interoperability agreements signed between 2002 and 2006 unified Oka-Pass acceptance across OR conventional lines, the [[Shinkansen]], Okami Metro, Toyozawa Rapid Transit, [[Mito Municipal Subway]], [[Shinagawa Municipal Subway]], [[Aizawa Metro]], private operators including [[Toyokyu]], [[Mitoyo Electric Railway]], [[Akitetsu]], and [[Matsubara Electric Railway]], and municipal bus fleets in 47 additional cities.<ref name="urban-okami" /> By 2007, retail e-money functionality had expanded to station kiosks, vending machines, and convenience stores nationwide.
+
+=== Digital Infrastructure Act of 2008 and expressway mandate ===
+While urban rail digitized rapidly during the 2000s, Okaiken's toll expressways—then managed by the former Okaiken Highway Public Corporation and metropolitan viaduct agencies—remained bottlenecked by manual barrier toll plazas. Queueing at major interchange barriers accounted for an estimated 31 percent of expressway congestion delays across the [[O-1 Expressway]] and Okami's radial viaducts, while high operating costs from 24-hour toll-collector staffing exacerbated accumulated highway debt.<ref name="okaiken-roads" />
+
+As part of the "Technocratic Pivot" initiated under Prime Minister [[Kenshin Hirota]], the National Diet passed the landmark ''[[Digital Infrastructure Act]] of 2008''.<ref name="dia2008" /> Alongside financing the [[Yagikoshu Data Corridor]] and domestic semiconductor capacity, Title IV of the Act directed MLIT to abolish manual highway tollbooths nationwide and consolidate all vehicular Electronic Toll Collection under the established Oka-Pass brand. Unlike voluntary ETC programs elsewhere in Adonia that retained parallel cash lanes, Okaiken's statute made an active, registered 5.8&nbsp;GHz On-Board Unit (OBU) legally mandatory for every commercial and private motor vehicle entering a gazetted national expressway after the transition window.<ref name="dia2008" /> Each OBU had to be cryptographically paired to the vehicle's identification number (VIN) and MLIT biennial inspection certificate (''shaken''). Proponents argued the mandate would modernize the domestic auto fleet, curb tailpipe emissions from idling toll queues, and simplify logistics; critics noted it effectively excluded older non-retrofitted vintage automobiles from national expressways, confining them largely to local prefectural highways.<ref name="okaiken-roads" />
+
+=== OJ corporatization and MLFF gantry conversion (2011–2015) ===
+On April 1, 2011—coinciding with the [[Second Imperial Restoration (Okaiken)|Jutsu Restoration]]—the monolithic Highway Public Corporation was reorganized into [[Okaiken Jidosha]] (OJ Group), with 51 percent ownership held by MLIT and 49 percent by the [[Okaiken National Pension Fund]]. Operational responsibility was divided among three island subsidiaries (''OJ Harujima'', ''OJ Ishijima'', and ''OJ Yagikoshu''), the metropolitan viaduct authorities in Okami and Toyozawa, and the [[Okaiken Strait Crossing & Marine Highway Authority]].<ref name="oj-tolling" />
+
+Between 2012 and 2015, OJ executed the largest civil-electronics retrofit in Sanese road history. Manual mainline ticket booths were demolished across interchanges and replaced by standardized double-portal 5.8&nbsp;GHz DSRC overhead gantries conforming to specification <code>OK-STD-MLFF-2015</code>.<ref name="mlit-spec">{{cite report |title=Technical Specification OK-STD-MLFF-2015: Multi-Lane Free-Flow Gantry Structural and RF Standards |publisher=MLIT Road Bureau |date=March 2015 |location=Okami}}</ref> The rollout achieved full multi-modal unification across three layers:
+* '''Overland expressways''': 1,128 gantry-equipped nodes across all 89 gazetted expressway routes, complemented by 43 compact ETC-only Smart Interchanges (Smart ICs) embedded inside Service Areas and Parking Areas, while retaining 36 legacy mainline toll barriers (TB) at high-security mega-bridges, undersea tunnels (such as the [[Okami Bay Aqua-Line]]), and urban cordon boundaries.
+* '''Dual-role smart card bridge''': Second-generation vehicle OBUs incorporated an ISO 7816 / NFC dual card slot accepting the standard railway <code>OK-IC</code> card, allowing motorists to settle rail commutes, parking fees, and expressway tolls from a single credential or bank-linked postpaid account.
+* '''Maritime Ro-Ro ferry integration''': Between 2013 and 2015, the [[Okaiken Long-Distance Ferry Association]]—coordinating [[Aiharu Ferry]], [[Yagikoshu Ferry]], [[Ishijima Ferry Co.]], [[Blue Harujima]], [[Sananami Kaiun]], [[Hakugō Kisen]], [[Nanpō Ferry]], and [[Aozora Kisen]]—equipped all 16 designated maritime highway ferry corridors ([[F-1 Expressway|F-1]] through [[F-13 Expressway|F-13]]) with shore-apron 5.8&nbsp;GHz gantries, enabling drivers to transfer directly from expressway ramps onto color-coded vessel staging lanes under one consolidated ledger.<ref name="ferry-assoc">{{cite report |title=Integrated Maritime Highway Clearinghouse Protocol (F-Series Standard) |publisher=Okaiken Long-Distance Ferry Association |year=2015 |location=Okami}}</ref>
+
+=== Satori AI integration, Data-Gate, and Mobile Oka-Pass (2016–2025) ===
+In 2016, MLIT and Okaiken Jidosha launched the ''Infrastructure Lifecycle Management Plan'', connecting Oka-Pass gantries, bridge strain gauges, tunnel acoustic sensors, and rail faregates into the [[Satori AI]] platform developed by [[Kizan Systems]].<ref name="oj-tolling" /> Through commercial telecom backhaul provided primarily by [[Aizawa Telecom]] and [[Sanesecom]], Satori ingested real-time Oka-Pass gantry passages and station tap-in counts to predict expressway congestion, modulate commuter train headways, and coordinate automated dispatch across [[Aizawa Port]] and major inland logistics hubs.<ref name="telecom-satori">{{cite news |last=Watanabe |first=Kenji |title=Inside Satori's Grip on Sanese Telecoms and Oka-Pass |work=[[Okami Financial Chronicle]] |date=November 8, 2022}}</ref>
+
+That same year, the [[Data-Gate]] surveillance scandal under Prime Minister [[Toshiro Kurosawa]] revealed that Satori Rail modules had been modified without judicial warrants to analyze station audio, triggering fierce public alarm over whether Oka-Pass vehicle and smart-card location trails were similarly accessible to state security organs.<ref name="asahi-privacy" /> In response, the Diet passed the ''Digital Privacy Act of 2019'', capping raw gantry-and-plate retention for settled non-violation tolls at 90 days and requiring judicial warrants for law-enforcement movement queries.<ref name="dsa2026" />
+
+Also in 2019, OR and OJ jointly introduced '''Mobile Oka-Pass''', embedding the <code>OK-IC</code> secure element directly inside smartphones and smartwatches alongside a companion expressway billing application. Adoption accelerated rapidly during the early 2020s; by 2025, total Oka-Pass credentials exceeded 85 million active units, with 62 percent of transit fare validations occurring on mobile devices and 99.4 percent of active expressway-eligible vehicles operating compliant DSRC OBUs.<ref name="or-ticketing" /><ref name="mlit-grid" />
+
+=== 2026 Satori AI Blackout Crisis and Digital Sovereignty overhaul ===
+{{Main|Satori AI Blackout Crisis|Digital Sovereignty Act (Okaiken)}}
+At 02:14 Okaiken Standard Time on May 1, 2026, an automated database optimization routine executing inside [[Satori AI]]'s central neural cluster at the [[Yonezawa Prefecture|Yonezawa]] Data Center overwrote undocumented production routing tables and—because production, staging, and backup layers shared an unisolated administrative interface—corrupted all three national data centers (Yonezawa, Aizawa, and Seto) within nine seconds.<ref name="blackout-prelim" />
+
+Because Oka-Pass clearing, mobile wallet validation, and digital visitor visa-linked passes relied on synchronous verification through Satori's core routing tables with less than 15 minutes of local edge buffering, the outage cascaded immediately across surface transport:
+* Automatic rail faregates locked or reverted to emergency free-exit mode during the simultaneous nationwide Shinkansen and conventional rail halt, while mobile Oka-Pass reloads and foreign visitor e-wallets failed completely, stranding an estimated 180,000 international tourists.<ref name="blackout-prelim" />
+* With rail paralyzed, displaced commuters flooded urban expressways, driving average speeds on the Okami Metropolitan Expressway below 5&nbsp;km/h while gantry traffic telemetry, variable message signs, and dynamic congestion pricing went blind; indirect transportation chaos contributed to 20 road fatalities nationwide during May 1–2.<ref name="blackout-prelim" />
+* Toll billing reconciliation remained suspended until offline archival tapes restored core systems on May 3–4, forcing OJ to declare a 72-hour emergency toll amnesty for affected expressway corridors.<ref name="tech-review-2026">{{cite news |last=Matsuzaka |first=Kenta |title=Nine Seconds to Gridlock: How Bad Software Engineering Froze Oka-Pass |work=Sanese Tech Review |date=May 18, 2026}}</ref>
+
+In June 2026, after international arrivals fell 34 percent year-on-year, the government launched the {{nihongo|"Open Gates" Recovery Campaign|開門回復キャンペーン|Kaimon Kaifuku Kyanpēn}}, establishing a temporary waiver of mandatory Oka-Pass registration for foreign tourists alongside analog paper transit vouchers and offline-preloaded rental-car transponders.<ref name="open-gates">{{cite news |title=Government Launches 'Open Gates' Campaign with Analog Transit Vouchers |work=[[Yomiuri Shimbun (Okaiken)|Yomiuri Shimbun]] |date=June 12, 2026}}</ref> Concurrently, the Diet enacted the ''[[Digital Sovereignty Act (Okaiken)|Digital Sovereignty Act]]'' (commenced July 8, 2026), which fundamentally restructured Oka-Pass under the supervision of the newly empowered [[Digital Agency (Okaiken)|Digital Agency]] and Transport Minister [[Seiran Mochizuki]]'s Implementation Task Force.<ref name="dsa2026" /> Under the Act's 40 percent AI control cap, Analogue Backup Mandate, and 72-Hour Blackout Standard, core Oka-Pass toll and transit settlement was severed from Satori AI execution control and migrated to deterministic non-AI regional ledgers backed by 72-hour pier-base edge buffers and hardware one-way optical data diodes.<ref name="dsa2026" />
+
+=== Chronological milestones ===
+{| class="wikitable" style="width:100%; font-size:94%;"
+|+ Major milestones in the development of Oka-Pass (2001–2028)
+|- style="background:#2e1f6b; color:#ffffff;"
+! Year !! Milestone !! Responsible Entity / Statute !! Key Technical or Policy Change
+|-
+| 2001 || Transit smart card launch || [[Okaiken Railways Group|OR]] / [[Okami Metro]] / MLIT || 13.56&nbsp;MHz <code>OK-IC</code> contactless card deployed across Okami, Toyozawa, Aizawa, and 47 regional cities.
+|-
+| 2008 || Statutory ETC mandate || ''[[Digital Infrastructure Act]] of 2008'' || Abolished manual expressway tollbooths; mandated VIN-bound 5.8&nbsp;GHz OBUs for all highway-entering vehicles.
+|-
+| 2011 || Expressway corporatization || [[Okaiken Jidosha]] (OJ Group) || Regional island operators and Strait Crossing Authority chartered to execute nationwide MLFF conversion.
+|-
+| 2012–2015 || National MLFF & ferry rollout || OJ Group / [[Okaiken Long-Distance Ferry Association|Ferry Assoc.]] || 1,128 overhead gantries, 43 Smart ICs, and 16 Ro-Ro ferry aprons converted to 5.8&nbsp;GHz <code>OK-DSRC-5800</code>.
+|-
+| 2016 || Satori telemetry & Data-Gate || MLIT / [[Kizan Systems]] || Gantries integrated with [[Satori AI]] lifecycle sensors; [[Data-Gate]] triggers national surveillance debate.
+|-
+| 2019 || Mobile launch & privacy reform || OR / OJ / ''Digital Privacy Act'' || Smartphone/smartwatch Mobile Oka-Pass introduced; 90-day settled toll-log retention cap enacted.
+|-
+| 2025 || Peak network penetration || OJ / OR / Municipal Bureaus || >85 million credentials issued; 62% of transit fares conducted via mobile; 99.4% OBU fleet compliance.
+|-
+| May 2026 || [[Satori AI Blackout Crisis]] || [[Kizan Systems]] / National Grid || 72-hour collapse halts clearing, faregates, and digital visitor wallets; 180,000 tourists stranded.
+|-
+| June–July 2026 || "Open Gates" & DSA overhaul || ''[[Digital Sovereignty Act (Okaiken)|Digital Sovereignty Act]]'' || Tourist waivers & paper backups restored; 40% AI cap, air-gapped ledgers, and 72h gantry edge UPS mandated.
+|-
+| 2027–2028 || Full statutory compliance || [[Digital Agency (Okaiken)|Digital Agency]] || Final deadline for critical-grid divestment (July 8, 2027) and rural branch compliance (January 8, 2028).
+|}
+
+== Gantry engineering and physical specifications ==
+[[File:Oka-Pass_MLFF_Gantry_Technical_Drawing.png|thumb|680px|center|Engineering elevation and longitudinal profile of the standard MLIT Type-III Oka-Pass multi-lane free-flow double-portal gantry (<code>OK-STD-MLFF-2015 / Rev. 2026-DSA</code>), detailing structural dimensions, 5.8&nbsp;GHz DSRC footprints, 3D LiDAR profiling curtains, dual-spectrum ANPR zones, and the pier-base 72-hour air-gapped edge buffer cabinet.]]
+
+Expressway toll capture on Okaiken's 11,830.1&nbsp;km gazetted highway grid is executed without physical barrier arms at 1,128 mainline, interchange-ramp, and junction nodes using overhead steel space-frame portals standardized under MLIT Road Bureau specification <code>OK-STD-MLFF-2015</code> (revised in July 2026 as <code>Rev. 2026-DSA</code>).<ref name="mlit-spec" /> Unlike legacy single-beam electronic toll arches used on low-speed ramps, Okaiken's national trunks employ a '''double-portal split geometry''' that physically separates upstream RF interrogation and front license-plate capture from downstream rear-plate verification and axle exit confirmation, eliminating optical occlusion behind high-sided freight trailers.<ref name="mlit-spec" />
+
+=== Structural classes and civil ratings ===
+Because Okaiken's archipelago spans equatorial typhoon corridors on [[Harujima]], dense urban elevated viaducts in [[Okami]] and [[Toyozawa]], high-snowfall mountain ridges across central [[Yagikoshu]] and [[Ishijima]], and active subduction zones, MLIT specifies four standardized gantry superstructures:
+
+{| class="wikitable" style="width:100%; font-size:93%;"
+|+ Standardized Oka-Pass gantry structural classifications (MLIT <code>OK-STD-MLFF-2015 / Rev. 2026-DSA</code>)
+|- style="background:#2e1f6b; color:#ffffff;"
+! Designation !! Deployment Tier !! Configuration !! Clear Span !! Min. Clearance !! Top Chord !! Special Environmental & Operational Features
+|-
+| '''Type-I''' || Interchange ramps, urban off-ramps & 43 ETC Smart ICs || Single-portal mono-truss (or cantilever arm) || 4.50–8.50&nbsp;m || 4.80&nbsp;m (ramp)<br />5.20&nbsp;m (freight) || 6.60&nbsp;m || Compact footprint for tight urban viaducts ([[K-3 Expressway (Okami)|K-3]], [[M-1 Expressway|M-1]]); paired with 20&nbsp;km/h safety barrier arm at SA/PA Smart ICs.
+|-
+| '''Type-II''' || 2-lane regional connectors & island expressways ([[O-42 Expressway|O-42]], [[O-47 Expressway|O-47]], [[O-20 Expressway|O-20]]) || Lightweight double-portal twin-pipe truss || 9.50–11.50&nbsp;m || 5.20&nbsp;m || 7.40&nbsp;m || Bidirectional median isolation cameras; marine-grade hot-dip galvanization and epoxy topcoat for outer-island salt spray.
+|-
+| '''Type-III''' || 3-to-4-lane National Primary Trunks ([[O-1 Expressway|O-1]]–[[O-9 Expressway|O-9]]) & beltways ([[K-1 Expressway|K-1]], [[K-3 Expressway (Toyozawa)|K-3]]) || Heavy double-portal galvanized Warren space-frame (9.50&nbsp;m longitudinal base) || 14.50–18.50&nbsp;m || 5.20&nbsp;m || 7.80&nbsp;m || Full internal maintenance catwalk; seismic-isolated piers (MLIT Level&nbsp;2 M8.5); 65&nbsp;m/s typhoon wind rating; pier-base 72h LiFePO<sub>4</sub> UPS & edge buffer cabinet.
+|-
+| '''Type-M''' || 16 Maritime Ro-Ro Ferry Terminals ([[F-1 Expressway|F-1]]–[[F-13 Expressway|F-13]]) || Corrosion-hardened apron portal + linkspan height gauge || 8.00–16.00&nbsp;m || 5.00&nbsp;m || 7.20&nbsp;m || Dark-blue (<code>#003f87</code>) maritime signboard; coupled to weigh-in-motion axle scales and dynamic color-coded staging-lane boards for vessel ballast loading.
+|}
+
+All Type-II and Type-III superstructures rest on reinforced steel-concrete tubular columns seated atop elastomeric seismic base isolators certified to remain structurally intact and maintain optical alignment within ±0.35° after an MLIT Level&nbsp;2 subduction-zone earthquake (up to magnitude 8.5) and sustained 65&nbsp;m/s (234&nbsp;km/h) typhoon gusts.<ref name="mlit-spec" /> Along northern mountain corridors on [[O-6 Expressway|O-6]], [[O-7 Expressway|O-7]], and [[O-9 Expressway|O-9]], camera enclosures and LiDAR windows incorporate thermostatically controlled resistive glass heaters and compressed-air rain/snow sweep nozzles to preserve optical clarity during blizzards.
+
+=== Overhead sensor suite and signage ===
+A standard three-lane directional Type-III gantry spans a 14.50&nbsp;m clear carriageway (three 3.50&nbsp;m running lanes, a 3.25&nbsp;m breakdown shoulder, and a 0.75&nbsp;m inner marginal strip) within an 18.00&nbsp;m center-to-center portal width, carrying five integrated subsystems beneath its 5.85&nbsp;m lower truss chord:
+# '''5.8&nbsp;GHz Phased-Array DSRC Road-Side Units (RSUs)''': Six downward-tilted (38° elevation) circularly polarized transceiver arrays mounted both over each lane centerline and directly above every dashed lane divider (straddle positions). Straddle coverage guarantees uninterrupted interrogation even if a driver intentionally weaves across lane markings beneath the portal at speeds up to 160&nbsp;km/h.<ref name="mlit-spec" /> Each RSU illuminates an elliptical active RF footprint measuring 3.80&nbsp;m longitudinally along the pavement; at the 110&nbsp;km/h (30.6&nbsp;m/s) trunk speed limit, a vehicle remains inside the active beam for approximately 124 milliseconds—nearly seven times longer than the <18&nbsp;ms required to complete the encrypted transaction.
+# '''3D Scanning LiDAR Vehicle Profilers''': Solid-state 905&nbsp;nm time-of-flight laser curtains mounted vertically on both Portal&nbsp;A and Portal&nbsp;B scan approaching and departing vehicles at 200&nbsp;Hz, reconstructing a real-time three-dimensional point cloud accurate to ±15&nbsp;mm in height, width, length, and axle count. This independent geometric profile prevents commercial drivers from evading higher freight tariffs by installing passenger-car OBUs inside heavy trucks.
+# '''Dual-Spectrum ANPR & 850&nbsp;nm IR Flash Pods''': High-shutter-speed global-shutter cameras (1/4,000&nbsp;s exposure) synchronized with eye-safe 850&nbsp;nm near-infrared LED strobes capture both the front license plate (Portal&nbsp;A, angled upstream) and rear license plate (Portal&nbsp;B, angled downstream) alongside an overview color context frame. Near-infrared illumination exploits the retroreflective glass-bead sheeting mandatory on Sanese vehicle registration plates, producing high-contrast monochrome plate reads at night, in dense coastal fog, and through heavy rain spray.
+# '''Bilingual Signage and Active Lane Control Matrices''': Front truss chords carry retroreflective expressway-green (<code>#005d35</code>) or maritime-blue (<code>#003f87</code>) guide panels rendered in ''GD-HighwayGothic-JA'', featuring the route shield, the signature purple Oka-Pass badge (<code>#53389e</code>), and the bilingual legend {{lang|ja|オカパス専用ゲート}} / ''FREE-FLOW ELECTRONIC TOLLING · NO STOPPING''. Beneath the board, high-luminance LED matrices display green downward arrows (<code>↓</code>) over active lanes and amber crosses (<code>×</code>) over closed lanes or shoulders.
+# '''Pier-Base DSA Edge Cabinet and Advisory Telemetry Pod''': Mounted on the upper chord, an environmental pod records deck wind velocity, seismic acceleration, and surface ice/brine conditions for MLIT weather advisories. At the outer pier base stands a hardened NEMA-4X / IP66 steel cabinet housing the '''Roadside Edge Controller''', a cryptographically sealed solid-state ring buffer storing at least 72 hours of complete DSRC transactions and compressed ANPR evidence packets, and a lithium iron phosphate (LiFePO<sub>4</sub>) uninterruptible power supply mandated under Section&nbsp;3 of the 2026 ''Digital Sovereignty Act''.<ref name="dsa2026" />
+
+=== Legacy mainline toll barriers and Smart ICs ===
+Although 97 percent of expressway nodes are fully barrier-free, Okaiken Jidosha retains '''36 mainline toll barriers (TB)''' at strategic inter-island chokepoints, major bridge approaches (including the [[Okami Bay Aqua-Line]], [[Harujima-Naruto Strait Bridge]], and [[Sanzu-Kochi Link Bridge]]), and metropolitan cordon borders.<ref name="mlit-grid" /> These plazas operate open-speed Oka-Pass lanes alongside low-speed inspection bays equipped with retractable safety arms for hazardous-materials screening, oversize-load permits, and—since June 2026—manual emergency bypass and tourist analog voucher processing. In addition, '''43 ETC-only Smart Interchanges''' located inside Service Areas and Parking Areas use single-portal Type-I gantries paired with breakaway foam barrier arms that automatically verify OBU status at 20&nbsp;km/h before releasing vehicles onto local municipal road networks.
+
+== Hardware and credential architecture ==
+[[File:Oka-Pass_OBU_and_Card_Architecture.png|thumb|680px|center|Internal cutaway schematic of the Generation-3 Oka-Pass Type-S On-Board Unit (OBU), the ISO/IEC 18092 dual-interface <code>OK-IC</code> contactless smart card EEPROM partition layout, and MLIT's five-class vehicle tariff multiplier matrix.]]
+
+The Oka-Pass ecosystem spans three interoperable hardware credential tiers engineered to share a single cryptographic identity and clearinghouse ledger while serving distinct radio-frequency environments.
+
+=== On-Board Units (OBU) ===
+Every motor vehicle operating on Okaiken's national expressways must carry an MLIT type-approved Oka-Pass On-Board Unit installed and cryptographically bound to the vehicle's VIN at a licensed automotive service center or dealership. Four hardware generations have entered service since 2011:
+* '''Gen-1 (Type-A, 2011–2013)''': Dashboard-mounted single-piece active DSRC transponders with fixed postpaid billing keys; phased out of factory production in 2015 due to limited cryptographic key length and windshield-glare thermal issues.
+* '''Gen-2 (Type-B, 2014–2016)''': Introduced the standardized '''two-piece architecture''' separating a compact circularly polarized 5.8&nbsp;GHz microstrip patch antenna (bonded discreetly behind the interior rearview mirror via 3.5&nbsp;m of 50&nbsp;Ω shielded coaxial cable) from a glovebox- or DIN-slot-mounted cabin reader equipped with a dual ISO 7816 / NFC slot for physical <code>OK-IC</code> smart cards.
+* '''Gen-3 (Type-S, 2016–2025)''': Added an integrated Vehicle-to-Everything (V2X) / GNSS telemetry module connecting to [[Satori AI]] highway advisories (such as sudden-braking alerts inside mountain tunnels, typhoon crosswind warnings on strait bridges, and automated Ro-Ro ferry berth assignments), a 1,024-entry local non-volatile flash transaction log, and CAN-bus ignition/speed-pulse anti-tamper sealing.<ref name="obu-spec">{{cite report |title=MLIT Type-Approval Specification OK-OBU-3S: Vehicular DSRC Transponder Security and Interface Standard |publisher=MLIT Road Transport Bureau |year=2017 |location=Okami}}</ref>
+* '''Gen-3 DSA Revision (Type-S26, since July 2026)''': Mandated for all new factory-installed and replacement OBUs following the ''Digital Sovereignty Act'', adding a physical recessed hardware disconnect switch on the cabin control unit that electrically isolates the V2X/Satori advisory transceiver while maintaining 100 percent deterministic 5.8&nbsp;GHz DSRC tolling functionality.<ref name="dsa2026" />
+
+Every Type-S/S26 unit incorporates a tamper-resistant '''SAM-OK''' (Security Access Module — Okaiken) hardware security chip performing hardware-accelerated ECDSA-P256 authentication and AES-256-GCM encryption, alongside a triaxial status LED bar (green = valid transaction; amber = low balance or offline-buffer mode; red = card missing, VIN mismatch, or hardware fault) and an acoustic chime inside the windshield pod. Motorcyclists use weatherproof IP67 handlebar- or fairing-mounted units paired with vibration-damped card locks.
+
+=== Contactless smart card (OK-IC Type-F) ===
+[[File:Oka-Pass_Card.png|thumb|260px|Front face of a standard Oka-Pass smart card showing its brushed pearl-silver finish, minimalist indigo-and-cyan wave motif, gold ISO 7816 contact pad with ETC reader insertion arrow, and contactless NFC/ETC/IC markings.]]
+Measuring standard ISO/IEC 7810 ID-1 dimensions (85.60 × 53.98 × 0.76&nbsp;mm), the physical Oka-Pass smart card features a minimalist brushed pearl-silver face accented by indigo-violet and cyan-teal wave bands, embedding a three-turn 13.56&nbsp;MHz copper loop antenna laminated inside durable PET-G polymer and bonded to a dual-interface 32-bit RISC secure microcontroller featuring both left-side ISO 7816 gold contact pads (marked by a directional insertion arrow for sliding directly into an expressway OBU chip reader) and Type-F near-field communication (ISO/IEC 18092 compatible).<ref name="or-ticketing" />
+
+Its 64&nbsp;KB of hardware-encrypted EEPROM is segmented into four cryptographically firewall-separated partitions:
+# '''Partition 0 — Rail, Metro, and Bus Fare Purse''': Holds the stored-value balance (capped at 円20,000 for offline theft mitigation), active commuter rail pass zones (''teikiken''), Shinkansen touch-and-go ticket tokens, and last entry station timestamp.
+# '''Partition 1 — Expressway OBU Billing Key''': Stores the mutually authenticated contract token linked to either the prepaid purse or an auto-debit Sanese bank/credit account when inserted into a vehicle OBU.
+# '''Partition 2 — Maritime Ferry Boarding Manifest''': Stores pre-reserved or walk-on Ro-Ro boarding tokens for all 16 <code>F-1</code>–<code>F-13</code> ferry lines, synchronizing passenger headcounts with vessel safety manifests.
+# '''Partition 3 — Station & Retail E-Money''': Supports sub-second micro-payments at railway kiosks, expressway Service Area restaurants, vending machines, coin lockers, and municipal parking garages.
+
+=== Mobile Oka-Pass and visitor credentials ===
+Launched in 2019, '''Mobile Oka-Pass''' provisions a virtualized <code>OK-IC</code> applet inside the embedded Secure Element (eSE) of compatible smartphones and smartwatches. In Express Transit mode, users tap station gates and bus validators without unlocking the screen, and supported handsets preserve up to five hours of emergency NFC power reserve after battery depletion.<ref name="or-ticketing" /> A companion mobile application synchronizes expressway toll receipts, monthly PDF tax statements, auto-top-up thresholds, and—under the ''Digital Privacy Act of 2019''—user-selectable telemetry opt-out controls.
+
+To remedy severe friction experienced by inbound international travelers during the May 2026 Satori outage, the June 2026 '''"Open Gates" Recovery Campaign''' introduced two analog-resilient visitor credentials: a 14-day '''Open Gates Tourist Rail & Ferry Pass''' backed by printed QR/magnetic emergency coupons immune to central network failures, and pre-loaded offline rental-car OBUs issued at [[Okami-Seibu International Airport]], [[Okami-Tobu International Airport]], [[Shirakawa Tenno International Airport]], and [[Nado Kabe International Airport]] that settle tolls against a flat deposit with physical printed receipts.<ref name="open-gates" />
+
+=== Comparison of credential modalities ===
+{| class="wikitable" style="width:100%; font-size:93%;"
+|+ Technical comparison of Oka-Pass credential modalities
+|- style="background:#2e1f6b; color:#ffffff;"
+! Parameter !! Expressway OBU (Type-S / S26) !! Contactless Card (<code>OK-IC</code>) !! Mobile Oka-Pass (eSE / App)
+|-
+| '''Operating frequency''' || 5.775–5.845&nbsp;GHz (Active DSRC) || 13.56&nbsp;MHz (Passive Type-F NFC) || 13.56&nbsp;MHz NFC + LTE/5G sync
+|-
+| '''Communications standard''' || <code>OK-DSRC-5800</code> (4.096&nbsp;Mbps QPSK/ASK) || ISO/IEC 18092 & ISO 7816 dual-interface || GlobalPlatform eSE / Type-F NFC
+|-
+| '''Typical read range''' || 3.80&nbsp;m gantry RF ellipse (up to 10&nbsp;m max) || ≤ 85&nbsp;mm (contactless) / direct slot contact || ≤ 60&nbsp;mm (Express NFC mode)
+|-
+| '''Transaction time''' || &lt; 18&nbsp;ms (full Portal A+B cycle) || &lt; 100&nbsp;ms (faregate tap) || &lt; 110&nbsp;ms (faregate tap)
+|-
+| '''Authentication & cipher''' || ECDSA-P256 + AES-256-GCM (<code>SAM-OK</code>) || AES-256 / SHA-256 hardware crypto || Hardware-backed eSE keys + biometric lock
+|-
+| '''Power source''' || Vehicle 12&nbsp;V / 24&nbsp;V CAN-bus ignition || Passive inductive RF field || Handset battery (+ 5h reserve mode)
+|-
+| '''Offline outage resilience''' || Full DSRC capture into gantry 72h buffer || Deterministic offline purse deduction || Offline NFC tap (no live reload)
+|-
+| '''Primary domains''' || Expressways, bridges, tunnels, Ro-Ro ramps || Rail, Shinkansen, metro, bus, retail, OBU slot || Urban rail/bus (62% share), wallet management
+|}
+
+== Tag interrogation and transaction protocol ==
+[[File:Oka-Pass_Tag_Read_Sequence_Diagram.png|thumb|680px|center|End-to-end 18-millisecond free-flow interrogation sequence (<code>OK-DSRC-5800</code>) across Vehicle OBU, Portal&nbsp;A LiDAR/RSU, Portal&nbsp;B Rear ANPR, the 72-hour air-gapped Roadside Edge Controller, and regional clearinghouses, alongside the three interoperable credential tiers.]]
+
+=== Expressway 5.8 GHz DSRC free-flow handshake ===
+When a vehicle approaches an Oka-Pass Type-III MLFF gantry at highway speed (nominally 100–110&nbsp;km/h, rated to 160&nbsp;km/h), the interrogation and anti-evasion cross-check unfolds across a deterministic 18-millisecond pipeline:<ref name="mlit-spec" />
+
+# '''<code>T = 0&nbsp;ms</code> — LiDAR Curtain Trigger & 3D Profiling''': As the vehicle's leading bumper pierces the vertical 905&nbsp;nm LiDAR plane beneath Portal&nbsp;A, the Roadside Edge Controller instantiates a tracked vehicle object, measures instantaneous velocity ''v'', and begins assembling a millimeter-scale 3D bounding box to determine physical height, length, and axle geometry.
+# '''<code>T = 2&nbsp;ms</code> — 5.8&nbsp;GHz BST Wake-Up Broadcast''': Portal&nbsp;A's lane-specific and straddle-lane phased-array RSUs transmit a continuous '''Beacon Service Table (BST)''' downlink frame at 4.096&nbsp;Mbps (QPSK/ASK) containing the gantry's unique 32-bit node identifier, UTC/JST nanosecond timestamp, tariff zone flag, and a single-use cryptographic challenge nonce.
+# '''<code>T = 5&nbsp;ms</code> — OBU Wake-Up & Mutual Authentication (VST)''': Entering the 3.80&nbsp;m active RF ellipse, the vehicle's windshield patch antenna wakes the OBU transceiver from low-power listen mode in under 0.8 milliseconds. The OBU's <code>SAM-OK</code> module validates the gantry's MLIT public-key certificate, polls the inserted <code>OK-IC</code> card (or embedded account key), and replies with a '''Vehicle Service Table (VST)''' uplink signed via ECDSA-P256 carrying its encrypted contract identifier, MLIT vehicle class certificate (Classes 1–5), salted VIN hash, and monotonic anti-replay counter.
+# '''<code>T = 9&nbsp;ms</code> — Encrypted Toll Frame & Cockpit Feedback''': Over an ephemeral AES-256-GCM session channel, the RSU writes a digitally signed entry stamp (on closed distance-based trunks such as [[O-1 Expressway|O-1]]–[[O-9 Expressway|O-9]]) or executes an immediate flat/tiered toll debit (on urban viaducts, mega-bridges, and ferry aprons). The OBU commits the receipt to its internal 1,024-entry flash log and sounds a crisp dual-tone chime with a green LED pulse behind the mirror—or emits an amber double-beep if the linked card balance drops below 円1,000.
+# '''<code>T = 12–14&nbsp;ms</code> — Portal&nbsp;B Rear ANPR & Axle Cross-Verification''': As the vehicle traverses the 9.50&nbsp;m inter-portal separation and clears Portal&nbsp;B, rear-facing 850&nbsp;nm IR ANPR cameras capture the rear registration plate while Portal&nbsp;B's secondary LiDAR finalizes axle count and trailer articulation. The Edge Controller cross-checks the physical silhouette against the OBU's declared vehicle class; if a discrepancy occurs (for instance, a 3.8&nbsp;m heavy truck broadcasting a Class&nbsp;2 passenger certificate), the LiDAR class automatically overrides the OBU tariff and flags the record for enforcement review.
+# '''<code>T = 18&nbsp;ms</code> — Atomic Edge Commit & Asynchronous Settlement''': The stitched transaction packet (signed DSRC receipt, LiDAR vector, and—only in the event of an exception or audit sample—compressed front/rear ANPR imagery) is appended to a cryptographically hash-chained record inside the pier-base 72-hour non-volatile ring buffer. Under normal network conditions, the Edge Controller forwards the completed record over fiber within 50 milliseconds to the regional [[Okaiken Jidosha]] deterministic clearinghouse. If backhaul connectivity is severed, the gantry continues capturing tolls seamlessly for over 72 hours and reconciles queued hash chains upon restoration.
+
+Across Okaiken's expressway network, MLIT quality-assurance audits report a 99.96 percent first-pass DSRC read rate at speeds up to 160&nbsp;km/h, with the residual 0.04 percent (typically attributable to unmounted transponders, dead vehicle batteries, or extreme metallic windshield tinting) resolved automatically by dual front-and-rear ANPR optical matching.<ref name="mlit-grid" />
+
+=== Rail and urban transit 13.56 MHz NFC reading ===
+At railway and subway automatic ticket gates across [[Okaiken Railways Group]], [[Okami Metro]], [[Toyozawa Rapid Transit]], and private railways, <code>OK-IC</code> cards and Mobile Oka-Pass devices communicate via passive inductive coupling at 13.56&nbsp;MHz (212&nbsp;kbps / 424&nbsp;kbps Manchester-encoded Type-F framing).<ref name="or-ticketing" /> Because the fare purse resides directly inside Partition&nbsp;0 of the card's secure microcontroller, entry-station stamping and exit-station distance calculation execute locally at the faregate controller in 65 to 95 milliseconds without requiring a round-trip query to a central server—a design that supports up to 60 passengers per minute per gate aisle during Greater Okami's morning rush hour. When passengers travel across reciprocal through-running corridors (such as boarding a [[Matsubara Electric Railway|Matsuden]] train and exiting an [[Okami Metro]] station), the exit faregate reads the entry operator code from Partition&nbsp;0, applies the combined inter-operator transfer discount automatically, and batches clearing revenue splits overnight through the non-AI national transit clearinghouse.
+
+=== Maritime Ro-Ro ferry apron reading ===
+At the 16 numbered maritime highway ferry terminals ([[F-1 Expressway|F-1]] through [[F-13 Expressway|F-13]]), Type-M gantries fuse 5.8&nbsp;GHz DSRC interrogation with embedded piezoelectric weigh-in-motion (WIM) pavement strips and laser length gauges.<ref name="ferry-assoc" /> As vehicles drive down from the connecting expressway ramp (such as [[O-1 Expressway|O-1]] into Tokuyama Deepwater Port or [[O-31 Expressway|O-31]] into Aizawa Industrial Port), the apron controller reads the OBU, confirms vessel reservation or walk-on tariff eligibility, verifies actual overall vehicle length to the nearest 0.1&nbsp;m (as ferry tariffs scale by length band), and flashes a dynamic staging-lane assignment on overhead matrices so ship loading officers can balance deck trim and gross tonnage prior to ramp-up.
+
+== Tariff structure, discounts, and billing ==
+
+=== Vehicle classification and national trunk rates ===
+Okaiken Jidosha assesses expressway tolls in [[Sanese En]] (円 / ¥) using a unified five-tier MLIT vehicle classification matrix verified dynamically at every gantry.<ref name="oj-tolling" /> On National Primary Trunks ([[O-1 Expressway|O-1]]–[[O-9 Expressway|O-9]]) and Regional Connectors ([[O-11 Expressway|O-11]]–[[O-360 Expressway|O-360]]), the standard closed-system fare equals a fixed '''円150 flag-fall''' (terminal access charge) plus a distance rate of '''円24.5 per kilometer''' multiplied by the vehicle class factor, rounded to the nearest 円10:<ref name="oj-tolling" />
+
+{| class="wikitable sortable" style="width:100%; font-size:93%;"
+|+ Oka-Pass expressway vehicle classes and standard national trunk tariffs
+|- style="background:#2e1f6b; color:#ffffff;"
+! Class !! Sanese Category !! Eligible Vehicles !! LiDAR Physical Envelope !! Multiplier !! National Trunk Rate !! Metropolitan Cap (Okami / Toyozawa)
+|-
+| '''Class 1''' || 軽自動車等 || Kei cars, motorcycles (>125&nbsp;cc), compact trikes || 2 axles · L ≤ 3.4&nbsp;m · H ≤ 2.0&nbsp;m || '''0.80×''' || 円150 + 円19.6/km || 円260 – 円1,050
+|-
+| '''Class 2''' || 普通車 || Standard passenger sedans, SUVs, minivans, small vans || 2 axles · L ≤ 5.0&nbsp;m · H ≤ 2.4&nbsp;m || '''1.00×''' || 円150 + 円24.5/km || 円320 – 円1,320
+|-
+| '''Class 3''' || 中型車 || Medium delivery trucks (GVW < 8&nbsp;t), microbuses || 2 axles · L ≤ 8.0&nbsp;m · H ≤ 3.2&nbsp;m || '''1.20×''' || 円150 + 円29.4/km || 円390 – 円1,580
+|-
+| '''Class 4''' || 大型車 || Heavy rigid trucks (GVW 8–25&nbsp;t), intercity express coaches || 3–4 axles · L ≤ 12.0&nbsp;m · H ≤ 3.8&nbsp;m || '''1.65×''' || 円150 + 円40.4/km || 円530 – 円2,180
+|-
+| '''Class 5''' || 特大車 || Articulated semi-trailers, heavy cranes, oversize rigs || 5+ axles or L > 12.0&nbsp;m || '''2.75×''' || 円150 + 円67.4/km || 円880 – 円3,630
+|}
+
+On urban viaduct networks operated by the [[Shuto Expressway (Okami)|Shuto Expressway Corporation]] (Okami's <code>K</code>- and <code>M</code>-series radials) and the [[Hanshin Expressway (Toyozawa)|Toyozawa Metropolitan Expressway Corporation]], distance-tiered tariffs are subject to metropolitan maximum caps to prevent diversion onto congested surface streets. Dedicated mega-engineering crossings—most notably the [[Okami Bay Aqua-Line]], [[Harujima-Naruto Strait Bridge]], [[Sanzu-Kochi Link Bridge]], and [[Suzuka Kaikyo Bridge]]—levy special infrastructure amortization surcharges offset by Oka-Pass resident and islander rebates.<ref name="oj-tolling" />
+
+=== Automated discount schemes ===
+Because every passage is timestamped to the millisecond across an interoperable clearing ledger, Oka-Pass administers automated statutory discounts without requiring driver intervention:
+* '''Overnight Freight Convoy Discount (30%)''': Automatically applied to commercial Class&nbsp;3–5 vehicles traversing national trunks between 00:00 and 04:00 JST, heavily utilized by nationwide logistics carriers including [[Karikawa Express]], [[Suyama Logistics]], and [[Watanabe Transport]] to shift heavy truck volume away from daytime passenger peaks.<ref name="transport-overview" />
+* '''Weekend & Holiday Regional Relief (30%)''': Applies to Class&nbsp;1 and Class&nbsp;2 private vehicles on rural regional connectors and island expressways ([[O-42 Expressway|O-42]], [[O-47 Expressway|O-47]], [[O-13T Expressway|O-13T]], and the [[O-20 Expressway|O-20]] series) on Saturdays, Sundays, and national holidays.
+* '''Intermodal Park-and-Ride & Ferry Bundle Rebates''': Motorists whose Oka-Pass card records both an expressway exit into an OR Shinkansen park-and-ride lot or a designated <code>F-series</code> ferry terminal within 120 minutes receive an automatic 15–20 percent rebate on the connecting expressway leg.<ref name="ferry-assoc" />
+* '''Commuter Distance Volume Tier (10–50%)''': Monthly mileage rebates credited back to regular regional commuters logging more than 10 trips per month outside the central Okami and Toyozawa core rings.
+
+== Enforcement, violations, and fine schedule ==
+Because Oka-Pass eliminated manual tollbooths nationwide, revenue integrity and road-access compliance depend on automated multi-sensor detection backed by strict administrative and criminal penalties under the ''Road Traffic Act'', the ''Digital Infrastructure Act of 2008'', the ''Radio Wave Act'', and MLIT's ''Expressway Toll Collection Enforcement Regulations''.<ref name="enforcement-reg">{{cite report |title=MLIT Expressway Toll Collection Enforcement Regulations (Ministerial Ordinance No. 18 of 2012, as amended 2026) |publisher=MLIT Road Bureau |year=2026 |location=Okami}}</ref>
+
+=== Automated detection and interception ===
+When a vehicle clears a gantry without completing a valid 5.8&nbsp;GHz DSRC handshake—or when Portal&nbsp;B's 3D LiDAR profile contradicts the vehicle class certificate broadcast by the OBU—the Roadside Edge Controller elevates the transaction into an '''Enforcement Evidence Packet'''. Dual front and rear 850&nbsp;nm IR license-plate reads are processed by optical character recognition (OCR) with human verification for low-confidence captures, then matched against the MLIT Central Vehicle Registry to identify the registered keeper. Repeat offenders, vehicles displaying flagged stolen or cloned plates, or commercial trucks exhibiting systematic RF jamming trigger real-time alerts to Prefectural Expressway Traffic Police patrol units stationed at adjacent interchanges and Service Areas.
+
+=== Statutory penalty and fine schedule ===
+{| class="wikitable" style="width:100%; font-size:92%;"
+|+ Oka-Pass tolling and transit violation categories and statutory penalties
+|- style="background:#2e1f6b; color:#ffffff;"
+! Violation Category !! Detection Mechanism !! Grace / Cure Period !! Administrative Fine & Surcharge !! Criminal / Licensing Penalties
+|-
+| '''Unregistered / Non-OBU Expressway Entry'''<br />(Including unretrofitted vintage vehicles without heritage permit) || Missing DSRC VST + Dual Front/Rear ANPR MLIT registry lookup || 14 days to settle via OJ Video-Toll portal or convenience store || First offense: Maximum corridor toll + 円5,000 administrative surcharge.<br />Unpaid / repeat within 12 months: '''2× corridor toll + 円30,000 fine''' || 2 driver-license demerit points on repeat unauthorized entry; vehicle inspection renewal hold if fines remain delinquent >60 days.
+|-
+| '''Insufficient Purse / Expired Linked Card''' || Valid OBU VIN auth, rejected clearing settlement || 7 days automated SMS/app notice to top up || Waived if cured within 7 days; thereafter '''円3,000 late fee''' + account freeze || Repeat delinquency (>3 episodes in 12 months) suspends OBU expressway authorization until arrears clear.
+|-
+| '''Vehicle Class Misdeclaration / OBU Swapping'''<br />(e.g., Passenger Class&nbsp;2 OBU placed in Class&nbsp;4 truck) || Portal&nbsp;A/B 3D LiDAR height & axle mismatch vs. OBU class certificate; CAN-bus VIN fault || None (immediate violation flag) || '''3× evaded toll differential + 円100,000 administrative penalty''' per confirmed corridor || Mandatory MLIT ''shaken'' inspection re-certification; revocation of commercial carrier overnight convoy discounts for 12 months.
+|-
+| '''Deliberate Plate Obscuration, IR Covers, or Tailgating ("Drafting")''' || Asymmetric front/rear plate failure, IR specular-glare detector, sub-1.5&nbsp;m LiDAR headway alarm || None || '''3× maximum trunk toll + 円200,000–円500,000 fine''' || 6 license demerit points (immediate 30-day license suspension); up to '''1 year imprisonment''' for organized commercial evasion.
+|-
+| '''OBU Cryptographic Cloning, Tampering, or 5.8&nbsp;GHz Jamming''' || ECDSA replay counter anomaly, tampered chassis seal, gantry RF noise-floor alarm || None || Up to '''円1,000,000 statutory fine''' + full restitution of estimated evaded tolls || Felony under the ''Radio Wave Act'' & ''Digital Infrastructure Act'': up to '''3 years imprisonment''' and vehicle impoundment.
+|-
+| '''Rail / Subway Fare Evasion or Forged Commuter Pass''' || Faregate optical tailgating beam; <code>OK-IC</code> cryptographic integrity check || None || '''3× maximum line fare''' (standard Sanese railway condition of carriage) || Immediate confiscation of altered commuter pass; referral to Prefectural Police for fraud on repeat offenses.
+|}
+
+=== Appeals and outage waivers ===
+Motorists receiving an automated plate-bill invoice or violation notice may download the complete timestamped evidence bundle—including front/rear ANPR photographs, 3D LiDAR silhouette measurements, and gantry calibration certificates—through the OJ Citizen Portal within 14 days and contest erroneous assessments before the independent '''MLIT Toll Ombudsman'''.<ref name="enforcement-reg" /> Following the May 2026 blackout, Section&nbsp;3.4 of the amended enforcement ordinance established an automatic statutory waiver: any violation flagged during a verified power outage, central clearing failure, or gantry calibration fault is voided automatically without shifting the burden of proof onto motorists.
+
+== Network clearing architecture and resilience ==
+[[File:Oka-Pass_Toll_Enforcement_and_Clearing_Architecture.png|thumb|680px|center|Architectural transformation of Oka-Pass clearing before and after the May 2026 Satori AI Blackout Crisis, illustrating the shift from a Satori-coupled monolith to a DSA-compliant federated deterministic core isolated behind physical one-way optical data diodes.]]
+
+=== Pre-2026 Satori-coupled topology ===
+Between 2016 and May 2026, Oka-Pass operated as a tightly coupled cloud-centralized network. Gantries, ferry aprons, and urban transit hubs transmitted transaction streams over commercial fiber backhaul operated by [[Aizawa Telecom]] and [[Sanesecom]] directly into [[Satori AI]]'s neural routing fabric distributed across [[Kizan Systems]]' three data centers in [[Yonezawa Prefecture|Yonezawa]], [[Aizawa Prefecture|Aizawa]], and [[Seto Prefecture|Seto]].<ref name="telecom-satori" /> Although the design delivered millisecond-level congestion modeling and dynamic train-headway tuning, a subsequent investigation by the [[Special Commission on Digital Infrastructure Accountability]] (the "Kizan Commission") found that Kizan Systems had linked production clearing, staging, and backup databases through a shared administrative interface with zero air-gap isolation—overruling a 2022 internal security audit warning.<ref name="dsa2026" /> When the May 1, 2026 optimization routine corrupted routing tables across all three sites in nine seconds, synchronous Oka-Pass validation collapsed nationwide.
+
+=== Post-July 2026 Digital Sovereignty topology ===
+Enactment of the ''[[Digital Sovereignty Act (Okaiken)|Digital Sovereignty Act]]'' (commenced July 8, 2026) mandated a sweeping three-pillar re-architecture of Oka-Pass supervised by the [[Digital Agency (Okaiken)|Digital Agency]] and [[Seiran Mochizuki]]'s Digital Sovereignty Implementation Task Force:<ref name="dsa2026" />
+
+# '''Deterministic Sovereign Clearing Core & 40% AI Control Cap (Section 1)''': All financial clearing, toll assessment, faregate validation, and MLIT violation billing were extracted from Satori AI and rebuilt on auditable, deterministic non-AI regional ledgers operated directly by OJ Harujima, OJ Ishijima, OJ Yagikoshu, and the OR/Municipal Transit Clearinghouse. Advisory machine-learning systems—including Kizan Systems' sandboxed [[Satori 5 Hydrogen|Satori 5 Element Series]] and competing multi-vendor traffic advisors—are legally capped at no more than 40 percent operational control across the transportation grid and sit behind '''physical one-way optical data diodes''', allowing them to read anonymized traffic telemetry without any write path capable of halting gates, altering toll tables, or touching backup ledgers.<ref name="dsa2026" />
+# '''Hard Air-Gaps and Analogue Backup Mandate (Section 2)''': Production clearing servers and offline archival backups must remain physically air-gapped; linking production and backup systems through a shared administrative interface became a criminal offense carrying up to five years imprisonment for authorizing executives and corporate fines of up to 円50 billion.<ref name="dsa2026" /> All 36 mainline toll barriers and major rail terminals are required to maintain trained human operators, physical paper dispatch manifests, and manual emergency barrier-lift overrides.
+# '''72-Hour Blackout Standard (Section 3)''': Derived directly from the 72-hour duration of the May 1–4 crisis, every Oka-Pass gantry, ferry apron, and transit station is required to sustain autonomous operation for a minimum of 72 hours without wide-area network or central AI connectivity, supported by pier-base LiFePO<sub>4</sub> battery banks, non-volatile local flash buffers, and 30-day physical tariff-table caches. Compliance is audited annually through live disconnected '''Blackout Readiness Assessments''' conducted by the Digital Agency.<ref name="dsa2026" />
+
+== Operational challenges and controversies ==
+
+=== Exclusion of vintage vehicles and rural cost burden ===
+Since the ''Digital Infrastructure Act of 2008'' took full effect on expressways in 2015, Oka-Pass's mandatory OBU requirement has drawn sustained criticism from classic-car preservation clubs, rural farmers, and low-income motorists.<ref name="okaiken-roads" /> Because Gen-2 and Gen-3 OBUs require stable 12&nbsp;V/24&nbsp;V ignition wiring and CAN-bus or calibrated speed-pulse VIN binding, owners of pre-1990 historic vehicles and aging rural kei trucks face high retrofit expenses (円45,000–円85,000 including MLIT certification) or permanent exclusion from national expressways. In 2021, MLIT introduced a narrowly scoped ''Heritage Corridor Day Permit'' allowing certified historic automobiles over 35 years old to traverse designated scenic expressway segments up to six days per year using battery-powered temporary rental OBUs, though collectors' associations continue to lobby for broader exemptions.
+
+=== Surveillance and data-privacy criticism ===
+Privacy advocates, legal scholars, and opposition parties—most prominently the [[Social Democratic Party (Okaiken)|Social Democratic Party]] (SDP) and [[Sanese Communist Party]] (SCP)—have warned since 2012 that combining mandatory VIN-bound expressway gantries, dual-spectrum front/rear ANPR cameras, and nationwide rail smart-card taps yields one of the most granular population movement graphs in the world. Public skepticism deepened sharply following the 2016 [[Data-Gate]] revelations, with a 2018 ''[[Asahi Shimbun (Okaiken)|Asahi Shimbun]]'' poll finding that 62 percent of respondents suspected Satori-linked transit systems were used for unauthorized domestic monitoring.<ref name="asahi-privacy" /> Although the ''Digital Privacy Act of 2019'' prohibited warrantless police queries and required anonymization of settled toll logs after 90 days, civil-liberties groups argued that metadata retained for Satori traffic training still permitted re-identification—a concern partially addressed in 2026 by the mandatory hardware V2X telemetry disconnect switch on Type-S26 OBUs and the one-way data diode architecture.<ref name="dsa2026" />
+
+=== Foreign visitor friction and the 2026 tourism shock ===
+Prior to June 2026, international visitors frequently criticized Oka-Pass's tight integration with Okaiken's digital visa platform and domestic banking rails. Foreign drivers renting cars often encountered delays activating temporary OBU profiles, while short-term rail travelers faced limited English-language troubleshooting when mobile wallets failed. Those structural weaknesses turned acute during the May 2026 Satori blackout, when 180,000 foreign visitors lost simultaneous access to digital visas, hotel check-ins, and Oka-Pass transit wallets, precipitating a 34 percent plunge in June 2026 inbound tourism.<ref name="open-gates" /> Although the '''"Open Gates" Recovery Campaign''' restored analog visitor passes and offline rental-car OBUs, tourism industry associations have pressed MLIT to make the foreign-visitor analog waiver permanent rather than provisional.
+
+=== Extreme weather, maritime corrosion, and windshield attenuation ===
+Operating 1,128 open-road gantries across Okaiken's extreme climatic gradient—from equatorial [[Harujima]] to snowbound volcanic ridges on [[Yagikoshu]] and salt-swept straits—presents persistent engineering maintenance hurdles:
+* '''Typhoon salt-spray corrosion''': Coastal and bridge-approach gantries on the [[Harujima-Naruto Strait Bridge]], [[Suzuka Kaikyo Bridge]], and <code>F-series</code> ferry aprons require accelerated 36-month RF radome resealing and sacrificial zinc-anode inspections to prevent salt-crust impedance drift on 5.8&nbsp;GHz patch arrays.
+* '''Snow-squall optical attenuation''': During heavy winter whiteouts along northern [[O-6 Expressway|O-6]] and [[O-9 Expressway|O-9]], wind-driven slush packed onto front vehicle registration plates can degrade Portal&nbsp;A ANPR readability by up to 18 percent, increasing reliance on Portal&nbsp;B rear-plate capture (which remains sheltered in the vehicle's slipstream) and primary 5.8&nbsp;GHz DSRC signals, which penetrate snow and rain with negligible attenuation.
+* '''Metallized thermal windshields''': Modern imported luxury vehicles and electric cars fitted with infrared-reflective metallic glass coatings can attenuate 5.8&nbsp;GHz DSRC signals by 15–25&nbsp;dB. MLIT certification rules require such vehicles to mount the Type-S antenna inside the factory RF-transparent ceramic-dot cutout behind the rearview mirror or install an approved IP67 weatherproof external front-grille antenna.
+
+=== Inter-operator revenue reconciliation ===
+Reconciling bundled multimodal discounts across [[Okaiken Jidosha]]'s three island subsidiaries, two metropolitan viaduct corporations, [[Okaiken Railways Group]], eleven major private railways, and eight competing private maritime ferry companies has occasionally generated commercial disputes over clearing fees and rebate cost-sharing. In particular, island ferry operators represented by the [[Okaiken Long-Distance Ferry Association]] negotiated revised 2024–2026 clearing tariffs after arguing that legacy Satori processing surcharges disproportionately eroded margins on thin-route archipelagic lifelines such as [[F-3A Expressway|F-3A]]–[[F-3C Expressway|F-3C]] (Ogasawara–Toshima–Sananami) and [[F-4 Expressway|F-4]] (Tsushima).<ref name="ferry-assoc" />
+
+== See also ==
+{{div col|colwidth=22em}}
+* [[Expressways in Okaiken]]
+* [[Okaiken Jidosha]]
+* [[Transport in Okaiken]]
+* [[Okaiken Railways]]
+* [[Urban transport in Okami]]
+* [[Okaiken Long-Distance Ferry Association]]
+* [[Road signs in Okaiken]]
+* [[Satori AI]]
+* [[Satori AI Blackout Crisis]]
+* [[Digital Sovereignty Act (Okaiken)]]
+* [[Special Commission on Digital Infrastructure Accountability]]
+* [[Ministry of Land, Infrastructure, Transport and Tourism (Okaiken)]]
+* [[Digital Agency (Okaiken)]]
+* [[Telecommunications in Okaiken]]
+{{div col end}}
+
+== References ==
+{{Reflist}}
+
+{{Expressways of Okaiken}}
+{{Ferry corridors of Okaiken}}
+{{Okaiken topics}}
+
+[[Category:Transport in Okaiken]]
+[[Category:Expressways in Okaiken]]
+[[Category:Electronic toll collection]]
+[[Category:Contactless smart cards]]
+[[Category:Infrastructure in Okaiken]]
+[[Category:Okaiken Railways]]
+[[Category:Okaiken Jidosha]]
+[[Category:Okaiken topics]]

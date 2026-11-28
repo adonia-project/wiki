@@ -1,0 +1,320 @@
+<noinclude>{{pp|small=yes}}</noinclude>
+<!-- Categories go where indicated at the bottom of this page, please; interwikis go to Wikidata (see also: 
+[[Wikipedia:Wikidata]]). -->
+{{For|the cleanup tag|Template:Cleanup gallery}}
+{{High-use}}
+{{Warning|Before making a gallery, please read over the '''[[WP:IG|image use policy for galleries]]'''. Generally, a gallery '''should not be added''' so long as there is space for images to be effectively presented adjacent to text.}}
+{{Documentation subpage}}
+{{Lua|Module:Gallery}}
+
+This template provides advanced gallery building functionality (fine-tuned formatting control). For creating generic galleries, use the [[Wikipedia:Gallery tag|Gallery tag]].
+
+This template displays a gallery of images in an array, left-to-right in rows.  Global parameters {{para|width}} and {{para|height}} control the size of all images in the gallery. The number of images per row is based upon the image width parameters and the width of the screen. The number of images per row can change when the user resizes the window.
+
+For style guidelines about where galleries are appropriate, see {{section link|Wikipedia:Image use policy#Image galleries}}.
+
+== Blank syntax with all parameters ==
+{| style="background: transparent;"
+|<syntaxhighlight lang="wikitext" copy>{{Gallery
+| title        = 
+| align        =
+| footer       =
+| style        =
+| state        =
+| height       =
+| width        =
+| perrow       =
+| mode         = 
+| whitebg      = 
+| noborder     =
+| captionstyle =
+| File:
+ | Write a caption here
+ | class1=
+ | alt1=
+| File:
+ | Write a caption here
+ | class2=
+ | alt2=
+| File:
+ | Write a caption here
+ | class3=
+ | alt3=
+| File:
+ | Write a caption here
+ | class4=
+ | alt4=
+| File:
+ | Write a caption here
+ | class5=
+ | alt5=
+}}</syntaxhighlight>
+|}
+
+== Parameters ==
+
+=== For each image ===
+
+Specify a line of the following form for each image.
+: <code>|File:''Filename''</code>  <code>|''Caption''</code> {{para|alt''n''|''alternative text''}} {{para|class''n''|''CSS class''}}
+
+Note that the file name and the caption do not need parameter names, but each alt text parameter must be preceded by {{para|alt''n''}}.
+
+Where:
+: <code>|File:''Filename''</code> – the image's file name. Either <code>File:</code> or <code>Image:</code> prefix may be used
+: <code>|''Caption''</code> – the caption under the image; see [[Wikipedia:Manual of Style/Captions]]. If there is a need to use the equal sign, it must be [[Escape sequence|escaped]] by using <code><nowiki>{{=}}</nowiki></code>, but it is not required for <code><nowiki><ref name='tag'></nowiki></code> in the caption. ([https://en.wikipedia.org/wiki/Template_talk:Gallery/Archive_2#c-Frietjes-2020-06-17T14:35:00.000Z-SteveChervitzTrutane-2020-06-17T07:07:00.000Z details])
+: {{para|alt''n''}} – [[alt attribute]]: {{para|alt1}} for the first image, {{para|alt2}} for the second image, etc
+:: <code>''alternative text''</code> – the [[Wikipedia:Alternative text for images|alternative text]] for the image, used by visually impaired or other readers who cannot see the image clearly. If omitted, the image's alt text will be blank.
+: {{para|class''n''|''CSS class''}} - it currently only allows two options, used for [[Wikipedia:Dark mode|darkmode]] settings: <code>skin-invert-image</code> and <code>bg-transparent</code>
+
+=== Optional parameters ===
+
+These parameters apply to the entire gallery:
+
+: {{para|title}} – The gallery's title
+: {{para|align}} – The alignment of the gallery on the page, left (default), center, or right; ignored when {{para|state}} is set
+: {{para|footer}} – Small, right-aligned text below the images
+: {{para|style}} – [[Cascading Style Sheets|CSS]] style directives for the whole gallery (see [[Help:Cascading Style Sheets]])
+: {{para|state}} – Sets the default state of collapsible galleries; use {{para|state|expanded}} or {{para|state|collapsed}}; collapsible galleries occupy the full page width
+: {{para|mode}} – Sets the mode used by the inner gallery tag.  Common values include {{para|mode|packed}} and {{para|mode|nolines}} (see [[Help:Gallery tag]] for more options) 
+These parameters apply to all of the images in the gallery:
+: {{para|noborder}} – Cancel the border surrounding the images, use {{para|noborder|yes}} to set.
+: {{para|whitebg}} – Cancel the white background after the images, use {{para|whitebg|no}} to set.
+: {{para|height}} – Maximum height of each image. If this parameter is not included, {{para|height}} defaults to 180 pixels. Use a simple number here, e.g.,&nbsp;{{xt|200}}, without a units designation, e.g.,&nbsp;{{!xt|200px}}.
+: {{para|width}} – Maximum width of each image, default is 180 pixels. Use a number here, e.g.,&nbsp;{{xt|150}}, without units, e.g.,&nbsp;{{!xt|150px}}.
+: {{para|perrow}} – Number of images to display per row
+: {{para|captionstyle}} – [[Cascading Style Sheets|CSS]] style directives for the captions (see [[Help:Cascading Style Sheets]])
+
+The image's original ratio of width to height cannot be modified by {{para|width}} or {{para|height}} – a rectangular image will not be made square if {{para|width}} and {{para|height}} are set to the same value.
+
+== Examples ==
+{{sxhl|2=wikitext|1=<nowiki>{{Gallery
+|title=Cultural depictions of George Washington
+|width=160 | height=170 |noborder=yes
+|align=center
+|footer=Example 1
+|File:Federal Hall NYC 27.JPG 
+ |Statue of Washington outside [[Federal Hall National Memorial]] in [[New York City]], overlooking [[Wall Street]]
+ |alt1=Statue facing a city building with Greek columns and huge U.S. flag
+|File:Mount Rushmore2.jpg 
+ |Construction of Washington portrait at [[Mount Rushmore]], c. 1932
+ |alt2=Profile of stone face on mountainside, with 3 workers.
+|File:2006 Quarter Proof.png 
+ |Washington is commemorated on a [[Quarter (United States coin)|quarter]].
+ |class3=bg-transparent
+ |alt3=Shiny silver coin with profile of Washington bust. 
+|File:George Washington Presidential $1 Coin obverse.png 
+ |Washington on a [[dollar coin (United States)|dollar coin]]
+ |class4=bg-transparent
+ |alt4=Gold coin with bust of Washington facing slightly left
+}}</nowiki>}}
+{{Gallery
+|title=Cultural depictions of George Washington
+|width=160 |height=170 |noborder=yes
+|align=center
+|footer=Example 1
+|File:Federal Hall NYC 27.JPG
+ |Statue of Washington outside [[Federal Hall National Memorial]] in [[New York City]], overlooking [[Wall Street]]
+ |alt1=Statue facing a city building with Greek columns and huge U.S. flag
+|File:Mount Rushmore2.jpg
+ |Construction of Washington portrait at [[Mount Rushmore]], c. 1932
+ |alt2=Profile of stone face on mountainside, with 3 workers.
+|File:2006 Quarter Proof.png
+ |Washington is commemorated on a [[Quarter (United States coin)|quarter]].
+ |class3=bg-transparent
+ |alt3=Shiny silver coin with profile of Washington bust. 
+|File:George Washington Presidential $1 Coin obverse.png
+ |Washington on a [[dollar coin (United States)|dollar coin]]
+ |class4=bg-transparent
+ |alt4=Gold coin with bust of Washington facing slightly left
+}}
+
+{{sxhl|2=wikitext|1=<nowiki>{{Gallery
+|title=Cultural depictions of George Washington
+|width=120 |height=100 |noborder=yes
+|align=center
+|footer=Example 2a
+|File:Federal Hall NYC 27.JPG
+ |Statue of Washington outside [[Federal Hall National Memorial]] in [[New York City]], overlooking [[Wall Street]]
+ |alt1=Statue facing a city building with Greek columns
+|File:Mount Rushmore2.jpg
+ |Work on Washington portrait at [[Mount Rushmore]], c. 1932
+ |alt2=Profile of stone face on mountainside, with 3 workers.
+|File:2006 Quarter Proof.png
+ |Washington on a [[Quarter (United States coin)|quarter]]
+ |class3=bg-transparent
+ |alt3=Shiny silver coin with profile of Washington bust. 
+|File:United_States_one_dollar_bill,_obverse.jpg
+ |[[United States one-dollar bill|U.S. one-dollar bill]]
+ |alt4=Front side of U.S. dollar bill, with Washington portrait in center.
+|File:George Washington Presidential $1 Coin obverse.png
+ |Washington on a [[dollar coin (United States)|dollar coin]]
+ |class5=bg-transparent
+ |alt5=Gold coin with bust of Washington facing left
+}}</nowiki>}}
+{{Gallery
+|title=Cultural depictions of George Washington
+|width=120 |height=100 |noborder=yes
+|align=center
+|footer=Example 2a
+|File:Federal Hall NYC 27.JPG
+ |Statue of Washington outside [[Federal Hall National Memorial]] in [[New York City]], overlooking [[Wall Street]]
+ |alt1=Statue facing a city building with Greek columns
+|File:Mount Rushmore2.jpg
+ |Work on Washington portrait at [[Mount Rushmore]], c. 1932
+ |alt2=Profile of stone face on mountainside, with 3 workers.
+|File:2006 Quarter Proof.png
+ |Washington on a [[Quarter (United States coin)|quarter]]
+ |class3=bg-transparent
+ |alt3=Shiny silver coin with profile of Washington bust. 
+|File:United_States_one_dollar_bill,_obverse.jpg
+ |[[United States one-dollar bill|U.S. one-dollar bill]]
+ |alt4=Front side of U.S. dollar bill, with Washington portrait in center.
+|File:George Washington Presidential $1 Coin obverse.png
+ |Washington on a [[dollar coin (United States)|dollar coin]]
+ |class5=bg-transparent
+ |alt5=Gold coin with bust of Washington facing left
+}}
+
+{{Gallery
+|title=Cultural depictions of George Washington
+|width=120 |height=100 |noborder=yes
+|align=center
+|footer=Example 2b
+|File:Federal Hall NYC 27.JPG
+|alt1=Statue facing a city building with Greek columns
+ |Statue of Washington outside [[Federal Hall National Memorial]] in [[New York City]], overlooking [[Wall Street]]
+|File:Mount Rushmore2.jpg
+|alt2=Profile of stone face on mountainside, with 3 workers.
+ |Work on Washington portrait at [[Mount Rushmore]], c. 1932
+|File:2006 Quarter Proof.png
+|class3=bg-transparent
+|alt3=Shiny silver coin with profile of Washington bust. 
+ |Washington on a [[Quarter (United States coin)|quarter]]
+|File:United_States_one_dollar_bill,_obverse.jpg 
+|alt4=Front side of U.S. dollar bill, with Washington portrait in center 
+ |[[United States one-dollar bill|U.S. one-dollar bill]] – the caption here is still constrained by the width parameter.
+|File:George Washington Presidential $1 Coin obverse.png
+|alt5=Gold coin with bust of Washington facing left
+|class5=bg-transparent
+ |Washington on a [[dollar coin (United States)|dollar coin]]
+}}
+
+==TemplateData==
+<templatedata>
+{
+	"params": {
+		"title": {
+			"label": "title",
+			"description": "Title for the overall gallery",
+			"example": "Pictures of chickens",
+			"type": "string",
+			"suggested": true
+		},
+		"align": {
+			"label": "align",
+			"description": "Alignment of the gallery on the page; possible values include left, right, and center",
+			"example": "center",
+			"type": "string",
+			"default": "left",
+			"suggestedvalues": [
+				"left",
+				"center",
+				"right"
+			]
+		},
+		"footer": {
+			"label": "footer",
+			"description": "Creates a footer which will appear in the lower right corner of the overall gallery, in small font, of whatever text the editor placing it wishes to put there",
+			"example": "Early works",
+			"type": "string"
+		},
+		"style": {
+			"label": "CSS styling",
+			"description": "Allows custom Cascading Style Sheets styling to be added to the gallery block.",
+			"example": "border: 1px solid black;",
+			"type": "string"
+		},
+		"captionstyle": {
+			"label": "captionstyle",
+			"description": "This parameter allows an editor to utilize Cascading Style Sheet code for caption"
+		},
+		"state": {
+			"label": "state",
+			"description": "This parameter allows the editor to determine whether or not the gallery will initially appear as either expanded or collapsed for readers",
+			"example": "collapsed",
+			"type": "string",
+			"default": "expanded",
+			"suggestedvalues": [
+				"expanded",
+				"collapsed"
+			]
+		},
+		"height": {
+			"label": "height",
+			"description": "determines the maximum height for any image within the gallery",
+			"example": "100",
+			"type": "number",
+			"default": "180"
+		},
+		"width": {
+			"label": "width",
+			"description": "Analogous to height parameter; sets maximum width for any image in the gallery",
+			"example": "120",
+			"type": "number",
+			"default": "180"
+		},
+		"mode": {
+			"label": "mode",
+			"description": "Sets the mode used by the inner gallery tag, see [[Help:Gallery tag]] for more options",
+			"type": "string",
+			"default": "traditional",
+			"suggestedvalues": [
+				"traditional",
+				"nolines",
+				"packed",
+				"packed-overlay",
+				"packed-hover",
+				"slideshow"
+			]
+		},
+		"noborder": {
+			"label": "noborder",
+			"description": "Cancel the border surrounding the images",
+			"example": "yes",
+			"type": "string",
+			"default": "no"
+		},
+		"whitebg": {
+			"description": "Used to disable the white background in the inner gallery tag",
+			"example": "no",
+			"type": "boolean",
+			"default": "yes"
+		}
+	},
+	"description": "Place this template on an article or user page to create a gallery of images on that page along with captions.  Anyone may place this template."
+}
+</templatedata>
+
+== Tracking categories ==
+* {{clc|Pages using gallery without a media namespace prefix}}
+* {{clc|Pages using gallery with potential alt text mismatch}}
+* {{clc|Pages using gallery with the captionstyle parameter}}
+* {{clc|Pages using gallery with unknown parameters}}
+
+== See also ==
+* [[Help:Gallery tag]]
+* {{tl|Cleanup gallery}}, to mark unencyclopedic image galleries
+* {{tl|Gallery layout}}, to apply Gallery-style layout to arbitrary blocks of content such as template output
+* {{tl|Gallery items}}
+* {{tl|Image array}}
+* {{tl|Image frame}}
+* {{tl|Multiple image}}
+* {{tl|Photomontage}}
+* {{tl|Stack}}, where images etc. can be stacked down right hand side avoiding spacing and floating problems
+
+<includeonly>{{Sandbox other| 
+| <!-- Categories below this line, please; interwikis at Wikidata -->
+[[Category:Image formatting and function templates]]
+
+}}</includeonly>

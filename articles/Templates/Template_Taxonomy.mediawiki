@@ -1,0 +1,11 @@
+<includeonly>{{#if:{{{rank|}}}|<!--
+Cell stating the rank: 
+-->
+{{!}} {{anglicise rank|{{{rank|}}}}}:<!--
+Cell stating the taxon's name, with authority:
+DO NOT USE named parameters in the call to replace as they will strip the trailing whitespace.
+-->
+{{!}} <div style="display:inline" class="{{lc:{{anglicise rank|{{{rank}}} }} }}">{{#invoke:string|replace|{{{link}}}|. |.&nbsp;|count=1}}</div>{{#if:{{{auth|}}}
+|<br /><div style="font-size: 85%;">{{{auth}}}</div>}}
+{{!}}-
+}}</includeonly><noinclude>{{documentation}}</noinclude>

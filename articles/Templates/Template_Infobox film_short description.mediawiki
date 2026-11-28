@@ -1,0 +1,10 @@
+{{#if:{{Has short description}}
+|<!--Do nothing-->
+|{{short description|1=<!--return year and nationality for most articles-->{{#if:{{{released|}}}|{{#invoke:String|match|{{{released}}}|%d%d%d%d?|match=1|nomatch=}}}} {{#if:{{{country|}}}|{{#if:{{#invoke:Detect singular|main|{{{country|}}}}}|{{#invoke:Country2nationality||{{{country|}}}|nocat=true}}|{{{country|}}}}}}} <!--Test to see if released returns a year and country returns a nationality to decide whether to capitalize "film"-->{{#if:{{#if:{{{released|}}}|{{#invoke:String|match|{{{released|}}}|%d%d%d%d?|match=1|nomatch=}}}}{{{country|}}}|film|Film}} 
+<!--close short description template-->}}
+<!--close first if statement -->}}<noinclude><!--
+
+Text above is essentially {{short description| <year> <country> film}}
+-->
+{{documentation}}
+</noinclude>

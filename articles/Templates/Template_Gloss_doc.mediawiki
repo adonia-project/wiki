@@ -1,0 +1,30 @@
+{{Documentation subpage}}
+
+==Usage==
+Use this template to apply the correct styling to a [[Gloss (annotation)#In linguistics|gloss]], given as the first (and often only) parameter.
+
+*Based on linguistic standards, for linguistic material
+*Based on default [[WP:Manual of Style]] expectations, out of a linguistic context; see [[MOS:SINGLE]]
+*Adjustable in [[Help:User style|user stylesheets]] 
+
+'''Typical usage:'''
+
+{{in5}}<code><nowiki>Foreign term {{gloss|English term}}</nowiki></code>
+
+E.g.:
+
+{{in5}}<code><nowiki>{{langx|es|casa}} {{gloss|house}}</nowiki></code>
+
+yields:
+
+{{in5}}{{langx|es|casa}} {{gloss|house}}
+
+'''With parentheses (round brackets):'''
+
+See below for when to use this option.
+
+{{in5}}<code><nowiki>Technical or ambiguous term {{gloss</nowiki>'''|mode=def'''<nowiki>|contextual plain-English meaning}}</nowiki></code>
+
+E.g.:
+
+{{in5}}<code><nowiki>billiards {{gloss|mode=def|cue sports on a pocketless table}}</nowiki></code>

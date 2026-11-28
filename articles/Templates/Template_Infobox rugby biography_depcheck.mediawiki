@@ -1,0 +1,46 @@
+{{#if:{{{1|}}}
+ | {{#ifexpr: {{Str find|{{{1}}}|<br}} > 1 | [[Category:Pages using infobox rugby biography with multiple youthclubs]]}}
+   {{#ifexpr: {{Str find|{{{1}}}|plainlist}} > 1 | [[Category:Pages using infobox rugby biography with multiple youthclubs]]}}
+   {{#ifexpr: {{Str find|{{{1}}}|{ubl}} > 1 | [[Category:Pages using infobox rugby biography with multiple youthclubs]]}}
+   {{#ifexpr: {{Str find|{{{1}}}|clear}} > 1 | [[Category:Pages using infobox rugby biography with multiple youthclubs]]}}
+}}{{#if:{{{2|}}}
+ | {{#ifexpr: {{Str find|{{{2}}}|<br}} > 1 | [[Category:Pages using infobox rugby biography with multiple amateurclubs]]}}
+   {{#ifexpr: {{Str find|{{{2}}}|plainlist}} > 1 | [[Category:Pages using infobox rugby biography with multiple amateurclubs]]}}
+   {{#ifexpr: {{Str find|{{{2}}}|{ubl}} > 1 | [[Category:Pages using infobox rugby biography with multiple amateurclubs]]}}
+   {{#ifexpr: {{Str find|{{{2}}}|clear}} > 1 | [[Category:Pages using infobox rugby biography with multiple amateurclubs]]}}
+}}{{#if:{{{3|}}}
+ | {{#ifexpr: {{Str find|{{{3}}}|<br}} > 1 | [[Category:Pages using infobox rugby biography with multiple clubs]]}}
+   {{#ifexpr: {{Str find|{{{3}}}|plainlist}} > 1 | [[Category:Pages using infobox rugby biography with multiple clubs]]}}
+   {{#ifexpr: {{Str find|{{{3}}}|{ubl}} > 1 | [[Category:Pages using infobox rugby biography with multiple clubs]]}}
+   {{#ifexpr: {{Str find|{{{3}}}|clear}} > 1 | [[Category:Pages using infobox rugby biography with multiple clubs]]}}
+}}{{#if:{{{4|}}}
+ | {{#ifexpr: {{Str find|{{{4}}}|<br}} > 1 | [[Category:Pages using infobox rugby biography with multiple provinces]]}}
+   {{#ifexpr: {{Str find|{{{4}}}|plainlist}} > 1 | [[Category:Pages using infobox rugby biography with multiple provinces]]}}
+   {{#ifexpr: {{Str find|{{{4}}}|{ubl}} > 1 | [[Category:Pages using infobox rugby biography with multiple provinces]]}}
+   {{#ifexpr: {{Str find|{{{4}}}|clear}} > 1 | [[Category:Pages using infobox rugby biography with multiple provinces]]}}
+}}{{#if:{{{5|}}}
+ | {{#ifexpr: {{Str find|{{{5}}}|<br}} > 1 | [[Category:Pages using infobox rugby biography with multiple super14]]}}
+   {{#ifexpr: {{Str find|{{{5}}}|plainlist}} > 1 | [[Category:Pages using infobox rugby biography with multiple super14]]}}
+   {{#ifexpr: {{Str find|{{{5}}}|{ubl}} > 1 | [[Category:Pages using infobox rugby biography with multiple super14]]}}
+   {{#ifexpr: {{Str find|{{{5}}}|clear}} > 1 | [[Category:Pages using infobox rugby biography with multiple super14]]}}
+}}{{#if:{{{6|}}}
+ | {{#ifexpr: {{Str find|{{{6}}}|<br}} > 1 | [[Category:Pages using infobox rugby biography with multiple nationalteam]]}}
+   {{#ifexpr: {{Str find|{{{6}}}|plainlist}} > 1 | [[Category:Pages using infobox rugby biography with multiple nationalteam]]}}
+   {{#ifexpr: {{Str find|{{{6}}}|{ubl}} > 1 | [[Category:Pages using infobox rugby biography with multiple nationalteam]]}}
+   {{#ifexpr: {{Str find|{{{6}}}|clear}} > 1 | [[Category:Pages using infobox rugby biography with multiple nationalteam]]}}
+}}{{#if:{{{7|}}}
+ | {{#ifexpr: {{Str find|{{{7}}}|<br}} > 1 | [[Category:Pages using infobox rugby biography with multiple sevensnationalteam]]}}
+   {{#ifexpr: {{Str find|{{{7}}}|plainlist}} > 1 | [[Category:Pages using infobox rugby biography with multiple sevensnationalteam]]}}
+   {{#ifexpr: {{Str find|{{{7}}}|{ubl}} > 1 | [[Category:Pages using infobox rugby biography with multiple sevensnationalteam]]}}
+   {{#ifexpr: {{Str find|{{{7}}}|clear}} > 1 | [[Category:Pages using infobox rugby biography with multiple sevensnationalteam]]}}
+}}{{#if:{{{8|}}}
+ | {{#ifexpr: {{Str find|{{{8}}}|<br}} > 1 | [[Category:Pages using infobox rugby biography with multiple coachclubs]]}}
+   {{#ifexpr: {{Str find|{{{8}}}|plainlist}} > 1 | [[Category:Pages using infobox rugby biography with multiple coachclubs]]}}
+   {{#ifexpr: {{Str find|{{{8}}}|{ubl}} > 1 | [[Category:Pages using infobox rugby biography with multiple coachclubs]]}}
+   {{#ifexpr: {{Str find|{{{8}}}|clear}} > 1 | [[Category:Pages using infobox rugby biography with multiple coachclubs]]}}
+}}{{#if:{{{9|}}}
+ | {{#ifexpr: {{Str find|{{{9}}}|<br}} > 1 | [[Category:Pages using infobox rugby biography with multiple refereecomps]]}}
+   {{#ifexpr: {{Str find|{{{9}}}|plainlist}} > 1 | [[Category:Pages using infobox rugby biography with multiple refereecomps]]}}
+   {{#ifexpr: {{Str find|{{{9}}}|{ubl}} > 1 | [[Category:Pages using infobox rugby biography with multiple refereecomps]]}}
+   {{#ifexpr: {{Str find|{{{9}}}|clear}} > 1 | [[Category:Pages using infobox rugby biography with multiple refereecomps]]}}
+}}<noinclude>{{documentation|content=This subtemplate tracks the deprecated parameters in the main template. Pages categorized by this subtemplate are potential candidates for having one parameter (e.g. {{para|clubs}}) split into multiple parameters (e.g. {{para|clubs1}} and {{para|clubs2}}).}}</noinclude>

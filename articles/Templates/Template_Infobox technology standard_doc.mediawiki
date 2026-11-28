@@ -1,0 +1,348 @@
+{{Documentation subpage}}
+<!-- Please place categories where indicated at the bottom of this page and interwikis at Wikidata (see [[Wikipedia:Wikidata]]) -->
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Check for unknown parameters}}
+
+This is an infobox for technology standards.
+
+==Usage==
+{{Parameter names example
+| title
+| long_name
+| image
+| image_size
+| alt
+| caption
+| abbreviation
+| native_name
+| <!-- native_name_lang -->
+| status
+| year_started
+| first_published
+| version
+| version_date
+| preview
+| preview_date
+| organization
+| committee
+| series
+| editors
+| authors
+| base_standards
+| related_standards
+| predecessor
+| successor
+| domain
+| license
+| copyright
+| website
+}}
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+{{Infobox technology standard
+| title             = 
+| long_name         = 
+| image             = 
+| image_size        = 
+| alt               = 
+| caption           = 
+| abbreviation      = 
+| native_name       = <!-- Name in local language. If more than one, separate using {{plain list}} -->
+| native_name_lang  = <!-- ISO 639-1 code e.g. "fr" for French. If more than one, use {{lang}} inside native_name items instead -->
+| status            = 
+| year_started      = <!-- {{Start date|YYYY|MM|DD|df=y}} -->
+| first_published   = <!-- {{Start date|YYYY|MM|DD|df=y}} -->
+| version           = 
+| version_date      = 
+| preview           = 
+| preview_date      = 
+| organization      = 
+| committee         = 
+| series            = 
+| editors           = 
+| authors           = 
+| base_standards    = 
+| related_standards = 
+| predecessor       = 
+| successor         = 
+| domain            = 
+| license           = 
+| copyright         = 
+| website           = <!-- {{URL|example.com}} -->
+}}
+</syntaxhighlight>
+{{clear}}
+
+== Example==
+{{Infobox technology standard
+| title             = Functional Mock-up Interface
+| long_name         = Standard for Functional Mock-up Interface 
+| image             = Example.svg
+| caption           = Logo of the standard
+| abbreviation      = FMI
+| native_name       = Le nom du standard
+| native_name_lang  = fr
+| status            = Published
+| year_started      = 2010
+| version           = 1.0
+| version_date      = January 2010
+| preview           = 2.0
+| preview_date      = November 2011
+| organization      = [[MODELISAR]]
+| committee         = SC1
+| base_standards    =
+| related_standards = 
+| predecessor       = 
+| successor         = 
+| domain            = [[Computer simulation]]
+| license           = [[Creative Commons licenses|CC BY-SA 3.0]]
+| website           = {{URL|example.com}}
+}}
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+{{Infobox technology standard
+| title             = Functional Mock-up Interface
+| long_name         = Standard for Functional Mock-up Interface 
+| image             = Example.svg
+| caption           = Logo of the standard
+| abbreviation      = FMI
+| native_name       = Le nom du standard
+| native_name_lang  = fr
+| status            = Published
+| year_started      = 2010
+| version           = 1.0
+| version_date      = January 2010
+| preview           = 2.0
+| preview_date      = November 2011
+| organization      = [[MODELISAR]]
+| committee         = SC1
+| base_standards    =
+| related_standards = 
+| predecessor       = 
+| successor         = 
+| domain            = [[Computer simulation]]
+| license           = [[Creative Commons licenses|CC BY-SA 3.0]]
+| website           = {{URL|example.com}}
+}}
+</syntaxhighlight>
+{{clear}}
+
+==TemplateData==
+{{TemplateData header}}
+<templatedata>
+{
+	"params": {
+		"title": {
+			"label": "Title",
+			"description": "Name of the standard",
+			"type": "line",
+			"required": true
+		},
+		"long_name": {
+			"description": "Full or formal title",
+			"label": "Long name",
+			"type": "line",
+			"suggested": true
+		},
+		"image": {
+			"label": "Image",
+			"type": "wiki-file-name",
+			"description": "An image of or related to the standard, such as a logo or diagram"
+		},
+		"image_size": {
+			"label": "Image size",
+			"type": "number",
+			"description": "Size to display the image"
+		},
+		"alt": {
+			"label": "Alternative text",
+			"type": "string",
+			"description": "Descriptive alternative text for the image, for visually impaired readers"
+		},
+		"caption": {
+			"label": "Caption",
+			"type": "string",
+			"description": "Caption for the image, if needed"
+		},
+		"abbreviation": {
+			"label": "Abbreviation",
+			"description": "What the standard is commonly known as for short"
+		},
+		"native_name": {
+			"description": "Name in local language. If more than one, separate using {{plain list}}",
+			"label": "Native name",
+			"type": "string"
+		},
+		"native_name_lang": {
+			"description": "ISO 639-1 code e.g. \"fr\" for French. If more than one, use {{lang}} inside native_name items instead",
+			"label": "Native name language code",
+			"example": "fr",
+			"suggestedvalues": [
+				"en",
+				"es",
+				"fr"
+			],
+			"autovalue": ""
+		},
+		"status": {
+			"label": "Status",
+			"description": "The current stage the standard is in",
+			"suggestedvalues": [
+				"Published",
+				"Draft",
+				"Retired",
+				"Archived",
+				"Recommendation",
+				"Withdrawn",
+				"Active",
+				"Approved",
+				"Cancelled",
+				"Released"
+			],
+			"suggested": true,
+			"type": "string"
+		},
+		"year_started": {
+			"description": "The year the technology standard first started",
+			"label": "Year started",
+			"suggested": true,
+			"autovalue": "",
+			"example": "{{Start date|YYYY|MM|DD|df=y}}"
+		},
+		"first_published": {
+			"description": "The date the technology standard was first published",
+			"label": "First published",
+			"suggested": true,
+			"autovalue": "",
+			"example": "{{Start date|YYYY|MM|DD|df=y}}"
+		},
+		"version": {
+			"description": "Most recent revision",
+			"label": "Version",
+			"type": "string",
+			"suggested": true
+		},
+		"version_date": {
+			"description": "Publication date of the most recent revision",
+			"label": "Version date",
+			"type": "date",
+			"suggested": true,
+			"aliases": [
+				"versionDate"
+			]
+		},
+		"preview": {
+			"label": "Preview",
+			"description": "A preview version of the standard"
+		},
+		"preview_date": {
+			"label": "Preview date",
+			"description": "Latest date of the standard preview version",
+			"type": "date",
+			"aliases": [
+				"previewDate"
+			]
+		},
+		"organization": {
+			"description": "Publisher of the standard",
+			"label": "Organization",
+			"suggested": true
+		},
+		"committee": {
+			"description": "Committee responsible for drafting the standard",
+			"label": "Committee"
+		},
+		"series": {
+			"description": "Family of standards to which a documents belongs",
+			"label": "Series"
+		},
+		"editors": {
+			"label": "Editors",
+			"description": "The editors of the standard",
+			"type": "content",
+			"suggested": true
+		},
+		"authors": {
+			"label": "Authors",
+			"description": "The authors of the standard",
+			"suggested": true
+		},
+		"base_standards": {
+			"label": "Base standards",
+			"description": "Other standards that this standard uses, builds upons, or relies on"
+		},
+		"related_standards": {
+			"label": "Related standards",
+			"description": "Standards related to this standard"
+		},
+		"predecessor": {
+			"label": "Predecessing standards",
+			"description": "Standards that preceded this standard",
+			"type": "string"
+		},
+		"successor": {
+			"label": "Succeeding standards",
+			"description": "Standards that succeeded this standard",
+			"type": "string"
+		},
+		"domain": {
+			"label": "Domain",
+			"description": "The topics and fields of study that the technology standard covers",
+			"suggested": true
+		},
+		"license": {
+			"label": "License",
+			"description": "What the technology standard is licensed under"
+		},
+		"copyright": {
+			"label": "Copyright status",
+			"description": "Copyright status of the technology standard"
+		},
+		"website": {
+			"description": "The official URL of the technology standard",
+			"label": "Website",
+			"suggested": true,
+			"example": "{{URL|example.com}}",
+			"type": "url"
+		}
+	},
+	"description": "An infobox for technology standards.",
+	"format": "block",
+	"paramOrder": [
+		"title",
+		"long_name",
+		"image",
+		"image_size",
+		"alt",
+		"caption",
+		"abbreviation",
+		"native_name",
+		"native_name_lang",
+		"status",
+		"year_started",
+		"first_published",
+		"version",
+		"version_date",
+		"preview",
+		"preview_date",
+		"organization",
+		"committee",
+		"series",
+		"editors",
+		"authors",
+		"base_standards",
+		"related_standards",
+		"predecessor",
+		"successor",
+		"domain",
+		"license",
+		"copyright",
+		"website"
+	]
+}
+</templatedata>
+
+<includeonly>{{Sandbox other||
+<!-- Categories below this line, please; interwikis at Wikidata -->
+[[Category:Computing infobox templates|Standardref]]
+[[Category:Software infobox templates|Standardref]]
+[[Category:Infobox templates about creative works]]
+[[Category:Websites templates]]
+}}</includeonly>

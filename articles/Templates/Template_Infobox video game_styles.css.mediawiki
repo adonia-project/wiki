@@ -1,0 +1,10 @@
+/* {{pp-template|small=yes}} */
+.ib-video-game .infobox-label {
+	white-space: nowrap;
+	/* to ensure gap between any long/nonwrapped label and subsequent data on same line */
+	padding-right: 0.65em; 
+}
+
+.ib-video-game .infobox-above {
+	font-style: italic; font-size: 125%;
+}

@@ -1,0 +1,17 @@
+<includeonly>{{#switch: {{{1}}}
+| Liberal Democratic Party (Okaiken) = {{#switch: {{{2}}} | color = {{Liberal Democratic Party (Okaiken)/meta/color}} | shortname = {{Liberal Democratic Party (Okaiken)/meta/shortname}} | abbrev = LDP | {{{1}}} }}
+| LDP = {{#switch: {{{2}}} | color = {{Liberal Democratic Party (Okaiken)/meta/color}} | shortname = {{Liberal Democratic Party (Okaiken)/meta/shortname}} | abbrev = LDP | {{{1}}} }}
+| Progressive Party of Okaiken = {{#switch: {{{2}}} | color = {{Progressive Party of Okaiken/meta/color}} | shortname = {{Progressive Party of Okaiken/meta/shortname}} | abbrev = PPO | {{{1}}} }}
+| PPO = {{#switch: {{{2}}} | color = {{Progressive Party of Okaiken/meta/color}} | shortname = {{Progressive Party of Okaiken/meta/shortname}} | abbrev = PPO | {{{1}}} }}
+| Sanese Communist Party = {{#switch: {{{2}}} | color = {{Sanese Communist Party/meta/color}} | shortname = {{Sanese Communist Party/meta/shortname}} | abbrev = SCP | {{{1}}} }}
+| SCP = {{#switch: {{{2}}} | color = {{Sanese Communist Party/meta/color}} | shortname = {{Sanese Communist Party/meta/shortname}} | abbrev = SCP | {{{1}}} }}
+| Okaiken Socialist Party = {{#switch: {{{2}}} | color = {{Okaiken Socialist Party/meta/color}} | shortname = {{Okaiken Socialist Party/meta/shortname}} | abbrev = OSP | {{{1}}} }}
+| OSP = {{#switch: {{{2}}} | color = {{Okaiken Socialist Party/meta/color}} | shortname = {{Okaiken Socialist Party/meta/shortname}} | abbrev = OSP | {{{1}}} }}
+| Komeito = {{#switch: {{{2}}} | color = #FF9900 | shortname = Komeito | abbrev = K | {{{1}}} }}
+| Democratic Action Party = {{#switch: {{{2}}} | color = #FFD700 | shortname = Democratic Action | abbrev = DAPO | {{{1}}} }}
+| DAPO = {{#switch: {{{2}}} | color = #FFD700 | shortname = Democratic Action | abbrev = DAPO | {{{1}}} }}
+| Independent = {{#switch: {{{2}}} | color = #DDDDDD | shortname = Independent | abbrev = Ind | {{{1}}} }}
+| #default = {{#switch: {{{2}}} | color = #F8F9FA | {{{1}}} }}
+}}</includeonly><noinclude>
+{{documentation}}
+</noinclude>

@@ -1,0 +1,880 @@
+{{Documentation subpage}}
+<!-- PLEASE ADD CATEGORIES AT THE BOTTOM OF THIS PAGE. -->
+{{ombox
+| type      = style
+| image     = [[File:Wdiscut.svg|40px]]
+| text      = It is recomended that minors '''do not disclose personal identifying information''' (PII) with this template such as name, age, location or school. For more information, see [[TALOD:Guidance for younger editors]].
+}}
+== Usage ==
+Copy and paste the template below. All parameters are optional. Parameter names '''must''' be in lower case.
+{{Wiki user
+<!-- INFOBOX FORMATTING -------->
+| abovecolor          = 
+| color               = 
+| fontcolor           = 
+| abovefontcolor      = 
+| headerfontcolor     = 
+| tablecolor          = 
+<!-- LEAD INFORMATION ---------->
+| status              = {{{status}}}
+| image               = {{{image}}}
+| image_caption       = {{{image_caption}}}
+| honorific_prefix    = {{{honorific_prefix}}}
+| name                = {{{name}}}
+| honorific_suffix    = <br>{{{honorific_suffix}}}
+| role                = {{{role}}}
+| birthname           = {{{birthname}}}
+| real_name           = {{{real_name}}}
+| gender              = {{{gender}}}
+| custom_gender       = {{{custom_gender}}}
+| pronoun             = {{{pronoun}}}
+| languages           = {{{languages}}}
+| birthdate           = {{{birthdate}}}
+| birthplace          = {{{birthplace}}}
+| location            = {{{location}}}
+| country             = {{{country}}}
+| timezone            = {{{timezone}}}
+| current_time        = {{{current_time}}}
+| nationality         = {{{nationality}}}
+| ethnicity           = {{{ethnicity}}}
+| race                = {{{race}}}
+| height              = {{{height}}}
+| weight              = {{{weight}}}
+| hair                = {{{hair}}}
+| eyes                = {{{eyes}}}
+| handedness          = {{{handedness}}}
+| blood_type          = {{{blood_type}}}
+| sexuality           = {{{sexuality}}}
+| iq                  = {{{iq}}}
+| personality_type    = {{{personality_type}}}
+| alignment           = {{{alignment}}}
+<!-- FAMILY & FRIENDS ---------->
+| marital status      = {{{marital status}}}
+| spouse              = {{{spouse}}}
+| girlfriend          = {{{girlfriend}}}
+| boyfriend           = {{{boyfriend}}}
+| parents             = {{{parents}}}
+| children            = {{{children}}}
+| siblings            = {{{siblings}}}
+| pets                = {{{pets}}}
+<!-- EDUCATION & EMPLOYMENT ---->
+| occupation          = {{{occupation}}}
+| employer            = {{{employer}}}
+| education           = {{{education}}}
+| primaryschool       = {{{primaryschool}}}
+| intschool           = {{{intschool}}}
+| highschool          = {{{highschool}}}
+| college             = {{{college}}}
+| university          = {{{university}}}
+| classes             = {{{classes}}}
+<!-- INTERESTS & BELIEFS ------->
+| hobbies             = {{{hobbies}}}
+| religion            = {{{religion}}}
+| politics            = {{{politics}}}
+| aliases             = {{{aliases}}}
+| movies              = {{{movies}}}
+| shows               = {{{shows}}}
+| books               = {{{books}}}
+| music               = {{{music}}}
+| interests           = {{{interests}}}
+<!-- CONTACT INFO -------------->
+| website             = {{{website}}}
+| blog                = {{{blog}}}
+| email               = {{{email}}}
+| icq                 = {{{icq}}}
+| aim                 = {{{aim}}}
+| gtalk               = {{{gtalk}}}
+| jabber              = {{{jabber}}}
+| skype               = {{{skype}}}
+| msn                 = {{{msn}}}
+| yahoo               = {{{yahoo}}}
+| mac                 = {{{mac}}}
+| irc                 = {{{irc}}}
+| facebook            = {{{facebook}}}
+| instagram           = {{{instagram}}}
+| linkedin            = {{{linkedin}}}
+| myspace             = {{{myspace}}}
+| pinterest           = {{{pinterest}}}
+| twitter             = {{{twitter}}}
+| youtube             = {{{youtube}}}
+| flickr              = {{{flickr}}}
+| github              = {{{github}}}
+<!-- SUBPAGES ----------------->
+| subpages            = {{{subpages}}}
+<!-- ACCOUNT STATISTICS ------->
+| joined_date         = {{{joined_date}}}
+| first_edit          = {{{first_edit}}}
+| autoconfirmed       = {{{autoconfirmed}}}
+| extended_confirmed  = {{{extended_confirmed}}}
+| account_creator     = {{{account_creator}}}
+| autopatrolled       = {{{autopatrolled}}}
+| file_mover          = {{{file_mover}}}
+| mass_message_sender = {{{mass_message_sender}}}
+| new_page_reviewer   = {{{new_page_reviewer}}}
+| page_mover          = {{{page_mover}}}
+| reviewer            = {{{reviewer}}}
+| rollbacker          = {{{rollbacker}}}
+| template_editor     = {{{template_editor}}}
+| admin               = {{{admin}}}
+| edit_filter_manager = {{{edit_filter_manager}}}
+| bureaucrat          = {{{bureaucrat}}}
+| check_user          = {{{check_user}}}
+| overseer            = {{{overseer}}}
+| edit_count          = {{{edit_count}}}
+| permissions         = {{{permissions}}}
+| signature           = {{{signature}}}
+| custom_label_account_1 = {{{custom_label_account_1}}}
+| custom_data_account_1  = {{{custom_data_account_1}}}
+<!-- USERBOXES ---------------->
+| userboxes           = {{{userboxes}}}
+<!-- CUSTOM FIELDS ------------>
+| custom_header       = {{{custom_header}}}
+| custom_data         = {{{custom_data}}}
+| custom_label1       = {{{custom_label1}}}
+| custom_data1        = {{{custom_data1}}}
+| custom_label2       = {{{custom_label2}}}
+| custom_data2        = {{{custom_data2}}}
+| custom_label3       = {{{custom_label3}}}
+| custom_data3        = {{{custom_data3}}}
+| custom_label4       = {{{custom_label4}}}
+| custom_data4        = {{{custom_data4}}}
+| custom_label5       = {{{custom_label5}}}
+| custom_data5        = {{{custom_data5}}}
+| custom_label6       = {{{custom_label6}}}
+| custom_data6        = {{{custom_data6}}}
+| custom_label7       = {{{custom_label7}}}
+| custom_data7        = {{{custom_data7}}}
+| custom_label8       = {{{custom_label8}}}
+| custom_data8        = {{{custom_data8}}}
+| custom_label9       = {{{custom_label9}}}
+| custom_data9        = {{{custom_data9}}}
+}}
+<pre style="overflow: auto">
+{{Wiki user
+<!-- INFOBOX FORMATTING -------->
+| abovecolor          = 
+| color               = 
+| fontcolor           = 
+| abovefontcolor      = 
+| headerfontcolor     = 
+| tablecolor          = 
+| nocat               = <!-- if set to anything other than "false", will hide categorization of location and gender-->
+<!-- LEAD INFORMATION ---------->
+| title               = <!-- optional, defaults to {{BASEPAGENAME}} -->
+| status              = 
+| image               = 
+| image_caption       = 
+| image_width         = 
+| name                = 
+| birthname           = 
+| real_name           = 
+| gender              = <!-- used to display icon at top. Supports male, female, other, or a custom value. -->
+| custom_gender       = <!-- used to display "Gender" field in list -->
+| pronoun             = 
+| languages           = 
+| birthdate           = 
+| birthplace          = 
+| location            = 
+| country             = <!-- type the name of a country (no link) to display an icon and a link -->
+| timezone            = 
+| current_time        = <!-- example for San Francisco: {{current time|UTC-8}} -->
+| nationality         = <!-- use only when necessary per [[WP:INFONAT]] -->
+| ethnicity           = 
+| race                = 
+| height              = 
+| weight              = 
+| hair                = 
+| eyes                = 
+| handedness          = 
+| blood_type          = 
+| sexuality           = 
+| iq                  = 
+| personality_type    = 
+| alignment           = 
+<!-- FAMILY & FRIENDS ---------->
+| marital status      = 
+| spouse              = 
+| girlfriend          = 
+| boyfriend           = 
+| children            = 
+| siblings            = 
+| parents             =
+| pets                = 
+<!-- EDUCATION & EMPLOYMENT ---->
+| occupation          = 
+| employer            = 
+| education           = 
+| primaryschool       = 
+| intschool           = 
+| highschool          = 
+| college             = 
+| university          = 
+| classes             = <!-- For use with Conworld Campus Ambassadors -->
+<!-- INTERESTS & BELIEFS ------->
+| hobbies             = 
+| religion            = 
+| politics            = 
+| aliases             = 
+| movies              = 
+| shows               = 
+| books               = 
+| music               =
+| interests           = 
+<!-- CONTACT INFO -------------->
+| website             = <!-- {{URL|example.com}} -->
+| blog                = <!-- {{URL|example.com}} -->
+| email               = <!-- {{no spam|account|example.com}} -->
+| icq                 = 
+| aim                 = 
+| gtalk               = 
+| jabber              = 
+| skype               = 
+| msn                 = 
+| yahoo               = 
+| mac                 = 
+| irc                 = 
+| facebook            = 
+| instagram           = 
+| linkedin            = 
+| myspace             = 
+| pinterest           = 
+| twitter             = 
+| youtube             = 
+| flickr              = 
+| github              = 
+<!-- SUBPAGES ----------------->
+| subpages            = 
+<!-- ACCOUNT STATISTICS ------->
+| joined_date         = 
+| first_edit          = 
+| autoconfirmed       = <!-- overrides confirmed parameter -->
+| confirmed           = <!-- may be used in place of autoconfirmed parameter (displays "Confirmed" as label) -->
+| extended_confirmed  = 
+| account_creator     = 
+| autopatrolled       = 
+| file_mover          = 
+| mass_message_sender = 
+| new_page_reviewer   = 
+| page_mover          = 
+| reviewer            = 
+| rollbacker          = 
+| template_editor     = 
+| admin               = 
+| edit_filter_manager = 
+| bureaucrat          = 
+| check_user          = 
+| overseer            = 
+| edit_count          = 
+| permissions         = 
+| signature           = 
+| custom_label_account_1 = <!-- [[:WP:SOCKLEGIT|Alternative accounts]] -->
+| custom_data_account_1  = <!-- list your alternative accounts -->
+<!-- USERBOXES ---------------->
+| userboxes           = <!-- separate multiple userboxes with regular line-breaks, but not <br /> tags -->
+<!-- CUSTOM FIELDS ------------>
+| custom_header       = 
+| custom_data         = 
+| custom_label1       = 
+| custom_data1        = 
+| custom_label2       = 
+| custom_data2        = 
+| custom_label3       = 
+| custom_data3        = 
+| custom_label4       = 
+| custom_data4        = 
+| custom_label5       = 
+| custom_data5        = 
+| custom_label6       = 
+| custom_data6        = 
+| custom_label7       = 
+| custom_data7        = 
+| custom_label8       = 
+| custom_data8        = 
+| custom_label9       = 
+| custom_data9        = 
+}}
+</pre>
+{{clear}}
+
+===Microformats=== 
+{{UF-hcard-person}}
+
+==Example==
+{{Wiki user
+| name        = Wiki user
+| birthdate   = {{Birth date and age|1986|1|1}}
+| birthplace  = [[Vancouver, British Columbia|Vancouver, BC]]
+| country     = Canada
+| nationality = [[w:Canada|Canadian]]
+| race        = [[Caucasian race|Caucasian]]
+| gender      = Female
+| location    = [[Houghton, Michigan|Houghton, MI]]
+| eyes        = Brown
+| blood_type  = Type O
+| sexuality   = [[Heterosexual]]
+| iq          = 136
+| height      = 5'8"
+| weight      = 116 lbs.
+| timezone    = Central Time Zone
+| pets        = 2 dogs
+| children    = 1
+| marital status = Married
+| occupation  = Clerk
+| highschool  = [[Dearborn High School]]
+| college     = [[Henry Ford Community College]]
+| hobbies     = Camping, cooking
+| religion    = [[Presbyterian]]
+| politics    = [[Democratic Party (United States)|Democrat]]
+| movies      = [[Forrest Gump]], [[Avatar (2009 film)|Avatar]]
+| shows       = [[Friends (sitcom)|Friends]], [[The Big Bang Theory]]
+| books       = [[Harry Potter (series)|Harry Potter]]
+| interests   = History, Computers, Engineering
+| joined_date = June 3, 2007
+| userboxes   = {{User en}}
+{{User in California}}
+| nocat       = yes
+}}
+<!-- Please add more to the above -->
+<pre style="overflow: auto">
+{{Wiki user
+| name        = Wiki user
+| birthdate   = {{Birth date and age|1986|1|1}}
+| birthplace  = [[Vancouver, British Columbia|Vancouver, BC]]
+| country     = Canada
+| nationality = [[w:Canada|Canadian]]
+| race        = [[Caucasian race|Caucasian]]{{dn|date={{subst:CURRENTMONTHNAME}} {{subst:CURRENTYEAR}}}}
+| gender      = Female
+| location    = [[Houghton, Michigan|Houghton, MI]]
+| eyes        = Brown
+| blood_type  = Type O
+| sexuality   = [[Heterosexual]]
+| iq          = 136
+| height      = 5'8"
+| weight      = 116 lbs.
+| timezone    = Central Time Zone
+| pets        = 2 dogs
+| children    = 1
+| marital status = Married
+| occupation  = Clerk
+| highschool  =  [[Dearborn High School]]
+| college     = [[Henry Ford Community College]]
+| hobbies     = Camping, cooking
+| religion    = [[Presbyterian]]
+| politics    = [[Democratic Party (United States)|Democrat]]
+| movies      = [[Forrest Gump]], [[Avatar (2009 film)|Avatar]]
+| shows       = [[Friends (sitcom)|Friends]], [[The Big Bang Theory]]
+| books       = [[Harry Potter (series)|Harry Potter]]
+| interests   = History, Computers, Engineering
+| joined_date = June 3, 2007
+| userboxes   = {{User en}}
+{{User in California}}
+}}
+</pre>
+{{clear}}
+
+== TemplateData ==
+{{TemplateData header}}
+<templatedata>
+{
+	"description": "Infobox about yourself. This template should only be used on user pages.",
+	"params": {
+		"status": {
+			"label": "Status"
+		},
+		"image": {
+			"label": "Image",
+			"description": "The image to use for the infobox.",
+			"type": "wiki-file-name"
+		},
+		"image_caption": {
+			"label": "Image caption",
+			"description": "The caption to display for the image."
+		},
+		"image_width": {
+			"label": "Image width",
+			"description": "The width of the image.",
+			"example": "48px",
+			"type": "unknown"
+		},
+		"honorific_prefix": {
+			"label": "Honorific prefix"
+		},
+		"name": {
+			"label": "Name"
+		},
+		"honorific_suffix": {
+			"label": "Honorific suffix"
+		},
+		"role": {
+			"label": "Role"
+		},
+		"birthname": {
+			"label": "Birth name"
+		},
+		"real_name": {
+			"label": "Real name"
+		},
+		"gender": {
+			"label": "Gender"
+		},
+		"custom_gender": {
+			"label": "Custom gender"
+		},
+		"pronoun": {
+			"label": "Preferred pronoun"
+		},
+		"languages": {
+			"label": "Language"
+		},
+		"birthdate": {
+			"description": "Date of birth: {{Birth date and age|YYYY|MM|DD}}.",
+			"label": "Birth Date"
+		},
+		"birthplace": {
+			"label": "Birthplace"
+		},
+		"location": {
+			"label": "Location"
+		},
+		"country": {
+			"label": "Country"
+		},
+		"timezone": {
+			"label": "Timezone"
+		},
+		"current_time": {
+			"label": "Current time"
+		},
+		"nationality": {
+			"label": "Nationality"
+		},
+		"ethnicity": {
+			"label": "Ethnicity"
+		},
+		"race": {
+			"label": "Race"
+		},
+		"height": {
+			"label": "Height"
+		},
+		"weight": {
+			"label": "Weight"
+		},
+		"hair": {
+			"label": "Hair"
+		},
+		"eyes": {
+			"label": "Eyes"
+		},
+		"handedness": {
+			"label": "Handedness"
+		},
+		"blood_type": {
+			"label": "Blood type"
+		},
+		"sexuality": {
+			"label": "Sexuality"
+		},
+		"iq": {
+			"label": "IQ"
+		},
+		"personality_type": {
+			"label": "Personality type"
+		},
+		"alignment": {
+			"label": "Alignment"
+		},
+		"marital status": {
+			"label": "Marital Status"
+		},
+		"spouse": {
+			"label": "Spouse"
+		},
+		"girlfriend": {
+			"label": "Girlfriend"
+		},
+		"boyfriend": {
+			"label": "Boyfriend"
+		},
+		"parents": {
+			"label": "Parents"
+		},
+		"children": {
+			"label": "Children"
+		},
+		"siblings": {
+			"label": "Siblings"
+		},
+		"pets": {
+			"label": "Pets"
+		},
+		"occupation": {
+			"label": "Occupation"
+		},
+		"employer": {
+			"label": "Employer"
+		},
+		"education": {
+			"label": "Education"
+		},
+		"primaryschool": {
+			"label": "Primary school"
+		},
+		"intschool": {
+			"label": "Intermediate school"
+		},
+		"highschool": {
+			"label": "High school"
+		},
+		"college": {
+			"label": "College"
+		},
+		"university": {
+			"label": "University"
+		},
+		"classes": {
+			"label": "Classes"
+		},
+		"hobbies": {
+			"label": "Hobbies"
+		},
+		"religion": {
+			"label": "Religion"
+		},
+		"politics": {
+			"label": "Politics"
+		},
+		"aliases": {
+			"label": "Aliases"
+		},
+		"movies": {
+			"label": "Movies"
+		},
+		"shows": {
+			"label": "Shows"
+		},
+		"books": {
+			"label": "Books"
+		},
+		"interests": {
+			"label": "Interests"
+		},
+		"website": {
+			"label": "Website"
+		},
+		"blog": {
+			"label": "Blog"
+		},
+		"email": {
+			"label": "Email"
+		},
+		"icq": {
+			"label": "ICQ"
+		},
+		"aim": {
+			"label": "AIM"
+		},
+		"gtalk": {
+			"label": "GTalk"
+		},
+		"jabber": {
+			"label": "Jabber"
+		},
+		"skype": {
+			"label": "Skype"
+		},
+		"msn": {
+			"label": "MSN"
+		},
+		"yahoo": {
+			"label": "Yahoo"
+		},
+		"mac": {
+			"label": "Mac"
+		},
+		"irc": {
+			"label": "IRC"
+		},
+		"facebook": {
+			"label": "Facebook"
+		},
+		"instagram": {
+			"label": "Instagram"
+		},
+		"linkedin": {
+			"label": "LinkedIn"
+		},
+		"pinterest": {
+			"label": "Pinterest"
+		},
+		"twitter": {
+			"label": "Twitter"
+		},
+		"youtube": {
+			"label": "YouTube"
+		},
+		"flickr": {
+			"label": "Flickr"
+		},
+		"subpages": {
+			"label": "Subpages"
+		},
+		"joined_date": {
+			"label": "Date joined",
+			"example": "15 January 2001",
+			"type": "date"
+		},
+		"first_edit": {
+			"label": "Date of first edit",
+			"type": "date"
+		},
+		"reviewer": {
+			"label": "Date granted reviewer",
+			"type": "date"
+		},
+		"rollbacker": {
+			"label": "Date granted rollbacker",
+			"type": "date"
+		},
+		"template_editor": {
+			"label": "Date granted template editor",
+			"type": "date"
+		},
+		"file_mover": {
+			"label": "Date granted file mover",
+			"type": "date"
+		},
+		"check_user": {
+			"label": "Date granted CheckUser",
+			"type": "date"
+		},
+		"account_creator": {
+			"label": "Date granted account creator",
+			"type": "date"
+		},
+		"admin": {
+			"label": "Date granted sysop",
+			"type": "date"
+		},
+		"bureaucrat": {
+			"label": "Date granted bureaucrat",
+			"type": "date"
+		},
+		"overseer": {
+			"label": "Date granted oversighter",
+			"type": "date"
+		},
+		"edit_count": {
+			"label": "Edit count"
+		},
+		"permissions": {
+			"label": "Permissions"
+		},
+		"signature": {
+			"label": "Signature"
+		},
+		"userboxes": {
+			"label": "Userboxes",
+			"description": "Userboxes that describe the Conworld user. To display properly, multiple userboxes should be separated with regular line-breaks. Forcing breaks with <br /> tags will produce a gap between userboxes."
+		},
+		"extended_confirmed": {
+			"label": "Date became extended confirmed",
+			"type": "date"
+		},
+		"myspace": {
+			"label": "MySpace"
+		},
+		"autoconfirmed": {
+			"label": "Date became autoconfirmed",
+			"type": "date"
+		},
+		"autopatrolled": {
+			"label": "Date granted autopatrolled",
+			"type": "date"
+		},
+		"mass_message_sender": {
+			"label": "Date granted mass message sender",
+			"type": "date"
+		},
+		"new_page_reviewer": {
+			"label": "Date became new page reviewer",
+			"type": "date"
+		},
+		"page_mover": {
+			"label": "Date granted page mover",
+			"type": "date"
+		},
+		"edit_filter_manager": {
+			"label": "Date granted edit filter manager",
+			"type": "date"
+		},
+		"custom_header": {},
+		"custom_data": {},
+		"custom_label1": {},
+		"custom_data1": {},
+		"custom_label2": {},
+		"custom_data2": {},
+		"custom_label3": {},
+		"custom_data3": {},
+		"custom_label4": {},
+		"custom_data4": {},
+		"custom_label5": {},
+		"custom_data5": {},
+		"custom_label6": {},
+		"custom_data6": {},
+		"custom_label7": {},
+		"custom_data7": {},
+		"custom_label8": {},
+		"custom_data8": {},
+		"custom_label9": {},
+		"custom_data9": {},
+		"music": {
+			"label": "Music"
+		},
+		"custom_label_account_1": {
+			"label": "Custom account label",
+			"description": "Customizeable label, primarily for alternative accounts.",
+			"example": "[[:WP:SOCKLEGIT|Alternative accounts]]"
+		},
+		"custom_data_account_1": {
+			"label": "Custom account data",
+			"description": "List your alternative accounts.",
+			"example": "\n {{flatlist |\n * [[User:Example]]\n * ...\n }}\n "
+		}
+	},
+	"paramOrder": [
+		"status",
+		"image",
+		"image_caption",
+		"image_width",
+		"honorific_prefix",
+		"name",
+		"honorific_suffix",
+		"role",
+		"birthname",
+		"real_name",
+		"gender",
+		"custom_gender",
+		"pronoun",
+		"languages",
+		"birthdate",
+		"birthplace",
+		"location",
+		"country",
+		"timezone",
+		"current_time",
+		"nationality",
+		"ethnicity",
+		"race",
+		"height",
+		"weight",
+		"hair",
+		"eyes",
+		"handedness",
+		"blood_type",
+		"sexuality",
+		"iq",
+		"personality_type",
+		"alignment",
+		"marital status",
+		"spouse",
+		"girlfriend",
+		"boyfriend",
+		"parents",
+		"children",
+		"siblings",
+		"pets",
+		"occupation",
+		"employer",
+		"education",
+		"primaryschool",
+		"intschool",
+		"highschool",
+		"college",
+		"university",
+		"classes",
+		"hobbies",
+		"religion",
+		"politics",
+		"aliases",
+		"movies",
+		"shows",
+		"books",
+		"music",
+		"interests",
+		"website",
+		"blog",
+		"email",
+		"icq",
+		"aim",
+		"gtalk",
+		"jabber",
+		"skype",
+		"msn",
+		"yahoo",
+		"mac",
+		"irc",
+		"facebook",
+		"instagram",
+		"linkedin",
+		"myspace",
+		"pinterest",
+		"twitter",
+		"youtube",
+		"flickr",
+		"subpages",
+		"joined_date",
+		"first_edit",
+		"autoconfirmed",
+		"extended_confirmed",
+		"account_creator",
+		"autopatrolled",
+		"file_mover",
+		"mass_message_sender",
+		"new_page_reviewer",
+		"page_mover",
+		"reviewer",
+		"rollbacker",
+		"template_editor",
+		"edit_filter_manager",
+		"admin",
+		"bureaucrat",
+		"check_user",
+		"overseer",
+		"edit_count",
+		"permissions",
+		"signature",
+		"custom_label_account_1",
+		"custom_data_account_1",
+		"userboxes",
+		"custom_header",
+		"custom_data",
+		"custom_label1",
+		"custom_data1",
+		"custom_label2",
+		"custom_data2",
+		"custom_label3",
+		"custom_data3",
+		"custom_label4",
+		"custom_data4",
+		"custom_label5",
+		"custom_data5",
+		"custom_label6",
+		"custom_data6",
+		"custom_label7",
+		"custom_data7",
+		"custom_label8",
+		"custom_data8",
+		"custom_label9",
+		"custom_data9"
+	]
+}
+</templatedata>
+
+<includeonly>{{Sandbox other||
+<!-- PLEASE ADD CATEGORIES BELOW THIS LINE, THANK YOU. -->
+[[Category:User namespace templates]]
+[[Category:Infobox templates|User]]
+[[Category:People and person infobox templates|Wiki user]]
+[[Category:Infobox templates with module parameter|Wiki user]]
+}}</includeonly>

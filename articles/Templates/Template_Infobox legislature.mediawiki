@@ -2,31 +2,31 @@
 | bodyclass   = vcard
 | child       = {{{child|}}}
 
-| abovestyle  = font-size: 125%; {{#if:{{{background_color|}}}|border-top: 2px solid {{{background_color}}}; border-bottom: 2px solid {{{background_color}}}|background-color: #ededed}}
+| abovestyle  = font-size: 125%; {{#if:{{{background_color|}}}|border-top: 2px solid {{{background_color}}}; border-bottom: 2px solid {{{background_color}}}|background-color: #ededed}};color:inherit;
 | above       = <includeonly><div style="display:inline" class="fn org">{{{name}}}</div> {{#if:{{{native_name|}}}|<br /><div style="display:inline" class="nickname" {{#if:{{{native_name_lang|}}}|lang="{{{native_name_lang}}}"}}>{{{native_name}}}</div>{{#if:{{{transcription_name|}}}|<br /><div style="display:inline" class="nickname">{{{transcription_name}}}</div>}}}}</includeonly>
 
 | subheader   = {{{legislature|}}}
-| image       = {{#invoke:InfoboxImage|InfoboxImage |image={{{coa_pic|{{{coa-pic|}}}}}} |size={{{coa_res|{{{coa-res|}}}}}} |sizedefault=frameless |upright=yes |alt={{{coa_alt|{{{coa-alt|Coat of arms or logo}}}}}} }}
+| image       = {{#invoke:InfoboxImage|InfoboxImage |image={{if empty|{{{coa_pic|}}}|{{{coa-pic|}}}}} |size={{if empty|{{{coa_res|}}}|{{{coa-res|}}}}} |sizedefault=frameless |upright=yes |alt={{if empty|{{{coa_alt|}}}|{{{coa-alt|}}}|Coat of arms or logo}} }}
 | caption     = {{{coa_caption|}}}
-| image2      = {{#invoke:InfoboxImage |InfoboxImage |image={{{logo|{{{logo_pic|{{{logo-pic|}}}}}}}}} |size={{{logo_res|{{{logo-res|}}}}}} |sizedefault=frameless |upright=yes |alt={{{logo_alt|{{{logo-alt|Logo}}}}}} }}
+| image2      = {{#invoke:InfoboxImage |InfoboxImage |image={{if empty|{{{logo|}}}|{{{logo_pic|}}}|{{{logo-pic|}}}}} |size={{if empty|{{{logo_res|}}}|{{{logo-res|}}}}} |sizedefault=frameless |upright=yes |alt={{if empty|{{{logo_alt|}}}|{{{logo-alt|}}}|Logo}} }}
 | caption2    = {{{logo_caption|}}}
 
-| headerstyle = {{#if:{{{background_color|}}}|border-top: 2px solid {{{background_color}}}; border-bottom: 2px solid {{{background_color}}}|background-color: #ededed}}
+| headerstyle = {{#if:{{{background_color|}}}|border-top: 2px solid {{{background_color}}}; border-bottom: 2px solid {{{background_color}}}|background-color: #ededed}};color:inherit;
 | labelstyle  = {{{labelstyle|}}}
 
 | header1     = {{#if:{{{house_type|}}}{{{houses|}}}{{{term_limits|}}}|Type}}
 | label2      = Type
 | data2       = {{#if:{{{house_type|}}} |<div style="padding:0.1em 0;line-height:1.3em;<!--(modified longitem)-->"><div style="display:inline" class="category">{{#ifexist:{{{house_type}}}|[[{{{house_type}}}]]|{{{house_type}}}}}</div> {{#if:{{{body|}}} |of the [[{{{body}}}]]}} {{#if:{{{jurisdiction|}}} |of [[{{{jurisdiction}}}]]}}</div>}}
 | label3      = {{#if:{{{houses|}}}|Houses|Chambers}}
-| data3       = {{#if:{{{houses|}}}|{{{houses}}}|{{{chambers|}}}}}
+| data3       = {{if empty|{{{houses|}}}|{{{chambers|}}}}}
 | label4      = {{#if:{{{pres-in-parl|}}}{{{crown-in-parl|}}}|[[King-in-Parliament|Sovereign]]|}}
-| data4       = {{#if:{{{pres-in-parl|}}}|{{{pres-in-parl}}}|{{{crown-in-parl|}}}}}
+| data4       = {{if empty|{{{pres-in-parl|}}}|{{{crown-in-parl|}}}}}
 | label5      = {{longitem|Term limits}}
 | data5       = {{{term_limits|}}}
 
 | header6     = {{#if:{{{foundation|}}}{{{disbanded|}}}{{{preceded_by|}}}{{{succeeded_by|}}}{{{new_session|}}}|History}}
 | label7      = {{#if:{{{foundation|}}}|Founded|Established}}
-| data7       = {{#if:{{{foundation|}}}|{{{foundation}}}|{{{established|}}}}}
+| data7       = {{if empty|{{{foundation|}}}|{{{established|}}}}}
 | label8      = Disbanded
 | data8       = {{{disbanded|}}}
 | label9      = Preceded&nbsp;by
@@ -60,7 +60,7 @@
 
 | header25    = {{#if:{{{structure1|}}}{{{political_groups1|}}}{{{structure2|}}}{{{political_groups2|}}}{{{committees1|}}}{{{committees2|}}}{{{joint_committees|}}}{{{term_length|}}}{{{authority|}}}{{{salary|}}} {{{seats1|}}}{{{seats2|}}}{{{seats3|}}}{{{seats4|}}}{{{seats5|}}}{{{seats6|}}}{{{seats7|}}}{{{seats8|}}}|Structure}}
 | label26     = Seats
-| data26      = {{#if:{{{members|}}}|{{{members}}}|{{{seats|}}}}}
+| data26      = {{if empty|{{{members|}}}|{{{seats|}}}}}
 | data27      = {{#invoke:InfoboxImage|InfoboxImage|image={{{structure1|}}}|size={{{structure1_res|}}}|sizedefault=120px|alt={{{structure1_alt|}}}}}
 | label28     = {{longitem|{{#if:{{{house1|}}}|{{{house1}}} political groups|Political groups}}}}
 | data28      = {{{political_groups1|}}}
@@ -102,9 +102,9 @@
 | data46      = {{{seats10|}}}
 
 | header47    = {{#if:{{{voting_system1|}}}{{{voting_system2|}}}{{{first_election1|}}}{{{first_election2|}}}{{{first_election3|}}}{{{last_election1|}}}{{{last_election2|}}}{{{last_election3|}}}{{{next_election1|}}}{{{next_election2|}}}{{{next_election3|}}}{{{redistricting|}}}|Elections}}
-| label48     = {{longitem|{{#if:{{{house1|}}}|{{{house1}}} [[w:electoral system|voting system]]|[[w:electoral system|Voting system]]}}}}
+| label48     = {{longitem|{{#if:{{{house1|}}}|{{{house1}}} [[electoral system|voting system]]|[[electoral system|Voting system]]}}}}
 | data48      = {{{voting_system1|}}}
-| label49     = {{longitem|{{#if:{{{house2|}}}|{{{house2}}} [[w:electoral system|voting system]]|[[w:electoral system|Voting system]]}}}}
+| label49     = {{longitem|{{#if:{{{house2|}}}|{{{house2}}} [[electoral system|voting system]]|[[electoral system|Voting system]]}}}}
 | data49      = {{{voting_system2|}}}
 
 | label50     = {{longitem|{{#if:{{{house1|}}}|First {{{house1}}} election|First election}}}}
@@ -133,15 +133,15 @@
 | data61      = {{{motto|}}}
 
 | header62    = {{#if:{{{session_room|}}}{{{meeting_place|}}}|Meeting place}}
-| data63      = {{#invoke:InfoboxImage|InfoboxImage|image={{{session_room|}}}|size={{{session_res|}}}|alt={{{session_alt|}}}}}
+| data63      = {{#invoke:InfoboxImage|InfoboxImage|image={{{session_room|}}}|size={{{session_res|}}}|alt={{{session_alt|}}}|upright={{{session_upright|}}}}}
 | data64      = {{{meeting_place|}}}
 | class64     = label
 
-| data65      = {{#invoke:InfoboxImage|InfoboxImage|image={{{session_room2|}}}|size={{{session_res2|}}}|alt={{{session_alt2|}}}}}
+| data65      = {{#invoke:InfoboxImage|InfoboxImage|image={{{session_room2|}}}|size={{{session_res2|}}}|alt={{{session_alt2|}}}|upright={{{session_upright2|}}}}}
 | data66      = {{{meeting_place2|}}}
 | class66     = label
 
-| data67      = {{#invoke:InfoboxImage|InfoboxImage|image={{{session_room3|}}}|size={{{session_res3|}}}|alt={{{session_alt3|}}}}}
+| data67      = {{#invoke:InfoboxImage|InfoboxImage|image={{{session_room3|}}}|size={{{session_res3|}}}|alt={{{session_alt3|}}}|upright={{{session_upright3|}}}}}
 | data68      = {{{meeting_place3|}}}
 | class68     = label
 
@@ -159,6 +159,19 @@
 
 | data99      = {{{module|}}}
 
-}}{{Main other|{{#if:{{{background_color|}}}{{{text_color|}}}|[[Category:Infobox legislature with background color]]}}}}{{#invoke:Check for unknown parameters|check|unknown={{main other|}}|preview=Page using [[Template:Infobox legislature]] with unknown parameter "_VALUE_"|ignoreblank=y| affiliations | authority | background_color | body | categories | chambers | child | coa_alt | coa_caption | coa_pic | coa_res | coa-alt | coa-pic | coa-res | committees1 | committees2 | constitution | crown-in-parl | demo | disbanded | election1 | election2 | election3 | election4 | election5 | election6 | election7 | election8 | election9 | election10 | established | first_election1 | first_election2 | first_election3 | footnotes | foundation | house_type | house1 | house2 | houses | joint_committees | jurisdiction | labelstyle | last_election1 | last_election2 | last_election3 | leader1 | leader1_type | leader2 | leader2_type | leader3 | leader3_type | leader4 | leader4_type | leader5 | leader5_type | leader6 | leader6_type | leader7 | leader7_type | leader8 | leader8_type | leader9 | leader9_type | leader10 | leader10_type | legislature | logo | logo_alt | logo_caption | logo_pic | logo_res | logo-alt | logo-pic | logo-res | meeting_place | meeting_place2 | meeting_place3 | members | module | motto | name | native_name | native_name_lang | new_session | next_election1 | next_election2 | next_election3 | nocat | party1 | party2 | party3 | party4 | party5 | party6 | party7 | party8 | party9 | party10 | political_groups1 | political_groups2 | preceded_by | redistricting | rules | salary | seats | seats1 | seats1_title | seats2 | seats2_title | seats3 | seats3_title | seats4 | seats4_title | seats5 | seats5_title | seats6 | seats6_title | seats7 | seats7_title | seats8 | seats8_title | session_alt | session_alt2 | session_alt3 | session_res | session_res2 | session_res3 | session_room | session_room2 | session_room3 | structure1 | structure1_alt | structure1_res | structure2 | structure2_alt | structure2_res | succeeded_by | term_length | term_limits | text_color | transcription_name | voting_system1 | voting_system2 | website }}<noinclude>
+}}{{Main other|{{#if:{{{background_color|}}}{{{text_color|}}}|[[Category:Infobox legislature with background color]]}}}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox legislature with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox legislature]] with unknown parameter "_VALUE_"|ignoreblank=y| authority | background_color | body | chambers | child | coa_alt | coa_caption | coa_pic | coa_res | coa-alt | coa-pic | coa-res | committees1 | committees2 | constitution | crown-in-parl | disbanded | election1 | election2 | election3 | election4 | election5 | election6 | election7 | election8 | election9 | election10 | established | first_election1 | first_election2 | first_election3 | footnotes | foundation | house_type | house1 | house2 | houses | joint_committees | jurisdiction | labelstyle | last_election1 | last_election2 | last_election3 | leader1 | leader1_term | leader1_type | leader2 | leader2_term | leader2_type | leader3 | leader3_term | leader3_type | leader4 | leader4_term | leader4_type | leader5 | leader5_term | leader5_type | leader6 | leader6_term | leader6_type | leader7 | leader7_term | leader7_type | leader8 | leader8_term | leader8_type | leader9 | leader9_term | leader9_type | leader10 | leader10_term | leader10_type | legislature | logo | logo_alt | logo_caption | logo_pic | logo_res | logo-alt | logo-pic | logo-res | meeting_place | meeting_place2 | meeting_place3 | members | module | motto | name | native_name | native_name_lang | new_session | next_election1 | next_election2 | next_election3 | party1 | party2 | party3 | party4 | party5 | party6 | party7 | party8 | party9 | party10 | political_groups1 | political_groups2 | preceded_by | pres-in-parl | redistricting | rules | salary | seats | seats1 | seats1_title | seats2 | seats2_title | seats3 | seats3_title | seats4 | seats4_title | seats5 | seats5_title | seats6 | seats6_title | seats7 | seats7_title | seats8 | seats8_title | seats9 | seats9_title | seats10 | seats10_title | session_alt | session_alt2 | session_alt3 | session_res | session_res2 | session_res3 | session_room | session_room2 | session_room3 | session_upright | session_upright2 | session_upright3 | structure1 | structure1_alt | structure1_res | structure2 | structure2_alt | structure2_res | succeeded_by | term_length | term_limits | text_color | transcription_name | voting_system1 | voting_system2 | website }}{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox legislature]]
+| cat = {{main other|Category:Pages using infobox legislature with conflicting parameters}}
+| coa_pic; coa-pic 
+| coa_res; coa-res 
+| coa_alt; coa-alt 
+| logo; logo_pic; logo-pic 
+| logo_res; logo-res 
+| logo_alt; logo-alt 
+| houses; chambers 
+| pres-in-parl; crown-in-parl 
+| foundation; established 
+| members; seats 
+}}<noinclude>
 {{documentation}}<!--Please add this template's categories to the /doc subpage, not here - thanks!-->
 </noinclude>

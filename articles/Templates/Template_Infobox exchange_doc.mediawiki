@@ -1,0 +1,142 @@
+<!--Please place categories where indicated at the bottom of this page, and interwikis at Wikidata (see [[Wikipedia:Wikidata]])-->{{Documentation subpage}}
+{{notice|The field <code>nativename</code> is deprecated; use <code>alt_name</code> instead.}}
+{{Lua|Module:Check for unknown parameters}}
+
+==Usage==
+{| class="wikitable"
+|- width=50% style=vertical-align:top
+! Vertical list !! Required fields
+|- width=50% style=vertical-align:top
+| style="vertical-align:top; padding:1ex" | <syntaxhighlight lang="wikitext">{{Infobox exchange
+| name       = 
+| alt_name   = 
+| logo       = 
+| image      = 
+| image_size = 
+| alt        = 
+| type       = 
+| city       = 
+| country    = 
+| coor       = 
+| founded    = 
+| closed     =
+| owner      = 
+| key_people = 
+| currency   = 
+| commodity  = 
+| listings   = 
+| mcap       = 
+| volume     = 
+| indexes    = 
+| homepage   = 
+| footnotes  = 
+}}</syntaxhighlight>
+|style="vertical-align:top;padding:1ex"|<pre>
+&nbsp;
+REQUIRED
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+REQUIRED
+REQUIRED
+REQUIRED
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;</pre>
+|}
+
+==Example==
+{{Infobox exchange
+| name       = Oslo Stock Exchange
+| alt_name   = Oslo Børs<br>Børsen
+| logo       = 
+| image      = Oslo Bors.jpg
+| image_size = 250px
+| alt        = Photograph showing the main entrance to the Oslo Børs, known in English as the Oslo Stock Exchange in Norway.  The building is in the Renaissance architectural style, its exterior painted in an Ivory white colour.  Its entrance is protected by an imposing porch topped with a triangular pediment supported by four columns.
+| type       = [[Stock exchange]]
+| city       = [[Oslo]]
+| country    = [[Norway]]
+| coor       = {{Coord|59|54|31.31|N|10|44|52.06|E|type:landmark}}
+| founded    = 1819
+| closed     = 
+| owner      = Oslo Børs ASA
+| key_people = Bente A. Landsnes <small>[[Chief executive officer|(CEO)]]</small><br>Halvor Stenstadvold <small>[[Chair (official)|(Chairman)]]</small>
+| currency   = [[Norwegian krone]] (NOK)
+| commodity  = 
+| listings   = 219
+| mcap       = NOK 1,915 billion <small>(2006)</small>
+| volume     = NOK 2,585 billion/year
+| indexes    = [[OBX Index|OBX]]
+| homepage   = {{URL|www.oslobors.no}}
+| footnotes  = 
+}}
+
+<syntaxhighlight lang="wikitext" style=overflow:auto>{{Infobox exchange
+| name       = Oslo Stock Exchange
+| alt_name   = Oslo Børs<br>Børsen
+| logo       = 
+| image      = Oslo Bors.jpg
+| image_size = 250px
+| alt        = Photograph showing the main entrance to the Oslo Børs, known in English as the Oslo Stock Exchange in Norway.  The building is in the Renaissance architectural style, its exterior painted in an Ivory white colour.  Its entrance is protected by an imposing porch topped with a triangular pediment supported by four columns.
+| type       = [[Stock exchange]]
+| city       = [[Oslo]]
+| country    = [[Norway]]
+| coor       = {{Coord|59|54|31.31|N|10|44|52.06|E|type:landmark}}
+| founded    = 1819
+| closed     = 
+| owner      = Oslo Børs ASA
+| key_people = Bente A. Landsnes <small>[[Chief executive officer|(CEO)]]</small><br>Halvor Stenstadvold <small>[[Chair (official)|(Chairman)]]</small>
+| currency   = [[Norwegian krone]] (NOK)
+| commodity  = 
+| listings   = 219
+| mcap       = NOK 1,915 billion <small>(2006)</small>
+| volume     = NOK 2,585 billion/year
+| indexes    = [[OBX Index|OBX]]
+| homepage   = {{URL|www.oslobors.no}}
+| footnotes  = 
+}}</syntaxhighlight>
+
+==Description of fields==
+Field names with asterisks (*) are required fields.
+; name *: the name of the stock exchange in English
+; alt_name: the name of the stock exchange in its local language native name
+; logo: the logo of the exchange, in the format <code><nowiki>Xyz Stock Exchange logo.png</nowiki></code>
+; image: photo of the physical exchange, preferably exterior, in the format <code><nowiki>Xyz Stock Exchange.png</nowiki></code>
+; image_size: the size of the photo, but use of this field is strongly discouraged per [[WP:THUMBSIZE]]
+; alt: see [[WP:ALT]]
+; type *: type of exchange<br>examples: <code><nowiki>[[Stock exchange]]</nowiki></code>, <code><nowiki>[[Commodities exchange]]</nowiki></code>, <code><nowiki>[[Futures exchange]]</nowiki></code>
+; city *: the city in which the exchange is located
+; country *: the country in which the exchange is located
+; coor: the location coordinates of the physical exchange, in the format <code><nowiki>{{Coord|59|54|31.31|N|10|44|52.06|E|type:landmark}}</nowiki></code>, see [[Template:Coord]] for full details
+; founded: date and year of foundation of the exchange, use {{Tl|Start date and age}} if full date is known
+; closed: date and year of closure of the exchange, use {{Tl|End date}}
+; owner: the owner of the exchange, wikilink to owner company is applicable, if the exchange is not part of a group just enter the legal name of the company that operates the exchange, if unknown leave blank
+; key_people: individuals most closely associated with the company, limit to at most three or four people, using popular names rather than formal names; use the <code><nowiki><small></nowiki></code> and <code><nowiki></small></nowiki></code> for their official positions
+; currency: the operational currency/curencies; wikilink to full currency name, followed by the three-letter codes in brackets, eg: [[Japanese Yen]] (JP¥), [[US dollar]] (US$), [[British pound]] (GB£)
+; commodity: which [[Commodity|commodities]] are traded at the exchange (for commodity exchanges)
+; listings: number of [[Security (finance)|securities]] listed on the exchange
+; mcap: the [[market capitalization]] (total value of all listed companies) as of the year-end of the previous year; indicate in native currency, using correct three-letter currency code, and without converting to other currencies
+; volume: total traded volume of all trading the previous year; indicate in local native currency
+; indexes: notable indexes (or [[Stock market index|indices]]) derived from the exchange; separating with <code><nowiki><br></nowiki></code>
+; homepage: main web site of the exchange; use {{Tl|URL}}, or any other appropriate format
+; footnotes: additional notes about the terms, names, figures, etc used in the infobox
+
+==Microformat==
+{{UF-hcard-geo}}
+<includeonly>{{Sandbox other||
+<!--Categories below this line, please; interwikis now at Wikidata-->
+[[Category:Business infobox templates|Exchange]]
+[[Category:Templates with coordinates fields]]
+}}</includeonly>

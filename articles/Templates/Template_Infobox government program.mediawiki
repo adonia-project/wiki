@@ -1,0 +1,78 @@
+{{Infobox
+| bodyclass  = vevent
+| title      = {{{name|{{PAGENAME}}}}}
+| titleclass = summary
+| image      = {{#invoke:InfoboxImage|InfoboxImage|image={{{logo|}}}|size={{{logo_size|}}}|sizedefault=frameless|alt={{{logo_alt|}}}}}
+| caption    = {{{logo_caption|}}}
+| image2     = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|sizedefault=frameless|alt={{{image_alt|}}}}}
+| caption2   = {{{caption|}}}
+
+| header1    = Program overview
+
+| label2     = Native name
+| data2      = {{#if:{{{native_name|}}}|{{#if:{{{native_name_lang|}}}|{{lang|{{{native_name_lang}}}|{{{native_name}}}}}|{{{native_name}}}}}}}
+
+| label3     = Type
+| data3      = {{{type|Government program}}}
+
+| label4     = Established
+| data4      = {{{established|{{{launched|}}}}}}
+
+| label5     = Disbanded
+| data5      = {{{disbanded|}}}
+
+| label6     = Superseded by
+| data6      = {{{superseded_by|}}}
+
+| label7     = Jurisdiction
+| data7      = {{{jurisdiction|}}}
+
+| label8     = Government
+| data8      = {{{government|}}}
+
+| header9    = {{#if:{{{agency|}}}{{{secretariat|}}}{{{ministry|}}}{{{department|}}}{{{administration|}}}{{{bureau|}}}{{{office|}}}{{{service|}}}{{{authority|}}}|Administrative agency}}
+
+| label10    = {{#if:{{{agency|}}}|Agency|{{#if:{{{secretariat|}}}|Secretariat|{{#if:{{{ministry|}}}|Ministry|{{#if:{{{department|}}}|Department|{{#if:{{{administration|}}}|Administration|{{#if:{{{bureau|}}}|Bureau|{{#if:{{{office|}}}|Office|{{#if:{{{service|}}}|Service|{{#if:{{{authority|}}}|Authority|Agency}}}}}}}}}}}}}}}}}}
+| data10     = {{{agency|{{{secretariat|{{{ministry|{{{department|{{{administration|{{{bureau|{{{office|{{{service|{{{authority|}}}}}}}}}}}}}}}}}}}}}}}}}}}
+
+| label11    = {{#if:{{{parent_agency|}}}{{{parent_secretariat|}}}{{{parent_ministry|}}}{{{parent_department|}}}|Parent {{#if:{{{parent_agency|}}}|agency|{{#if:{{{parent_secretariat|}}}|secretariat|{{#if:{{{parent_ministry|}}}|ministry|{{#if:{{{parent_department|}}}|department|agency}}}}}}}}}}
+| data11     = {{{parent_agency|{{{parent_secretariat|{{{parent_ministry|{{{parent_department|}}}}}}}}}}}}
+
+| label12    = Key people
+| data12     = {{{key_people|}}}
+
+| header13   = {{#if:{{{budget|}}}{{{funding|}}}{{{employees|}}}{{{volunteers|}}}|Program statistics}}
+
+| label14    = Budget
+| data14     = {{{budget|}}}
+
+| label15    = Funding
+| data15     = {{{funding|}}}
+
+| label16    = Employees
+| data16     = {{{employees|}}}
+
+| label17    = Volunteers
+| data17     = {{{volunteers|}}}
+
+| header18   = {{#if:{{{participants|}}}{{{beneficiaries|}}}{{{clients|}}}|Program reach}}
+
+| label19    = Participants
+| data19     = {{{participants|}}}
+
+| label20    = Beneficiaries
+| data20     = {{{beneficiaries|}}}
+
+| label21    = Clients
+| data21     = {{{clients|}}}
+
+| header22   = {{#if:{{{website|}}}{{{url|}}}|Contact information}}
+
+| label23    = Website
+| data23     = {{{website|{{{url|}}}}}}
+
+| below      = {{#if:{{{footnotes|}}}|{{{footnotes}}}}}
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox government program with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox government program]] with unknown parameter \"_VALUE_\"|ignoreblank=y| agency | administration | authority | beneficiaries | budget | bureau | caption | clients | department | disbanded | employees | established | footnotes | funding | government | jurisdiction | key_people | launched | ministry | name | native_name | native_name_lang | office | parent_agency | parent_department | parent_ministry | parent_secretariat | participants | secretariat | service | superseded_by | type | url | volunteers | website }}
+<noinclude>
+{{Documentation}}
+</noinclude>

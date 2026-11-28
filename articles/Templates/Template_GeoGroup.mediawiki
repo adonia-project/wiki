@@ -1,0 +1,25 @@
+{{side box
+|text=
+'''{{yesno|{{#ifeq:{{NAMESPACE:{{{article|}}}}}|Category|no|{{{maplink|}}}}}
+ |no=Map {{{text|{{#if:{{{section|}}}|this section's|all}} coordinates{{#if:{{{article|}}}|&#32;in "{{{article}}}"}}}}}
+ |yes={{maplink
+   |type=named
+   |from={{#if:{{{section|}}}|{{{article|}}}#{{{section|}}}|{{{article|}}}}}<noinclude>Template:GeoGroup/doc</noinclude>
+   |text=* Map {{{text|of {{#if:{{{section|}}}|this section's|all}} coordinates{{#if:{{{article|}}}|&#32;in "{{{article}}}"}}}}}
+  }}, or show
+}} using''' [https://tools.wmflabs.org/osm4wiki/cgi-bin/wiki/wiki-osm.pl?project=en&article={{urlencode:{{{articlee|{{{article|{{FULLPAGENAMEE}}}}}}}}}}{{#if:{{{section|}}}|&section={{urlencode:{{{section|}}}}}}}{{#if:{{{level|}}}|&l={{urlencode:{{{level|}}}}}}} OpenStreetMap]
+
+<div class="mw-collapsible mw-collapsed" data-expandtext="show links" data-collapsetext="{{int:hide}}">
+'''Download coordinates as:'''
+<div class="mw-collapsible-content">
+* [https://tools.wmflabs.org/kmlexport?article={{#if:{{{article|}}}|{{urlencode:{{{articlee|{{{article}}}}}}}}|{{FULLPAGENAMEE}}}}{{#if:{{{section|}}}|&section={{urlencode:{{{section|}}}}}}}{{#if:{{{level|}}}|&l={{urlencode:{{{level|}}}}}}} KML]
+* [https://geoexport.toolforge.org/gpx?project=en.wikipedia.org&coprimary=all&titles={{#if:{{{article|}}}|{{urlencode:{{{articlee|{{{article}}}}}}}}|{{FULLPAGENAMEE}}}}{{#if:{{{section|}}}|&section={{urlencode:{{{section|}}}}}}}{{#if:{{{level|}}}&l={{urlencode:{{{level|}}}}}}} GPX (all coordinates)]
+* [https://geoexport.toolforge.org/gpx?project=en.wikipedia.org&coprimary=primary&titles={{#if:{{{article|}}}|{{urlencode:{{{articlee|{{{article}}}}}}}}|{{FULLPAGENAMEE}}}}{{#if:{{{section|}}}|&section={{urlencode:{{{section|}}}}}}}{{#if:{{{level|}}}&l={{urlencode:{{{level|}}}}}}} GPX (primary coordinates)]
+* [https://geoexport.toolforge.org/gpx?project=en.wikipedia.org&coprimary=secondary&titles={{#if:{{{article|}}}|{{urlencode:{{{articlee|{{{article}}}}}}}}|{{FULLPAGENAMEE}}}}{{#if:{{{section|}}}|&section={{urlencode:{{{section|}}}}}}}{{#if:{{{level|}}}&l={{urlencode:{{{level|}}}}}}} GPX (secondary coordinates)]
+</div>
+</div>
+
+}}{{#if:{{NAMESPACE}}||[[Category:Lists of coordinates]] [[Category:Geographic coordinate lists]] [[Category:Articles with Geo]]}}<noinclude>
+{{documentation}}
+<!-- Category links go on the /doc sub-page; language links go to Wikidata, thank you! -->
+</noinclude>

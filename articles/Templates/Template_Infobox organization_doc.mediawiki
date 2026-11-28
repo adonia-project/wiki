@@ -1,0 +1,1259 @@
+{{Documentation subpage}}
+<!-- Please place categories where indicated at the bottom of this page and interwikis at Wikidata (see [[Wikipedia:Wikidata]]) -->
+{{High-use}}
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Check for unknown parameters}}
+
+{{tlc|{{BASEPAGENAME}}}} can be used to provide at-a-glance information at the start of an article about an organization.
+
+== Usage ==
+{{Parameter names example
+ |name |full_name |native_name |native_name_lang=es
+ |image={{{image}}} |image_size={{{image_size}}} |image_alt |caption
+ |logo={{{logo}}} |logo_size={{{logo_size}}} |logo_alt={{{logo_alt}}} |logo_caption
+ |map={{{map}}} |map_size={{{map_size}}} |map_alt={{{map_alt}}} |map_caption |map2={{{map2}}} |map2_size={{{map2_size}}} |map2_alt={{{map2_alt}}} |map2_caption
+| mapframe = yes<!-- see below for more options -->
+ |abbreviation |nickname | pronunciation |pronounce_ref |pronounce_comment |named_after |predecessor |merged_into |successor |formation |founder |founding_location
+ |dissolved|merger |type |tax_id
+ |registration_id |status |position |professional_title |headquarters |location |coordinates = {{coord|15|16|}}
+|origins |region_served|products |services |methods |fields
+ |num_members | num_members_year |language|owner | secretary_general
+ |leader_title | leader_name  | leader_name1|leader_title1|leader_title2 |leader_name2 |leader_title3 |leader_name3 |leader_title4 |leader_name4
+ |board_of_directors |key_people |main_organ|publication |parent_organization|subsidiaries |secessions |affiliations |ror_id
+ |budget |budget_year |revenue |revenue_year |disbursements |expenses |expenses_year |endowment |endowment_year | funding
+ |num_staff |num_staff_year |num_volunteers |num_volunteers_year
+ |num_students |num_students_year
+ |awards |website |remarks |former_name |footnotes |bodystyle |module
+}}
+
+===Full syntax===
+Copy this version to use, remove hidden notes (both the <code><nowiki><!--</nowiki></code> and <code><nowiki>--></nowiki></code> characters) that surround certain entries, in order for the data you enter to appear in the published article. All fields '''''must''''' be [[lowercase]], and all are optional.
+
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+{{Infobox organization
+| name                = <!-- defaults to {{PAGENAME}}, if not provided -->
+| full_name           = 
+| native_name         = <!-- organization's name in its local language -->
+| native_name_lang    = <!-- required ISO 639-1 code of the above native language -->
+| logo                = 
+| logo_size           = 
+| logo_alt            = 
+| logo_caption        = 
+| image               = 
+| image_size          = 
+| image_alt           = <!-- see [[WP:ALT]] -->
+| caption             = 
+| map                 = 
+| map_size            = <!-- defaults to 250px -->
+| map_alt             = 
+| map_caption         = 
+| map2                = <!-- 2nd map image, if required -->
+| map2_size           = 
+| map2_alt            = 
+| map2_caption        = 
+| mapframe            = yes<!-- see below for more options -->
+| abbreviation        = 
+| nickname            = 
+| pronunciation       = 
+| pronounce_ref       = 
+| pronounce_comment   = 
+| named_after         = 
+| predecessor         = 
+| merged_into         = <!-- any other organization(s) which it was merged into -->
+| successor           = 
+| formation           = <!-- use {{start date and age|YYYY|MM|DD}} -->
+| established         = 
+| founder             = <!-- or |founders = -->
+| founding_location   = 
+| dissolved           = <!-- or |defunct = --><!-- use {{end date and age|YYYY|MM|DD}} -->
+| merger              = <!-- other organizations (if any) merged with, to constitute the new organization -->
+| type                = <!-- e.g., [[Nonprofit organization|Nonprofit]], [[Non-governmental organization|NGO]], etc. -->
+| tax_id              = <!-- or |vat_id = (for European organizations) -->
+| registration_id     = <!-- for non-profits -->
+| status              = <!-- legal status or description (company, charity, foundation, etc.) -->
+| position             = <!-- or |focus = --><!-- humanitarian, activism, peacekeeping, etc. -->
+| professional_title  = <!-- for professional associations -->
+| headquarters        = 
+| location            = 
+| coordinates         = <!-- {{coord|LAT|LON|display=inline,title}} -->
+| origins             = 
+| region_served       = 
+| products            = <!-- or |product = -->
+| services            = 
+| methods             = <!-- or |method = -->
+| fields              = <!-- or |field = -->
+| num_members         = <!-- number of members -->
+| num_members_year    = <!-- year to which membership numbers/data apply -->
+| language            = <!-- or |languages = --><!-- any official language or languages used -->
+| owner               = <!-- or |owners = -->
+| secretary_general   = 
+| leader_title        = <!-- defaults to "Leader" -->
+| leader_name         = 
+| leader_title2       = 
+| leader_name2        = 
+| leader_title3       = 
+| leader_name3        = 
+| leader_title4       = 
+| leader_name4        = 
+| board_of_directors  = 
+| key_people          = 
+| main_organ          = <!-- organization's principal body (assembly, committee, board, etc.) or publication -->
+| publication         = <!-- for when principal body is entered and separate publication exists -->
+| parent_organization = <!-- or |parent_organisation = -->
+| subsidiaries        = 
+| secessions          = 
+| affiliations        = 
+| ror_id              = <!-- unique ID in the Research Organization Registry -->
+| budget              = 
+| budget_year         = 
+| revenue             = 
+| revenue_year        = 
+| disbursements       = 
+| expenses            = 
+| expenses_year       = 
+| endowment           = 
+| endowment_year      = 
+| funding             = <!-- source of funding e.g. for "think tanks" -->
+| num_staff           = 
+| num_staff_year      = 
+| num_volunteers      = 
+| num_volunteers_year = 
+| num_students        = 
+| num_students_year   = 
+| awards              = 
+| website             = <!-- {{Official URL}} or {{URL|example.com}} -->
+| remarks             = 
+| former_name         = <!-- or |former_name = -->
+| footnotes           = 
+| bodystyle           = 
+| module              = <!-- embed other templates here -->
+}}
+</syntaxhighlight>
+{{clear}}
+
+===Uprights===
+There are four upright parameters, logo: {{para|upright}}, image: {{para|image_upright}}, map: {{para|map_upright}} and map2: {{para|map2_upright}}. For an explanation of the upright parameter, please see [[Help:Upright]].
+
+===Pushpin location maps ===
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+{{Infobox organization
+...
+| coordinates    = <!-- Use the {{Coord}} template. -->
+| pushpin_map    = <!-- Location name used for {{Location map}} -->
+| map_alt        = <!-- Location name used for {{Location map}} -->
+| pushpin_relief = 
+| map_dot_label  = 
+| map_size       = 
+| map_caption    = <!-- Text to be displayed below map; for no caption enter "map_caption="; -->
+...
+}}
+</syntaxhighlight>
+
+{{para|pushpin_map}} is the same as {{para|map_type}}.
+
+More information about this is at {{tl|Location map#Available maps}}.
+
+===Mapframe maps===
+{{Infobox mapframe/doc/parameters
+  | onByDefault = yes, unless any of these are set: {{para|map}}, {{para|map2}}, {{para|pushpin_map}}, {{para|map_type}}
+}}
+
+== Microformat ==
+{{UF-hcard-org}}
+
+== Template data ==
+{{collapse top|title=[[Wikipedia:TemplateData|TemplateData]] documentation used by [[Wikipedia:VisualEditor|VisualEditor]] and other tools}}
+{{TemplateData header|noheader=1}}
+<templatedata>
+{
+	"format": "{{_\n| ________________________ = _\n}}",
+	"params": {
+		"full_name": {
+			"label": "Full name",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Unabbreviated name of the organization"
+		},
+		"image": {
+			"label": "Image",
+			"type": "wiki-file-name",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Image of organisation"
+		},
+		"image_size": {
+			"label": "Image size",
+			"type": "number",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Size of image"
+		},
+		"image_upright": {
+			"label": "Image upright",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Upright sizing for image. See [[Help:Upright]]."
+		},
+		"caption": {
+			"label": "Image caption",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Caption for image",
+			"example": "YMCA headquarters in Geneva, Switzerland"
+		},
+		"logo": {
+			"label": "Logo",
+			"type": "wiki-file-name",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Logo of organisation"
+		},
+		"logo_size": {
+			"label": "Logo size",
+			"type": "number",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "size of logo"
+		},
+		"logo_alt": {
+			"label": "Logo alt",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "see [[WP:ALT]]"
+		},
+		"logo_caption": {
+			"label": "Logo caption",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "caption of logo"
+		},
+		"map": {
+			"label": "Map",
+			"type": "wiki-file-name",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Map image"
+		},
+		"map_size": {
+			"label": "Map size",
+			"type": "number",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "defaults to 250px"
+		},
+		"map_upright": {
+			"label": "Map upright",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Upright sizing for map. See [[Help:Upright]]."
+		},
+		"map_alt": {
+			"label": "Map alt",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Alternative text for map"
+		},
+		"map_caption": {
+			"label": "Map caption",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "caption for map"
+		},
+		"map2": {
+			"label": "Second map",
+			"type": "wiki-file-name",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "second map image, if required"
+		},
+		"map2_size": {
+			"label": "Second map size",
+			"type": "number",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "size of map"
+		},
+		"map2_upright": {
+			"label": "Second map upright",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Upright sizing for map2. See [[Help:Upright]]."
+		},
+		"map2_alt": {
+			"label": "Second map alt",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false
+		},
+		"map2_caption": {
+			"label": "Second map caption",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "caption for map"
+		},
+		"mapframe": {
+			"label": "Show mapframe map",
+			"description": "Specify yes or no to show or hide the map, overriding the default",
+			"example": "yes",
+			"type": "string",
+			"default": "no",
+			"suggested": true
+		},
+		"mapframe-caption": {
+			"label": "Mapframe caption",
+			"description": "Caption for the map. If mapframe-geomask is set, then the default is \"Location in <<geomask's label>>\"",
+			"type": "string"
+		},
+		"mapframe-custom": {
+			"label": "Custom mapframe",
+			"description": "Use a custom map instead of the automatic mapframe. Specify either a {{maplink}} template, or another template that generates a mapframe map, or an image name. If used, other mapframe parameters will be ignored.",
+			"type": "wiki-template-name"
+		},
+		"mapframe-id": {
+			"aliases": [
+				"id",
+				"qid"
+			],
+			"label": "Mapframe Wikidata item",
+			"description": "Id (Q-number) of Wikidata item to use.",
+			"type": "string",
+			"default": "(item for current page)"
+		},
+		"mapframe-coordinates": {
+			"label": "Mapframe coordinates ",
+			"description": "Coordinates to use specifically for the mapframe, instead of any on Wikidata. Use the {{Coord}} template.",
+			"example": "{{Coord|12.34|N|56.78|E}}",
+			"type": "wiki-template-name",
+			"default": "(coordinates from Wikidata)"
+		},
+		"mapframe-wikidata": {
+			"label": "Mapframe shapes from Wikidata",
+			"description": "et to yes to show shape/line features from the wikidata item, if any, when coordinates are specified by parameter",
+			"example": "yes",
+			"type": "string"
+		},
+		"mapframe-shape": {
+			"label": "Mapframe shape feature",
+			"description": "Override display of mapframe shape feature. Turn off by setting to \"none\". Use an inverse shape (geomask) instead of a regular shape by setting to \"inverse\"",
+			"type": "string"
+		},
+		"mapframe-point": {
+			"label": "Mapframe point feature",
+			"description": "Override display of mapframe point feature. Turn off display of point feature by setting to \"none\". Force point marker to be displayed by setting to \"on\"",
+			"type": "string"
+		},
+		"mapframe-geomask": {
+			"label": "Mapframe geomask",
+			"description": "Wikidata item to use as a geomask (everything outside the boundary is shaded darker). Can either be a specific Wikidata item (Q-number), or a property that specifies the item to use (e.g. P17 for country, or P131 for located in the administrative territorial entity)",
+			"example": "Q100",
+			"type": "wiki-page-name"
+		},
+		"mapframe-switcher": {
+			"label": "Mapframe switcher",
+			"description": "Set to \"auto\" or \"geomasks\" or \"zooms\" to enable Template:Switcher-style switching between multiple mapframes. IF SET TO auto – switch geomasks found in location (P276) and located in the administrative territorial entity (P131) statements on the page's Wikidata item, searching recursively. E.g. an item's city, that city's state, and that state's country. IF SET TO geomasks – switch between the geomasks specified as a comma-separated list of Wikidata items (Q-numbers) in the mapframe-geomask parameter. IF SET TO zooms – switch between \"zoomed in\"/\"zoomed midway\"/\"zoomed out\", where \"zoomed in\" is the default zoom (with a minimum of 3), \"zoomed out\" is 1, and \"zoomed midway\" is the average.",
+			"type": "string"
+		},
+		"mapframe-frame-width": {
+			"aliases": [
+				"mapframe-width"
+			],
+			"label": "Mapframe width",
+			"description": "Frame width in pixels",
+			"type": "number",
+			"default": "270"
+		},
+		"mapframe-frame-height": {
+			"aliases": [
+				"mapframe-height"
+			],
+			"label": "Mapframe height",
+			"description": "Frame height in pixels",
+			"type": "number",
+			"default": "200"
+		},
+		"mapframe-shape-fill": {
+			"label": "Mapframe shape fill",
+			"description": "Color used to fill shape features",
+			"type": "string",
+			"default": "#606060"
+		},
+		"mapframe-shape-fill-opacity": {
+			"label": "Mapframe shape fill opacity",
+			"description": "Opacity level of shape fill, a number between 0 and 1",
+			"type": "number",
+			"default": "0.5"
+		},
+		"mapframe-stroke-color": {
+			"aliases": [
+				"mapframe-stroke-colour"
+			],
+			"label": "Mapframe stroke color",
+			"description": "Color of line features, and outlines of shape features",
+			"type": "string",
+			"default": "#ff0000"
+		},
+		"mapframe-stroke-width": {
+			"label": "Mapframe stroke width",
+			"description": "Width of line features, and outlines of shape features",
+			"type": "number",
+			"default": "5"
+		},
+		"mapframe-marker": {
+			"label": "Mapframe marker",
+			"description": "Marker symbol to use for coordinates; see [[mw:Help:Extension:Kartographer/Icons]] for options",
+			"example": "museum",
+			"type": "string"
+		},
+		"mapframe-marker-color": {
+			"aliases": [
+				"mapframe-marker-colour"
+			],
+			"label": "Mapframe marker color",
+			"description": "Background color for the marker",
+			"type": "string",
+			"default": "#5E74F3"
+		},
+		"mapframe-geomask-stroke-color": {
+			"aliases": [
+				"mapframe-geomask-stroke-colour"
+			],
+			"label": "Mapframe geomask stroke color",
+			"description": "Color of outline of geomask shape",
+			"type": "string",
+			"default": "#555555"
+		},
+		"mapframe-geomask-stroke-width": {
+			"label": "Mapframe geomask stroke width",
+			"description": "Width of outline of geomask shape",
+			"type": "number",
+			"default": "2"
+		},
+		"mapframe-geomask-fill": {
+			"label": "Mapframe geomask fill",
+			"description": "Color used to fill outside geomask features",
+			"type": "string",
+			"default": "#606060"
+		},
+		"mapframe-geomask-fill-opacity": {
+			"label": "Mapframe geomask fill opacity",
+			"description": "Opacity level of fill outside geomask features, a number between 0 and 1",
+			"type": "number",
+			"default": "0.5"
+		},
+		"mapframe-zoom": {
+			"label": "Mapframe zoom",
+			"description": "Set the zoom level, from \"1\" to \"18\", to used if the zoom level cannot be determined automatically from object length or area",
+			"example": "12",
+			"type": "number",
+			"default": "10"
+		},
+		"mapframe-length_km": {
+			"label": "Mapframe length (km)",
+			"description": "Object length in kilometres, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-length_mi": {
+			"label": "Mapframe length (mi)",
+			"description": "Object length in miles, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-area_km2": {
+			"label": "Mapframe area (km^2)",
+			"description": "Object arean square kilometres, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-area_mi2": {
+			"label": "Mapframe area (mi^2)",
+			"description": "Object area in square miles, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-frame-coordinates": {
+			"aliases": [
+				"mapframe-frame-coord"
+			],
+			"label": "Mapframe frame coordinates",
+			"description": "Alternate latitude and longitude coordinates for initial placement of map, using {{coord}}",
+			"example": "{{Coord|12.35|N|56.71|E}}",
+			"type": "wiki-template-name"
+		},
+		"mapframe-line": {},
+		"mapframe-type": {
+			"label": "Mapframe type",
+			"description": "Type of the object rendered in the mapframe, like with {{coord}}.",
+			"type": "string"
+		},
+		"nickname": {
+			"label": "Nickname",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Nickname of organization"
+		},
+		"named_after": {
+			"label": "Named after",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Person or other entity that the organisation was named after, if any"
+		},
+		"predecessor": {
+			"label": "Predecessor",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Organization that preceded this one, if any"
+		},
+		"successor": {
+			"label": "Successor",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Organisation that succeeded/replaced this one, if any"
+		},
+		"formation": {
+			"label": "Formation",
+			"type": "date",
+			"required": false,
+			"suggested": true,
+			"deprecated": false,
+			"description": "Date formed, e.g., use {{start date and age|YYYY|MM|DD}}"
+		},
+		"founder": {
+			"label": "Founder",
+			"aliases": [
+				"founders"
+			],
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Founder(s) of organisation"
+		},
+		"founding_location": {
+			"label": "Founding location",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Place where organization was founded"
+		},
+		"merger": {
+			"label": "Merger",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Other organizations (if any) that merged to constitute this organization"
+		},
+		"type": {
+			"label": "Type",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Type of organization",
+			"example": "[[Governmental organization|Governmental]], [[Non-governmental organization|NGO]], [[Nonprofit organization|Nonprofit]]"
+		},
+		"tax_id": {
+			"label": "Tax ID number",
+			"aliases": [
+				"vat_id"
+			],
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "U.S. taxpayer identification number. Use |vat_id for European organizations",
+			"example": "47-4747474"
+		},
+		"registration_id": {
+			"label": "Registration ID number",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false
+		},
+		"status": {
+			"label": "Status",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Organization's legal status or description (company, charity, foundation)",
+			"example": "foundation"
+		},
+		"position": {
+			"label": "Position",
+			"aliases": [
+				"focus"
+			],
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Organization's position or focus",
+			"example": "humanitarian, activism, peacekeeping, etc."
+		},
+		"professional_title": {
+			"label": "Professional title",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "For professional associations"
+		},
+		"headquarters": {
+			"label": "Headquarters",
+			"type": "string",
+			"required": false,
+			"suggested": true,
+			"deprecated": false,
+			"description": "Location of organisation's headquarters"
+		},
+		"coordinates": {
+			"label": "Coordinates",
+			"type": "string",
+			"description": "Coordinates of location, use {{coord}}"
+		},
+		"origins": {
+			"label": "Origins",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false
+		},
+		"products": {
+			"label": "Products",
+			"aliases": [
+				"product"
+			],
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false
+		},
+		"services": {
+			"label": "Services",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "services of organisation"
+		},
+		"methods": {
+			"label": "Methods",
+			"aliases": [
+				"method"
+			],
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false
+		},
+		"fields": {
+			"label": "Fields",
+			"aliases": [
+				"field"
+			],
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false
+		},
+		"language": {
+			"label": "Language",
+			"aliases": [
+				"languages"
+			],
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Any official language or languages used by the organization",
+			"example": "French"
+		},
+		"owner": {
+			"label": "Owner",
+			"aliases": [
+				"owners"
+			],
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Entity that owns this organization, if any"
+		},
+		"leader_title": {
+			"label": "Leader title",
+			"type": "string",
+			"required": false,
+			"suggested": true,
+			"deprecated": false,
+			"description": "Title of leader #1",
+			"example": "Board Chair"
+		},
+		"leader_name": {
+			"label": "Leader name",
+			"type": "string",
+			"required": false,
+			"suggested": true,
+			"deprecated": false,
+			"description": "Name of leader #1",
+			"example": "Jane Doe"
+		},
+		"leader_title2": {
+			"label": "Leader title 2",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"example": "CEO, President, etc."
+		},
+		"leader_name2": {
+			"label": "Leader name 2",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false
+		},
+		"leader_name3": {
+			"label": "Leader name 3",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false
+		},
+		"leader_title3": {
+			"label": "Leader title 3",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"example": "Director, Manager, etc."
+		},
+		"leader_title4": {
+			"label": "Leader title 4",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false
+		},
+		"leader_name4": {
+			"label": "Leader name 4",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false
+		},
+		"board_of_directors": {
+			"label": "Board of directors",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Organization's board of directors"
+		},
+		"key_people": {
+			"label": "Key people",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Key people of organisation; use {{bulleted list}}, {{unbulleted list}} or {{plainlist}} if multiple"
+		},
+		"main_organ": {
+			"label": "Main organ",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Organization's principal body (assembly, committee, board) or publication",
+			"example": "assembly, committee, board, etc."
+		},
+		"publication": {
+			"label": "Publication",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Publication (when principal body is entered and a separate publication exists)",
+			"example": "publication, periodical, journal, etc."
+		},
+		"parent_organization": {
+			"label": "Parent organization",
+			"aliases": [
+				"parent_organisation"
+			],
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Parent organisation of this one"
+		},
+		"subsidiaries": {
+			"label": "Subsidiaries",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Subsidiaries of this organisation"
+		},
+		"secessions": {
+			"label": "Secessions",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Organisation secessions"
+		},
+		"affiliations": {
+			"label": "Affiliations",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Affiliation of organisation"
+		},
+		"ror_id": {
+			"label": "R.O.R. Id",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "unique ID in the Research Organization Registry"
+		},
+		"budget": {
+			"label": "Budget",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Organisation budget",
+			"example": "$2 m [[Canadian dollar|CAD]]"
+		},
+		"budget_year": {
+			"label": "Budget year",
+			"type": "date",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"example": "2016"
+		},
+		"revenue": {
+			"label": "Revenue",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Revenue made by organization",
+			"example": "$5 m [[Canadian dollar|CAD]]"
+		},
+		"revenue_year": {
+			"label": "Revenue year",
+			"type": "date",
+			"required": false,
+			"suggested": false,
+			"deprecated": false
+		},
+		"disbursements": {
+			"label": "Disbursements",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false
+		},
+		"expenses": {
+			"label": "Expenses",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false
+		},
+		"expenses_year": {
+			"label": "Expenses year",
+			"type": "date",
+			"required": false,
+			"suggested": false,
+			"deprecated": false
+		},
+		"endowment": {
+			"label": "Endowment",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false
+		},
+		"endowment_year": {
+			"label": "Endowment year",
+			"type": "date",
+			"required": false,
+			"suggested": false,
+			"deprecated": false
+		},
+		"website": {
+			"label": "Website",
+			"type": "url",
+			"required": false,
+			"suggested": true,
+			"deprecated": false,
+			"description": "Official website of organisation"
+		},
+		"remarks": {
+			"label": "Remarks",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Organisation remarks"
+		},
+		"footnotes": {
+			"label": "Footnotes",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Footnotes/references"
+		},
+		"bodystyle": {
+			"label": "bodystyle",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false
+		},
+		"dissolved": {
+			"aliases": [
+				"defunct"
+			],
+			"label": "Dissolved",
+			"description": "Dissolved, e.g. use {{end date and age|YYYY|MM|DD}}",
+			"type": "date"
+		},
+		"awards": {
+			"label": "Awards",
+			"description": "Awards received by organization, include wikilink if any; use {{bulleted list}}, {{unbulleted list}} or {{plainlist}} if multiple"
+		},
+		"native_name_lang": {
+			"label": "Native name language",
+			"description": "2 letter language code for native_name",
+			"type": "string",
+			"example": "fr"
+		},
+		"name": {
+			"label": "Name",
+			"description": "defaults to {{PAGENAME}} if name not provided",
+			"example": "YMCA",
+			"type": "string",
+			"suggested": true
+		},
+		"native_name": {
+			"label": "Native name",
+			"description": "Organization's name in its local language",
+			"type": "string"
+		},
+		"abbreviation": {
+			"label": "Abbreviation",
+			"description": "Abbreviation or acronym of organisation name",
+			"type": "string"
+		},
+		"founded": {
+			"label": "Founded",
+			"description": "Date founded, e.g., use {{start date and age|YYYY|MM|DD}}"
+		},
+		"established": {
+			"label": "Established",
+			"description": "Date established, e.g., use {{start date and age|YYYY|MM|DD}}"
+		},
+		"logo_upright": {
+			"label": "Logo upright",
+			"description": "Upright sizing for logo. See [[Help:Upright]].",
+			"type": "string"
+		},
+		"image_alt": {
+			"label": "Alternative text",
+			"description": "Alternative text for image. See [[WP:ALT]].",
+			"type": "string"
+		},
+		"merged_into": {
+			"label": "Merged",
+			"description": "Any other organizations with which this organization was merged",
+			"type": "string"
+		},
+		"num_members": {
+			"label": "Number of members",
+			"description": "Number of memberships in organisation, if relevant",
+			"example": "100",
+			"type": "string"
+		},
+		"num_members_year": {
+			"label": "Membership year",
+			"description": "Year in which number of members was given",
+			"example": "2016",
+			"type": "date"
+		},
+		"num_staff": {
+			"aliases": [
+				"num_employees"
+			],
+			"label": "Staff",
+			"description": "Numbers or types of staff",
+			"example": "20 [[Full-time equivalent|FTEs]]",
+			"type": "string"
+		},
+		"num_staff_year": {
+			"aliases": [
+				"num_employees_year"
+			],
+			"label": "Staff year",
+			"type": "date"
+		},
+		"num_volunteers": {
+			"label": "Number of volunteers",
+			"description": "Number of volunteers",
+			"example": "10 (part-time)",
+			"type": "string"
+		},
+		"num_volunteers_year": {
+			"label": "Volunteers year",
+			"type": "date"
+		},
+		"secretary_general": {
+			"label": "Secretary General",
+			"description": "Name of the organization's Secretary General (if such post exists)",
+			"type": "string"
+		},
+		"general_secretary": {
+			"label": "General Secretary",
+			"description": "Name of the organization's General Secretary (if such post exists)",
+			"type": "string"
+		},
+		"pronunciation": {
+			"label": "Pronunciation",
+			"type": "string"
+		},
+		"pronounce_ref": {
+			"label": "Pronounce ref",
+			"type": "string"
+		},
+		"pronounce_comment": {
+			"label": "Pronounce comment",
+			"type": "string"
+		},
+		"num_students": {
+			"label": "Number of Students",
+			"type": "string"
+		},
+		"num_students_year": {
+			"label": "Students year",
+			"type": "date"
+		},
+		"location": {
+			"label": "Location(s)",
+			"description": "Location(s) of organization",
+			"example": "[[Baltimore]], Maryland",
+			"type": "string"
+		},
+		"Session": {
+			"description": "Session of an organisation. A session is usually a year. Commonly used for student societies.",
+			"example": "Politics Society 11th Session",
+			"type": "number"
+		},
+		"former_name": {
+			"label": "Formerly",
+			"description": "Any former names by which the organization was known; use {{bulleted list}}, {{unbulleted list}} or {{plainlist}} if multiple",
+			"type": "string"
+		},
+		"region_served": {
+			"label": "Region served",
+			"description": "Any particular region or regions associated with or served by the organization",
+			"type": "string"
+		}
+	},
+	"paramOrder": [
+		"name",
+		"formation",
+		"founded",
+		"established",
+		"full_name",
+		"native_name",
+		"native_name_lang",
+		"logo",
+		"logo_size",
+		"logo_upright",
+		"logo_alt",
+		"logo_caption",
+		"image",
+		"image_size",
+		"image_upright",
+		"image_alt",
+		"caption",
+		"map",
+		"map_size",
+		"map_upright",
+		"map_alt",
+		"map_caption",
+		"map2",
+		"map2_size",
+		"map2_upright",
+		"map2_alt",
+		"map2_caption",
+		"mapframe",
+		"mapframe-caption",
+		"mapframe-custom",
+		"mapframe-id",
+		"mapframe-coordinates",
+		"mapframe-wikidata",
+		"mapframe-point",
+		"mapframe-shape",
+		"mapframe-frame-width",
+		"mapframe-frame-height",
+		"mapframe-shape-fill",
+		"mapframe-shape-fill-opacity",
+		"mapframe-stroke-color",
+		"mapframe-stroke-width",
+		"mapframe-marker",
+		"mapframe-marker-color",
+		"mapframe-geomask",
+		"mapframe-geomask-stroke-color",
+		"mapframe-geomask-stroke-width",
+		"mapframe-geomask-fill",
+		"mapframe-geomask-fill-opacity",
+		"mapframe-zoom",
+		"mapframe-length_km",
+		"mapframe-length_mi",
+		"mapframe-area_km2",
+		"mapframe-area_mi2",
+		"mapframe-frame-coordinates",
+		"mapframe-switcher",
+		"mapframe-line",
+		"mapframe-type",
+		"abbreviation",
+		"nickname",
+		"former_name",
+		"named_after",
+		"pronunciation",
+		"pronounce_ref",
+		"pronounce_comment",
+		"predecessor",
+		"merged_into",
+		"merger",
+		"successor",
+		"founder",
+		"founding_location",
+		"dissolved",
+		"type",
+		"tax_id",
+		"registration_id",
+		"status",
+		"position",
+		"professional_title",
+		"headquarters",
+		"location",
+		"coordinates",
+		"origins",
+		"region_served",
+		"products",
+		"services",
+		"methods",
+		"fields",
+		"num_members",
+		"num_members_year",
+		"language",
+		"owner",
+		"secretary_general",
+		"general_secretary",
+		"leader_title",
+		"leader_name",
+		"leader_title2",
+		"leader_name2",
+		"leader_title3",
+		"leader_name3",
+		"leader_title4",
+		"leader_name4",
+		"board_of_directors",
+		"key_people",
+		"main_organ",
+		"publication",
+		"parent_organization",
+		"subsidiaries",
+		"secessions",
+		"affiliations",
+		"ror_id",
+		"budget",
+		"budget_year",
+		"revenue",
+		"revenue_year",
+		"disbursements",
+		"expenses",
+		"expenses_year",
+		"endowment",
+		"endowment_year",
+		"num_staff",
+		"num_staff_year",
+		"num_volunteers",
+		"num_volunteers_year",
+		"num_students",
+		"num_students_year",
+		"awards",
+		"website",
+		"remarks",
+		"bodystyle",
+		"footnotes",
+		"Session"
+	],
+	"description": {
+		"en": "Used to provide at-a-glance information at the start of an article about an organization."
+	}
+}
+</templatedata>
+{{collapse bottom}}
+
+== Tracking categories ==
+{{infobox tracking categories}}
+* {{Category link with count|Infoboxes without native name language parameter}}
+
+== See also ==
+* {{tl|Infobox organization/Wikidata}}
+* [[Wikipedia:INFOBOXFLAG]]
+
+{{Organization infoboxes}}<includeonly>
+
+{{sandbox other||
+<!-- Categories below this line; interwikis at Wikidata -->
+[[Category:Organization infobox templates| Organization]]
+[[Category:Society and social science infobox templates|Organization]]
+[[Category:Templates that add a tracking category]]
+
+}}</includeonly>

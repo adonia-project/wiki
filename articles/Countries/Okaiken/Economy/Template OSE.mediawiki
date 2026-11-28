@@ -1,0 +1,14 @@
+<includeonly>[[Okami Stock Exchange|OSE]]: {{#if:{{{2|}}}|[[{{{2}}}|{{{1}}}]]|{{{1}}}}}</includeonly><noinclude>
+{{[[Template:OSE|OSE]]}} renders a Sanese stock ticker for a company listed on the [[Okami Stock Exchange]].
+
+== Usage ==
+* <code><nowiki>{{OSE|6723}}</nowiki></code> → {{OSE|6723}}
+* <code><nowiki>{{OSE|7201|Kawashima Motors}}</nowiki></code> → {{OSE|7201|Kawashima Motors}} (the code links to the company's article)
+
+The "OSE" label always links to [[Okami Stock Exchange]]. Articles using this template may be categorized under [[:Category:Companies listed on the Okami Stock Exchange]].
+
+== See also ==
+* [[Okami Stock Exchange]]
+* [[OSE 225]]
+
+</noinclude>

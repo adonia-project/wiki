@@ -1,0 +1,51 @@
+{{Infobox
+| bodyclass  = hproduct
+| above      = {{{title|<includeonly>{{PAGENAMEBASE}}</includeonly>}}}
+| abovestyle = background-color:#e0e0e0;color:inherit;
+
+| subheader  = {{{long_name|}}}
+| image      = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|sizedefault=frameless|alt={{{alt|}}}|class={{{class|}}}}}
+| caption    = {{{caption|}}}
+| label1     = Abbreviation
+|  data1     = {{{abbreviation|}}}
+| label2     = Native name
+|  data2     = {{#if:{{{native_name|}}}|<div class="nickname" {{#if:{{{native_name_lang|}}}|lang="{{{native_name_lang}}}"}}>{{{native_name}}}</div>}}
+| label3     = Status
+|  data3     = {{{status|}}}
+| label4     = Year started
+|  data4     = {{{year_started|}}}
+| label5     = First published
+|  data5     = {{{first_published|}}}
+| label6     = Latest version
+|  data6     = {{br separated entries|{{{version|}}}|{{{version_date|{{{versionDate|}}}}}}}}
+| label7     = Preview version
+|  data7     = {{br separated entries|{{{preview|}}}|{{{preview_date|{{{previewDate|}}}}}}}}
+| label8     = Organization
+|  data8     = {{{organization|}}}
+| label9     = Committee
+|  data9     = {{{committee|}}}
+| label10    = Series
+|  data10    = {{{series|}}}
+| label11    = Editors
+|  data11    = {{{editors|}}}
+| label12    = Authors
+|  data12    = {{{authors|}}}
+| label13    = Base standards
+|  data13    = {{{base_standards|}}}
+| label14    = Related standards
+|  data14    = {{{related_standards|}}}
+| label15    = Predecessor
+|  data15    = {{{predecessor|}}}
+| label16    = Successor
+|  data16    = {{{successor|}}}
+| label17    = Domain
+|  data17    = {{{domain|}}}
+| label18    = License
+|  data18    = {{{license|}}}
+| label19    = Copyright
+|  data19    = {{{copyright|}}}
+| label20    = Website
+|  data20    = {{{website|}}}
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox technology standard with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox technology standard]] with unknown parameter "_VALUE_" | ignoreblank = y | abbreviation | alt | authors | base_standards | caption | class | committee | copyright | domain | editors | first_published | image | image_size | license | long_name | native_name | native_name_lang | organization | predecessor | preview | preview_date | previewDate | related_standards | series | status | successor | title | version | version_date | versionDate | website | year_started }}<noinclude>
+{{Documentation}}<!-- Place categories in [[Template:Infobox technology standard/doc]] -->
+</noinclude>

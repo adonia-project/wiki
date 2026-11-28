@@ -1,0 +1,61 @@
+<includeonly>{{Infobox
+| name        = Infobox professional wrestler
+| child       = {{{child|}}}
+| subbox      = {{{subbox|}}}
+| bodyclass   = vcard
+| titleclass  = fn
+| abovestyle  = background:#CCCC99;
+| above       = {{{name|{{PAGENAMEBASE}}}}}
+| image       = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|sizedefault=250px|alt={{{alt|}}}|upright={{{image_upright|}}}|suppressplaceholder=yes}}
+| caption     = {{{caption|}}}
+
+| headerstyle = background:#CCCC99;
+| labelstyle  = background:#CCCC99;
+
+| header1     = Personal information
+| label2      = Born
+| data2       = {{#if:{{{birth_name|}}}{{{birth_date|}}}{{{birth_place|}}}|{{#if:{{{birth_name|}}}|{{{birth_name}}}<br>}}{{{birth_date|}}}{{#if:{{{birth_place|}}}|<br>{{{birth_place}}}}}}}
+| label3      = Died
+| data3       = {{#if:{{{death_date|}}}{{{death_place|}}}|{{{death_date|}}}{{#if:{{{death_place|}}}|<br>{{{death_place}}}}}}}
+| label4      = Cause of death
+| data4       = {{{death_cause|}}}
+| label5      = Alma mater
+| data5       = {{{alma_mater|}}}
+| label6      = Spouse
+| data6       = {{{spouse|}}}
+| label7      = Life partner
+| data7       = {{{partner|}}}
+| label8      = Children
+| data8       = {{{children|}}}
+| label9      = Parent(s)
+| data9       = {{{parents|}}}
+| label10     = Relative(s)
+| data10      = {{{relatives|}}}
+| label11     = Family
+| data11      = {{{family|}}}
+| label12     = Website
+| data12      = {{{website|}}}
+
+| header20    = Professional wrestling career
+| label21     = Ring name(s)
+| data21      = {{{ring_names|}}}
+| label22     = Billed height
+| data22      = {{#if:{{{height|}}}|{{{height}}}}}
+| label23     = Billed weight
+| data23      = {{#if:{{{weight|}}}|{{{weight}}}}}
+| label24     = Billed from
+| data24      = {{{billed|}}}
+| label25     = Trained by
+| data25      = {{{trainer|}}}
+| label26     = Debut
+| data26      = {{{debut|}}}
+| label27     = Retired
+| data27      = {{{retired|}}}
+
+| header30    = {{#if:{{{signature|}}}|Signature}}
+| data31      = {{#if:{{{signature|}}}|[[File:{{{signature}}}|{{#if:{{{signature_size|}}}|{{{signature_size}}}|150px}}|alt={{#if:{{{signature_alt|}}}|{{{signature_alt}}}|Signature}}]]}}
+
+| belowstyle  = background:#CCCC99;
+}}</includeonly><noinclude>
+{{documentation}}
+</noinclude>

@@ -1,29 +1,24 @@
 {{#if:{{Has short description}} |<!--Do nothing--> |{{main other|{{#invoke:Type in location|main|Airport|{{{location|}}}}}}}}}{{infobox
-| bodyclass = vcard
-| bodystyle = {{#if:{{{box-width|}}}|width: {{{box-width|22em}}}}}
+| bodyclass = ib-airport vcard
+| templatestyles = Infobox airport/styles.css
 
-| abovestyle = background-color: #DDDDFF; color: black; font-size: 125%
-| above = {{br separated entries
- |1 = <includeonly><div style="display:inline;" class="fn org">{{#invoke:string|replace|{{{name}}}|
-|<br />|plain=false}}</div></includeonly>
- |2 = {{#if:{{{ensign|}}}|{{#invoke:InfoboxImage|InfoboxImage|image={{{ensign|}}}|size={{{ensign_size|}}}|sizedefault=90px|alt={{{ensign_alt|}}}}}}}
- |3 = {{#if:{{{nativename|}}}|<div style="display:inline;" class="nickname">{{{nativename}}}</div>}}
- |4 = {{#if:{{{nativename-a|}}}|<div style="display:inline;" class="nickname">{{{nativename-a}}}</div>}}
- |5 = {{#if:{{{nativename-r|}}}|<div style="display:inline;" class="nickname">{{{nativename-r}}}</div>}}
- }}
+| above = <includeonly><div class="fn org">{{#invoke:string|replace|{{if empty|{{{name|}}}|{{BASEPAGENAME}}}}|
+|<br />|plain=false}}</div></includeonly><!--
+ -->{{#if:{{{ensign|}}}|{{#invoke:InfoboxImage|InfoboxImage|image={{{ensign|}}}|size={{{ensign_size|}}}|sizedefault=90px|alt={{{ensign_alt|}}}}}}}<!--
+ -->{{#if:{{{nativename|}}}|<div class="nickname">{{{nativename}}}</div>}}<!--
+ -->{{#if:{{{nativename-a|}}}|<div class="nickname">{{{nativename-a}}}</div>}}<!--
+ -->{{#if:{{{nativename-r|}}}|<div class="nickname">{{{nativename-r}}}</div>}}
 
-| image = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|{{{logo|}}}}}}|size={{{image_size|{{{image-width|}}}}}}|sizedefault=250px|upright=1|alt={{{image_alt|}}}}}
+| image = {{#invoke:InfoboxImage|InfoboxImage|image={{if empty|{{{image|}}}|{{{logo|}}}}}|size={{if empty|{{{image_size|}}}|{{{image-width|}}}}}|sizedefault=250px|upright=1|alt={{{image_alt|}}}}}
 | caption = {{{caption|}}}
 
-| image2 = {{#invoke:InfoboxImage|InfoboxImage|image={{{image2|}}}|size={{{image2_size|{{{image2-width|}}}}}}|sizedefault=250px|upright=1|alt={{{image2_alt|}}}}}
+| image2 = {{#invoke:InfoboxImage|InfoboxImage|image={{{image2|}}}|size={{if empty|{{{image2_size|}}}|{{{image2-width|}}}}}|sizedefault=250px|upright=1|alt={{{image2_alt|}}}}}
 | caption2 = {{{caption2|}}}
 
-| headerstyle = background-color: #DDDDFF; color: black
-
-| rowstyle1 = font-weight:bold;
-| data1 = <includeonly>{{hlist|style={{#if:{{{FAA|}}}{{{TC|}}}{{{LID|}}}{{{WMO|}}}|width:22.5em}}
- |1=<span class="nowrap">[[w:IATA airport code|IATA]]: {{#if:{{{IATA|}}}|<span class="nickname">{{{IATA}}}</span>|''none''}}</span>
- |2=<span class="nowrap">[[w:ICAO airport code|ICAO]]: {{#if:{{{ICAO|}}}|<span class="nickname">{{{ICAO}}}</span>|''none''}}</span>
+| rowclass1 = ib-airport-codes
+| data1 = <includeonly>{{hlist
+ |1=<span class="nowrap">[[IATA airport code|IATA]]: {{#if:{{{IATA|}}}|<span class="nickname">{{{IATA}}}</span>|''none''}}</span>
+ |2=<span class="nowrap">[[ICAO airport code|ICAO]]: {{#if:{{{ICAO|}}}|<span class="nickname">{{{ICAO}}}</span>|''none''}}</span>
  |3={{#if:{{{FAA|}}}|<span class="nowrap">[[Federal Aviation Administration|FAA]] [[Location identifier#FAA identifier|LID]]: <span class="nickname">{{{FAA}}}</span></span>}}
  |4={{#if:{{{TC|}}} |<span class="nowrap">[[Transport Canada|TC]] [[Location identifier#Transport Canada identifier|LID]]: <span class="nickname">{{{TC}}}</span></span>}}
  |5={{#if:{{{LID|}}}|<span class="nowrap">[[Location identifier|LID]]: <span class="nickname">{{{LID}}}</span></span>}}
@@ -38,14 +33,14 @@
 
 | rowclass4 = note
 | label4 = {{#if:{{{owner-oper|}}}|Owner/Operator|Owner}}
-| data4 = {{#if:{{{owner-oper|}}}|{{{owner-oper}}}|{{{owner|}}}}}
+| data4 = {{if empty|{{{owner-oper|}}}|{{{owner|}}}}}
 
 | rowclass5 = note
 | label5 = {{#if:{{{owner-oper|}}}| |Operator}}
 | data5 = {{#if:{{{owner-oper|}}}| |{{{operator|}}}}}
 
 | label6 = Serves
-| data6 = {{{city-served|{{{area-served|}}}}}}
+| data6 = {{if empty|{{{city-served|}}}|{{{area-served|}}}}}
 
 | label7 = Location
 | class7 = label
@@ -60,10 +55,10 @@
 | label10 = Passenger services ceased
 | data10 = {{{passenger_services_ceased|}}}
 
-| label11 = [[w:Airline hub|Hub]] for
+| label11 = [[Airline hub|Hub]] for
 | data11 = {{{hub|}}}
 
-| label12 = [[w:Focus city|Focus city]] for
+| label12 = [[Focus city]] for
 | data12 = {{{focus_city|}}}
 
 | label13 = Operating base for
@@ -81,13 +76,13 @@
 | label17 = Occupants
 | data17 = {{{occupants|}}}
 
-| label18 = [[w:Time zone|Time zone]]
+| label18 = [[Time zone]]
 | data18 = {{#if: {{{timezone|}}} {{{utc|}}}| {{{timezone}}} ({{{utc}}}) }}
 
 | label19 = &nbsp;•&nbsp;Summer ([[Daylight saving time|DST]])
 | data19 = {{#if: {{{summer|}}} {{{utcs|}}}| {{{summer}}} ({{{utcs}}}) }}
 
-| label20 = Elevation&nbsp;[[w:Height above sea level|AMSL]]
+| label20 = Elevation&nbsp;[[Height above sea level|AMSL]]
 | data20 = {{#if:{{{elevation-f|}}} {{{elevation-m|}}}
   |{{#if:{{{metric-elev|}}}
      | {{#if:{{{elevation-m|}}}| {{formatnum: {{replace|{{{elevation-m|}}}|,|}} }}&nbsp;m| {{convert|{{{elevation-f|}}}|ft|m|0|disp=output only}} }} / {{#if: {{{elevation-f|}}} | {{formatnum: {{replace|{{{elevation-f|}}}|,|}} }}&nbsp;ft |{{convert|{{{elevation-m|}}}|m|ft|0|disp=output only}} }}
@@ -105,14 +100,14 @@
 | class31 = plainlinksneverexpand
 | data31 = {{{website|}}}
 
-| header32 = {{#switch:{{#if:{{{pushpin_map|}}}|1}}{{#if:{{{image_map|}}}|1}}{{#ifeq:{{yesno|{{{mapframe|}}}}}|yes|1}}
+| header32 = {{#switch:{{#if:{{{pushpin_map|}}}|1}}{{#if:{{{image_map|}}}|1}}{{yesno|{{{mapframe|}}}|yes=1|def=}}
   |1=Map
   |11|111=Maps}}
 
-| data33 = {{#if:{{{image_map|}}}| {{#invoke:InfoboxImage|InfoboxImage|image={{{image_map|}}}|size={{{image_mapsize|}}}|sizedefault=frameless|upright=1|alt={{{image_map_alt|}}}|title={{{image_map_caption|Location of {{{name}}}}}}}}{{#if:{{{image_map_caption|}}}|<br />{{{image_map_caption}}}}} }}
+| data33 = {{#if:{{{image_map|}}}| {{#invoke:InfoboxImage|InfoboxImage|image={{{image_map|}}}|size={{{image_mapsize|}}}|sizedefault=250px|upright=1|alt={{{image_map_alt|}}}|title={{{image_map_caption|Location of {{if empty|{{{name|}}}|{{BASEPAGENAME}}}}}}}}}{{#if:{{{image_map_caption|}}}|<br />{{{image_map_caption}}}}} }} 
 
 | data34 = {{#if:{{{pushpin_map|}}}|{{Location map|{{{pushpin_map|}}}
-|label = {{#ifeq: {{lc: {{{pushpin_label_position|}}} }} | none | | {{#if:{{{pushpin_label|}}}|{{{pushpin_label}}}|{{{name}}}}} }}
+|label = {{#ifeq: {{lc: {{{pushpin_label_position|}}} }} | none | | {{#if:{{{pushpin_label|}}}|{{{pushpin_label}}}|{{if empty|{{{name|}}}|{{BASEPAGENAME}}}}}} }}
 |alt = {{{pushpin_map_alt|}}}
 |mark = {{#if: {{{pushpin_mark|}}} | {{{pushpin_mark}}} | Airplane silhouette.svg }}
 |marksize = {{#if: {{{pushpin_marksize|}}} | {{{pushpin_marksize}}} | 10 }}
@@ -123,19 +118,25 @@
 |outside = {{{pushpin_outside|}}}<!-- pin is outside the map --> 
 |position = {{{pushpin_label_position|}}}
 |width = {{{pushpin_mapsize|}}}
-|default_width = 220
+|default_width = 250
 |relief = {{{pushpin_relief|}}}
 |AlternativeMap = {{{pushpin_image|}}}
 }} }}
 
-| data35     = {{#invoke:Infobox mapframe|auto|mapframe-marker=airport|mapframe-wikidata=yes|onByDefault=yes}}
-| data36     = {{#invoke:Infobox mapframe|autocaption}}
+| data35 = {{#invoke:Infobox mapframe
+ | autoWithCaption
+ | onByDefault = {{#if:{{{pushpin_map|}}}{{{image_map|}}}|no|yes}}
+ | mapframe-marker = airport
+ | mapframe-wikidata = yes
+ | mapframe-width = 250
+ | mapframe-caption = Interactive map of {{if empty|{{{name|}}}|{{BASEPAGENAME}}}}
+}}
 
-| header37 = {{#if: {{{r1-number|}}} {{{r1-length-f|}}} {{{r1-length-m|}}} {{{r1-surface|}}}|[[Runway|{{Font color|black|#DDDDFF|Runways}}]]}}
+| header37 = {{#if: {{{r1-number|}}} {{{r1-length-f|}}} {{{r1-length-m|}}} {{{r1-surface|}}}|[[Runway|Runways]]}}
 
 | data38 = {{#if: {{{r1-number|}}} {{{r1-length-f|}}} {{{r1-length-m|}}} {{{r1-surface|}}}
  |{{Infobox airport/datatable
- | nlabel = [[w:Runway#Naming|Direction]]
+ | nlabel = [[Runway#Naming|Direction]]
  | metric = {{{metric-rwy|}}}
  | n1   = {{{r1-number|}}}
  | l1-m = {{{r1-length-m|}}}
@@ -157,7 +158,7 @@
  | n12  = {{{r12-number|}}} | l12-m = {{{r12-length-m|}}} | l12-f = {{{r12-length-f|}}} | s12   = {{{r12-surface|}}}
 }}}}
 
-| header39 = {{#if: {{{h1-number|}}} {{{h1-length-f|}}} {{{h1-length-m|}}} {{{h1-surface|}}}|[[Helipad|{{Font color|black|#DDDDFF|Helipads}}]]}}
+| header39 = {{#if: {{{h1-number|}}} {{{h1-length-f|}}} {{{h1-length-m|}}} {{{h1-surface|}}}|[[Helipad|Helipads]]}}
 
 | data40 = {{#if: {{{h1-number|}}} {{{h1-length-f|}}} {{{h1-length-m|}}} {{{h1-surface|}}}
  |{{Infobox airport/datatable
@@ -205,9 +206,17 @@
 | data8 = {{{stat8-data|}}}
 }}}}
 
-| rowstyle51 = background-color: #eee
-| data51 = {{#if:{{{footnotes|}}}|<div style="text-align: left;">{{{footnotes}}}</div>}}
+| rowclass51 = ib-airport-footnotes
+| data51 = {{#if:{{{footnotes|}}}|{{{footnotes}}}}}
 
-| data52 = {{{embed|{{{module|}}}}}}
-}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox airport with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox airport]] with unknown parameter "_VALUE_"|ignoreblank=y| area-served | box-width | built | caption | caption2 | city-served | closed | commander | coordinates | elevation-f | elevation-m | embed | ensign | ensign_alt | ensign_size | FAA | focus_city | footnotes | GPS | h1-length-f | h1-length-m | h1-number | h1-surface | h10-length-f | h10-length-m | h10-number | h10-surface | h11-length-f | h11-length-m | h11-number | h11-surface | h12-length-f | h12-length-m | h12-number | h12-surface | h2-length-f | h2-length-m | h2-number | h2-surface | h3-length-f | h3-length-m | h3-number | h3-surface | h4-length-f | h4-length-m | h4-number | h4-surface | h5-length-f | h5-length-m | h5-number | h5-surface | h6-length-f | h6-length-m | h6-number | h6-surface | h7-length-f | h7-length-m | h7-number | h7-surface | h8-length-f | h8-length-m | h8-number | h8-surface | h9-length-f | h9-length-m | h9-number | h9-surface | hub | IATA | ICAO | image | logo | image_alt | image_map | image_map_alt | image_map_caption | image_mapsize | image_size | image-width | image2 | image2_alt | image2_size | image2-width | LID | location | metric-elev | metric-rwy | module | name | nativename | nativename-a | nativename-r | occupants | opened | operating_base | operator | owner | owner-oper | passenger_services_ceased | publictransit | pushpin_image | pushpin_label | pushpin_label_position | pushpin_map | pushpin_map_alt | pushpin_map_caption | pushpin_mapsize | pushpin_mark | pushpin_marksize | pushpin_outside | pushpin_relief | r1-length-f | r1-length-m | r1-number | r1-surface | r10-length-f | r10-length-m | r10-number | r10-surface | r11-length-f | r11-length-m | r11-number | r11-surface | r12-length-f | r12-length-m | r12-number | r12-surface | r2-length-f | r2-length-m | r2-number | r2-surface | r3-length-f | r3-length-m | r3-number | r3-surface | r4-length-f | r4-length-m | r4-number | r4-surface | r5-length-f | r5-length-m | r5-number | r5-surface | r6-length-f | r6-length-m | r6-number | r6-surface | r7-length-f | r7-length-m | r7-number | r7-surface | r8-length-f | r8-length-m | r8-number | r8-surface | r9-length-f | r9-length-m | r9-number | r9-surface | stat-year | stat1-data | stat1-header | stat2-data | stat2-header | stat3-data | stat3-header | stat4-data | stat4-header | stat5-data | stat5-header | stat6-data | stat6-header | stat7-data | stat7-header | stat8-data | stat8-header | summer | TC | timezone | type | used | utc | utcs | website | WMO | mapframe | mapframe-caption | mapframe-custom | mapframe-id | mapframe-coord | mapframe-wikidata | mapframe-point | mapframe-shape | mapframe-frame-width | mapframe-frame-height | mapframe-shape-fill | mapframe-shape-fill-opacity | mapframe-stroke-color | mapframe-stroke-colour | mapframe-stroke-width | mapframe-marker | mapframe-marker-color | mapframe-marker-colour | mapframe-geomask | mapframe-geomask-stroke-color | mapframe-geomask-stroke-colour | mapframe-geomask-stroke-width | mapframe-geomask-fill | mapframe-geomask-fill-opacity | mapframe-zoom | mapframe-length_km | mapframe-length_mi | mapframe-area_km2 | mapframe-area_mi2 | mapframe-frame-coordinates | mapframe-frame-coord | mapframe-switcher
+| data52 = {{if empty|{{{embed|}}}|{{{module|}}}}}
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox airport with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox airport]] with unknown parameter "_VALUE_"|ignoreblank=y|mapframe_args=y| area-served | built | caption | caption2 | city-served | closed | commander | coordinates | elevation-f | elevation-m | embed | ensign | ensign_alt | ensign_size | FAA | focus_city | footnotes | GPS | h1-length-f | h1-length-m | h1-number | h1-surface | h2-length-f | h2-length-m | h2-number | h2-surface | h3-length-f | h3-length-m | h3-number | h3-surface | h4-length-f | h4-length-m | h4-number | h4-surface | h5-length-f | h5-length-m | h5-number | h5-surface | h6-length-f | h6-length-m | h6-number | h6-surface | h7-length-f | h7-length-m | h7-number | h7-surface | h8-length-f | h8-length-m | h8-number | h8-surface | h9-length-f | h9-length-m | h9-number | h9-surface | h10-length-f | h10-length-m | h10-number | h10-surface | h11-length-f | h11-length-m | h11-number | h11-surface | h12-length-f | h12-length-m | h12-number | h12-surface | hub | IATA | ICAO | image | image_alt | image_map | image_map_alt | image_map_caption | image_mapsize | image_size | image-width | image2 | image2_alt | image2_size | image2-width | LID | location | logo | mapframe | metric-elev | metric-rwy | module | name | nativename | nativename-a | nativename-r | occupants | opened | operating_base | operator | owner | owner-oper | passenger_services_ceased | publictransit | pushpin_image | pushpin_label | pushpin_label_position | pushpin_map | pushpin_map_alt | pushpin_map_caption | pushpin_mapsize | pushpin_mark | pushpin_marksize | pushpin_outside | pushpin_relief | r1-length-f | r1-length-m | r1-number | r1-surface | r2-length-f | r2-length-m | r2-number | r2-surface | r3-length-f | r3-length-m | r3-number | r3-surface | r4-length-f | r4-length-m | r4-number | r4-surface | r5-length-f | r5-length-m | r5-number | r5-surface | r6-length-f | r6-length-m | r6-number | r6-surface | r7-length-f | r7-length-m | r7-number | r7-surface | r8-length-f | r8-length-m | r8-number | r8-surface | r9-length-f | r9-length-m | r9-number | r9-surface | r10-length-f | r10-length-m | r10-number | r10-surface | r11-length-f | r11-length-m | r11-number | r11-surface | r12-length-f | r12-length-m | r12-number | r12-surface | stat-year | stat1-data | stat1-header | stat2-data | stat2-header | stat3-data | stat3-header | stat4-data | stat4-header | stat5-data | stat5-header | stat6-data | stat6-header | stat7-data | stat7-header | stat8-data | stat8-header | summer | TC | timezone | type | used | utc | utcs | website | WMO }}{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox airport]]
+| cat = {{main other|Category:Pages using infobox airport with conflicting parameters}}
+| image; logo 
+| image_size; image-width 
+| image2_size; image2-width 
+| owner-oper; owner 
+| city-served; area-served 
+| embed; module 
 }}<noinclude>{{documentation}}<!-- Please add categories and interwikis to the /doc subpage, not here. --></noinclude>

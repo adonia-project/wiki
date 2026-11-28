@@ -1,0 +1,39 @@
+{{Infobox
+| bodyclass = vcard
+| bodystyle = width: 22em;
+| above = {{{Folk_Tale_Name|{{PAGENAME}}}}}
+| abovestyle = font-size: 125%; font-weight: bold;
+| image = {{#if:{{{Image_Name|}}}|[[File:{{{Image_Name}}}|{{#if:{{{image_size|}}}|{{{image_size}}}|frameless}}|alt={{{Image_Alt|}}}]]|}}
+| caption = {{{Image_Caption|}}}
+| labelstyle = white-space: nowrap;
+| label1 = Also known as
+| data1 = {{{AKA|}}}
+| label2 = Mythology
+| data2 = {{{Mythology|}}}
+| label3 = Country
+| data3 = {{{Country|}}}
+| label4 = Region
+| data4 = {{{Region|}}}
+| label5 = Origin
+| data5 = {{{Origin_Date|}}}
+| label6 = Published in
+| data6 = {{{Published_In|}}}
+| label7 = Related
+| data7 = {{{Related|}}}
+}}<noinclude>
+{{Documentation|content=
+== Usage ==
+{{Infobox folk tale
+| Folk_Tale_Name  =
+| Image_Name      =
+| Image_Caption   =
+| AKA             =
+| Mythology       =
+| Country         =
+| Region          =
+| Origin_Date     =
+| Published_In    =
+| Related         =
+}}
+}}
+</noinclude>

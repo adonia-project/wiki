@@ -1,0 +1,43 @@
+{{Short description|Postal address formats used in Balisca}}{{Life in Balisca}}
+'''Addressing in Balisca''' uses named streets, building numbers, and five-digit [[Postal codes in Balisca|postal codes]] to identify delivery points. The ''[[Compañía Postal y Telegráfica Confederal]]'' (CPTC) accepts [[Baliscano]] addresses in the [[W:Latin script|Mesogean script]], and [[Mozbayani language|Mozbayani]] addresses in either Mesogean or [[W:Arabic script|Bayani script]]. The address components are the same in each format, but their order differs by script.
+
+== Address formats ==
+
+=== Baliscano and Mesogean-script Mozbayani ===
+
+The recipient's name appears first. The next line gives the street type and name, building number, and, where applicable, the floor and door. The five-digit postal code precedes the locality on the following line. The region is written on the final line. The commune or other locality named in the address is the delivery locality; the region is a separate administrative division.
+
+The following address illustrates the layout. The recipient, building number, unit and complete postal code are fictional; the address is not a deliverable location:
+
+<pre>
+María Salim
+Calle Mura, 18, 5.º B
+19042 Ampurias
+Castejón
+</pre>
+
+=== Bayani-script Mozbayani ===
+
+When a Mozbayani address is written in Bayani script, the postal code appears first. The written address then proceeds from the region to the locality, followed by the street, building number, floor and door; the recipient's name appears last. The CPTC formally accepts this order for Bayani-script addresses.
+
+The address remains based on named streets and building numbers. The Bayani-script format does not replace them with a numbered block or lot system, and it uses the same five-digit postal codes as other Baliscan addresses. The following example represents the same fictional address. It uses the Mozbayani names ''Kastiẖun'' (كَاسْتِيخُونْ) for the Castejón region and ''Ambúrias'' (أَمْبُورِيَاسْ) for the Ampurias borough; the street name is transliterated into Bayani script for this example.<!-- FLAG: Bayani-script rendering of Calle Mura is illustrative, not an established street-name spelling. -->
+
+<pre>
+19042
+كَاسْتِيخُونْ
+أَمْبُورِيَاسْ
+كَالّي مُورَا 18، 5 ب
+ماريا سليم
+</pre>
+
+== Postal codes ==
+{{Main|Postal codes in Balisca}}
+Baliscan postal codes were introduced by the CPTC on 10 June 1981. Their first two digits identify one of the 52 [[Regions of Balisca|regions]]. The third digit identifies major cities or basic itineraries, with zero used for a regional capital; the remaining two digits identify delivery areas or routes. Castejón has the regional prefix ''19'', and the capital uses codes in the ''190xx'' series.
+
+== See also ==
+* [[Postal codes in Balisca]]
+* [[Mozbayani language]]
+* [[Compañía Postal y Telegráfica Confederal]]
+
+{{Balisca articles}}
+[[Category:Postal system of Balisca]]

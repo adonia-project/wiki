@@ -1,0 +1,277 @@
+{{Documentation subpage}}
+<!-- Place categories where indicated at the bottom of this page and interwikis at Wikidata -->
+{{High-use}}
+{{Lua|Module:Check for unknown parameters}}
+
+==Instructions==
+* The template is intended for conversion of heights specified in either feet and inches, or metric units (centimetres or metres). Metric units are converted to feet and inches, and feet and inches are converted to metres, or optionally to centimetres.
+* As this template is intended for use in infoboxes, the units on both sides of the conversion are abbreviated by default.  When using this template outside of infoboxes, use the ''abbr'' parameter, which can take values of ''yes'' (default; both sides of the conversion are abbreviated), ''no'' (both sides of the conversion are spelled out), or ''mos'' ([[WP:MOSNUM]]-compliant format, where the units being converted are spelled out and the units of the converted values are abbreviated).
+* For conversion of metric units to feet/inches, the ''frac'' parameter can be specified to either show the output inches as decimals (''frac''=10) or as a vulgar fraction (''frac''=desired denominator; the default is&nbsp;2 for halves).  The ''frac'' parameter is ignored for conversion of feet/inches to metres.
+* When decimal output is used, the default precision is&nbsp;1 for metres-to-feet/inches conversion and&nbsp;2 for feet/inches-to-metres conversion, but it can be overridden by specifying a different figure using the ''precision'' parameter (see example below).  The ''precision'' parameter is ignored when ''frac'' is set to anything but&nbsp;10.
+* ''wiki'' parameter specifies whether the names of the units should be wikified or not and can take values of either ''yes'' or ''no''. The default value is ''no''.
+* Use {{para|out|cm}} with input values in feet and inches to output the conversion as centimetres.
+
+== Examples ==
+{| class="wikitable"
+|-
+! Code
+! Result
+|-
+| colspan="2" style="text-align:center" | '''m'''
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|m=1.77}}</syntaxhighlight>
+| {{height|m=1.77}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|metres=1.77}}</syntaxhighlight>
+| {{height|metres=1.77}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|meters=1.77|abbr=no}}</syntaxhighlight>
+| {{height|meters=1.77|abbr=no}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|m=1.77|abbr=mos}}</syntaxhighlight>
+| {{height|m=1.77|abbr=mos}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|m=1.77|frac=16}}</syntaxhighlight>
+| {{height|m=1.77|frac=16}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|m=1.77|precision=0}}</syntaxhighlight>
+| {{height|m=1.77|precision=0}}
+|-
+| colspan="2" style="text-align:center" | '''cm'''
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|cm=177}}</syntaxhighlight>
+| {{height|cm=177}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|centimetres=177}}</syntaxhighlight>
+| {{height|centimetres=177}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|centimeter=177|abbr=no}}</syntaxhighlight>
+| {{height|centimeter=177|abbr=no}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|cm=177|abbr=mos}}</syntaxhighlight>
+| {{height|cm=177|abbr=mos}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|cm=177|frac=16}}</syntaxhighlight>
+| {{height|cm=177|frac=16}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|cm=177|precision=0}}</syntaxhighlight>
+| {{height|cm=177|precision=0}}
+|-
+| colspan="2" style="text-align:center" | '''ft''' and '''in'''
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=6|in=1}}</syntaxhighlight>
+| {{height|ft=6|in=1}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=6|in=1|out=cm}}</syntaxhighlight>
+| {{height|ft=6|in=1|out=cm}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=6|in=1|precision=1}}</syntaxhighlight>
+| {{height|ft=6|in=1|precision=1}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=6|in=1|precision=-1|out=cm}}</syntaxhighlight>
+| {{height|ft=6|in=1|precision=-1|out=cm}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|feet=6|inches=1}}</syntaxhighlight>
+| {{height|feet=6|inches=1}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|feet=6|inches=1|out=cm}}</syntaxhighlight>
+| {{height|feet=6|inches=1|out=cm}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=6|in=1|abbr=no}}</syntaxhighlight>
+| {{height|ft=6|in=1|abbr=no}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=6|in=1|abbr=no|out=cm}}</syntaxhighlight>
+| {{height|ft=6|in=1|abbr=no|out=cm}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=6|in=1|abbr=mos}}</syntaxhighlight>
+| {{height|ft=6|in=1|abbr=mos}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=6|in=1|abbr=mos|out=cm}}</syntaxhighlight>
+| {{height|ft=6|in=1|abbr=mos|out=cm}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=5|in=7+1/2}}</syntaxhighlight>
+| {{height|ft=5|in=7+1/2}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=5|in=7+1/2|out=cm}}</syntaxhighlight>
+| {{height|ft=5|in=7+1/2|out=cm}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=5|in=7+1/2|precision=1}}</syntaxhighlight>
+| {{height|ft=5|in=7+1/2|precision=1}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=5|in=7+1/2|precision=1|out=cm}}</syntaxhighlight>
+| {{height|ft=5|in=7+1/2|precision=1|out=cm}}
+|-
+| {{nowrap|<syntaxhighlight lang="wikitext" inline>{{height|ft=5|in=7+1/2|precision=-1|out=cm}}</syntaxhighlight>}}
+| {{height|ft=5|in=7+1/2|precision=-1|out=cm}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=5|in=7+1/2|precision=3}}</syntaxhighlight>
+| {{height|ft=5|in=7+1/2|precision=3}}
+|-
+| colspan="2" style="text-align:center" | '''ft'''
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=6}}</syntaxhighlight>
+| {{height|ft=6}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=6|out=cm}}</syntaxhighlight>
+| {{height|ft=6|out=cm}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=6.5}}</syntaxhighlight>
+| {{height|ft=6.5}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=6.5|out=cm}}</syntaxhighlight>
+| {{height|ft=6.5|out=cm}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=6+1/2}}</syntaxhighlight>
+| {{height|ft=6+1/2}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=6+1/2|out=cm}}</syntaxhighlight>
+| {{height|ft=6+1/2|out=cm}}
+|-
+| colspan="2" style="text-align:center" | '''in'''
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|in=10}}</syntaxhighlight>
+| {{height|in=10}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|in=10|out=cm}}</syntaxhighlight>
+| {{height|in=10|out=cm}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|in=10.5}}</syntaxhighlight>
+| {{height|in=10.5}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|in=10.5|out=cm}}</syntaxhighlight>
+| {{height|in=10.5|out=cm}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|in=10+1/2}}</syntaxhighlight>
+| {{height|in=10+1/2}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|in=10+1/2|out=cm}}</syntaxhighlight>
+| {{height|in=10+1/2|out=cm}}
+|-
+| colspan="2" style="text-align:center" | errors
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|cm=200|in=2|precision=0}}</syntaxhighlight>
+| {{height|m=2|in=2|precision=0}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|cm=177|frac=0}}</syntaxhighlight>
+| {{height|cm=177|frac=0}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=5|in={{frac|7|1|2}}}}</syntaxhighlight>
+| {{height|ft=5|in={{frac|7|1|2}}}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=5|in={{frac|7|1|2}}}}</syntaxhighlight>
+| {{height|ft=5|in=7+{{frac|1|2}}}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=5|in=7 1/2}}</syntaxhighlight>
+| {{height|ft=5|in=7 1/2}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=5|in=7_1/2}}</syntaxhighlight>
+| {{height|ft=5|in=7_1/2}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=5|in=7-1/2}}</syntaxhighlight>
+| {{height|ft=5|in=7-1/2}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|ft=5|in=7½}}</syntaxhighlight>
+| {{height|ft=5|in=7½}}
+|-
+| colspan="2" style="text-align:center" | unsupported units
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|mm=2000}}</syntaxhighlight>
+| {{height|mm=2000}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|dm=20}}</syntaxhighlight>
+| {{height|dm=20}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|'=6|"=1}}</syntaxhighlight>
+| {{height|'=6|"=1}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|′=6|″=1}}</syntaxhighlight>
+| {{height|′=6|″=1}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|hand=20}}</syntaxhighlight>
+| {{height|hand=20}}
+|-
+| <syntaxhighlight lang="wikitext" inline>{{height|yard=2}}</syntaxhighlight>
+| {{height|yard=2}}
+|}
+
+* ''m'' is for metres
+* ''cm'' is for centimetres
+* ''ft'' is for feet
+* ''in'' is for inches
+
+==Tracking categories==
+* {{clc|Pages using height with unknown parameters}}
+* {{clc|Pages using height with 1 equal 0}}
+
+==Template data==
+{{TemplateData header}}
+<templatedata>
+{
+	"description": "The template is intended for conversion of heights specified in either metres or in feet and inches.",
+	"params": {
+		"m": {
+			"label": "Metres",
+			"type": "number",
+			"description": "The height in metres. Do not use if feet and inches are specified.",
+			"aliases":["metre", "metres", "meter", "meters"]
+		},
+		"cm": {
+			"label": "Centimetres",
+			"type": "number",
+			"description": "The height in centimetres. Do not use if feet and inches are specified.",
+			"aliases":["centimetre", "centimetres", "centimeter", "centimeters"]
+		},
+		"ft": {
+			"label": "Feet",
+			"type": "number",
+			"description": "The feet part of the height in feet and inches. Do not use if centimetres are specified.",
+			"aliases":["foot", "feet"]
+		},
+		"in": {
+			"label": "Inches",
+			"type": "number",
+			"description": "The inches part of the height in feet and inches (optional). Do not use if centimetres are specified. Fractions are supported in the form u+n/d.",
+			"aliases":["inch", "inches"]
+		},
+		"precision": {
+			"label": "Precision of converted value",
+			"type": "number",
+			"description": "The amount of decimal places to display the converted value to. Defaults to 2 for feet and inches to metres and to 1 for metres/centimetres to feet and inches."
+		},
+		"frac": {
+			"label": "Fraction denominator",
+			"type": "number",
+			"description": "Shows result as a fraction. The number in this parameter is the denominator of the fraction. Used only for metres/centimetres to feet and inches. Set to \"10\" for decimals. Defaults to 2 (halves). "
+		},
+		"abbr": {
+			"label": "Abbreviation style",
+			"type": "string",
+			"description": "Changes abbreviation style. Set to \"yes\" for all units to be abbreviated (default), \"no\" for all to be spelled out, or \"mos\" for the units being converted to be spelled out and the converted units to be abbreviated."
+		},
+		"wiki": {
+			"label": "Unit linking",
+			"type": "string",
+			"description": "Changes whether units are linked. Set to \"no\" to not link units (default) or \"yes\" to link units."
+		},
+		"out": {
+			"label": "Output format",
+			"type": "string",
+			"description": "Changes output format of conversion. Set to \"cm\" with input values in feet and inches to output the conversion as centimetres. No other options currently exist and the template ignores anything other than \"cm\"."
+		}
+	}
+}
+</templatedata>
+
+== See also ==
+* {{tl|convert}}
+** <nowiki>{{convert|1.82|m|ftin|frac=4|abbr=on}}</nowiki> → {{convert|1.82|m|ftin|frac=4|abbr=on}}
+** <nowiki>{{convert|182|cm|ftin|frac=4|abbr=on}}</nowiki> → {{convert|182|cm|ftin|frac=4|abbr=on}}
+** <nowiki>{{convert|5|ft|11+3/4|in|m|2|abbr=on}}</nowiki> → {{convert|5|ft|11+3/4|in|m|2|abbr=on}}
+** <nowiki>{{convert|5|ft|11+3/4|in|cm|0|abbr=on}}</nowiki> → {{convert|5|ft|11+3/4|in|cm|0|abbr=on}}
+
+<includeonly>{{sandbox other||
+<!-- Categories below this line; interwikis at Wikidata -->
+[[Category:Conversion templates|Height]]
+[[Category:Convert-like templates|{{SUBPAGENAME}}]]
+[[Category:Templates that add a tracking category]]
+}}</includeonly>

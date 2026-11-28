@@ -13,8 +13,8 @@
 | list1 =
  {{Infobox |bodystyle={{infobox subbox bodystyle}}
   |datastyle=text-align:right;white-space:nowrap;
-  |label1=[[History of Okaiken#Prehistory|Prehistoric]] |data1=before 10,000 BC &ndash; 695 BC
-  |label2=[[History of Okaiken#The_Miyagi_Empire|Miyagi]] |data2=695 BC &ndash; 710 AD
+  |label1=[[Prehistoric Okaiken|Prehistoric]] |data1=before 10,000 BC &ndash; 695 BC
+  |label2=[[Miyagi Empire|Miyagi]] |data2=695 BC &ndash; 710 AD
   |data3=
    {{Infobox |bodystyle={{infobox subbox bodystyle}}
     |labelstyle=font-weight:normal;padding-left:2.0em;
@@ -24,48 +24,50 @@
   |label4=[[Asama period|Asama]]|data4=710 &ndash; 794
   |label5=[[Heiji period|Heiji]]|data5=794 &ndash; 1209
   |label6=[[Hiraizumi-Daishin period|Hiraizumi-Daishin]]|data6=1209 &ndash; 1335
-  |label7=[[History of Okaiken#Jimmu_Restoration|Jimmu Restoration]] |data7=''1333 &ndash; 1336''
-  |label8=[[Kitayama period|Kitayama]] {{smaller|([[Minato clan|Minato]])}}|data8=1336&ndash;1573
-  |data9=
-   {{Infobox |bodystyle={{infobox subbox bodystyle}}
-    |labelstyle=font-weight:normal;padding-left:2.0em;
-    |datastyle=text-align:right;white-space:nowrap;
-    |label1={{nobold|[[Higashiyama period|Higashiyama]]}} |data1=''1336&ndash;1392''
-    |label2={{nobold|[[Sengoku period|Sengoku]]}} |data2=''1467&ndash;1582''
-   }}
-  |label10=[[Seto-Tosa period|Seto–Tosa]] |data10=1582&ndash;1625
-  |label11=[[Honda Shogunate|Honda]] {{nobold|{{small|([[Honda clan|Honda]])}}}} |data11=1601&ndash;1870
-  |data12=
+  |label7=[[Jimmu Restoration|Jimmu Restoration]] |data7=''1333 &ndash; 1336''
+  |label8=[[Schism of the Dual Suns|Schism of the Dual Suns]] |data8=1336 &ndash; 1392
+  |label9=[[Kitayama period|Kitayama]] {{smaller|([[Minato clan|Minato]])}}|data9=1336&ndash;1431
+  |label10=[[Higashiyama period|Higashiyama]] {{smaller|([[Minato clan|Minato]])}}|data10=1431&ndash;1573
+  |label11=[[Sengoku period (Okaiken)|Sengoku]] {{smaller|([[Honda clan|Honda]])}}|data11=1467&ndash;1625
+  |label12=[[Seto-Tosa period|Seto–Tosa]] |data12=1582&ndash;1625
+  |label13=[[Honda Shogunate|Honda]] {{nobold|{{small|([[Honda clan|Honda]])}}}} |data13=1601&ndash;1870
+  |data14=
    {{Infobox |bodystyle={{infobox subbox bodystyle}}
     |labelstyle=font-weight:normal;padding-left:2.0em;
     |datastyle=text-align:right;white-space:nowrap;
     |label1=[[Bakumatsu]] |data1=<nowiki />
    }}
-  |label13=[[Saito period|Saito]] |data13=1870&ndash;1912
-  |data14=
+  |label15=[[Saito period|Saito]] |data15=1870&ndash;1912
+  |data16=
    {{Infobox |bodystyle={{infobox subbox bodystyle}}
     |labelstyle=font-weight:normal;padding-left:2.0em;
     |datastyle=text-align:right;white-space:nowrap;
     |label1=[[Saito Restoration|Restoration]] |data1=<nowiki />
    }}
-  |label15=[[Go-Shōkō period|Go-Shōkō]] |data15=1912&ndash;1952
-  |data16=
+  |label17=[[Taisho period|Taishō]] |data17=1912&ndash;1926
+  |data18=
    {{Infobox |bodystyle={{infobox subbox bodystyle}}
     |labelstyle=font-weight:normal;padding-left:2.0em;
     |datastyle=text-align:right;white-space:nowrap;
-    |label1=[[Go-Shōkō Democracy|Democracy]] |data1=<nowiki />
-    |label2=[[Statism in Mitoyagi|Statism]] |data2=<nowiki />
-    |label3=[[Great Adonian War]] |data3=<nowiki />
+    |label1=[[Taishō Democracy|Democracy]] |data1=<nowiki />
    }}
-  |label17=[[Post-war Okaiken|Post-War]] |data17=1952&ndash;1968
-  |data18=
+  |label19=[[Go-Shōkō period|Go-Shōkō]] |data19=1926&ndash;1952
+  |data20=
+   {{Infobox |bodystyle={{infobox subbox bodystyle}}
+    |labelstyle=font-weight:normal;padding-left:2.0em;
+    |datastyle=text-align:right;white-space:nowrap;
+    |label1=[[Statism in Mitoyagi|Statism]] |data1=<nowiki />
+    |label2=[[Great Adonian War]] |data2=<nowiki />
+   }}
+  |label21=[[Post-war Okaiken|Post-War]] |data21=1952&ndash;1970
+  |data22=
    {{Infobox |bodystyle={{infobox subbox bodystyle}}
     |labelstyle=font-weight:normal;padding-left:2.0em;
     |datastyle=text-align:right;white-space:nowrap;
     |label1=[[Quiet Revolution]] |data1=<nowiki />
    }}
-  |label19=[[Republican period|Republic]] |data19=1968&ndash;2010
-  |label20=[[Jutsu period|Jutsu]] |data20=2010&ndash;{{small|present}}
+  |label23=[[Republican period|Republic]] |data23=1970&ndash;2010
+  |label24=[[Jutsu period|Jutsu]] |data24=2010&ndash;{{small|present}}
  }}
 | list2name = topics
 | list2title = {{resize|110%|Topics}}<!--(see above)-->

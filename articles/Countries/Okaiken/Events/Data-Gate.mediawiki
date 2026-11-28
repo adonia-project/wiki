@@ -1,0 +1,210 @@
+{{Short description|2016 political surveillance scandal in Okaiken}}
+{{Infobox event
+| title = Data-Gate
+| image = [[File:Data-Gate Okami Shimbun Headline 2016.png|250px]]
+| caption = The ''[[Okami Shimbun]]'' front page breaking the Data-Gate story, June 3, 2016
+| date = 2013–2016 (exposed June 3, 2016)
+| location = [[Okaiken]] (nationwide surveillance)
+| participants = [[Toshiro Kurosawa|Kurosawa administration]], [[Kizan Systems]], [[Ministry of Internal Affairs and Communications (Okaiken)|Ministry of Internal Affairs]]
+| description = Unauthorized domestic surveillance of 3.2 million citizens using the [[Satori AI]] platform
+| result = Resignation of Prime Minister [[Toshiro Kurosawa]]; 54-day premiership of [[Sadakazu Tanizaki]]; election of the first [[Sanese Communist Party|Communist]] government under [[Sho Aoyagi]]; passage of the [[Digital Privacy Act of 2019]]; [[Supreme Court of Okaiken|Supreme Court]] ruling in the [[Satori Surveillance Case]]
+| casualties =
+}}
+
+'''Data-Gate''' ({{nihongo|データゲート|Dēta Gēto}}), also known as the '''Satori Surveillance Scandal''', was a major political scandal in [[Okaiken]] that erupted on June 3, 2016, when the ''[[Okami Shimbun]]'' revealed that the [[Satori AI]] platform—deployed by the [[Toshiro Kurosawa|Kurosawa administration]] under the guise of traffic management and bureaucratic optimization—had been secretly monitoring the private communications of an estimated 3.2 million citizens, including opposition politicians, journalists, labor union leaders, and ordinary individuals flagged by the algorithm's behavioral profiling.
+
+The scandal directly caused the resignation of Prime Minister [[Toshiro Kurosawa]]—the youngest and most popular prime minister in Okaiken's history—and triggered a political chain reaction that ended the LDP's 23-year dominance: the 54-day caretaker premiership of [[Sadakazu Tanizaki]], a catastrophic electoral defeat for the LDP, and the election of the first Communist-led government in Okaiken's history under the charismatic [[Sho Aoyagi]]. The [[Supreme Court of Okaiken|Supreme Court]]'s landmark ruling in the [[Satori Surveillance Case]] (2016) established the constitutional principle of digital privacy, and the [[Digital Privacy Act of 2019]] created the first comprehensive legal framework for AI governance.
+
+Data-Gate is widely regarded as the defining political scandal of 21st-century Okaiken, establishing the template of technology-enabled corruption that would recur in the [[Kizan Systems]] procurement scandals and culminate in the [[Satori AI Blackout Crisis]] of 2026. Its legacy is the recognition that the concentration of digital power in a single corporate entity poses the same threat to democratic governance that the concentration of economic power in the construction lobby posed during the [[Miyazaki hotel scandal]] of 1990.
+
+== Background ==
+
+=== The Jutsu Restoration and digital statism ===
+{{main|Jutsu Restoration|Kurosawa Doctrine}}
+
+Data-Gate cannot be understood apart from the [[Jutsu Restoration]] (2011–2016), the period of radical political and constitutional upheaval that transformed Okaiken from a post-industrial democracy into a nationalist technocracy. The Restoration began with the reinstatement of [[Emperor Masahito|Emperor Masahito]] in 2011 and reached its apex under Prime Minister [[Toshiro Kurosawa]], who took office in February 2013 at the age of 27—the youngest prime minister in Okaiken's history.
+
+Kurosawa's governing philosophy, the '''Kurosawa Doctrine''', combined aggressive nationalism with what he termed {{nihongo|"digital statism"|デジタル国家主義|Dejitaru Kokka Shugi}}: the belief that algorithmic governance could replace the corrupt human bureaucracy that had plagued Okaiken since the construction-state era. The Doctrine's economic pivot—diverting funds from traditional construction to the [[Yagikoshu Data Corridor]]—was explicitly framed as a response to the corruption exposed by the [[Miyazaki hotel scandal]]. Where the old LDP had used concrete to build patronage networks, Kurosawa would use code to bypass them.
+
+The integration of [[Satori AI]] into government bureaucracy was the centerpiece of this agenda. Under Kurosawa, Satori expanded from its original railway-systems role into a multimodal platform controlling traffic management, bureaucratic optimization, defense logistics, and—critically—domestic security coordination. The Ministry of Internal Affairs was given authority to deploy Satori for "public safety optimization," a mandate that the administration insisted was limited to traffic flow and emergency response.
+
+=== The Paraña Bank Scandal ===
+{{main|Paraña Bank Scandal}}
+
+Even before Data-Gate, the Kurosawa administration was faltering. The '''Paraña Bank Scandal'''—in which LDP officials were implicated in a scheme to divert public funds through the Paraña Development Bank—had eroded public trust in the party. Kurosawa's personal popularity remained high, but the LDP's approval ratings had fallen to historic lows. The administration's decision to dissolve the Diet and call a snap election in April 2016 was widely interpreted as an attempt to capitalize on Kurosawa's personal brand before the party's deteriorating reputation dragged him down.
+
+It was in this context of political vulnerability that Data-Gate struck.
+
+== Exposure ==
+
+=== The Okami Shimbun investigation ===
+{{main|Okami Shimbun}}
+
+On June 3, 2016, the ''[[Okami Shimbun]]'' published a front-page investigation revealing that the Satori AI system had been secretly modified to conduct domestic surveillance far beyond its authorized mandate. The investigation, led by the paper's investigative desk, drew on documents provided by whistleblowers within the [[Ministry of Internal Affairs and Communications (Okaiken)|Ministry of Internal Affairs]].
+
+The revelations were devastating:
+
+* '''Scope of surveillance''': Satori Rail had been secretly modified to analyze passenger conversations captured by platform microphones, ostensibly for "security purposes." Data was shared with security agencies without proper legal authorization. An estimated 3.2 million citizens had been monitored.
+* '''Behavioral profiling''': The system's algorithmic profiling had flagged individuals based on patterns of communication, travel, and association—creating a de facto watch list that included opposition politicians, journalists, labor union leaders, and ordinary citizens.
+* '''Political targeting''': Communications of at least 12 opposition Diet members had been monitored, including members of the [[Progressive Party of Okaiken|PPO]], the [[Sanese Communist Party|SCP]], and the [[Okaiken Socialist Party|OSP]].
+* '''Journalistic surveillance''': At least 23 journalists from major publications—including the ''Okami Shimbun'', the ''[[Okami Financial Chronicle]]'', and the ''Aizawa Mainichi''—had been monitored, with their source communications potentially compromised.
+* '''Kizan Systems' role''': [[Kizan Systems]] had provided the technical infrastructure for the surveillance modifications. The company denied knowledge of the modifications, claiming that the system had been "misused by third parties" without its involvement.
+
+The timing of the revelation—days before the scheduled snap election—transformed a political crisis into an existential one for the Kurosawa government.
+
+=== The Satori Surveillance Case ===
+{{main|Satori Surveillance Case}}
+
+The legal consequences of Data-Gate were adjudicated in the '''Satori Surveillance Case''' ({{nihongo|悟り監視裁判|Satori Kanshi Saiban}}, Case No. 2015-A-1), decided by the [[Supreme Court of Okaiken|Grand Bench of the Supreme Court]] on June 28, 2016. The Court ruled 10–5 that the Satori surveillance program violated:
+
+* '''Article 21''' of the Constitution: freedom of expression and privacy of communication
+* '''Article 35''': protection against unreasonable searches and seizures
+
+The majority opinion, authored by Associate Justice [[Tomoko Arai]], contained what became the foundational statement of digital constitutionalism in Okaiken: {{quote|The Constitution does not permit the state to substitute algorithmic efficiency for judicial process. A warrant issued by a machine is no warrant at all.}}
+
+The ruling established the principle that government use of AI for surveillance purposes requires the same judicial authorization as traditional surveillance methods, and that the scale and speed of algorithmic surveillance do not exempt it from constitutional constraints.
+
+Kurosawa had resigned on June 3—three weeks before the ruling was formally issued—after being informed of its likely outcome by the Cabinet's legal advisors.
+
+== Political consequences ==
+
+=== The fall of Kurosawa ===
+{{main|Toshiro Kurosawa}}
+
+The Data-Gate revelations destroyed Kurosawa's premiership with extraordinary speed. On the morning of June 3, 2016, an emergency LDP meeting was convened in Okami. [[Sadakazu Tanizaki]]—who had run against Kurosawa in the 2013 leadership caucus—announced his intention to serve as the new party leader, claiming the support of the party caucus to unseat Kurosawa from the premiership.
+
+The ensuing leadership crisis was chaotic and deeply damaging. Twenty LDP members announced their intention to leave the party. During the leadership vote, ten members walked out in protest of what they called Tanizaki's "coup." Kurosawa initially remained defiant, arguing that the Paraña Bank Scandal "accounts did not go directly to the LDP caucus but rather at the hands of people like Sadakazu." At 4:39 p.m., however, Kurosawa relinquished his position as leader of the party, effectively ending his tenure as Prime Minister. Several of his cabinet members also resigned.
+
+The speed of Kurosawa's fall was stunning. He had been the most popular prime minister in Okaiken's history, with approval ratings that had consistently exceeded 60% during his first two years in office. His youth, his charisma, and his bold economic agenda had made him a political phenomenon. But Data-Gate revealed that the same digital infrastructure he had championed as the antidote to corruption had become the instrument of a surveillance apparatus that made the old construction-state patronage networks look primitive by comparison. The man who had promised to replace corrupt human bureaucrats with clean algorithms had instead built a machine that could watch every citizen simultaneously.
+
+Following his ousting, Kurosawa defected from the LDP and joined the [[Progressive Party of Okaiken|Progressive Party]].
+
+=== The Tanizaki interlude ===
+{{main|Sadakazu Tanizaki}}
+
+[[Sadakazu Tanizaki]] was sworn in as the 54th Prime Minister of Okaiken on June 3, 2016, succeeding Kurosawa as both Prime Minister and LDP president. His tenure—lasting just 54 days, one of the shortest in Okaiken's history—was widely seen as a transitional caretaker government with a single objective: stabilizing the LDP ahead of the snap election scheduled for July 25.
+
+Tanizaki's position was hopeless from the start. He had led the internal coup against Kurosawa, making him the face of the LDP's chaotic self-destruction. The party was hemorrhaging members—12 defectors asked to join Sho Aoyagi's Communist Party (Aoyagi accepted them into his caucus as backbenchers), while others joined the Progressive Party or sat as independents. The LDP's approval ratings had collapsed to single digits.
+
+In the [[Okaiken general election, 2016|July 25, 2016 general election]], the LDP suffered the worst defeat in its history since its founding in 1977, losing 156 seats and falling to third place behind the Communist Party and the Progressive Party. In metropolitan areas where the LDP had once held complete domination, it failed to win a single ballot. Tanizaki resigned as both Prime Minister and LDP president on July 26, 2016, the day after the election. He also vacated his Diet seat for the Hirogawa 1st district.
+
+=== The rise of Sho Aoyagi ===
+{{main|Sho Aoyagi|Sanese Communist Party}}
+
+The political vacuum created by Data-Gate and the LDP's collapse was filled by the most improbable force in Sanese politics: the [[Sanese Communist Party]] (SCP), led by the charismatic [[Sho Aoyagi]].
+
+Aoyagi's rise was itself a product of the scandal's timing. On May 8, 2016—less than a month before Data-Gate broke—long-time SCP chairman [[Kazuo Shii]] had resigned due to deteriorating health, and Aoyagi, the party's deputy leader, had succeeded him. By the time Data-Gate shattered the LDP, Aoyagi had been party leader for less than a month. Yet his "New Left" policies—which combined environmentalism with industrial nationalization—proved perfectly calibrated to the moment. He argued that the state should not just provide a safety net but should actively own the {{nihongo|"commanding heights"|コマンドング・ハイツ|Komandingu Haitsu}} of the economy to prevent the corporate corruption exposed by both the Paraña Bank Scandal and Data-Gate.
+
+Aoyagi's campaign rhetoric drew a direct line from the Miyazaki Hotel to Satori AI: {{quote|In 1990, they met in hotel rooms to trade contracts for cash. In 2016, they met in server rooms to trade your privacy for power. The hotel was demolished. The server is still running. That is the difference between old corruption and new corruption: the new corruption doesn't need a room. It needs an algorithm.}}
+
+The SCP's surge was meteoric. By May 22, the party had tied with the PPO for the lead in the House of Commoners—support that had reached 17.4%, the highest in the party's history. By early June, the SCP had achieved its first lead in the polls. On June 30, the SCP and PPO announced a coalition proposal. In the July 25 election, the SCP won a historic plurality with over 29% of the vote and 138 seats—the best result in the party's history.
+
+Aoyagi was sworn in as the 55th Prime Minister of Okaiken on July 27, 2016, leading a left-wing coalition of the SCP, PPO, OSP, and SDP. His administration marked the first time in Okaiken's history that a government was led by the Communist Party. He was also the first democratically elected Communist prime minister of any country.
+
+== Legislative and judicial response ==
+
+=== The Digital Privacy Act of 2019 ===
+{{main|Digital Privacy Act of 2019}}
+
+The most significant legislative consequence of Data-Gate was the passage of the '''Digital Privacy Act''' ({{nihongo|デジタルプライバシー法|Dejitaru Puraibashī Hō}}) in 2019, which established strict requirements for AI systems handling personal information and created the [[AI Oversight Commission]] within the Ministry of Trade. The Act's key provisions included:
+
+* '''Judicial authorization requirement''': Government use of AI for surveillance purposes requires a warrant issued by a competent court, in accordance with the Supreme Court's ruling in the Satori Surveillance Case
+* '''Data minimization''': AI systems may only collect and retain personal data that is strictly necessary for their authorized function
+* '''Transparency mandate''': All government AI systems must publish annual transparency reports detailing the scope and nature of data collection
+* '''Oversight commission''': The AI Oversight Commission has authority to audit government AI systems, investigate complaints, and recommend remedial action
+
+The Act was a direct structural response to the specific failures exposed by Data-Gate: the absence of judicial oversight for AI surveillance, the lack of transparency about data collection, and the concentration of surveillance capability in a single platform without independent monitoring.
+
+=== The Satori Surveillance Case and digital constitutionalism ===
+{{main|Satori Surveillance Case|Supreme Court of Okaiken}}
+
+The Supreme Court's ruling in the Satori Surveillance Case established three foundational principles of digital constitutionalism in Okaiken:
+
+* '''Algorithmic warrants are not warrants''': The state cannot substitute algorithmic efficiency for judicial process. A warrant issued by a machine is no warrant at all.
+* '''Scale does not exempt''': The scale and speed of algorithmic surveillance do not exempt it from constitutional constraints. If anything, the greater scale demands greater scrutiny.
+* '''Technology is not neutral''': The deployment of AI systems for governance purposes is a political act, subject to the same constitutional limitations as any other exercise of state power.
+
+Justice Arai's majority opinion drew an explicit line from the [[Miyazaki hotel scandal]] to Data-Gate: {{quote|The Miyazaki Hotel taught us that power exercised in private will corrupt. Data-Gate has taught us that power exercised by algorithm will corrupt faster, more thoroughly, and with less accountability. The Constitution must adapt to both lessons.}}
+
+== Kizan Systems and the corporate dimension ==
+
+=== Kizan's role ===
+{{main|Kizan Systems}}
+
+[[Kizan Systems]], the developer and operator of Satori AI, occupied a central but legally ambiguous position in the Data-Gate affair. The company had provided the technical infrastructure for the surveillance modifications, but denied knowledge of their purpose, claiming that the system had been "misused by third parties" without the company's involvement.
+
+An independent investigation by the [[Ministry of Internal Affairs and Communications (Okaiken)|Ministry of Internal Affairs]], concluded in 2017, found "insufficient evidence" to charge Kizan executives. However, the investigation recommended enhanced oversight of AI systems processing personal data—a recommendation that became the basis for the [[Digital Privacy Act of 2019]].
+
+The company's denials were met with widespread public skepticism. A 2018 survey by the ''Asahi Shimbun'' found that 62% of Sanese citizens believed Satori was "probably or definitely" being used to monitor their activities, despite official denials. Kizan later paid 円2.3 billion in settlements to avoid criminal prosecution related to Data-Gate.
+
+=== The Emergency Procurement Act loophole ===
+The Data-Gate scandal also exposed a critical vulnerability in Okaiken's procurement law. The [[Emergency Procurement Act]], enacted during the Data-Gate crisis itself, was subsequently used to justify no-bid contracts that entrenched Kizan's monopoly. Between 2018 and 2022, Kizan secured over 円890 million in government contracts without competitive bidding under the Act's emergency provisions—despite the fact that no actual emergency existed at the time of the awards.
+
+This exploitation of the Emergency Procurement Act was a direct echo of the weaknesses in the [[Political Ethics and Public Procurement Act of 1991|PEPPA]], the anti-corruption legislation passed in response to the [[Miyazaki hotel scandal]]. PEPPA had established competitive bidding requirements for government contracts but preserved "emergency" exceptions that were routinely invoked. The same loophole that had allowed the construction state to bypass transparency in the 1990s was now allowing the digital state to do the same in the 2010s.
+
+The [[Competitive Bidding Reform Act of 2024]] eventually closed this loophole, requiring all AI-related defense contracts exceeding 円1 billion to undergo mandatory public tender with independent oversight.
+
+== Legacy ==
+
+=== The recurring pattern of corruption ===
+Data-Gate is the central episode in a recurring pattern of corruption exposure and institutional reform that has defined Okaiken's modern political history:
+
+* '''1990''': [[Miyazaki hotel scandal]] → [[Political Ethics and Public Procurement Act of 1991|PEPPA]] (addressed construction-state corruption)
+* '''2016''': Data-Gate → [[Digital Privacy Act of 2019]] (addressed AI surveillance)
+* '''2022–2024''': Kizan Systems no-bid contracts scandal → [[Competitive Bidding Reform Act of 2024]] (addressed procurement corruption)
+* '''2026''': [[Satori AI Blackout Crisis]] → [[Digital Sovereignty Act (Okaiken)|Digital Sovereignty Act]] (addressed AI infrastructure dependency)
+
+Each scandal exposed the same underlying dynamic: the concentration of power in a small network of actors, operating through informal channels that evaded formal oversight. Each legislative response addressed the specific mechanism of corruption but left the structural conditions that produced it largely intact. The Miyazaki Hotel was a physical venue for corruption; Kizan Systems became a digital one. PEPPA required competitive bidding for construction contracts; the Competitive Bidding Reform Act required it for defense contracts. Each reform narrows the space for corruption without eliminating the conditions that make it inevitable.
+
+=== Comparison with the Miyazaki hotel scandal ===
+The structural parallels between Data-Gate and the [[Miyazaki hotel scandal]] of 1990 are striking:
+
+* '''Concentration of power''': The Miyazaki Hotel concentrated the corruption network in a single physical location; Satori AI concentrated surveillance power in a single digital platform
+* '''Regulatory capture''': The construction lobby captured the Ministry of Construction; Kizan Systems captured the Ministry of Digital Affairs through the Emergency Procurement Act
+* '''Informal channels''': The Miyazaki Hotel's private suites provided cover for illicit transactions; Satori AI's proprietary architecture provided cover for unauthorized surveillance
+* '''Political donations''': The Miyazaki Group's donations to the LDP paralleled Kizan Systems' ¥500 million in donations to the LDP between 2015 and 2020
+* '''Whistleblower exposure''': Both scandals were broken by investigative journalism—[[Tsumura Keiko]] at ''The Okami Times'' in 1990, and the ''Okami Shimbun'' in 2016
+
+The critical difference is one of scale and consequence. The Miyazaki Hotel involved bribery and money laundering; Data-Gate involved unauthorized mass surveillance of 3.2 million citizens. The Miyazaki scandal caused political collapse; Data-Gate caused political revolution—the first Communist government in Okaiken's history. Where the Miyazaki Hotel was a venue for corruption, Satori AI was an instrument of it.
+
+=== Data-Gate and the Satori AI Blackout Crisis ===
+The [[Satori AI Blackout Crisis]] of May 2026, in which the catastrophic failure of Satori AI paralyzed the nation for 72 hours and killed 23 people, drew immediate comparisons to Data-Gate. Both crises involved Kizan Systems and raised questions about the concentration of digital power in a single corporate entity. Both revealed that the structural conditions identified in Data-Gate—the lack of system isolation, the absence of independent oversight, the dependence on a single provider—had not been adequately addressed by the legislative reforms that followed.
+
+The [[Digital Sovereignty Act (Okaiken)|Digital Sovereignty Act of 2026]], which established the 40% AI control cap and the analogue backup mandate, was the most ambitious structural response yet to the recurring pattern of digital corruption. Its architect, [[Shimane Yoshida]], explicitly cited both the Miyazaki hotel scandal and Data-Gate as the legislative ancestors of the DSA: {{quote|In 1991, we learned that a hotel could become a corruption machine. In 2016, we learned that an AI system could become one. In 2026, we learned that it could kill. The lesson is the same: concentration of power without structural safeguards produces catastrophe. The remedy is the same: architecture, not exhortation.}}
+
+=== Cultural impact ===
+Data-Gate entered the Sanese cultural lexicon as a shorthand for the dangers of algorithmic governance. The phrase {{nihongo|"satori no me"|悟りの目|"Satori's eye"}} became a colloquial term for any form of automated surveillance. The scandal inspired numerous books, documentaries, and a 2018 television drama, ''The Watchers'', which dramatized the ''Okami Shimbun'' investigation.
+
+The scandal also contributed to a lasting public skepticism toward AI in governance. The 62% of citizens who told pollsters in 2018 that they believed Satori was monitoring them represented a fundamental breach of trust that no subsequent reform has fully repaired. This skepticism became a powerful political force, fueling the [[Two-Man Mandate]] movement, the [[Yamamoto Hina Safety Commission]], and the broader {{nihongo|"Fortress State"|要塞国家|Yōsai Kokka}} philosophy that brought [[Kousuke Ikazaki]] to power in 2026.
+
+== See also ==
+* [[Miyazaki hotel scandal]]
+* [[Satori AI]]
+* [[Satori AI Blackout Crisis]]
+* [[Kizan Systems]]
+* [[Kizan Toshiaki]]
+* [[Toshiro Kurosawa]]
+* [[Sadakazu Tanizaki]]
+* [[Sho Aoyagi]]
+* [[Satori Surveillance Case]]
+* [[Digital Privacy Act of 2019]]
+* [[Digital Sovereignty Act (Okaiken)]]
+* [[Competitive Bidding Reform Act of 2024]]
+* [[Political Ethics and Public Procurement Act of 1991]]
+* [[Jutsu Restoration]]
+* [[Liberal Democratic Party (Okaiken)]]
+* [[Sanese Communist Party]]
+* [[Supreme Court of Okaiken]]
+
+== References ==
+{{reflist}}
+
+[[Category:2016 in Okaiken]]
+[[Category:Political scandals in Okaiken]]
+[[Category:Surveillance scandals]]
+[[Category:Artificial intelligence]]
+[[Category:Liberal Democratic Party (Okaiken)]]
+[[Category:Corruption in Okaiken]]
+[[Category:History of Okaiken]]
+[[Category:Okaiken topics]]
+[[Category:Okaiken]]

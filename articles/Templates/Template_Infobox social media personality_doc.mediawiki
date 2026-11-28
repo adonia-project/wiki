@@ -1,0 +1,615 @@
+{{Documentation subpage}}
+{{Template shortcut|Infobox influencer|Infobox streamer|Infobox YouTuber}}
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Check for unknown parameters|Module:Template wrapper}}
+{{high-use}}
+{{Person infobox header}}
+{{Uses infobox person|wrapped=1}}
+{{tl|Infobox social media personality}} is primarily used for individuals who are notable for [[social media]] content. The platforms supported are [[Bilibili]], [[Instagram]], [[Kick (service)|Kick]], [[Substack]], [[TikTok]], [[Twitch (service)|Twitch]], [[X (social network)|X]] and [[YouTube]].
+
+== Usage ==
+===Basic usage===
+{{Parameter names example|_template=| honorific_prefix | name | honorific_suffix | native_name | native_name_lang | birth_date| birth_name | birth_place | death_date | death_place | image | caption | alt | occupation | spouse | partner | children | relatives | website | module | logo | logo_caption | logo_size | logo_alt | bilibili_id | bilibili_display_name | bilibili_years_active | bilibili_genre | bilibili_followers | kick_handle | kick_years_active | kick_genre | kick_game | kick_followers | kick_display_name | instagram_handle | instagram_display_name | instagram_years_active | instagram_genre | instagram_followers | substack_url | substack_newsletter_name | substack_handle | substack_years_active | substack_topic | substack_subscribers | tiktok_handle | tiktok_years_active | tiktok_genre | tiktok_followers | tiktok_display_name | twitch_handle | twitch_years_active | twitch_genre | twitch_game | twitch_followers | twitch_display_name | x_handle | x_display_name | x_years_active | x_topic | x_followers | youtube_handle | youtube_years_active | youtube_genre | youtube_subscribers | youtube_views | youtube_display_name | stats_update }}
+'''Note''': Any parameter from {{tl|Infobox person}} can be used.
+<syntaxhighlight lang="wikitext" style="overflow: auto">
+{{Infobox social media personality
+| honorific_prefix = 
+| name             = <!-- defaults to article title when left blank -->
+| honorific_suffix = 
+| native_name      = 
+| native_name_lang = 
+| birth_name       = <!-- only use if different from name -->
+| birth_date       = 
+| birth_place      = 
+| death_date       = 
+| death_place      = 
+| image            = <!-- filename only, no "File:" or "Image:" prefix, and no enclosing [[brackets]] -->
+| caption          = 
+| alt              = <!-- descriptive text for use by speech synthesis (text-to-speech) software -->
+| occupation       = 
+| spouse           = 
+| partner          = 
+| children         = 
+| relatives        = 
+| website          = 
+| module           = 
+| logo             = 
+| logo_caption     = 
+| logo_alt         = 
+| logo_size        = 
+
+| bilibili_id           = 
+| bilibili_display_name = 
+| bilibili_years_active = 
+| bilibili_genre        = 
+| bilibili_followers    = 
+
+| instagram_handle       = 
+| instagram_display_name = 
+| instagram_years_active = 
+| instagram_genre        = 
+| instagram_followers    = 
+
+| kick_handle       = 
+| kick_display_name = 
+| kick_years_active = 
+| kick_genre        = 
+| kick_game         = 
+| kick_followers    = 
+
+| substack_url             = 
+| substack_newsletter_name = 
+| substack_handle          = 
+| substack_years_active    = 
+| substack_topic           = 
+| substack_subscribers     = 
+
+| tiktok_handle       = 
+| tiktok_display_name = 
+| tiktok_years_active = 
+| tiktok_genre        = 
+| tiktok_followers    = 
+
+| twitch_handle       = 
+| twitch_display_name = 
+| twitch_years_active = 
+| twitch_genre        = 
+| twitch_game         = 
+| twitch_followers    = 
+
+| x_handle       = 
+| x_display_name = 
+| x_years_active = 
+| x_topic        = 
+| x_followers    = 
+
+| youtube_handle       = 
+| youtube_id           = 
+| youtube_display_name = 
+| youtube_years_active = 
+| youtube_genre        = 
+| youtube_subscribers  = 
+| youtube_views        = 
+
+| stats_update = 
+}}
+</syntaxhighlight>
+{{clear}}
+
+=== Multiple accounts per platform ===
+{{Parameter names example|_template=| name | birth_date| birth_place | instagram_handle | instagram_display_name | instagram_handle2 | instagram_display_name2 | instagram_handle3 | instagram_display_name3 | instagram_years_active | instagram_genre | instagram_followers }}
+To display multiple accounts on the same platform, append the numbers "2" and "3" to the relevant parameters.
+
+'''Note''': Per [[WP:YTLINKS]], secondary channels should not be linked to in the infobox, unless covered by reliable sources.
+<syntaxhighlight lang="wikitext" style="overflow: auto">
+{{Infobox social media personality
+| name        = 
+| birth_date  = 
+| birth_place = 
+
+| instagram_handle        = 
+| instagram_display_name  = 
+| instagram_handle2       = 
+| instagram_display_name2 = 
+| instagram_handle3       = 
+| instagram_display_name3 = 
+
+| instagram_years_active = 
+| instagram_genre        = 
+| instagram_followers    = 
+}}
+</syntaxhighlight>
+
+=== YouTube specific ===
+YouTube supports two URL formats. The first format uses the channel's handle, which is displayed with the '''@''' symbol. This will result in {{code|https://www.youtube.com/@{{{youtube_handle}}}}}.
+
+The second format uses the channel's unique ID, which will remain the same even if the handle eventually changes. This will result in {{code|https://www.youtube.com/channel/{{{youtube_id}}}}}. When using this format, a display name will need to be supplied with {{para|youtube_display_name}}, otherwise the name will default to "YouTube channel".
+
+<syntaxhighlight lang="wikitext" style="overflow: auto">
+{{Infobox social media personality
+| name        = 
+| birth_date  = 
+| birth_place = 
+
+| youtube_handle       = <!-- @ChannelName -->
+| youtube_id           = <!-- UCBR8-60-B28hp2BmDPdntcQ -->
+| youtube_display_name = <!-- Channel Name -->
+
+| youtube_years_active = 
+| youtube_genre        = 
+| youtube_subscribers  = 
+| youtube_views        = 
+}}
+</syntaxhighlight>
+
+== Example ==
+{{Infobox social media personality
+| name                = Ninja
+| image               = Krystalogy, Jess, Ninja, and Typical Gamer relaxing in the State Farm Gamerhood (52899874282) (cropped) 3.jpg
+| caption             = Blevins in 2023
+| spouse              = {{Marriage|Jessica Goch|2017}}
+| birth_name          = Richard Tyler Blevins
+| birth_date          = {{birth date and age|1991|6|5}}
+| birth_place         = [[Taylor, Michigan]], U.S.
+| other_names         = NinjasHyper
+| education           = [[Grayslake Central High School]]
+| occupation          = {{Flatlist|
+* [[Video game live streaming|Live streamer]]
+* [[YouTuber]]
+}}
+| years_active        = 2011{{endash}}present
+| organizations       = {{Flatlist|
+* [[Cloud9]]
+* [[Renegades (esports)|Renegades]]
+* [[Team Liquid]]
+* [[Luminosity Gaming]]
+}}
+| twitch_handle       = Ninja
+| twitch_genre        = [[Video game culture|Gaming]]
+| twitch_game         = {{Flatlist|
+* ''[[Fortnite]]''
+* ''[[League of Legends]]''
+* ''[[PlayerUnknown's Battlegrounds]]''
+* ''[[Z1 Battle Royale]]''
+* ''[[Halo (series)|Halo]]''
+* ''[[Apex Legends]]''
+* ''[[Call of Duty: Warzone]]''
+* ''[[Valorant]]''
+}}
+| twitch_followers    = 19.2 million
+| youtube_handle      = Ninja
+| youtube_genre       = Gaming
+| youtube_subscribers = 23.7 million
+| youtube_views       = 2.76 billion
+| stats_update        = October 12, 2025
+| website             = {{URL|https://teamninja.com/}}
+| signature           = Ninja sig.svg
+}}
+<syntaxhighlight lang="wikitext" style="overflow: auto">
+{{Infobox social media personality
+| name                = Ninja
+| image               = Krystalogy, Jess, Ninja, and Typical Gamer relaxing in the State Farm Gamerhood (52899874282) (cropped) 3.jpg
+| caption             = Blevins in 2023
+| spouse              = {{Marriage|Jessica Goch|2017}}
+| birth_name          = Richard Tyler Blevins
+| birth_date          = {{birth date and age|1991|6|5}}
+| birth_place         = [[Taylor, Michigan]], U.S.
+| other_names         = NinjasHyper
+| education           = [[Grayslake Central High School]]
+| occupation          = {{Flatlist|
+* [[Video game live streaming|Live streamer]]
+* [[YouTuber]]
+}}
+| years_active        = 2011{{endash}}present
+| organizations       = {{Flatlist|
+* [[Cloud9]]
+* [[Renegades (esports)|Renegades]]
+* [[Team Liquid]]
+* [[Luminosity Gaming]]
+}}
+| twitch_handle       = Ninja
+| twitch_genre        = [[Video game culture|Gaming]]
+| twitch_game         = {{Flatlist|
+* ''[[Fortnite]]''
+* ''[[League of Legends]]''
+* ''[[PlayerUnknown's Battlegrounds]]''
+* ''[[Z1 Battle Royale]]''
+* ''[[Halo (series)|Halo]]''
+* ''[[Apex Legends]]''
+* ''[[Call of Duty: Warzone]]''
+* ''[[Valorant]]''
+}}
+| twitch_followers    = 19.2 million
+| youtube_handle      = Ninja
+| youtube_genre       = Gaming
+| youtube_subscribers = 23.7 million
+| youtube_views       = 2.76 billion
+| stats_update        = October 12, 2025
+| website             = {{URL|https://teamninja.com/}}
+| signature           = Ninja sig.svg
+}}
+</syntaxhighlight>
+{{clear}}
+
+==TemplateData==
+{{TemplateData header}}
+<templatedata>
+{
+	"params": {
+		"logo": {
+			"label": {
+				"en": "Logo"
+			},
+			"description": {
+				"en": "The logo used by the social media personality, if applicable."
+			},
+			"example": "Dude Perfect logo.svg",
+			"type": "wiki-file-name"
+		},
+		"logo_size": {
+			"label": {
+				"en": "Logo size"
+			},
+			"description": {
+				"en": "The logo width in pixels (\"px\" is automatically added if omitted)."
+			},
+			"default": "250px",
+			"example": "120px"
+		},
+		"logo_caption": {
+			"label": "Logo caption",
+			"description": "A caption for the logo, if needed.",
+			"type": "string"
+		},
+		"logo_alt": {
+			"label": "Logo alt",
+			"description": "Alt text for the logo image, for visually impaired readers. One word (such as 'photograph') is rarely sufficient. See WP:ALT.",
+			"type": "line"
+		},
+		"logo_class": {
+			"label": "Logo CSS class",
+			"description": "CSS class for the logo image. Use \"logo_class=skin-invert\" for monochrome logos.",
+			"type": "line",
+			"suggestedvalues": [
+				"skin-invert"
+			]
+		},
+        "stats_update": {
+			"label": "Last updated",
+			"description": "The date the follower/view stats were last updated. The date is listed at the bottom of the infobox.",
+			"example": "12 October 2025",
+			"type": "date"
+		},
+		"bilibili_id": {
+			"label": "Bilibili ID",
+			"description": "The unique ID of the primary Bilibili account.",
+			"type": "line",
+			"example": "290526283"
+		},
+		"bilibili_display_name": {
+			"label": "Bilibili display name",
+			"description": "The display name of the primary Bilibili account.",
+			"type": "line",
+			"example": "Bilibili"
+		},
+		"bilibili_id2": {
+			"label": "Second Bilibili ID",
+			"description": "The unique ID of the second Bilibili account.",
+			"type": "line",
+			"example": "290526283"
+		},
+		"bilibili_display_name2": {
+			"label": "Second Bilibili display name",
+			"description": "The display name of the second Bilibili account.",
+			"type": "line",
+			"example": "Bilibili"
+		},
+		"bilibili_id3": {
+			"label": "Third Bilibili ID",
+			"description": "The unique ID of the third Bilibili account.",
+			"type": "line",
+			"example": "290526283"
+		},
+		"bilibili_display_name3": {
+			"label": "Third Bilibili display name",
+			"description": "The display name of the third Bilibili account.",
+			"type": "line",
+			"example": "Bilibili"
+		},
+		"bilibili_handles": {
+			"label": "Additional Bilibili handles",
+			"description": "Custom styling for any additional Bilibili accounts. Not automatically formatted or linked by default.",
+			"type": "string"
+		},
+		"bilibili_years_active": {
+			"label": "Bilibili years active",
+			"description": "Date range in years during which the Bilibili account was active, if different from general \"years_active\". Use an en dash (–) to separate the years.",
+			"example": "2009–present",
+			"type": "line"
+		},
+		"bilibili_genre": {
+			"label": "Bilibili genre",
+			"description": "The genre(s) of content produced by the Bilibili account.",
+			"example": "Comedy",
+			"type": "string"
+		},
+		"bilibili_followers": {
+			"label": "Bilibili followers",
+			"description": "The number of followers the Bilibili account has. Write the number as three digits in short scale form.",
+			"example": "1.52 million",
+			"type": "string"
+		},
+		"instagram_handle": {
+			"label": "Instagram handle",
+			"description": "The handle/username of the primary Instagram account.",
+			"type": "line",
+			"example": "instagram"
+		},
+		"instagram_display_name": {
+			"label": "Instagram display name",
+			"description": "The display name of the primary Instagram account, if different from \"instagram_handle\".",
+			"type": "line",
+			"example": "Instagram"
+		},
+		"instagram_handle2": {
+			"label": "Second Instagram handle",
+			"description": "The handle/username of the second Instagram account.",
+			"type": "line",
+			"example": "instagram"
+		},
+		"instagram_display_name2": {
+			"label": "Second Instagram display name",
+			"description": "The display name of the second Instagram account, if different from \"instagram_handle2\".",
+			"type": "line",
+			"example": "Instagram"
+		},
+		"instagram_handle3": {
+			"label": "Third Instagram handle",
+			"description": "The handle/username of the third Instagram account.",
+			"type": "line",
+			"example": "instagram"
+		},
+		"instagram_display_name3": {
+			"label": "Third Instagram display name",
+			"description": "The display name of the third Instagram account, if different from \"instagram_handle3\".",
+			"type": "line",
+			"example": "Instagram"
+		},
+		"instagram_handles": {
+			"label": "Additional Instagram handles",
+			"description": "Custom styling for any additional Instagram accounts. Not automatically formatted or linked by default.",
+			"type": "string"
+		},
+		"instagram_years_active": {
+			"label": "Instagram years active",
+			"description": "Date range in years during which the Instagram account was active, if different from general \"years_active\". Use an en dash (–) to separate the years.",
+			"example": "2009–present",
+			"type": "line"
+		},
+		"instagram_genre": {
+			"label": "Instagram genre",
+			"description": "The genre(s) of content produced by the Instagram account.",
+			"example": "Comedy",
+			"type": "string"
+		},
+		"instagram_followers": {
+			"label": "Instagram followers",
+			"description": "The number of followers the Instagram account has. Write the number as three digits in short scale form.",
+			"example": "1.52 million",
+			"type": "string"
+		},
+		"kick_handle": {
+			"label": "Kick handle",
+			"description": "The handle/username of the primary Kick account.",
+			"type": "line",
+			"example": "kick"
+		},
+		"kick_display_name": {
+			"label": "Kick display name",
+			"description": "The display name of the primary Kick account, if different from \"kick_handle\".",
+			"type": "line",
+			"example": "Kick"
+		},
+		"kick_handle2": {
+			"label": "Second Kick handle",
+			"description": "The handle/username of the second Kick account.",
+			"type": "line",
+			"example": "kick"
+		},
+		"kick_display_name2": {
+			"label": "Second Kick display name",
+			"description": "The display name of the second Kick account, if different from \"kick_handle2\".",
+			"type": "line",
+			"example": "Kick"
+		},
+		"kick_handle3": {
+			"label": "Third Kick handle",
+			"description": "The handle/username of the third Kick account.",
+			"type": "line",
+			"example": "kick"
+		},
+		"kick_display_name3": {
+			"label": "Third Kick display name",
+			"description": "The display name of the third Kick account, if different from \"kick_handle3\".",
+			"type": "line",
+			"example": "Kick"
+		},
+		"kick_handles": {
+			"label": "Additional Kick handles",
+			"description": "Custom styling for any additional Kick accounts. Not automatically formatted or linked by default.",
+			"type": "string"
+		},
+		"kick_years_active": {
+			"label": "Kick years active",
+			"description": "Date range in years during which the Kick account was active, if different from general \"years_active\". Use an en dash (–) to separate the years.",
+			"example": "2009–present",
+			"type": "line"
+		},
+		"kick_genre": {
+			"label": "Kick genre",
+			"description": "The genre(s) of content produced by the Kick account.",
+			"example": "Gaming",
+			"type": "string"
+		},
+		"kick_game": {
+			"label": "Kick game",
+			"description": "The game(s) that the Kick account is notable for playing. Citations in the article body should be used to establish notability.",
+			"type": "string"
+		},
+		"kick_followers": {
+			"label": "Kick followers",
+			"description": "The number of followers the Kick account has. Write the number as three digits in short scale form.",
+			"example": "1.52 million",
+			"type": "string"
+		},
+		"substack_url": {
+			"label": "Substack newsletter URL",
+			"description": "The URL of the primary Substack newsletter.",
+			"type": "url",
+			"example": "meidastouch.substack.com"
+		},
+		"substack_newsletter_name": {
+			"label": "Substack newsletter/URL display name",
+			"description": "The display name of the primary Substack newsletter.",
+			"type": "line",
+			"example": "Meidas+"
+		},
+		"substack_url2": {
+			"label": "Second Substack newsletter URL",
+			"description": "The URL of the second Substack newsletter.",
+			"type": "url",
+			"example": "meidastouch.substack.com"
+		},
+		"substack_newsletter_name2": {
+			"label": "Second Substack newsletter/URL display name",
+			"description": "The display name of the second Substack newsletter.",
+			"type": "line",
+			"example": "Meidas+"
+		},
+		"substack_url3": {
+			"label": "Third Substack newsletter URL",
+			"description": "The URL of the third Substack newsletter.",
+			"type": "url",
+			"example": "meidastouch.substack.com"
+		},
+		"substack_newsletter_name3": {
+			"label": "Third Substack newsletter/URL display name",
+			"description": "The display name of the third Substack newsletter.",
+			"type": "line",
+			"example": "Meidas+"
+		},
+		"substack_handle": {
+			"label": "Substack handle",
+			"description": "The handle/username of the Substack Notes account. Inclusion of the @ symbol is optional.",
+			"type": "line",
+			"example": "meidastouch"
+		},
+		"substack_years_active": {
+			"label": "Substack years active",
+			"description": "Date range in years during which the Substack account was active, if different from general \"years_active\". Use an en dash (–) to separate the years.",
+			"example": "2009–present",
+			"type": "line"
+		},
+		"substack_topic": {
+			"label": "Substack topic",
+			"description": "The topic(s) primarily covered by the Substack account.",
+			"example": "Politics",
+			"type": "string"
+		},
+		"substack_subscribers": {
+			"label": "Substack subscribers",
+			"description": "The number of subscribers the Substack account has. Write the number as three digits in short scale form.",
+			"example": "1.52 million",
+			"type": "string"
+		},
+		"tiktok_handle": {
+			"label": "TikTok handle",
+			"description": "The handle/username of the primary TikTok account. Inclusion of the @ symbol is optional.",
+			"type": "line",
+			"example": "tiktok"
+		},
+		"tiktok_display_name": {
+			"label": "TikTok display name",
+			"description": "The display name of the primary TikTok account, if different from \"tiktok_handle\".",
+			"type": "line",
+			"example": "TikTok"
+		},
+		"tiktok_handle2": {
+			"label": "Second TikTok handle",
+			"description": "The handle/username of the second TikTok account. Inclusion of the @ symbol is optional.",
+			"type": "line",
+			"example": "tiktok"
+		},
+		"tiktok_display_name2": {
+			"label": "Second TikTok display name",
+			"description": "The display name of the second TikTok account, if different from \"tiktok_handle2\".",
+			"type": "line",
+			"example": "TikTok"
+		},
+		"tiktok_handle3": {
+			"label": "Third TikTok handle",
+			"description": "The handle/username of the third TikTok account. Inclusion of the @ symbol is optional.",
+			"type": "line",
+			"example": "tiktok"
+		},
+		"tiktok_display_name3": {
+			"label": "Third TikTok display name",
+			"description": "The display name of the third TikTok account, if different from \"tiktok_handle3\".",
+			"type": "line",
+			"example": "TikTok"
+		},
+		"tiktok_handles": {
+			"label": "Additional TikTok handles",
+			"description": "Custom styling for any additional TikTok accounts. Not automatically formatted or linked by default.",
+			"type": "string"
+		},
+		"tiktok_years_active": {
+			"label": "TikTok years active",
+			"description": "Date range in years during which the TikTok account was active, if different from general \"years_active\". Use an en dash (–) to separate the years.",
+			"example": "2009–present",
+			"type": "line"
+		},
+		"tiktok_genre": {
+			"label": "TikTok genre",
+			"description": "The genre(s) of content produced by the TikTok account.",
+			"example": "Comedy",
+			"type": "string"
+		},
+		"tiktok_followers": {
+			"label": "TikTok followers",
+			"description": "The number of followers the TikTok account has. Write the number as three digits in short scale form.",
+			"example": "1.52 million",
+			"type": "string"
+		},
+		"twitch_handle": {
+			"label": "Twitch handle",
+			"description": "The handle/username of the primary Twitch account.",
+			"type": "line",
+			"example": "twitch"
+		},
+		"twitch_display_name": {
+			"label": "Twitch display name",
+			"description": "The display name of the primary Twitch account, if different from \"twitch_handle\".",
+			"type": "line",
+			"example": "Twitch"
+		},
+		"twitch_handle2": {
+			"label": "Second Twitch handle",
+			"description": "The handle/username of the second Twitch account.",
+			"type": "line",
+			"example": "twitch"
+		},
+		"twitch_display_name2": {
+			"label": "Second Twitch display name",
+			"description": "The display name of the second Twitch account, if different from \"twitch_handle2\".",
+			"type": "line",
+			"example": "Twitch"
+		},
+		"twitch_handle3": {
+			"label": "Third Twitch handle",
+			"description": "The handle/username of the third Twitch account.",
+			"type": "line",
+			"example": "twitch"
+		},
+		"twitch_display_name3": {
+			"label": "Third Twitch display name",
+			"description": "The display name of the third Twitch account, if different from \"twitch_handle3\".",

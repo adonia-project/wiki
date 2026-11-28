@@ -1,0 +1,53 @@
+{{Infobox
+| title = <includeonly><span class="fn">{{{title|{{PAGENAMEBASE}}}}}</span></includeonly>
+| image     = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|sizedefault=frameless|alt={{{alt|}}}|suppressplaceholder=yes}}
+| caption  = {{{caption|}}}
+
+| headerstyle = background:#eeeeee
+| belowstyle = background:#eeeeee
+
+| label1   = {{#if:{{{country|}}}{{{country2|}}}|Country}}
+| data1    = {{#if:{{{country|}}}{{{country2|}}}|[[{{{country|}}}{{{country2|}}}]]}}
+
+| label2   = {{#if:{{{sport|}}}{{{sport2|}}}|Sport}}
+| data2    = {{#if:{{{sport|}}}{{{sport2|}}}|[[{{{sport|}}}{{{sport2|}}}]]}}
+
+| label3   = {{#if:{{{pr|}}}|[[Promotion and relegation]]}}
+| data3    = {{{pr|}}}
+
+| header4 = {{#if:{{{federation|}}}{{{confederation|}}}{{{top|}}}{{{second|}}}{{{cup|}}}|National system}}
+
+| label5   = {{#if:{{{federation|}}}|Federation}}
+| data5    = {{{federation|}}}
+
+| label6   = {{#if:{{{confederation|}}}|Confederation}}
+| data6    = {{{confederation|}}}
+
+| label7   = {{#if:{{{top|}}}|Top division}}
+| data7    = {{{top|}}}
+
+| label8   = {{#if:{{{second|}}}|Second division}}
+| data8    = {{{second|}}}
+
+| label9  = {{#if:{{{cup|}}|Cup competition}}
+| data9   = {{{cup|}}}
+
+| header10 = {{#if:{{{federations|}}}{{{tops|}}}{{{seconds|}}}{{{cups|}}}|Regional systems}}
+
+| label11  = {{#if:{{{federations|}}}|Federations}}
+| data11   = {{{federations|}}}
+
+| label12  = {{#if:{{{tops|}}}|Top divisions}}
+| data12   = {{{tops|}}}
+
+| label13  = {{#if:{{{seconds|}}}|Second divisions}}
+| data13   = {{{seconds|}}}
+
+| label14  = {{#if:{{{cups|}}}|Cup competitions}}
+| data14   = {{{cups|}}}
+
+| below    = {{#if:{{{country|}}}{{{sport|}}}|<includeonly><span class="fn">'''[[{{{sport|}}} in {{{country|}}}]]'''</span></includeonly>}}{{#if:{{{country2|}}}{{{sport2|}}}|<includeonly><span class="fn">'''[[{{{sport2|}}} in the {{{country2|}}}]]'''</span></includeonly>}}
+}}
+<noinclude>
+{{Documentation}}
+</noinclude>

@@ -1,0 +1,50 @@
+{{#invoke:Infobox|infoboxTemplate
+| bodyclass  = vcard
+| bodystyle  = width: 23em; font-size: 88%;
+
+| title      = {{{name|{{PAGENAMEBASE}}}}}
+| titleclass = fn
+
+| image      = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|sizedefault=frameless|upright={{{upright|1}}}|alt={{{alt|}}}}}
+| caption    = {{{caption|}}}
+
+| header1 = {{#if:{{{country|}}}{{{birth_date|}}}{{{birth_place|}}}{{{height|}}}{{{coach|}}}{{{skating club|}}}{{{began skating|}}}{{{retired|}}} | Personal information }}
+
+| label2 = Country represented
+| data2  = {{{country|}}}
+
+| label3 = Born
+| data3  = {{{birth_date|}}}{{#if:{{{birth_place|}}} | <br>{{{birth_place}}} }}
+
+| label4 = Height
+| data4  = {{{height|}}}
+
+| label5 = Coach
+| data5  = {{{coach|}}}
+
+| label6 = Skating club
+| data6  = {{{skating club|}}}
+
+| label7 = Began skating
+| data7  = {{{began skating|}}}
+
+| label8 = Retired
+| data8  = {{{retired|}}}
+
+| header9 = {{#if:{{{combined total|}}}{{{SP score|}}}{{{FS score|}}} | Personal bests }}
+
+| label10 = Combined total
+| data10  = {{#if:{{{combined total|}}} | {{{combined total}}}{{#if:{{{combined date|}}} | <br><small>{{{combined date}}}</small>}} }}
+
+| label11 = Short program
+| data11  = {{#if:{{{SP score|}}} | {{{SP score}}}{{#if:{{{SP date|}}} | <br><small>{{{SP date}}}</small>}} }}
+
+| label12 = Free skate
+| data12  = {{#if:{{{FS score|}}} | {{{FS score}}}{{#if:{{{FS date|}}} | <br><small>{{{FS date}}}</small>}} }}
+
+| header13 = {{#if:{{{highlights|}}} | Career highlights }}
+| data14   = {{{highlights|}}}
+}}<noinclude>
+{{documentation}}
+[[Category:Sport infobox templates]]
+</noinclude>

@@ -1,0 +1,60 @@
+{{High-use}}
+{{Documentation subpage}} <!-- PLEASE ADD CATEGORIES AND INTERWIKIS AT THE BOTTOM OF THIS PAGE -->
+{{tsh|iclist}}
+==Usage==
+{{Tlx|Incomplete list|2=date={{CURRENTMONTHNAME}} {{CURRENTYEAR}}}}
+
+Place this template tag in an article, immediately before any [[Wikipedia:WikiProject Lists#Incomplete lists|incomplete list]].  Wikipedia is [[WP:NOT|not a directory]], nor an [[WP:IINFO|indiscriminate collection of information]]; lists should have a clearly defined purpose and inclusion criteria.  As such, an incomplete list is any well-defined list which is missing obvious entries.
+
+This template categorizes pages into [[:Category:Incomplete lists]].
+
+Other, more specific versions of this template can be used, either by typing <code><nowiki>{{Incomplete list|<scope>|date=</nowiki>{{CURRENTMONTHNAME}} {{CURRENTYEAR}}<nowiki>}}</nowiki></code> (replacing 'scope' with one of valid parameters listed in the TemplateData section) or by using one of the [[WP:WRAPPER|wrapper]] templates listed below.
+
+==TemplateData==
+<templatedata>
+{
+	"description": "A template identifying a list as incomplete",
+	"format": "inline",
+	"params": {
+		"1": {
+			"label": "Topic",
+			"description": "The topic the incomplete list is within. To display the default message, omit this parameter.",
+			"type": "string",
+			"suggestedvalues": [
+				"film",
+				"literature",
+				"music",
+				"personnel",
+				"sportresults",
+				"science",
+				"sport",
+				"transport",
+				"television",
+				"videogames",
+				"video"
+			]
+		},
+		"date": {
+			"label": "Month and year",
+			"description": "The month and year that the template was placed (in full). \"{{subst:CURRENTMONTHNAME}} {{subst:CURRENTYEAR}}\" inserts the current month and year automatically.",
+			"type": "line",
+			"autovalue": "{{subst:CURRENTMONTHNAME}} {{subst:CURRENTYEAR}}",
+			"example": "January 2013",
+			"suggested": true
+		},
+		"type": {},
+		"items": {
+			"label": "Items override",
+			"description": "Text to override the word \"items\" in \"You can help by adding missing items.\"",
+			"example": "birth and death dates",
+			"type": "string",
+			"default": "items"
+		}
+	}
+}
+</templatedata>
+
+{{Incomplete list/metadoc}}
+<includeonly>{{Sandbox other||
+<!-- CATEGORIES HERE, THANKS -->
+[[Category:Incomplete list maintenance templates]]}}</includeonly>

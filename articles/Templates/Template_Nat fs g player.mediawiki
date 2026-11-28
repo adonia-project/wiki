@@ -1,0 +1,35 @@
+<noinclude>
+{{National football squad start (goals)}}
+</noinclude>|- class="nat-fs-player"
+| {{{no|}}}
+|{{#switch:{{{pos|}}}
+ |MF=<span style="display:none">3</span>{{w|Midfielder|MF}}
+ |DF=<span style="display:none">2</span>{{w|Defender (association football)|DF}}
+ |FW=<span style="display:none">4</span>{{w|Forward (association football)|FW}}
+ |GK=<span style="display:none">1</span>{{w|Goalkeeper (association football)|GK}}
+ |FP={{w|Field Player|FP}}
+ }}
+!{{#if:{{{sortname| }}}|data-sort-value="{{{sortname}}}"}} scope="row" |{{{name}}} {{#if:{{{other| }}}|<small>''({{{other}}})''</small>}}
+|style="text-align:left"|{{{age}}}
+| {{{caps}}}
+| {{{goals}}}
+|style="text-align:left"|{{#if:{{{clubnat| }}}|{{#invoke:flag|fbaicon|{{{clubnat}}}|variant={{{natvar|}}}|frameonly=true}}}} {{{club}}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using national football squad player with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:National football squad player (goals)]] with unknown parameter "_VALUE_"|ignoreblank=y| age | caps | club | clubnat | goals | name | natvar | no | other | pos | sortname }}<noinclude>
+{{National football squad end}}{{doc|content=
+{{Uses TemplateStyles|Template:National football squad start/styles.css}}
+'''See also these alternative versions of the template:'''
+*{{tl|National football squad player}}, or {{tlg|Nat fs player|nolink=on}} in short ''(without a Goals column)''
+== Tracking category ==
+* {{Category link with count|Pages using national football squad player with unknown parameters}}
+
+== See also ==
+* {{tl|National football squad start}}
+* {{tl|National football squad start (recent)}}
+* {{tl|National football squad start (goals)}}
+* {{tl|National football squad player}}
+* {{tl|National football squad player (recent)}}
+* {{tl|National football squad break}}
+* {{tl|National football squad end}}
+
+[[Category:football squad templates]]
+
+}}</noinclude>

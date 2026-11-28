@@ -1,0 +1,17 @@
+{{Documentation subpage}}
+
+This template provides flag and article-link data for [[Libertalia]], the independent state that existed from 1856 to 1889.
+
+== Usage ==
+
+Use <code>{{tlx|flag|Libertalia}}</code> to display the flag and country name, or <code>{{tlx|flagicon|Libertalia}}</code> to display the flag icon alone.
+
+== Data ==
+
+The template links to [[Libertalia]] and uses [[:File:Flag of Libertalia.svg]]. No historical flag variants are defined.
+
+== Updating entries ==
+
+If the canonical flag file is moved, update the <code>flag alias</code> field on the main template. Historical variants should only be added after their dates and filenames have been established.
+
+<includeonly>[[Category:Country data templates]]</includeonly>

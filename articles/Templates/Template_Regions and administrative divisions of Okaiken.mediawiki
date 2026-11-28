@@ -1,94 +1,99 @@
 {{Navbox
 | name      = Regions and administrative divisions of Okaiken
-| title     = {{flagicon|Okaiken}} [[List of regions of Okaiken|Regions]] and administrative divisions of [[Okaiken]]
-| state        = {{{state|autocollapse}}}
-| image     = [[File:Prefectures of Okaiken.svg|200px]]
+| title     = {{flagicon|Okaiken}} [[Regions of Okaiken|Regions]] and administrative divisions of [[Okaiken]]
+| state     = {{{state|autocollapse}}}
+| image     = [[File:Regions of Okaiken.svg|180px]]
 | listclass = hlist
 
-| group1 = [[List of regions of Okaiken|Regions]]
+| group1 = [[Regions of Okaiken|Regions]]
 | list1 =
-* [[Harujima region|Harujima]]
-** [[Kitabake region|Kitabake]]
-** [[Chūō region|Chūō]]
-** [[Nanbu region|Nanbu]]
-* [[Ishijina region|Ishijima]] 
-** {{smaller|[[Ogasawara Islands]]}}
-** [[Hokuriku region|Hokuriku]]
-** [[Kōshin'etsu region|Kōshin'etsu]]
-** [[Shin'etsu region|Shin'etsu]]
-** [[Tōkai region|Tōkai]]
-* [[Shimizu]]
-* [[Yagishima region]]
-** [[Southern Yagi|Southern]]
-** [[Northern Yagi|Northern]]
-** [[Iseto region|Iseto]]
-** [[Oita Prefecture|Oita]]
+* [[Tokami region|Tokami]]
+* [[Urakawa region|Urakawa]]
+* [[Ishijima region|Ishijima]]
+* [[Miseto region|Miseto]]
+* [[Soma region|Soma]]
+* [[Nakayagikoshu region|Nakayagikoshu]]
+* [[Sanzu region|Sanzu]]
+* [[Nankai region|Nankai]]
 
-|group2  = '''[[Prefectures of Okaiken|Prefectures]]'''
-|list2   = {{Navbox subgroup
-|group1   = Harujima
-|list1 =
+| group2 = '''[[Prefectures of Okaiken|Prefectures]]'''
+| list2 = {{Navbox subgroup
+| group1 = [[Tokami region|Tokami]]
+| list1 =
+* ''[[Okami]]''
 * [[Miyagi Prefecture|Miyagi]]
-* [[Iwate Prefecture|Iwate]]
 * [[Fukushima Prefecture|Fukushima]]
+* [[Tokuyama Prefecture|Tokuyama]]
 * [[Akita Prefecture|Akita]]
+* [[Iwate Prefecture|Iwate]]
 * [[Yamagata Prefecture|Yamagata]]
 * [[Yonezawa Prefecture|Yonezawa]]
-* [[Okami|''Okami'']]
-* [[Tokuyama Prefecture|Tokuyama]]
+
+| group2 = [[Urakawa region|Urakawa]]
+| list2 =
 * [[Okazaki Prefecture|Okazaki]]
 * [[Hirogawa Prefecture|Hirogawa]]
 * [[Kofu Prefecture|Kofu]]
 * [[Ishiwara Prefecture|Ishiwara]]
 
-|group2   = Ishijima
-|list2 =
-* [[Ogasawara Prefecture|Ogasawara]]
+| group3 = [[Ishijima region|Ishijima]]
+| list3 =
 * [[Aizawa Prefecture|Aizawa]]
+* [[Ogasawara Prefecture|Ogasawara]]
 * [[Gunma Prefecture|Gunma]]
-* [[Ishijima Prefecture|Ishijima]]
 * [[Shiga Prefecture|Shiga]]
 * [[Tochigi Prefecture|Tochigi]]
-* [[Noto Prefecture|Noto]]
+* [[Ishijima Prefecture|Ishijima]]
 * [[Ehime Prefecture|Ehime]]
-* [[Hirogawa Prefecture|Hirogawa]]
+* [[Noto Prefecture|Noto]]
 * [[Haruno Prefecture|Haruno]]
-* [[Tachibara Prefecture|Tachibara]]
+* [[Shimabara Prefecture|Shimabara]]
 * [[Kiso Prefecture|Kiso]]
+* [[Tachibara Prefecture|Tachibara]]
 * [[Suzuka Prefecture|Suzuka]]
 
-|group3   = Shimizu-Shoto
-|list3 =
-* [[Naruto Prefecture|Naruto]]
-* [[Tosa Prefecture|Tosa]]
-* [[Okayama Prefecture|Okayama]]
-* [[Shiogami Prefecture|Shiogami]]
-
-|group4   = Yagishima
-|list4 =
-* [[Kochi Prefecture|Kochi]]
-* [[Saitama Prefecture|Saitama]]
+| group4 = [[Miseto region|Miseto]]
+| list4 =
+* ''[[Toyozawa]]''
+* [[Mito Prefecture|Mito]]
 * [[Ise Prefecture|Ise]]
 * [[Mie Prefecture|Mie]]
-* ''[[Toyozawa]]''
 * [[Seto Prefecture|Seto]]
-* [[Mito Prefecture|Mito]]
-* [[Obama Prefecture|Obama]]
-* [[Nagayama Prefecture|Nagayama]]
+
+| group5 = [[Soma region|Soma]]
+| list5 =
+* [[Saitama Prefecture|Saitama]]
+* [[Kochi Prefecture|Kochi]]
+
+| group6 = [[Nakayagikoshu region|Nakayagikoshu]]
+| list6 =
 * [[Kurosaki Prefecture|Kurosaki]]
-* [[Nagato Prefecture|Nagato]]
+* [[Nagayama Prefecture|Nagayama]]
+* [[Obama Prefecture|Obama]]
 * [[Kagami Prefecture|Kagami]]
+
+| group7 = [[Sanzu region|Sanzu]]
+| list7 =
+* [[Okayama Prefecture|Okayama]]
+* [[Tosa Prefecture|Tosa]]
+* [[Naruto Prefecture|Naruto]]
+* [[Shiogami Prefecture|Shiogami]]
+
+| group8 = [[Nankai region|Nankai]]
+| list8 =
+* [[Nagato Prefecture|Nagato]]
 * [[Sakai Prefecture|Sakai]]
 * [[Mizuno Prefecture|Mizuno]]
 * [[Uruwa Prefecture|Uruwa]]
 * [[Mutsu Prefecture|Mutsu]]
-* [[Kii Prefecture|Kii]]
 * [[Aomori Prefecture|Aomori]]
-* [[Oita Prefecture|Oita]]}}
-
+* [[Oita Prefecture|Oita]]
+* [[Kii Prefecture|Kii]]
+}}
 
 }}<noinclude>{{documentation|content=
 {{collapsible option}}
 <!--Categories-->
 [[Category:Okaiken subdivision templates| ]]
+[[Category:Regions of Okaiken| ]]
 }}</noinclude>

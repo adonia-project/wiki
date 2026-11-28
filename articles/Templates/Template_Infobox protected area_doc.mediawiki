@@ -1,0 +1,1023 @@
+{{Documentation subpage}}
+<!--Categories where indicated at the bottom of this page, please; interwikis at Wikidata (see [[Wikipedia:Wikidata]])-->
+{{#ifeq:{{SUBPAGENAME}}|sandbox||{{High-use}}}}
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Coordinates|Module:Check for unknown parameters|Module:Wikidata|Module:Infobox mapframe}}
+
+This template can be used to generate an infobox for a protected area. It is part of the [[Wikipedia:WikiProject Protected areas|Protected areas WikiProject]].
+
+== Usage ==
+The "basic usage" templates includes selected parameters which can be used to form a completely functional infobox. The "full usage" template includes all of the extra parameters which may be added. Either can be pasted into a new article. See [[#Examples|below]] for working examples.
+
+{{Parameter names example | name | alt_name | iucn_category | logo | logo_caption | logo_upright | logo_alt | image | image_size | image_alt | image_caption | pushpin_map=Earth | pushpin_caption | coordinates={{coord|0|0|type:landmark|display=inline}} | coords_ref | location | nearest_city | nearest_town | length | width | area | area_ref | elevation = {{{elevation}}} ''or''<br>{{{elevation_avg}}}, {{{elevation_min}}}, {{{elevation_max}}} | dimensions | designation | authorized | created | established | designated | disestablished | named_for | visitation_num | visitation_year | visitation_ref | governing_body | administrator | operator | owner | world_heritage_site | website | module | module2 }}
+
+{|
+! Basic usage
+! Full usage
+|- style="vertical-align:top;"
+|<syntaxhighlight lang="wikitext" style="overflow:auto;">
+{{Infobox protected area
+| name            = 
+| alt_name        = 
+| iucn_category   = 
+| iucn_ref        = 
+| logo            = 
+| logo_alt        = 
+| logo_upright    = 
+| logo_caption    = 
+| image           = 
+| image_size      = 
+| image_alt       = 
+| image_caption   = 
+| map             = <!-- or | map_image = -->
+| map_width       = 
+| map_alt         = 
+| map_caption     = 
+| relief          = 
+| label           = 
+| label_position  = 
+| mark            = 
+| marker_size     = 
+| mapframe        = <!-- "yes" to show an interactive map -->
+| location        = 
+| nearest_city    = 
+| coordinates     = 
+| coords_ref      = 
+| area_ha         = 
+| designation     = 
+| authorized      = 
+| created         = 
+| designated      = 
+| established     = 
+| disestablished  = 
+| visitation_num  = 
+| visitation_year = 
+| visitation_ref  = 
+| governing_body  = 
+| administrator   = 
+| operator        = 
+| owner           = 
+| world_heritage_site = 
+| website  = 
+| module   = 
+}}</syntaxhighlight>
+|<syntaxhighlight lang="wikitext" style="overflow:auto;">
+{{Infobox protected area
+|name                = 
+|alt_name            = 
+|iucn_category       = 
+|iucn_ref            = 
+|logo                = 
+|logo_alt            = 
+|logo_upright        = 
+|logo_caption        = 
+|image               = 
+|image_size          = 
+|image_alt           = 
+|image_caption       = 
+|map                 = <!-- or |map_image = -->
+|map_width           = 
+|map_alt             = 
+|map_caption         = 
+|AlternativeMap      = 
+|relief              = 
+|label               = 
+|label_position      = 
+|mark                = 
+|marker_size         = 
+|mapframe            = <!-- "yes" to show an interactive map -->
+|location            = 
+|nearest_city        = <!-- Do not use both -->
+|nearest_town        = <!-- Do not use both -->
+|coordinates         = 
+|coords_ref          = 
+|length              = 
+|length_mi           = 
+|length_km           = 
+|width               = 
+|width_mi            = 
+|width_km            = 
+|area                = 
+|area_ha             = 
+|area_acre           = 
+|area_km2            = 
+|area_sqmi           = 
+|area_ref            = 
+|elevation           = 
+|elevation_avg       = 
+|elevation_min       = 
+|elevation_max       = 
+|dimensions          = 
+|designation         = 
+|authorized          = 
+|created             = 
+|designated          = 
+|established         = 
+|disestablished      = 
+|named_for           = 
+|visitation_num      = 
+|visitation_year     = 
+|visitation_ref      = 
+|governing_body      = 
+|administrator       = 
+|operator            = 
+|owner               = 
+|world_heritage_site = 
+|website             = 
+|url                 = 
+|child               = 
+|module              = 
+|module2             = 
+}}</syntaxhighlight>
+|}
+{{clear}}
+
+== Parameter descriptions ==
+This table describes all parameters which can be used in building infoboxes. Only the <code>name</code> parameter must be assigned a value.
+
+{| class="wikitable" style="width: 97%;"
+! style="width: 14%" | Field name || Description
+|-
+| <code>name</code> || Required. The official name of the protected area. It will be displayed at the top of the infobox. In most cases this should be the same as the article name less any disambiguation. For example if the article title is [[Mount Washington (New Hampshire)]] then <code>name=Mount Washington</code>.
+|-
+| <code>alt_name</code> || If there is a common English name for the area use for the <code>name</code> parameter. This parameter can be used to display the name in the local language or for an alternate English name if it is commonly used. If you would like to italicize the text use wiki markup.
+|-
+| <code>iucn_category</code> || Strongly recommended. The [[World Commission on Protected Areas#IUCN Categories of Protected Area|IUCN]] category associated with the protected area. Valid values are Ia, Ib, II, III, IV, V, or VI. See [[#IUCN Categories|IUCN Categories]].
+|-
+| <code>iucn_ref</code> || A reference for the iucn_category.
+|-
+| <code>logo</code> || The logo of the area.
+|-
+| <code>logo_upright</code> || The upright value of the logo.
+|-
+| <code>logo_alt</code> || The logo alt text. See [[WP:ALT]].
+|-
+| <code>logo_caption</code> || The caption that will appear below the logo.
+|-
+| <code>image</code> || The name of an image file to be displayed. No special formatting is needed.
+|-
+| <code>image_size</code> || Can be used to change the display width the image. The default and maximum value is 284px. Images with a horizontal orientation (landscape mode) will generally display well at the default setting. An image with vertical orientation (portrait mode) may need to be adjusted to 180px or 220px. For example <code>image_size=200</code> and not <code>image_size=200px</code>.
+|-
+| <code>image_alt</code> || Alt text for the image, for visually impaired readers. See [[WP:ALT]].
+|-
+| <code>image_caption</code> || The caption which will appear below the image if one is required.
+|-
+| <code>map</code> || The name of the [[Template:location map|location map]] to be displayed. See [[#Map display methods|Map display methods]].  To use a static image, use {{para|map_image}}
+|-
+| <code>map_image</code> || The file name of a static map image to be displayed.  To use a [[Template:location map|location map]], use {{para|map}}.
+|-
+| <code>map_width</code> || Width to display the map image in pixels. The default and maximum is 284, but usually the map should be much smaller. For example: <code>map_width=200</code> (not <code>map_width=200px</code>). If a [[Template:Location map|location map]] template is used the map size might be scaled automatically if no width is specified.
+|-
+| <code>map_alt</code> || Alternative text for the map image, see [[WP:ALT]].
+|-
+| <code>map_caption</code> || Text to be displayed below the map image, if required.
+|-
+| <code>AlternativeMap</code> || Use an alternative map for the location map, where available. For additional information, see [[Template:Location map#AlternativeMap parameter]].
+|-
+| <code>relief</code> || When the geographical coordinates method is used (see [[#Map display methods|Map display methods]]), any non-blank value (<code>yes</code>, <code>1</code>, etc.) will cause the template to display a [[relief mapping (computer graphics)|relief map]] image, where available. For additional information, see [[Template:Location map#Relief parameter]].
+|-
+| <code>label</code> || A text message that will be displayed next to the marker. Works with <code>label_position</code> below. 
+|-
+| <code>label_position</code> || Specifies the position of a label with respect to the marker. This is not functional when using the XY method for map display. It must be assigned a value or no label will not display. Valid values are <code>left</code>, <code>right</code>, <code>top</code> and <code>bottom</code>. See <code>label</code> above.
+|-
+| <code>mark</code> || The image to use for the marker. The default is [[:File:Red pog.svg|Red pog.svg]], unless <code>map=us locator blank.svg</code> in which case the default is [[:File:Green pog.svg|Green pog.svg]]. See [[Template:Location map]] for more information.
+|-
+| <code>marker_size</code> || The display width of the marker image in pixels. The default value is 8.
+|-
+| <code>mapframe</code> || Add a {{tl|infobox mapframe}} map. See the documentation below in [[#Mapframe maps]] for more details on usage.
+|-
+| <code>location</code> || The location of the protected area. Don't be too precise. County, state and country are good in the USA. If the area is within a city specify the city, state and country. If the area is in multiple counties just list the state and country. For areas in other countries adjust accordingly.
+|-
+| <code>nearest_city</code><br /><code>nearest_town</code> || Recommended if the area is not within a city or town. It could be a city with a major airport or a large gateway town where supplies and lodging are available. Use the most appropriate parameter.
+|-
+| <code>coordinates</code><br /><code>coords</code> || For the {{tl|coord}} template. The parameters {{para|format|dms}} and {{para|display|inline,title}} are recommended. Its coordinates can be used with the location map. (Unless a value for <code>type:</code> is provided, the template will automatically use <code>type:landmark</code>, or something that is set as <code>geohack-type</code>. See the {{tl|Coord}} page for more info.)
+|-
+| <code>coords_ref</code> || Can be used with either coordinate display method above. Strongly recommended. Specify a citation for the coordinates using {{nowrap| <code><nowiki><ref>...</ref></nowiki></code>}} tags.
+|-
+| <code>geohack-type</code> || Set the geohack type parameter for use with coordinates and mapframes. Defaults to 'landmark'. See [[Template:Coord#type:T]] for more information.
+|-
+| <code>length</code> || Length of protected area, e.g., length of a trail. The {{tl|Convert}} template should be used.
+|-
+| <code>length_km</code><br /><code>length_mi</code> || Length of protected area, with automatic conversion to metric/imperial units. 
+|-
+| <code>width</code> || Width of protected area. Can be used with {{para|length}} to describe rough shape. The {{tl|Convert}} template should be used.
+|-
+| <code>width_km</code><br /><code>width_mi</code> || Width of protected area, with automatic conversion to metric/imperial units.
+|-
+| <code>area</code> || Area of the protected area. Usually in acres or square miles for US locations and hectares or square kilometres elsewhere. The {{tl|Convert}} template should be used. Very small areas might be specified in square feet, square yards or square metres.
+|-
+| <code>area_km2</code><br /><code>area_sqmi</code><br /><code>area_acre</code><br /><code>area_ha</code> || Area of the protected area, with automatic conversion to metric/imperial units. Preferred to using bare {{para|area}}
+|-
+| <code>area_ref</code> || Reference to reliable source for area value.
+|-
+| <code>elevation</code> || Elevation of the protected area.
+|-
+| <code>dimensions</code> || Dimensions of the protected area.
+|-
+| <code>designation</code> || The legal protection offered to the park.
+|-
+| <code>authorized</code><br /><code>created</code><br /><code>designated</code><br /><code>established</code> || The date the protected area was created. See [[#Alternate parameters|below]]. Use {{tl|Start date}}. For example, for Yosemite National Park, use <nowiki>{{Start date|1890|10|1}}</nowiki>. 
+|-
+| <code>disestablished</code> || The date when the area became no longer protected, if any.
+|-
+| <code>named_for</code> ||
+|-
+| <code>visitation_num</code> || The number of visitors in a recent year if known.
+|-
+| <code>visitation_year</code> || The year during which the number of visitors was counted.
+|-
+| <code>visitation_ref</code> || Used with the visitation parameters above. Highly recommended. Specify the a citation for the visitation data  using {{nowrap| <code><nowiki><ref>...</ref></nowiki></code>}} tags.
+|-
+| <code>governing_body</code><br /><code>administrator</code><br /><code>operator</code><br /><code>owner</code> || The agency or organization which controls or owns the protected area. See [[#Alternate parameters|below]].
+|-
+| <code>world_heritage_site</code> || The year the protected area was designated a [[World Heritage Site]]. Few areas have this designation. If the article uses {{tl|Infobox World Heritage Site}} then this parameter should not be used.
+|-
+| <code>website</code> || The official website using either {{tl|Url}} or {{tl|Official website}}
+|-
+| <code>child</code> || Set to "yes" if this infobox is embedded inside another infobox.
+|-
+| <code>module</code> || Another infobox to place within this infobox. It will show up at the bottom. It needs to have its "embed" or "child" parameter set to 1 or yes, as appropriate.
+|-
+| <code>module2</code> || A second embedded infobox.
+|}
+
+=== IUCN Categories ===
+Depending on the value of the <code>iucn_category</code> parameter, one of the following banners will be displayed below the name. Valid values are Ia, Ib, II, III, IV, V and VI. For more information read the [[IUCN protected area categories]] article. If you cannot find the correct code in a [[WP:SOURCE|reliable source]], leave blank.
+
+{| style="border:1px solid gray; width:300px; font-size: 90%; text-align: center; line-height: 1.5;"
+|-
+| {{IUCN banner|Ia}}
+|-
+| {{IUCN banner|Ib}}
+|-
+| {{IUCN banner|II}}
+|-
+| {{IUCN banner|III}}
+|-
+| {{IUCN banner|IV}}
+|-
+| {{IUCN banner|V}}
+|-
+| {{IUCN banner|VI}}
+|}
+
+=== Pushpin map ===
+{{Location map/doc/infobox parameters
+| pushpin_relief = 1
+}}
+
+===Mapframe maps===
+{{Infobox mapframe/doc/parameters
+  | onByDefault = yes, unless any of these parameters are present: {{para|map}}, {{para|image_map}}, {{para|map_image}}, {{para|child}}
+  | mapframe-marker = natural
+  | mapframe-zoom = Determined based on any of the parameters: {{para|geohack-type}}, {{para|area_sqmi}}, {{para|area_km2}}, {{para|area_ha}}, {{para|area_acre}}, {{para|length_km}}, {{para|length_mi}}, {{para|width_km}}, {{para|width_mi}}. Can be manually set by {{para|mapframe-zoom}}.
+  | mapframe-type = {{para|geohack-type}} or landmark
+  | mapframe-area_mi2 = {{para|area_sqmi}}
+  | mapframe-area_km2 = {{para|area_km2}}
+  | mapframe-area_ha = {{para|area_ha}}
+  | mapframe-area_acre = {{para|area_acre}}
+  | mapframe-length_km = {{para|length_km}}
+  | mapframe-length_mi = {{para|length_mi}}
+  | mapframe-width_km = {{para|width_km}}
+  | mapframe-width_mi = {{para|width_mi}}
+  | mapframe-stroke-color = #008000
+  | mapframe-shape-fill = #5CE65C
+  | mapframe-marker-color = #62AB22
+  | mapframe-frame-width = 284
+  | mapframe-frame-height = 208
+}}
+
+== Examples ==
+=== With map only ===
+{{Infobox protected area
+| name = Ku-ring-gai Chase National Park
+| iucn_category = II
+| pushpin_map = Australia
+| pushpin_relief = yes
+| location = [[New South Wales]], Australia
+| nearest_city = [[Sydney]]
+| coordinates = {{coord|33|39|3.6|S|151|12|3.6|E|region:AU| display = inline <!-- for documentation page only - not general practice -->}}
+| area_km2 = 154
+| established = {{start date|1967|10|1}}
+| visitation_num = 2 million
+| visitation_year = 2001
+| governing_body = [[NSW National Parks & Wildlife Service]]
+}}
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+{{Infobox protected area
+| name = Ku-ring-gai Chase National Park
+| iucn_category = II
+| pushpin_map = Australia
+| pushpin_relief = yes
+| location = [[New South Wales]], Australia
+| nearest_city = [[Sydney]]
+| coordinates = {{coord|33|39|3.6|S|151|12|3.6|E|region:AU|display=inline}}
+| area_km2 = 154
+| established = {{start date|1967|10|1}}
+| visitation_num = 2 million
+| visitation_year = 2001
+| governing_body = [[NSW National Parks & Wildlife Service]]
+}}
+</syntaxhighlight>
+{{clear}}
+
+=== With imagegraph + default mapframe ===
+{{Infobox protected area
+| name = Yosemite National Park
+| iucn_category = II
+| image = Tunnel View, Yosemite Valley, Yosemite NP - Diliff.jpg
+| image_alt = Mountain valley with sheer cliff on its left side, and a waterfall cascading into its right, with a clear blue sky above and many green trees below
+| image_caption = Yosemite Valley from Tunnel View
+| location = [[California]], United States
+| nearest_city = [[Mariposa, California|Mariposa]]
+| pushpin_mapframe-zoom = 6
+| coordinates={{coord|37|43|44|N|119|35|54|W|display = inline <!-- for documentation page only - not general practice -->}}
+| area_acre = 761266
+| established = {{start date|1890|10|1}}
+| visitation_num = 3,280,911
+| visitation_year = 2004
+| governing_body = [[National Park Service]]
+| world_heritage_site = 1984
+| website = {{url|http://www.nps.gov/yose/}}
+| qid = Q180402<!-- only explicitly listed in this code example, in the article it's implicit -->
+}}
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+{{Infobox protected area
+| name = Yosemite National Park
+| iucn_category = II
+| image = Tunnel View, Yosemite Valley, Yosemite NP - Diliff.jpg
+| image_alt = Mountain valley with sheer cliff on its left side, and a waterfall cascading into its right, with a clear blue sky above and many green trees below
+| image_caption = Yosemite Valley from Tunnel View
+| location = [[California]], United States
+| nearest_city = [[Mariposa, California|Mariposa]]
+| mapframe-zoom = 6
+| coordinates={{coord|37|43|44|N|119|35|54|W|display = inline <!-- for documentation page only - not general practice -->}}
+| area_acre = 761266
+| established = {{start date|1890|10|1}}
+| visitation_num = 3,280,911
+| visitation_year = 2004
+| governing_body = [[National Park Service]]
+| world_heritage_site = 1984
+| website = {{url|http://www.nps.gov/yose/}}
+}}
+</syntaxhighlight>
+{{clear}}
+
+=== With default mapframe only ===
+{{Infobox protected area
+| name            = Harz National Park
+| alt_name        = ''Nationalparkverwaltung Harz''
+| iucn_category   = II
+| location        = [[Lower Saxony]] and [[Saxony-Anhalt]], Germany
+| nearest_city    = 
+| coordinates     = {{coord|51|47|00|N|10|34|00|E|region:DE_type:landmark|display=inline}}
+| area_ha         = 8900
+| established     = 1990, 1994, 2006
+| visitation_num  = 
+| visitation_year = 
+| governing_body  = Nationalparkverwaltung Harz
+| qid             = Q702540<!-- only explicitly listed in the code here, at the [[Harz National Park]] it's implicit -->
+}}
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+{{Infobox protected area
+| name            = Harz National Park
+| alt_name        = ''Nationalparkverwaltung Harz''
+| iucn_category   = II
+| location        = [[Lower Saxony]] and [[Saxony-Anhalt]], Germany
+| nearest_city    = 
+| coordinates     = {{coord|51|47|00|N|10|34|00|E|region:DE_type:landmark|display=inline}}
+| area_ha         = 8900
+| established     = 1990, 1994, 2006
+| visitation_num  = 
+| visitation_year = 
+| governing_body  = Nationalparkverwaltung Harz
+}}
+</syntaxhighlight>
+{{clear}}
+
+=== With imagegraph and map ===
+{{Infobox protected area
+| name = Dry Island Buffalo Jump Provincial Park
+| image = Dry Island Provincial Park2.jpg
+| image_alt = A green valley with a river and a road running somewhat parallel to the river
+| image_caption = Panoramic view
+| image_size = 260
+| iucn_category = III
+| pushpin_map = Canada Alberta
+| pushpin_relief = yes
+| location = [[Alberta]], Canada
+| nearest_city = [[Three Hills, Alberta|Three Hills]]
+| coordinates     = {{coord|51|56|10|N|112|57|41|W| display = inline <!-- for documentation page only - not general practice -->}}
+| coords_ref = 
+| area_km2 = 34.5
+| established = {{start date|1970|12|15}}
+| governing_body = [[Alberta Tourism, Parks and Recreation]]
+}}
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+{{Infobox protected area
+| name = Dry Island Buffalo Jump Provincial Park
+| image = Dry Island Provincial Park2.jpg
+| image_alt = A green valley with a river and a road running somewhat parallel to the river
+| image_caption = Panoramic view
+| image_size = 260
+| iucn_category = III
+| pushpin_map = Canada Alberta
+| pushpin_relief = yes
+| location = [[Alberta]], Canada
+| nearest_city = [[Three Hills, Alberta|Three Hills]]
+| coordinates     = {{coord|51|56|10|N|112|57|41|W| display = inline <!-- for documentation page only - not general practice -->}}
+| coords_ref = 
+| area_km2 = 34.5
+| established = {{start date|1970|12|15}}
+| governing_body = [[Alberta Tourism, Parks and Recreation]]
+}}
+</syntaxhighlight>
+{{clear}}
+
+== Map display methods ==
+Any image of a map showing the location of the protected area can be used.
+
+=== Display a marker on a map using a template and geographic coordinates ===
+
+A marker can be superimposed on a map using one of a set of special map templates. To display a marker, the geographic coordinates must be specified using the {{tl|Coord}} template inside the {{para|coordinates}} parameter. See the documentation for {{tl|Location map}}. The parameters for this template map to a subset of the parameters used by {{tlf|Location map}}. A map template can be found using these sources:
+:[[Template:Location map/List|List of templates]] – Many of the listed items are redirects and a few templates may not function as expected.
+:[[:Category:Location map templates]] - templates sorted by category.
+:[[Special:WhatLinksHere/Template:Location map/Info]] – a search that might help.
+:[[Special:PrefixIndex/Module:Location map/data/]] – another search that might help.
+:[[Special:Prefixindex/Template:Location map]] – another search that might help.
+
+All of the names begin with the words "Location map" followed by the area covered. The value you need to specify is the area name. The map template for Canada is [[Module:Location map/data/Canada|Location map/data/Canada]]. In this case specify {{para|map|Canada}}.
+{{Infobox protected area
+| name = Four Corners, Canada
+| map = Canada
+| map_caption = Example using geographic coordinates
+| coordinates = {{coord|60|N|102|W|}}
+}}
+<syntaxhighlight lang="wikitext">
+{{Infobox protected area
+| name = Four Corners, Canada
+| map = Canada
+| map_caption = Example using geographic coordinates
+| coordinates = {{coord|60|N|102|W|}}
+}}</syntaxhighlight>
+
+The {{tl|Coord}} template has a parameter {{para|display|inline,title}} which can be added to make the coordinates display at the top of the page as well.
+
+==TemplateData==
+{{collapse top|[[Wikipedia:TemplateData|TemplateData]] documentation used by [[Wikipedia:VisualEditor|VisualEditor]] and other tools}}
+{{TemplateData header|noheader=1}}
+<templatedata>
+{
+	"params": {
+		"name": {
+			"label": "Name",
+			"type": "string",
+			"required": true,
+			"description": "Name of protected area"
+		},
+		"alt_name": {
+			"label": "Alternative Name",
+			"type": "string",
+			"required": false,
+			"description": "Common name for the protected area"
+		},
+		"iucn_category": {
+			"label": "IUCN Category",
+			"type": "string",
+			"required": false,
+			"description": "IUCN Category associated with the protected area "
+		},
+		"image": {
+			"label": "image",
+			"type": "wiki-page-name",
+			"required": false,
+			"description": "Image for the protected area"
+		},
+		"image_size": {
+			"label": "image Width",
+			"type": "number",
+			"required": false,
+			"description": "Width of the image given by image"
+		},
+		"image_alt": {
+			"label": "image Alternative Text",
+			"type": "string",
+			"required": false,
+			"description": "Alternative text to be displayed if image doesn't appear for any reason"
+		},
+		"image_caption": {
+			"label": "image Caption",
+			"type": "string",
+			"required": false,
+			"description": "Caption for the image"
+		},
+		"map": {
+			"label": "Map",
+			"type": "wiki-page-name",
+			"required": false,
+			"description": "Location map for the protected area"
+		},
+		"map_image": {
+			"label": "Map image",
+			"type": "wiki-page-name",
+			"required": false,
+			"description": "Map image for the protected area"
+		},
+		"map_alt": {
+			"label": "Map Alternative Text",
+			"type": "string",
+			"required": false,
+			"description": "Alternative text to display if the map doesn't display for whatever reasons"
+		},
+		"map_caption": {
+			"label": "Map Caption",
+			"type": "string",
+			"required": false,
+			"description": "Caption for the map"
+		},
+		"map_width": {
+			"label": "Map Width",
+			"type": "number",
+			"required": false,
+			"description": "Width of the map"
+		},
+		"relief": {
+			"label": "Relief",
+			"type": "string",
+			"required": false,
+			"description": "When the geographical coordinates method is used, any non-blank value will cause the template to display a relief map image"
+		},
+		"location": {
+			"label": "Location",
+			"type": "string",
+			"required": false,
+			"description": "Location of the protected area"
+		},
+		"nearest_city": {
+			"label": "Nearest city or town",
+			"aliases": [
+				"nearest_town"
+			],
+			"type": "string",
+			"required": false,
+			"description": "Nearest city from the protected area"
+		},
+		"coordinates": {
+			"label": "Coordinates",
+			"type": "string",
+			"required": false,
+			"description": "When this option is used the type, region, scale, source, format and display parameters are not functional but this data can be entered in the {{Coord}} template."
+		},
+		"coords_ref": {
+			"label": "Coordinates Reference",
+			"type": "string",
+			"required": false,
+			"description": "Can be used with either coordinate display method above"
+		},
+		"length": {
+			"label": "Length",
+			"type": "number",
+			"required": false,
+			"description": "Length of protected area"
+		},
+		"width": {
+			"label": "Width",
+			"type": "number",
+			"required": false,
+			"description": "Width of protected area"
+		},
+		"area": {
+			"label": "Area",
+			"type": "number",
+			"required": false,
+			"description": "Area covered by protected area"
+		},
+		"established": {
+			"label": "Established",
+			"aliases": [
+				"authorized",
+				"created",
+				"designated"
+			],
+			"type": "line",
+			"required": false,
+			"description": "The date on which the protected area was established, authorized, created, or designated"
+		},
+		"disestablished": {
+			"label": "Disestablished",
+			"type": "line",
+			"required": false,
+			"description": "The date on which the protected area became no longer protected"
+		},
+		"visitation_num": {
+			"label": "Visitation Number",
+			"type": "line",
+			"required": false,
+			"description": "Number of visitors in a recent year"
+		},
+		"visitation_year": {
+			"label": "Visitation Year",
+			"type": "line",
+			"required": false,
+			"description": "The year in which visitors were counted"
+		},
+		"visitation_ref": {
+			"label": "Visitation Reference",
+			"type": "string",
+			"required": false,
+			"description": "Reference of visitation data in <ref > </ref>"
+		},
+		"governing_body": {
+			"label": "Governing Body",
+			"aliases": [
+				"administrator",
+				"operator",
+				"owner"
+			],
+			"type": "string",
+			"required": false,
+			"description": "The agency or organization which controls or owns the protected area"
+		},
+		"world_heritage_site": {
+			"label": "World Heritage Site",
+			"type": "line",
+			"required": false,
+			"description": "The year the protected area was designated a World Heritage Site"
+		},
+		"website": {
+			"label": "Website",
+			"type": "string",
+			"required": false,
+			"description": "The official website."
+		},
+		"child": {
+			"label": "Child",
+			"type": "string",
+			"required": false,
+			"description": "Yes if infobox is embedded inside another infobox"
+		},
+		"module": {
+			"label": "Module",
+			"type": "string",
+			"required": false,
+			"description": "Another infobox to place within this infobox"
+		},
+		"module2": {
+			"label": "Module 2",
+			"type": "string",
+			"required": false,
+			"description": "Another infobox to place within this infobox"
+		},
+		"elevation": {},
+		"elevation_avg": {},
+		"elevation_min": {},
+		"elevation_max": {},
+		"logo": {
+			"label": "Logo",
+			"description": "The logo of the protected area",
+			"type": "wiki-file-name"
+		},
+		"logo_alt": {
+			"label": "Logo alt",
+			"description": "The alt text for the logo",
+			"type": "string"
+		},
+		"logo_upright": {
+			"label": "Logo upright",
+			"description": "The upright value for the logo",
+			"example": "1.2",
+			"type": "number"
+		},
+		"logo_caption": {
+			"label": "Logo caption",
+			"description": "The caption that goes beneath the logo",
+			"type": "string"
+		},
+		"mapframe": {
+			"label": "Show mapframe map",
+			"description": "Specify yes or no to show or hide the map, overriding the default",
+			"example": "yes",
+			"type": "string",
+			"default": "no",
+			"suggested": true
+		},
+		"mapframe-caption": {
+			"label": "Mapframe caption",
+			"description": "Caption for the map. If mapframe-geomask is set, then the default is \"Location in <<geomask's label>>\"",
+			"type": "string"
+		},
+		"mapframe-custom": {
+			"label": "Custom mapframe",
+			"description": "Use a custom map instead of the automatic mapframe. Specify either a {{maplink}} template, or another template that generates a mapframe map, or an image name. If used, other mapframe parameters will be ignored.",
+			"type": "wiki-template-name"
+		},
+		"mapframe-id": {
+			"aliases": [
+				"id",
+				"qid"
+			],
+			"label": "Mapframe Wikidata item",
+			"description": "Id (Q-number) of Wikidata item to use.",
+			"type": "string",
+			"default": "(item for current page)"
+		},
+		"mapframe-coordinates": {
+			"aliases": [
+				"mapframe-coord",
+				"coordinates",
+				"coord"
+			],
+			"label": "Mapframe coordinates ",
+			"description": "Coordinates to use, instead of any on Wikidata. Use the {{Coord}} template.",
+			"example": "{{Coord|12.34|N|56.78|E}}",
+			"type": "wiki-template-name",
+			"default": "(coordinates from Wikidata)"
+		},
+		"mapframe-wikidata": {
+			"label": "Mapframe shapes from Wikidata",
+			"description": "et to yes to show shape/line features from the wikidata item, if any, when coordinates are specified by parameter",
+			"example": "yes",
+			"type": "string"
+		},
+		"mapframe-shape": {
+			"label": "Mapframe shape feature",
+			"description": "Override display of mapframe shape feature. Turn off by setting to \"none\". Use an inverse shape (geomask) instead of a regular shape by setting to \"inverse\"",
+			"type": "string"
+		},
+		"mapframe-point": {
+			"label": "Mapframe point feature",
+			"description": "Override display of mapframe point feature. Turn off display of point feature by setting to \"none\". Force point marker to be displayed by setting to \"on\"",
+			"type": "string"
+		},
+		"mapframe-geomask": {
+			"label": "Mapframe geomask",
+			"description": "Wikidata item to use as a geomask (everything outside the boundary is shaded darker). Can either be a specific Wikidata item (Q-number), or a property that specifies the item to use (e.g. P17 for country, or P131 for located in the administrative territorial entity)",
+			"example": "Q100",
+			"type": "wiki-page-name"
+		},
+		"mapframe-switcher": {
+			"label": "Mapframe switcher",
+			"description": "Set to \"auto\" or \"geomasks\" or \"zooms\" to enable Template:Switcher-style switching between multiple mapframes. IF SET TO auto – switch geomasks found in location (P276) and located in the administrative territorial entity (P131) statements on the page's Wikidata item, searching recursively. E.g. an item's city, that city's state, and that state's country. IF SET TO geomasks – switch between the geomasks specified as a comma-separated list of Wikidata items (Q-numbers) in the mapframe-geomask parameter. IF SET TO zooms – switch between \"zoomed in\"/\"zoomed midway\"/\"zoomed out\", where \"zoomed in\" is the default zoom (with a minimum of 3), \"zoomed out\" is 1, and \"zoomed midway\" is the average.",
+			"type": "string"
+		},
+		"mapframe-frame-width": {
+			"aliases": [
+				"mapframe-width"
+			],
+			"label": "Mapframe width",
+			"description": "Frame width in pixels",
+			"type": "number",
+			"default": "270"
+		},
+		"mapframe-frame-height": {
+			"aliases": [
+				"mapframe-height"
+			],
+			"label": "Mapframe height",
+			"description": "Frame height in pixels",
+			"type": "number",
+			"default": "200"
+		},
+		"mapframe-shape-fill": {
+			"label": "Mapframe shape fill",
+			"description": "Color used to fill shape features",
+			"type": "string",
+			"default": "#606060"
+		},
+		"mapframe-shape-fill-opacity": {
+			"label": "Mapframe shape fill opacity",
+			"description": "Opacity level of shape fill, a number between 0 and 1",
+			"type": "number",
+			"default": "0.5"
+		},
+		"mapframe-stroke-color": {
+			"aliases": [
+				"mapframe-stroke-colour"
+			],
+			"label": "Mapframe stroke color",
+			"description": "Color of line features, and outlines of shape features",
+			"type": "string",
+			"default": "#ff0000"
+		},
+		"mapframe-stroke-width": {
+			"label": "Mapframe stroke width",
+			"description": "Width of line features, and outlines of shape features",
+			"type": "number",
+			"default": "5"
+		},
+		"mapframe-marker": {
+			"label": "Mapframe marker",
+			"description": "Marker symbol to use for coordinates; see [[mw:Help:Extension:Kartographer/Icons]] for options",
+			"example": "museum",
+			"type": "string"
+		},
+		"mapframe-marker-color": {
+			"aliases": [
+				"mapframe-marker-colour"
+			],
+			"label": "Mapframe marker color",
+			"description": "Background color for the marker",
+			"type": "string",
+			"default": "#5E74F3"
+		},
+		"mapframe-geomask-stroke-color": {
+			"aliases": [
+				"mapframe-geomask-stroke-colour"
+			],
+			"label": "Mapframe geomask stroke color",
+			"description": "Color of outline of geomask shape",
+			"type": "string",
+			"default": "#555555"
+		},
+		"mapframe-geomask-stroke-width": {
+			"label": "Mapframe geomask stroke width",
+			"description": "Width of outline of geomask shape",
+			"type": "number",
+			"default": "2"
+		},
+		"mapframe-geomask-fill": {
+			"label": "Mapframe geomask fill",
+			"description": "Color used to fill outside geomask features",
+			"type": "string",
+			"default": "#606060"
+		},
+		"mapframe-geomask-fill-opacity": {
+			"label": "Mapframe geomask fill opacity",
+			"description": "Opacity level of fill outside geomask features, a number between 0 and 1",
+			"type": "number",
+			"default": "0.5"
+		},
+		"mapframe-zoom": {
+			"label": "Mapframe zoom",
+			"description": "Set the zoom level, from \"1\" to \"18\", to used if the zoom level cannot be determined automatically from object length or area",
+			"example": "12",
+			"type": "number",
+			"default": "10"
+		},
+		"mapframe-length_km": {
+			"label": "Mapframe length (km)",
+			"description": "Object length in kilometres, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-length_mi": {
+			"label": "Mapframe length (mi)",
+			"description": "Object length in miles, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-area_km2": {
+			"label": "Mapframe area (km^2)",
+			"description": "Object arean square kilometres, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-area_mi2": {
+			"label": "Mapframe area (mi^2)",
+			"description": "Object area in square miles, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-frame-coordinates": {
+			"aliases": [
+				"mapframe-frame-coord"
+			],
+			"label": "Mapframe frame coordinates",
+			"description": "Alternate latitude and longitude coordinates for initial placement of map, using {{coord}}",
+			"example": "{{Coord|12.35|N|56.71|E}}",
+			"type": "wiki-template-name"
+		},
+		"mapframe-line": {},
+		"iucn_ref": {},
+		"map_size": {},
+		"mapsize": {},
+		"AlternativeMap": {},
+		"label": {},
+		"label_position": {},
+		"mark": {},
+		"marker_size": {},
+		"image_map": {},
+		"geohack-type": {},
+		"area_sqmi": {},
+		"area_km2": {},
+		"area_ha": {},
+		"area_acre": {},
+		"length_km": {},
+		"length_mi": {},
+		"width_km": {},
+		"width_mi": {},
+		"area_ref": {},
+		"dimensions": {},
+		"designation": {},
+		"named_for": {},
+		"module": {}
+	},
+	"format": "block",
+	"paramOrder": [
+		"name",
+		"alt_name",
+		"iucn_category",
+		"logo",
+		"logo_alt",
+		"logo_upright",
+		"logo_caption",
+		"image",
+		"image_size",
+		"image_alt",
+		"image_caption",
+		"map",
+		"map_image",
+		"map_alt",
+		"map_caption",
+		"map_width",
+		"relief",
+		"mapframe",
+		"mapframe-caption",
+		"mapframe-custom",
+		"mapframe-id",
+		"mapframe-coordinates",
+		"mapframe-wikidata",
+		"mapframe-point",
+		"mapframe-shape",
+		"mapframe-frame-width",
+		"mapframe-frame-height",
+		"mapframe-shape-fill",
+		"mapframe-shape-fill-opacity",
+		"mapframe-stroke-color",
+		"mapframe-stroke-width",
+		"mapframe-marker",
+		"mapframe-marker-color",
+		"mapframe-geomask",
+		"mapframe-geomask-stroke-color",
+		"mapframe-geomask-stroke-width",
+		"mapframe-geomask-fill",
+		"mapframe-geomask-fill-opacity",
+		"mapframe-zoom",
+		"mapframe-length_km",
+		"mapframe-length_mi",
+		"mapframe-area_km2",
+		"mapframe-area_mi2",
+		"mapframe-frame-coordinates",
+		"mapframe-switcher",
+		"mapframe-line",
+		"location",
+		"nearest_city",
+		"coordinates",
+		"coords_ref",
+		"length",
+		"width",
+		"area",
+		"established",
+		"disestablished",
+		"visitation_num",
+		"visitation_year",
+		"visitation_ref",
+		"governing_body",
+		"world_heritage_site",
+		"website",
+		"child",
+		"module",
+		"module2",
+		"elevation",
+		"elevation_avg",
+		"elevation_min",
+		"elevation_max",
+		"iucn_ref",
+		"map_size",
+		"mapsize",
+		"AlternativeMap",
+		"label",
+		"label_position",
+		"mark",
+		"marker_size",
+		"image_map",
+		"geohack-type",
+		"area_sqmi",
+		"area_km2",
+		"area_ha",
+		"area_acre",
+		"length_km",
+		"length_mi",
+		"width_km",
+		"width_mi",
+		"area_ref",
+		"dimensions",
+		"designation",
+		"named_for"
+	]
+}
+</templatedata>
+{{collapse bottom}}
+
+== Microformat ==
+The articles created using this template include an hCard microformat. For more information read [[:Template:UF-hcard-place|this]].
+
+== Tracking categories ==
+{{Infobox tracking cats}}
+
+== See also ==
+* {{tl|Infobox park}}
+
+<includeonly>{{Sandbox other||
+<!--Categories below this line, please; interwikis at Wikidata-->
+[[Category:IUCN Protected Area infobox templates|Protected Area]]
+[[Category:Place infobox templates|Protected Area]]
+[[Category:Protected areas templates]]
+[[Category:Embeddable templates]]
+[[Category:Templates that add a tracking category]]
+}}</includeonly>

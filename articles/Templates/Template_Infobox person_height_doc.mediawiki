@@ -1,0 +1,151 @@
+{{Documentation subpage}}
+<!-- Please place categories where indicated at the bottom of this page and interwikis at Wikidata (see [[Wikipedia:Wikidata]]) -->
+{{Notice|This is for use in templates. For articles, please use {{tl|Convert}} or {{tl|Height}}.}}
+{{high-use}}
+{{Lua|Module:Person height}}
+
+This template is used to automatically add conversions of height measurements displayed by [[Template:Infobox person]] and other [[:Category:Infobox templates|infoboxes]] with a {{para|height}} parameter.
+
+{{Template see also|Infobox person/weight|Infobox person/length}}
+
+== Usage ==
+
+<syntaxhighlight lang="wikitext">
+{{Infobox
+...
+| label# = Height
+| data#  = {{#if: {{{height|}}} | {{Infobox person/height|{{{height}}}}} }}
+...
+}}
+</syntaxhighlight>
+
+== Examples ==
+
+[[Centimetre]]s:
+
+* {{Para|height|1 centimetre}} &rarr; {{Infobox person/height|1 centimetre}}
+* {{Para|height|1centimeter}} &rarr; {{Infobox person/height|1centimeter}}
+* {{Para|height|1&amp;nbsp;centimeter}} &rarr; {{Infobox person/height|1&nbsp;centimeter}}
+* {{Para|height|157 centimetres}} &rarr; {{Infobox person/height|157 centimetres}}
+* {{Para|height|157 centimeters}} &rarr; {{Infobox person/height|157 centimeters}}
+* {{Para|height|157 cms}} &rarr; {{Infobox person/height|157 cms}}
+* {{Para|height|157 cm.}} &rarr; {{Infobox person/height|157 cm.}}
+
+[[Metre]]s:
+
+* {{Para|height|1 metre}} &rarr; {{Infobox person/height|1 metre}}
+* {{Para|height|1meter}} &rarr; {{Infobox person/height|1meter}}
+* {{Para|height|1&amp;nbsp;meter}} &rarr; {{Infobox person/height|1&nbsp;meter}}
+* {{Para|height|1.57 metres}} &rarr; {{Infobox person/height|1.57 metres}}
+* {{Para|height|1.57 meters}} &rarr; {{Infobox person/height|1.57 meters}}
+* {{Para|height|1.57 ms}} &rarr; {{Infobox person/height|1.57 ms}}
+* {{Para|height|1.57 m.}} &rarr; {{Infobox person/height|1.57 m.}}
+
+[[Foot (unit)|Feet]]:
+
+* {{Para|height|1 foot}} &rarr; {{Infobox person/height|1 foot}}
+* {{Para|height|1foot}} &rarr; {{Infobox person/height|1foot}}
+* {{Para|height|1&amp;nbsp;foot}} &rarr; {{Infobox person/height|1&nbsp;foot}}
+* {{Para|height|2 feet}} &rarr; {{Infobox person/height|2 feet}}
+* {{Para|height|2 ft.}} &rarr; {{Infobox person/height|2 ft.}}
+* {{Para|height|2.5 ft}} &rarr; {{Infobox person/height|2.5 ft}}
+* {{Para|height|2+1/2 ft}} &rarr; {{Infobox person/height|2+1/2 ft}}
+
+[[Inch]]es:
+
+* {{Para|height|1 inch}} &rarr; {{Infobox person/height|1 inch}}
+* {{Para|height|1inch}} &rarr; {{Infobox person/height|1inch}}
+* {{Para|height|1&amp;nbsp;inch}} &rarr; {{Infobox person/height|1&nbsp;inch}}
+* {{Para|height|2 inches}} &rarr; {{Infobox person/height|2 inches}}
+* {{Para|height|2 ins}} &rarr; {{Infobox person/height|2 ins}}
+* {{Para|height|2 in.}} &rarr; {{Infobox person/height|2 in.}}
+* {{Para|height|2.5 in}} &rarr; {{Infobox person/height|2.5 in}}
+* {{Para|height|2+1/2 in}} &rarr; {{Infobox person/height|2+1/2 in}}
+
+[[Human height|Feet and inches]]:
+
+* {{Para|height|5 feet 2 inches}} &rarr; {{Infobox person/height|5 feet 2 inches}}
+* {{Para|height|5feet 2inches}} &rarr; {{Infobox person/height|5feet 2inches}}
+* {{Para|height|5&amp;nbsp;feet 2&amp;nbsp;inches}} &rarr; {{Infobox person/height|5&nbsp;feet 2&nbsp;inches}}
+* {{Para|height|5 feet, 2 inches}} &rarr; {{Infobox person/height|5 feet, 2 inches}}
+* {{Para|height|5 ft. 2 in.}} &rarr; {{Infobox person/height|5 ft. 2 in.}}
+* {{Para|height|5 ft 2.5 in}} &rarr; {{Infobox person/height|5 ft 2.5 in}}
+* {{Para|height|5 ft 2+1/2 in}} &rarr; {{Infobox person/height|5 ft 2+1/2 in}}
+
+Text and/or [[Help:Footnotes|footnotes (references)]] after height:
+
+* {{Para|height|5 feet 2 inches (2012)}} &rarr; {{Infobox person/height|5 feet 2 inches (2012)}}
+* {{Para|height|5 feet 2 inches<nowiki><ref>citation goes here</ref></nowiki>}} &rarr; {{Infobox person/height|5 feet 2 inches<ref>citation goes here</ref>}}
+* {{Para|height|5 feet 2 inches (2012)<nowiki><ref>{{cite news|title=title|work=work}}</ref></nowiki>}} &rarr; {{Infobox person/height|5 feet 2 inches (2012)<ref>{{cite news|title=title|work=work}}</ref>}}
+: '''Example references'''
+<references />
+
+{{tl|Convert}} templates, without and with [[wikilink]]ed unit names:
+
+* {{Para|height|<nowiki>{{Convert|5|ft|2|in|cm|abbr=off}}</nowiki>}} &rarr; {{Infobox person/height|{{Convert|5|ft|2|in|cm|abbr=off}}}}
+* {{Para|height|<nowiki>{{Convert|5|ft|2|in|cm|abbr=off|lk=on}}</nowiki>}} &rarr; {{Infobox person/height|{{Convert|5|ft|2|in|cm|abbr=off|lk=on}}}}
+** {{nowiki template demo|format=inline|prefix=output of convert template:&nbsp;|showcode=no|output=nowiki|code=<nowiki>{{Convert|5|ft|2|in|cm|abbr=off|lk=on}}</nowiki>}}
+* {{Para|height|<nowiki>{{Convert|5|ft|2|in|abbr=off}}</nowiki>}} &rarr; {{Infobox person/height|{{Convert|5|ft|2|in|abbr=off}}}}
+* {{Para|height|<nowiki>{{Convert|5|ft|2|in|abbr=off|lk=on}}</nowiki>}} &rarr; {{Infobox person/height|{{Convert|5|ft|2|in|abbr=off|lk=on}}}}
+** {{nowiki template demo|format=inline|prefix=output of convert template:&nbsp;|showcode=no|output=nowiki|code=<nowiki>{{Convert|5|ft|2|in|abbr=off|lk=on}}</nowiki>}}
+* {{Para|height|<nowiki>{{Convert|5|ft|2.5|in|cm|abbr=off}}</nowiki>}} &rarr; {{Infobox person/height|{{Convert|5|ft|2.5|in|cm|abbr=off}}}}
+* {{Para|height|<nowiki>{{Convert|5|ft|2.5|in|cm|abbr=off|lk=on}}</nowiki>}} &rarr; {{Infobox person/height|{{Convert|5|ft|2.5|in|cm|abbr=off|lk=on}}}}
+** {{nowiki template demo|format=inline|prefix=output of convert template:&nbsp;|showcode=no|output=nowiki|code=<nowiki>{{Convert|5|ft|2.5|in|cm|abbr=off|lk=on}}</nowiki>}}
+* {{Para|height|<nowiki>{{Convert|5|ft|2+1/2|in|cm|abbr=off}}</nowiki>}} &rarr; {{Infobox person/height|{{Convert|5|ft|2+1/2|in|cm|abbr=off}}}}
+* {{Para|height|<nowiki>{{Convert|5|ft|2+1/2|in|cm|abbr=off|lk=on}}</nowiki>}} &rarr; {{Infobox person/height|{{Convert|5|ft|2+1/2|in|cm|abbr=off|lk=on}}}}
+** {{nowiki template demo|format=inline|prefix=output of convert template:&nbsp;|showcode=no|output=nowiki|code=<nowiki>{{Convert|5|ft|2+1/2|in|cm|abbr=off|lk=on}}</nowiki>}}
+
+* {{Para|height|<nowiki>{{Convert|157|cm|ftin|abbr=off}}</nowiki>}} &rarr; {{Infobox person/height|{{Convert|157|cm|ftin|abbr=off}}}}
+* {{Para|height|<nowiki>{{Convert|157|cm|ftin|abbr=off|lk=on}}</nowiki>}} &rarr; {{Infobox person/height|{{Convert|157|cm|ftin|abbr=off|lk=on}}}}
+** {{nowiki template demo|format=inline|prefix=output of convert template:&nbsp;|showcode=no|output=nowiki|code=<nowiki>{{Convert|157|cm|ftin|abbr=off|lk=on}}</nowiki>}}
+* {{Para|height|<nowiki>{{Convert|1.57|m|abbr=off}}</nowiki>}} &rarr; {{Infobox person/height|{{Convert|1.57|m|abbr=off}}}}
+* {{Para|height|<nowiki>{{Convert|1.57|m|abbr=off|lk=on}}</nowiki>}} &rarr; {{Infobox person/height|{{Convert|1.57|m|abbr=off|lk=on}}}}
+** {{nowiki template demo|format=inline|prefix=output of convert template:&nbsp;|showcode=no|output=nowiki|code=<nowiki>{{Convert|1.57|m|abbr=off|lk=on}}</nowiki>}}
+
+== Exceptions ==
+
+Does not replace numbers in manually entered conversions, but does replace unit names with abbreviations (examples intentionally show incorrect conversions):
+
+* {{Para|height|5 feet 2 inches (1.00 metres)}} &rarr; {{Infobox person/height|5 feet 2 inches (1.00 metres)}}
+* {{Para|height|5 feet 2 inches (100 centimetres)}} &rarr; {{Infobox person/height|5 feet 2 inches (100 centimetres)}}
+* {{Para|height|1.57 metres (5 feet 5 inches)}} &rarr; {{Infobox person/height|1.57 metres (5 feet 5 inches)}}
+* {{Para|height|157 centimetres (5 feet 5 inches)}} &rarr; {{Infobox person/height|157 centimetres (5 feet 5 inches)}}
+
+Does not replace numeric output of conversion templates such as {{tl|convert}} or {{tl|height}}, but does replace unit names with abbreviations (examples intentionally show different precision than usual):
+
+* {{Para|height|<nowiki>{{Convert|5|ft|2|in|m|3|abbr=off}}</nowiki>}} &rarr; {{Infobox person/height|{{Convert|5|ft|2|in|m|3|abbr=off}}}}
+** output of convert template: {{Convert|5|ft|2|in|m|3|abbr=off}}
+* {{Para|height|<nowiki>{{Convert|5|ft|2|in|cm|sigfig=4|abbr=off}}</nowiki>}} &rarr; {{Infobox person/height|{{Convert|5|ft|2|in|cm|sigfig=4|abbr=off}}}}
+** output of convert template: {{Convert|5|ft|2|in|cm|sigfig=4|abbr=off}}
+* {{Para|height|<nowiki>{{Convert|1.57|m|ftin|1|abbr=off}}</nowiki>}} &rarr; {{Infobox person/height|{{Convert|1.57|m|ftin|1|abbr=off}}}}
+** output of convert template: {{Convert|1.57|m|ftin|1|abbr=off}}
+* {{Para|height|<nowiki>{{Convert|157|cm|ftin|1|abbr=off}}</nowiki>}} &rarr; {{Infobox person/height|{{Convert|157|cm|ftin|1|abbr=off}}}}
+** output of convert template: {{Convert|157|cm|ftin|1|abbr=off}}
+* {{Para|height|<nowiki>{{Height|m=1.57|frac=4|abbr=no}}</nowiki>}} &rarr; {{Infobox person/height|{{Height|m=1.57|frac=4|abbr=no}}}}
+** output of height template: {{Height|m=1.57|frac=4|abbr=no}}
+* {{Para|height|<nowiki>{{Height|cm=157|frac=4|abbr=no}}</nowiki>}} &rarr; {{Infobox person/height|{{Height|cm=157|frac=4|abbr=no}}}}
+** output of height template: {{Height|cm=157|frac=4|abbr=no}}
+
+== Areas for improvement ==
+
+{{Fixed}} – Conversions not displayed if unit name contains uppercase characters:
+
+* {{Para|height|157 CM}} &rarr; {{Infobox person/height|157 CM}}
+* {{Para|height|1.57 M}} &rarr; {{Infobox person/height|1.57 M}}
+* {{Para|height|5 FT 2 IN}} &rarr; {{Infobox person/height|5 FT 2 IN}}
+
+{{Fixed}} – Conversion not displayed if symbols are used for feet and inches:
+
+* {{Para|height|5' 2"}} &rarr; {{Infobox person/height|5' 2"}}
+* {{Para|height|5′ 2″}} &rarr; {{Infobox person/height|5′ 2″}}
+
+{{Fixed}} – Does not recognize symbols for feet and inches in a manually entered conversion (adds a second conversion):
+
+* {{Para|height|157cm (5' 2")}} &rarr; {{Infobox person/height|157cm (5' 2")}}
+* {{Para|height|1.57m (5′ 2″)}} &rarr; {{Infobox person/height|1.57m (5′ 2″)}}
+
+<includeonly>{{Sandbox other||
+<!-- Categories below this line, please; interwikis at Wikidata -->
+[[Category:Template implementation details]]
+
+}}</includeonly>

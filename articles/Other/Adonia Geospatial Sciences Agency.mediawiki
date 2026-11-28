@@ -1,0 +1,116 @@
+{{Infobox organization
+| name                = Adonia Geospatial Sciences Agency
+| abbreviation        = AGSA
+| image               = 
+| caption             = 
+| formation           = 1951 (as the Adonia Boundary and Geodesy Conference)
+| type                = Intergovernmental geospatial authority
+| purpose             = Geodetic surveying, boundary delimitation, toponymic registry, territorial dispute mediation
+| headquarters        = [[Okami]], [[Okaiken]]
+| membership          = 203 participating states and territories
+| language            = [[wikipedia:English language|Mercian]] (working); all member-state languages (official registry)
+| leader_title        = Registrar-General
+| leader_name         = Office of the Registrar
+| main_organ          = General Cartographic Assembly
+| budget              = Assessed contributions of member states
+| staff               = Centralized technical secretariat
+| website             = 
+}}
+
+The '''Adonia Geospatial Sciences Agency''' ('''AGSA''') is an intergovernmental organization responsible for the geodetic, cartographic, and boundary delimitation standards of [[Adonia]]. The Agency maintains the '''Adonia Administrative Boundaries Database''' ('''AADB'''), the authoritative record of sovereign and territorial boundaries used by member states, and administers the '''Adonia Geodetic Reference System''' ('''AGRS-84'''), the ellipsoidal datum on which all official land-area figures are computed.
+
+AGSA is the body of first resort for disputes arising from territorial claims, boundary changes, insular assignments, and toponymic conflicts. Its published figures — including the continental and national area statistics reproduced across international references — are considered the provisional standard pending bilateral ratification by affected states.
+
+== History ==
+The Agency traces its origins to the '''Adonia Boundary and Geodesy Conference''' of 1951, convened in the aftermath of the [[Great Adonian War]] to regularize the continent-scale boundary chaos left by collapsing empires, dissolved colonial administrations, and wartime occupations. Participating governments agreed that a single, neutral technical authority was preferable to a patchwork of national surveys that rarely agreed on shared borders.
+
+The Conference was reorganized as a permanent agency in 1963 and renamed the Adonia Geospatial Sciences Agency in 1978, reflecting its expanded mandate beyond boundary arbitration into geodesy, remote sensing, and digital cartography. The adoption of the AGRS-84 datum in 1984 standardized area computation across all member states, ending a period in which at least five incompatible national ellipsoids were in simultaneous official use.
+
+== Mandate ==
+Under its charter, the Agency is charged with:
+
+* Maintaining the authoritative registry of international boundaries and sovereign territories (the AADB);
+* Delineating previously unsurveyed or unassigned territory, including remote continental interiors and offshore islands;
+* Assigning insular territory to sovereign states where no prior claim exists, under the '''Nearest-Littoral-State Rule''';
+* Registering official changes to country names, boundary geometry, and insular possessions;
+* Mediating territorial and toponymic disputes between member states;
+* Publishing world and continental reference maps, area statistics, and mapping-status assessments.
+
+== Organization ==
+The Agency is administered by a '''General Cartographic Assembly''', in which all 203 participating states and territories hold one seat, and a permanent technical secretariat headed by the Registrar-General. Day-to-day operations are divided among five offices:
+
+{| class="wikitable"
+! Office !! Responsibility
+|-
+| Office of Geodesy and Reference Frames || Maintenance of the AGRS-84 datum and all area computations
+|-
+| Boundary Delimitation Commission || Survey and delineation of undemarcated territory
+|-
+| Office of the Toponymic Registry || Registration of country names, renamings, and native endonyms
+|-
+| Cartographic Standards Office || Publication of reference maps and mapping-status assessments
+|-
+| Boundary Dispute Mediation Commission || Arbitration of competing territorial and toponymic claims
+|}
+
+Observers have noted that the Agency operates with an exceptionally centralized workflow: all boundary revisions, regardless of origin, are processed sequentially through the Office of the Registrar on a strict first-in, first-out basis.
+
+== Flagship datasets ==
+=== Adonia Administrative Boundaries Database ===
+The AADB is the Agency's primary product, distributed to member states as synchronized geodata packages. As of the most recent release, the database records '''203 states and territories''' with a combined delineated land area of approximately '''162.1 million km²'''. Area figures are computed geodesically on the AGRS-84 ellipsoid, eliminating projection distortion.
+
+=== Mapping-status assessments ===
+The Agency classifies territory under a three-tier scheme used in its published world maps:
+
+* '''Delineated''' — boundary surveyed and registered (green);
+* '''Provisional''' — boundary under revision or dataset withdrawn pending resurvey (red);
+* '''Unassigned''' — territory under Agency administration pending assignment (gray).
+
+The largest remaining unassigned holding is the '''[[Shendan Ocean]] insular registry''', comprising islands not yet attributed to any sovereign state.
+
+== Data access and services ==
+Since 2026, the Agency has distributed its public datasets through the '''AGSA Public Geodata Repository''' ([https://github.com/adonia-project/map github.com/adonia-project/map]), an open, versioned archive of the AADB maintained by the Cartographic Standards Office. The repository is organized by continent and by state: each participating state holds a dedicated package containing its authoritative boundary geometry, and per-state cartographic projects — reference maps, derived products, and survey working files — are developed alongside the authoritative record rather than in separate archives. The Agency describes the arrangement as keeping "the map and the boundary in the same folder," a practice it credits for the near-total elimination of version drift between national atlases and the AADB.
+
+The repository's revision history doubles as the public change log of the AADB. Every boundary revision, insular assignment, and toponymic action is recorded as a dated, attributable change, and member-state survey submissions are filed as proposed revisions against the authoritative record before acceptance by the Office of the Registrar. The Agency considers the change log a transparency measure, noting that any state may independently verify when and how its registered territory was last modified.
+
+=== Distribution formats ===
+Boundary geometry is published in [[wikipedia:GeoPackage|GeoPackage]] format on the AGRS-84 ellipsoid (geographic coordinates), with continental outline layers provided in a Robinson projection for wall-map and atlas use. Legacy shapefile extracts are produced on request for member states whose national systems predate GeoPackage support. The city-point gazetteer and the continental outlines are distributed alongside the boundary packages, and the full archive is small enough — under one hundred megabytes — to be synchronized to a national mapping office in minutes.
+
+=== Services ===
+Beyond bulk data distribution, the Agency operates a small set of public services built on the repository:
+
+* '''Boundary lookup''' — per-state retrieval of registered geometry, area figures, and mapping status, drawn directly from the authoritative packages;
+* '''Gazetteer queries''' — toponymic registry searches covering official names, native endonyms, and superseded names (for example, Haramara's former registration as Lekkunto);
+* '''Change-log subscriptions''' — automated notification of revisions affecting a state's registered territory, used by national survey departments to trigger domestic map updates;
+* '''Continental reference exports''' — pre-rendered continental and world maps regenerated from the current AADB release.
+
+=== Access policy ===
+The repository is public: any state, cartographic service, or private researcher may download, use, and redistribute the data with attribution. The Agency licenses its datasets freely, on the stated principle that "boundaries drawn in secret invite disputes drawn in earnest." Commercial atlas publishers, redistricting consultants, and the national mapping services of member states are the heaviest users; the Agency notes with some pride that the same repository serves school atlases and boundary arbitrations alike.
+
+== Notable projects ==
+* '''Kaftia Delineation Project (2026)''' — the largest single undertaking in Agency history, partitioning the previously unsurveyed Kaftian landmass and its ~540 offshore islands into 72 registered states. Prior to the project, Kaftia was represented in the AADB by a single background polygon.
+* '''Abyala Archipelagic Reassignment (2026)''' — assignment of 534 unattributed islands to their nearest littoral states, substantially revising national area figures (most notably [[Haramara]], which gained its full archipelago).
+* '''Illypnian Register Restoration (2026)''' — reinstatement of [[Lagash]] (175,934 km²) into the Illypnian registry from a member-donated survey.
+* '''Pasundan–Pangkajene Insular Revision (2026)''' — incorporation of newly surveyed island groups into both states' registered territories.
+* '''Toponymic Registry actions''' — including the registration of [[Haramara]] (formerly Lekkunto) and the reconciliation of the [[Haitan]]–Sanrobonian continental toponym.
+
+=== Withdrawn datasets ===
+The Agency withdrew the '''Tondano boundary dataset''' in 2026 after the submitted survey failed validation. The territory is carried as provisional pending resurvey, and Tondano is currently unlisted in Agency area tables.
+
+== Dispute mediation ==
+The Boundary Dispute Mediation Commission handles competing claims and naming conflicts. Its better-known procedural rulings include the '''Balboa transcontinental listing convention''' (under which transcontinental states are tabulated under a single continent with cross-referenced portions) and the '''Haitan–Sanrobonia toponymic reconciliation''', which established the primacy of the older continental name while preserving the younger state's endonym.
+
+The Commission's decisions are binding only insofar as member states choose to cite them — a limitation the Agency describes as "consistent with the voluntary character of international cartography."
+
+== Criticism ==
+The Agency has been criticized for chronic understaffing and processing backlogs. Independent audits have observed that the entire authoritative geospatial archive of the planet fits comfortably within a single synchronized folder structure, and that the Agency's disaster-recovery plan consists of multiple copies of the same compressed archive held in separate locations. The Agency responds that its lean structure is "a deliberate economy of means" and notes that no two member states have ever gone to war over a shapefile.
+
+== See also ==
+* [[List of countries in Adonia]]
+* [[List of Adonian countries by area]]
+* [[Continents of Adonia]]
+* [[Geography of Adonia]]
+
+[[Category:International organizations of Adonia]]
+[[Category:Geography of Adonia]]
+[[Category:Adonia]]

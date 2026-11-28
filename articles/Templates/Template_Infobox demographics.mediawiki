@@ -1,0 +1,42 @@
+{{Infobox
+| bodyclass = vcard
+| title = {{{title|{{PAGENAMEBASE}}}}}
+| image = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|sizedefault=frameless|upright={{{image_upright|1}}}|alt={{{alt|}}}}}
+| caption = {{{caption|}}}
+| header1 = {{#if:{{{population|}}}{{{density|}}}{{{growth_rate|}}}{{{birth_rate|}}}{{{death_rate|}}}{{{fertility_rate|}}}{{{net_migration_rate|}}}|Population}}
+| label2 = Population
+| data2 = {{{population|}}}{{#if:{{{population_year|}}}|&nbsp;({{{population_year}}}{{#if:{{{population_ref|}}}|,&nbsp;{{{population_ref}}}}})}}
+| label3 = Density
+| data3 = {{{density|}}}
+| label4 = Growth rate
+| data4 = {{{growth_rate|}}}
+| label5 = Birth rate
+| data5 = {{{birth_rate|}}}
+| label6 = Death rate
+| data6 = {{{death_rate|}}}
+| label7 = Fertility rate
+| data7 = {{{fertility_rate|}}}
+| label8 = Net migration rate
+| data8 = {{{net_migration_rate|}}}
+| header9 = {{#if:{{{life_expectancy|}}}{{{infant_mortality|}}}{{{median_age|}}}{{{sex_ratio|}}}|Life statistics}}
+| label10 = Life expectancy
+| data10 = {{{life_expectancy|}}}
+| label11 = Infant mortality
+| data11 = {{{infant_mortality|}}}
+| label12 = Median age
+| data12 = {{{median_age|}}}
+| label13 = Sex ratio
+| data13 = {{{sex_ratio|}}}
+| label14 = Urban
+| data14 = {{{urban|}}}
+| header15 = {{#if:{{{ethnic_groups|}}}{{{language|}}}{{{religion|}}}|Society}}
+| label16 = Ethnic groups
+| data16 = {{{ethnic_groups|}}}
+| label17 = Languages
+| data17 = {{{language|}}}
+| label18 = Religion
+| data18 = {{{religion|}}}
+| below = {{{below|}}}
+}}<noinclude>
+{{documentation}}
+</noinclude>

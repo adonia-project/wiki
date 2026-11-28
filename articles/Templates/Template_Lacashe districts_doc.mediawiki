@@ -1,0 +1,15 @@
+{{Documentation subpage}}
+
+This template displays a navigation box listing the thirteen districts of [[Lacashe]] and the [[Guledga Capital District]].
+
+== Usage ==
+
+Place <code>{{tlx|Lacashe districts}}</code> near the bottom of articles about the districts of Lacashe.
+
+The navigation box is collapsed automatically when a page contains multiple navigation boxes. Its state can be set explicitly with <code>{{tlx|Lacashe districts|state=collapsed}}</code> or <code>{{tlx|Lacashe districts|state=expanded}}</code>.
+
+== Updating entries ==
+
+District names and article targets should follow the table in [[Districts of Lacashe]]. The capital district is listed separately from the thirteen ordinary districts. When a district is renamed or its article is moved, update both the district list article and this template.
+
+<includeonly>[[Category:Lacashe geography templates]]</includeonly>

@@ -1,0 +1,8 @@
+<includeonly>{{#if:{{{1|{{{first|<noinclude>¬</noinclude>}}}}}}
+ |{{#ifeq:{{{plain|}}}|yes
+  |{{Varkan name/text|first={{{1|{{{first}}}}}}|second={{{2|{{{second|}}}}}}}}
+  |{{Hatnote|{{Varkan name/text|first={{{1|{{{first}}}}}}|second={{{2|{{{second|}}}}}}}}}}
+ }}
+ |{{error|Error: Parameter expected.}}
+}}
+[[Category:Varkan-language name]]</includeonly>

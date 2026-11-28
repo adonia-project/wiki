@@ -1,0 +1,42 @@
+<templatestyles src="Infobox road/styles.css" />{{Infobox
+|headerclass={{#invoke:Infobox road|headerStyle|country={{{country|}}}|state={{{state|}}}|province={{{province|}}}|type={{{type|}}}}}
+|above     = {{{title|}}}
+|subheader = {{{translation|}}}
+|image     = {{{markers|}}}
+|caption   = {{{caption|}}}
+|image2    = {{#invoke:InfoboxImage|InfoboxImage|image={{{map|}}}|alt={{{map_alt|}}}}}
+|caption2  = {{{map_notes|}}}
+|header1   = {{#if:{{{maint|}}}{{{formed|}}}{{{length_mi|}}}{{{length_km|}}}{{{notes|}}}|System information|}}
+|data2     = {{#invoke:Infobox road|maint}}
+|label3    = Length
+|data3     = {{#invoke:Infobox road/length|length}}
+|label4    = Formed
+|data4     = {{{formed|{{{established|}}}}}}
+|label5    = Notes
+|data5     = {{{notes|}}}
+|header10  = Highway names
+|label11   = {{{label1|}}}
+|data11    = {{{field1|}}}
+|label12   = {{{label2|}}}
+|data12    = {{{field2|}}}
+|label13   = {{{label3|}}}
+|data13    = {{{field3|}}}
+|label14   = {{{label4|}}}
+|data14    = {{{field4|}}}
+|label15   = {{{label5|}}}
+|data15    = {{{field5|}}}
+|label16   = {{{label6|}}}
+|data16    = {{{field6|}}}
+|label17   = {{{label7|}}}
+|data17    = {{{field7|}}}
+|label18   = {{{label8|}}}
+|data18    = {{{field8|}}}
+|label19   = {{{label9|}}}
+|data19    = {{{field9|}}}
+|header20  = {{#if:{{{state|}}}{{{province|}}}{{{country|}}}{{{type|}}}{{{system|}}}|{{#switch: {{{country|}}}
+ |GBR|IRL = Network links
+ |#default=System links
+ }}}}
+|class21   = hlist
+|data21    = {{#invoke:Infobox road/browselinks|browselinks|country={{{country|}}}|type={{{type|}}}|county={{{county|}}} }}
+}}<noinclude>{{documentation}}</noinclude>

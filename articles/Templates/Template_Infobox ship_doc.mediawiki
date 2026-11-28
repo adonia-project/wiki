@@ -1,0 +1,704 @@
+{{Documentation subpage}}
+{{high use}}
+{{lua|Module:Infobox ship}}
+
+This template accepts these named parameters. Positional parameters are not accepted.  The positional parameters are:
+*{{para|section{{var|n}}}} – the value assigned to these enumerated parameters is a child infobox, typically one of:
+**{{tlx|infobox ship/image}}
+**{{tlx|infobox ship/career}}
+**{{tlx|infobox ship/characteristics}}
+**{{tlx|infobox ship/class_overview}}
+**{{tlx|infobox ship/service record}}
+**other infoboxen that can be configured as child infoboxen; {{tlx|Infobox NRHP}} with {{para|embed|yes}}
+*:see each template's documentation for parameters supported by those templates
+*{{para|label{{var|n}}}} – the values assigned to these enumerated parameters are labels for custom infobox entries; <code>{{var|n}}</code> for {{para|label{{var|n}}}} and {{para|data{{var|n}}}} must match
+*{{para|data{{var|n}}}} – the values assigned to these enumerated parameters are the data for custom infobox entries; <code>{{var|n}}</code> for {{para|data{{var|n}}}} and {{para|label{{var|n}}}} must match
+*{{para|display_title}} – controls display styling of the article title
+**<code>none</code> – does no article-title styling
+**<code>ital</code> – uses {{tlx|italic title}} to style the article title
+**<code>&lt;{{var|article title with markup}}></code> – uses <code><nowiki>{{</nowiki>DISPLAYTITLE:&lt;{{var|article title with markup}}>}}</code> to style the article title
+**when empty or omitted, attempts to automatically style the article title
+*{{para|infobox_caption}} – controls the infobox caption
+**<code>yes</code> – uses the article title as the infobox caption.  The ship's name will be auto-italicized when the article title has a recognized ship prefix (USS, MV, etc) or has a parenthetical disambiguator (year, hull number, etc) or is in the form &lt;{{var|nationality}}> &lt;{{var|ship type}}> &lt;{{var|name}}> (with or without parenthetical disambiguator); this setting overridden by {{para|sclass|2}}
+**<code>nodab</code> – formats the infobox caption in the same way as the disambiguated article title except that disambiguator(s) are not displayed; for article titles with a parenthetical disambiguator, the disambiguator is omitted from the caption; for article titles in the form &lt;{{var|nationality}}> &lt;{{var|ship type}}> &lt;{{var|name}}> (with or without parenthetical disambiguator), setting {{para|infobox_caption|nodab}} will display only &lt;{{var|name}}>; this setting overridden by {{para|sclass|2}}
+**<code>&lt;{{var|other text}}></code> – when the assigned value is other than the keywords <code>yes</code> or <code>nodab</code>, that value is used as the infobox caption. Infobox caption text formatting is the responsibility of the editor.
+**when omitted or present-but-empty: the infobox does not have a caption
+*{{para|sclass}} –  when set to <code>2</code>, forces unstyled title and also unstyled infobox caption (if enabled by {{para|infobox_caption|yes}} or {{para|infobox_caption|nodab}}); the name is taken from {{tlx|sclass2}} which creates links to theme-named-class_articles
+*{{para|showerrs}} – for use when auto-styling fails, may give a clue why it failed; requires {{para|infobox_caption|yes}} or {{para|infobox_caption|nodab}}; the article should probably not be saved with {{para|showerrs|yes}}
+
+=== Usage ===
+
+==== Code for individual ships ====
+
+For infoboxes of individual ships, please copy the appropriate example for the type of ship:
+{{collapse top |bg=#d0e5f5 |title=Warships (except submarines). {{nobold|{{small|Select show to expand.}}}}}}
+<syntaxhighlight lang="wikitext">
+{{Infobox ship    <!-- warships except submarines -->
+|infobox_caption= <!-- keywords: yes, nodab; or caption text -->
+|display_title=   <!-- keywords: none, ital; or article title with markup -->
+
+|section1={{Infobox ship/image
+ |image= 
+ |image_size= 
+ |image_caption=
+ |image_alt=
+ }}
+
+|section2={{Infobox ship/career
+ |hide_header= 
+ |country= 
+ |flag= 
+ |name=
+ |owner= 
+ |namesake= 
+ |ordered= 
+ |builder= 
+ |laid_down= 
+ |launched= 
+ |acquired= 
+ |commissioned= 
+ |decommissioned= 
+ |in_service= 
+ |out_of_service= 
+ |stricken= 
+ |reinstated= 
+ |honours=
+ |honors=
+ |fate=
+ |status= 
+ |notes= 
+ }}
+
+|section3={{Infobox ship/characteristics
+ |hide_header= 
+ |header_caption= 
+ |class= 
+ |displacement= 
+ |length= 
+ |beam= 
+ |draught= 
+ |draft= 
+ |propulsion= 
+ |speed= 
+ |range= 
+ |complement= 
+ |sensors= 
+ |EW= 
+ |armament= 
+ |armour= 
+ |armor= 
+ |aircraft= 
+ |aircraft_facilities=
+ |notes= 
+ }}
+}}
+</syntaxhighlight>
+{{collapse bottom}}<!-- end of warships except submarines -->
+{{collapse top |bg=#d0e5f5 |title=Submarines. {{nobold|{{small|Select show to expand.}}}}}}
+<syntaxhighlight lang="wikitext">
+{{Infobox ship    <!-- submarines -->
+|infobox_caption= <!-- keywords: yes, nodab; or caption text -->
+|display_title=   <!-- keywords: none, ital; or article title with markup -->
+
+|section1={{Infobox ship/image
+ |image= 
+ |image_size= 
+ |image_caption=
+ |image_alt=
+ }}
+
+|section2={{Infobox ship/career
+ |hide_header=
+ |country=
+ |flag=
+ |name=
+ |namesake=
+ |ordered=
+ |builder=
+ |laid_down=
+ |launched=
+ |acquired=
+ |commissioned=
+ |decommissioned=
+ |in_service=
+ |out_of_service=
+ |stricken=
+ |reinstated=
+ |fate=
+ |status=
+ }}
+
+|section3={{Infobox ship/characteristics
+ |hide_header=
+ |header_caption=
+ |class=
+ |displacement=
+ |length=
+ |beam=
+ |draught=
+ |draft=
+ |propulsion=
+ |speed=
+ |range=
+ |endurance=
+ |test_depth=
+ |complement=
+ |sensors=
+ |EW=
+ |armament=
+ |notes=
+ }}
+}}</syntaxhighlight>
+{{collapse bottom}}<!-- end of submarines -->
+{{collapse top |bg=#d0e5f5 |title=Age of sail. {{nobold|{{small|Select show to expand.}}}}}}
+<syntaxhighlight lang="wikitext">
+{{Infobox ship    <!-- age of sail -->
+|infobox_caption= <!-- keywords: yes, nodab; or caption text -->
+|display_title=   <!-- keywords: none, ital; or article title with markup -->
+
+|section1={{Infobox ship/image
+ |image=
+ |image_size= 
+ |image_caption=
+ |image_alt=
+ }}
+
+|section2={{Infobox ship/career
+ |hide_header=
+ |country=
+ |flag=
+ |name=
+ |owner=
+ |ordered=
+ |builder=
+ |original_cost=
+ |laid_down=
+ |launched=
+ |acquired=
+ |commissioned=
+ |decommissioned=
+ |in_service=
+ |out_of_service=
+ |renamed=
+ |stricken=
+ |reinstated=
+ |honours=
+ |honors=
+ |captured=
+ |fate=
+ |status=
+ |notes=
+ }}
+
+|section3={{Infobox ship/characteristics
+ |hide_header=
+ |header_caption=
+ |class=
+ |tons burthen=
+ |length=
+ |beam=
+ |draught=
+ |draft=
+ |hold_depth=
+ |propulsion=
+ |sail_plan=
+ |complement=
+ |armament=
+ |notes=
+ }}
+}}</syntaxhighlight>
+{{collapse bottom}}<!-- end of Age of Sail -->
+{{collapse top |bg=#d0e5f5 |title=Commercial vessels. {{nobold|{{small|Select show to expand.}}}}}}
+<syntaxhighlight lang="wikitext">
+{{Infobox ship    <!-- commercial vessels -->
+|infobox_caption= <!-- keywords: yes, nodab; or caption text -->
+|display_title=   <!-- keywords: none, ital; or article title with markup -->
+
+|section1={{Infobox ship/image
+ |image=
+ |image_size= 
+ |image_caption=
+ |image_alt=
+ }}
+
+|section2={{Infobox ship/career
+ |hide_header=
+ |name=
+ |owner=
+ |operator=
+ |registry=
+ |route=
+ |ordered=
+ |builder=
+ |original_cost=
+ |yard_number=
+ |way_number=
+ |laid_down=
+ |launched=
+ |completed=
+ |christened=
+ |acquired=
+ |maiden_voyage=
+ |in_service=
+ |out_of_service=
+ |identification=
+ |fate=
+ |status=
+ |notes=
+ }}
+
+|section3={{Infobox ship/characteristics
+ |hide_header=
+ |header_caption=
+ |class=
+ |type=
+ |tonnage=
+ |displacement=
+ |length=
+ |beam=
+ |height=
+ |draught=
+ |draft=
+ |depth=
+ |decks=
+ |deck_clearance=
+ |ramps=
+ |ice_class=
+ |sail_plan=
+ |power=
+ |propulsion=
+ |speed=
+ |capacity=
+ |crew=
+ |notes=
+ }}
+}}</syntaxhighlight>
+{{collapse bottom}}<!-- end of commercial vessels -->
+<br />
+If none of the above fit, you may use this full setup:
+{{collapse top |bg=#d0e5f5 |title=Full code for individual ships. {{nobold|{{small|Select show to expand.}}}}}}
+<syntaxhighlight lang="wikitext">
+{{Infobox ship    <!-- full code -->
+|infobox_caption= <!-- keywords: yes, nodab; or caption text -->
+|display_title=   <!-- keywords: none, ital; or article title with markup -->
+
+|section1={{Infobox ship/image
+ |image=
+ |image_size= 
+ |image_caption=
+ |image_alt=
+ }}
+
+|section2={{Infobox ship/career
+ |hide_header=
+ |country=
+ |flag=
+ |name=
+ |namesake=
+ |owner=
+ |operator=
+ |registry=
+ |route=
+ |ordered=
+ |awarded=
+ |builder=
+ |original_cost=
+ |yard_number=
+ |way_number=
+ |laid_down=
+ |launched=
+ |sponsor=
+ |christened=
+ |completed=
+ |acquired=
+ |commissioned=
+ |recommissioned=
+ |decommissioned=
+ |maiden_voyage=
+ |in_service=
+ |out_of_service=
+ |renamed=
+ |reclassified=
+ |refit=
+ |stricken=
+ |reinstated=
+ |homeport=
+ |identification=
+ |motto=
+ |nickname=
+ |honours=
+ |honors=
+ |captured=
+ |fate=
+ |status=
+ |notes=
+ |badge=
+ }}
+
+|section3={{Infobox ship/characteristics
+ |hide_header=
+ |header_caption=
+ |class=
+ |type=
+ |tonnage=
+ |displacement=
+ |tons burthen=
+ |length=
+ |beam=
+ |height=
+ |draught=
+ |draft=
+ |depth=
+ |hold_depth=
+ |decks=
+ |deck_clearance=
+ |ramps=
+ |ice_class=
+ |power=
+ |propulsion=
+ |sail_plan=
+ |speed=
+ |range=
+ |endurance=
+ |test_depth=
+ |boats=
+ |capacity=
+ |troops=
+ |complement=
+ |crew=
+ |time_to_activate=
+ |sensors=
+ |EW=
+ |armament=
+ |armour=
+ |armor=
+ |aircraft=
+ |aircraft_facilities=
+ |notes=
+ }}
+}}</syntaxhighlight>
+{{collapse bottom}}<!-- end of all options setup -->
+
+==== Code for ship classes ====
+For infoboxes of ship classes, please copy the appropriate example for the type of ship class:
+
+{{collapse top |bg=#CCCCFF |title=Warship classes (except submarines). {{nobold|{{small|Select show to expand.}}}}}}
+<syntaxhighlight lang="wikitext">
+{{Infobox ship    <!-- warship classes -->
+|infobox_caption= <!-- keywords: yes, nodab; or caption text -->
+|display_title=   <!-- keywords: none, ital; or article title with markup -->
+|sclass=          <!-- keyword: 2 -->
+
+|section1={{Infobox ship/image
+ |image=
+ |image_size= 
+ |image_caption=
+ |image_alt=
+ }}
+
+|section2={{Infobox ship/class_overview
+ |builders=
+ |operators=
+ |class_before=
+ |class_after=
+ |subclasses=
+ |built_range=
+ |in_commission_range=
+ |total_ships_planned=
+ |total_ships_on_order=
+ |total_ships_building=
+ |total_ships_completed=
+ |total_ships_cancelled=
+ |total_ships_active=
+ |total_ships_laid_up= 
+ |total_ships_lost=
+ |total_ships_retired=
+ |total_ships_scrapped=
+ |total_ships_preserved=
+ }}
+
+|section3={{Infobox ship/characteristics
+ |hide_header=
+ |header_caption=
+ |type=
+ |displacement=
+ |length=
+ |beam=
+ |draught=
+ |draft=
+ |propulsion=
+ |speed=
+ |range=
+ |complement=
+ |sensors=
+ |EW=
+ |armament=
+ |armour=
+ |armor= 
+ |aircraft=
+ |aircraft_facilities=
+ |notes=
+ }}
+}}</syntaxhighlight>
+{{collapse bottom}}<!-- end of warships classes -->
+{{collapse top |bg=#CCCCFF |title=Submarine classes. {{nobold|{{small|Select show to expand.}}}}}}
+<syntaxhighlight lang="wikitext">
+{{Infobox ship    <!-- submarine classes -->
+|infobox_caption= <!-- keywords: yes, nodab; or caption text -->
+|display_title=   <!-- keywords: none, ital; or article title with markup -->
+|sclass=          <!-- keyword: 2 -->
+
+|section1={{Infobox ship/image
+ |image=
+ |image_size= 
+ |image_caption=
+ |image_alt=
+ }}
+
+|section2={{Infobox ship/class_overview
+ |builders=
+ |operators=
+ |class_before=
+ |class_after=
+ |subclasses=
+ |built_range=
+ |in_commission_range=
+ |total_ships_planned=
+ |total_ships_on_order=
+ |total_ships_building=
+ |total_ships_completed=
+ |total_ships_cancelled=
+ |total_ships_active=
+ |total_ships_laid_up=
+ |total_ships_lost=
+ |total_ships_retired=
+ |total_ships_scrapped=
+ |total_ships_preserved=
+ }}
+
+|section3={{Infobox ship/characteristics
+ |hide_header=
+ |header_caption=
+ |type=
+ |displacement=
+ |length=
+ |beam=
+ |draught=
+ |draft=
+ |propulsion=
+ |speed=
+ |range=
+ |endurance=
+ |test_depth=
+ |complement=
+ |sensors=
+ |EW=
+ |armament=
+ |notes=
+ }}
+}}</syntaxhighlight>
+{{collapse bottom}}<!-- end of submarine classes -->
+{{collapse top |bg=#CCCCFF |title=Age of sail classes. {{nobold|{{small|Select show to expand.}}}}}}
+<syntaxhighlight lang="wikitext">
+{{Infobox ship    <!-- age of sail classes -->
+|infobox_caption= <!-- keywords: yes, nodab; or caption text -->
+|display_title=   <!-- keywords: none, ital; or article title with markup -->
+|sclass=          <!-- keyword: 2 -->
+
+|section1={{Infobox ship/image
+ |image=
+ |image_size= 
+ |image_caption=
+ |image_alt=
+ }}
+
+|section2={{Infobox ship/class_overview
+ |builders=
+ |operators=
+ |class_before=
+ |class_after=
+ |subclasses=
+ |built_range=
+ |in_commission_range=
+ |total_ships_planned=
+ |total_ships_on_order=
+ |total_ships_building=
+ |total_ships_completed=
+ |total_ships_cancelled=
+ |total_ships_active=
+ |total_ships_laid_up=
+ |total_ships_lost=
+ |total_ships_retired=
+ |total_ships_scrapped=
+ |total_ships_preserved=
+ }}
+
+|section3={{Infobox ship/characteristics
+ |hide_header=
+ |header_caption=
+ |type=
+ |tons burthen=
+ |length=
+ |beam=
+ |draught=
+ |draft=
+ |hold_depth=
+ |propulsion=
+ |sail_plan=
+ |complement=
+ |armament=
+ |notes=
+ }}
+}}</syntaxhighlight>
+{{collapse bottom}}<!-- end of age of sail classes -->
+{{collapse top |bg=#CCCCFF |title=Commercial vessel classes. {{nobold|{{small|Select show to expand.}}}}}}
+<syntaxhighlight lang="wikitext">
+{{Infobox ship    <!-- commercial vessel classes -->
+|infobox_caption= <!-- keywords: yes, nodab; or caption text -->
+|display_title=   <!-- keywords: none, ital; or article title with markup -->
+|sclass=          <!-- keyword: 2 -->
+
+|section1={{Infobox ship/image
+ |image=
+ |image_size= 
+ |image_caption=
+ |image_alt=
+ }}
+
+|section2={{Infobox ship/class_overview
+ |builders=
+ |operators=
+ |class_before=
+ |class_after=
+ |subclasses=
+ |built_range=
+ |in_service_range=
+ |total_ships_planned=
+ |total_ships_on_order=
+ |total_ships_building=
+ |total_ships_completed=
+ |total_ships_cancelled=
+ |total_ships_active=
+ |total_ships_laid_up=
+ |total_ships_lost=
+ |total_ships_retired=
+ |total_ships_scrapped=
+ |total_ships_preserved=
+ }}
+
+|section3={{Infobox ship/characteristics
+ |hide_header=
+ |header_caption=
+ |type=
+ |tonnage=
+ |displacement=
+ |length=
+ |beam=
+ |height=
+ |draught=
+ |draft=
+ |depth=
+ |decks=
+ |deck_clearance=
+ |ramps=
+ |ice_class=
+ |sail_plan=
+ |power=
+ |propulsion=
+ |speed=
+ |capacity=
+ |crew=
+ |notes=
+ }}
+}}</syntaxhighlight>
+{{collapse bottom}}<!-- end of commercial vessel classes -->
+
+<br/>
+If none of the above fit, you may use this full setup:
+{{collapse top |bg=#CCCCFF |title=Full code for ship classes. {{nobold|{{small|Select show to expand.}}}}}}
+<syntaxhighlight lang="wikitext">
+{{Infobox ship    <!-- full code -->
+|infobox_caption= <!-- keywords: yes, nodab; or caption text -->
+|display_title=   <!-- keywords: none, ital; or article title with markup -->
+|sclass=          <!-- keyword: 2 -->
+
+|section1={{Infobox ship/image
+ |image=
+ |image_size= 
+ |image_caption=
+ |image_alt=
+ }}
+
+|section2={{Infobox ship/class_overview
+ |name=
+ |builders=
+ |operators=
+ |class_before=
+ |class_after=
+ |subclasses=
+ |cost=
+ |built_range=
+ |in_service_range=
+ |in_commission_range=
+ |total_ships_planned=
+ |total_ships_on_order=
+ |total_ships_building=
+ |total_ships_completed=
+ |total_ships_cancelled=
+ |total_ships_active=
+ |total_ships_laid_up=
+ |total_ships_lost=
+ |total_ships_retired=
+ |total_ships_scrapped=
+ |total_ships_preserved=
+ }}
+
+|section3={{Infobox ship/characteristics
+ |hide_header=
+ |header_caption=
+ |class=
+ |type=
+ |tonnage=
+ |displacement=
+ |tons burthen=
+ |length=
+ |beam=
+ |height=
+ |draught=
+ |draft=
+ |depth=
+ |hold_depth=
+ |decks=
+ |deck_clearance=
+ |ramps=
+ |ice_class=
+ |power=
+ |propulsion=
+ |sail_plan=
+ |speed=
+ |range=
+ |endurance=
+ |test_depth=
+ |boats=
+ |capacity=
+ |troops=
+ |complement=
+ |crew=
+ |time_to_activate=
+ |sensors=
+ |EW=
+ |armament=
+ |armour=
+ |armor=
+ |aircraft=
+ |aircraft_facilities=
+ |notes=
+ }}
+}}</syntaxhighlight>
+{{collapse bottom}}<!-- end of full code -->
+
+<includeonly>{{Sandbox other||
+<!-- Categories below this line -->
+[[Category:Water transport infobox templates|Ship]]
+[[Category:Ship templates]]
+}}</includeonly>

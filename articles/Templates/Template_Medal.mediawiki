@@ -1,0 +1,36 @@
+<noinclude>
+{|
+</noinclude>
+|-
+{{#switch: {{{1}}}
+|Sport|Team|Country|Independent = ! colspan="3" style="text-align:center;vertical-align:middle;background-color:#eeeeee;color:inherit;
+|Competition|Comp|Olympic|Olympics|WorldChampionships|EuropeanChampionships = ! colspan="3" style="text-align:center;vertical-align:middle;background-color:#cccccc;color:inherit;
+|#default = {{!}} style="text-align:center;vertical-align:middle;color:inherit;
+}}{{#switch: {{{1}}}
+ | Gold | G                          = " {{!}} [[File:Gold medal icon (G initial).svg|16px|Gold medal – first place|link=]]
+ | Silver | S                        = " {{!}} [[File:Silver medal icon (S initial).svg|16px|Silver medal – second place|link=]]
+ | Bronze | B                        = " {{!}} [[File:Bronze medal icon (B initial).svg|16px|Bronze medal – third place|link=]]
+ | Winner | W                        = background-color:gold;color:inherit;" {{!}} '''Winner'''{{Main other|[[Category:Articles using Template:Medal with Winner]]}}
+ | Runner-up | Runnerup | RU         = background-color:silver;color:inherit;" {{!}} '''Runner-up'''{{Main other|[[Category:Articles using Template:Medal with Runner-up]]}}
+ | First | 1st                       = " {{!}} [[File:Gold medal icon.svg|16px|First place|link=]]
+ | Second | 2nd                      = " {{!}} [[File:Silver medal icon.svg|16px|Second place|link=]]
+ | Third | 3rd                       = " {{!}} [[File:Bronze medal icon.svg|16px|Third place|link=]]
+ | Disqualified | DQ                 = background-color:pink;color:inherit;" {{!}} '''Disqualified'''
+ | TrueSpirit | PdC                  = background-color:white;color:inherit;" {{!}} [[File:Olympic_rings.svg|30px]]{{!!}}style="background-color:white;color:inherit;" {{!}}'''[[Pierre de Coubertin medal]]'''
+ | Olympics | Olympic                = " {{!}} <span class="nowrap">[[Olympic Games]]</span>
+ | WorldChampionships                = " {{!}} <span class="nowrap">World Championships</span>
+ | EuropeanChampionships             = " {{!}} <span class="nowrap">European Championships</span>
+ | Competition | Comp | Sport        = " {{!}} <span class="nowrap">{{trim|{{{2|}}}}}</span>{{Main other|{{#if:{{{2|}}}||{{#if:{{{2}}}|[[Category:Articles using Template:Medal missing an expected parameter]]}}}}}}
+ | Team                              = " class="adr" {{!}} <span class="country-name">{{trim|{{{2|}}}}}</span>{{Main other|{{#if:{{{2|}}}||{{#if:{{{2}}}|[[Category:Articles using Template:Medal missing an expected parameter]]}}}}}}
+ | Country                           = " class="adr" {{!}} Representing <span class="country-name">{{trim|{{{2|}}}}}</span>{{Main other|{{#if:{{{2|}}}||{{#if:{{{2}}}|[[Category:Articles using Template:Medal missing an expected parameter]]}}}}}}
+ | Independent                       = " class="adr" {{!}} Competed as an <span class="country-name">{{trim|{{{2|}}}}}</span>{{Main other|{{#if:{{{2|}}}||{{#if:{{{2}}}|[[Category:Articles using Template:Medal missing an expected parameter]]}}}}}}
+ | #default                          = " {{!}} &#32; {{Main other|[[Category:Articles using Template:Medal with unrecognised first positional argument]]}}
+ }}{{#switch: {{{1}}}
+|Competition|Comp|Sport|Team|Olympic|Olympics|WorldChampionships|EuropeanChampionships|Country|Independent=
+|#default = {{!!}} style="text-align:center;vertical-align:middle;" {{!}} <span class="nowrap">{{trim|{{{2|}}}}}</span>{{Main other|{{#if:{{{2|}}}||{{#if:{{{2}}}|[[Category:Articles using Template:Medal missing an expected parameter]]}}}}}}
+}}{{#switch: {{{1}}}
+|Competition|Comp|Sport|Team|Olympic|Olympics|WorldChampionships|EuropeanChampionships|Country|Independent|TrueSpirit|PdC=
+|#default = {{!!}} style="text-align:center;vertical-align:middle;" {{!}} {{trim|{{{3|}}}}}{{Main other|{{#if:{{{3|}}}||{{#if:{{{3}}}|[[Category:Articles using Template:Medal missing an expected parameter]]}}}}}}}}<noinclude>
+|}
+{{documentation}}
+</noinclude>

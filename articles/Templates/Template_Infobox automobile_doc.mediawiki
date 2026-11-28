@@ -1,0 +1,757 @@
+{{Documentation subpage}}
+<!-- Place categories where indicated at the bottom of this page and interwikis at Wikidata (see [[Wikipedia:Wikidata]]) -->
+{{High-use}}
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Check for unknown parameters}}
+{{Auto short description}}
+This template is used in articles about motor vehicles including, but not necessarily limited to, cars, buses and trucks.
+
+== Usage ==
+* See the [[Template:Infobox_automobile/doc#Infobox_parameters|Parameters]] section of this document for detailed explanations of what data to enter in each parameter's field.
+* When entering more than one data point per field, use the [[Template:Unbulleted list|unbulleted list template]] <nowiki>{{ubl | fact one | fact two | et cetera }}</nowiki> to put each entry on a separate line. Do not use <nowiki><br /></nowiki> to create line breaks in the infobox.
+* In the infobox templates below, [[WP:AUN|conversion templates]] have been provided for your convenience. After copying the infobox template into the article, enter the data, replacing "NNNN" with numeric entries. When entering data into the conversion template, enter digits without thousands separators; i.e. 4287 '''not''' 4,287.
+
+=== American English ===
+{|
+! American English <br /> Vehicles designed and marketed using Imperial measurements !! American English <br /> Vehicles designed and marketed using metric measurements
+|- width="50%"
+|
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+{{Infobox automobile
+| name =
+| image =
+| caption =
+| manufacturer =
+| model_code =
+| aka =
+| production =
+| model_years =
+| assembly =
+| designer =
+| class =
+| body_style =
+| layout =
+| platform =
+| related =
+| engine = {{cvt|NNN|cuin|L|0|order=flip}}
+| transmission =
+| propulsion =
+| wheelbase = {{cvt|NNN|in|mm|0|order=flip}}
+| length = {{cvt|NNN|in|mm|0|order=flip}}
+| width = {{cvt|NNN|in|mm|0|order=flip}}
+| height = {{cvt|NNN|in|mm|0|order=flip}}
+| weight = {{cvt|NNN|-|NNNN|lb|kg|0|order=flip}}
+| predecessor =
+| successor =
+| sp = us
+| module = <!--other templates can be embedded here-->
+}}
+</syntaxhighlight>
+| style="vertical-align: top;" |
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+{{Infobox automobile
+| name =
+| image =
+| caption =
+| manufacturer =
+| model_code =
+| aka =
+| production =
+| model_years =
+| assembly =
+| designer =
+| class =
+| body_style =
+| layout =
+| platform =
+| related =
+| engine =
+| transmission =
+| propulsion =
+| wheelbase = {{cvt|NNNN|mm|in|1}}
+| length = {{cvt|NNNN|mm|in|1}}
+| width = {{cvt|NNNN|mm|in|1}}
+| height = {{cvt|NNNN|mm|in|1}}
+| weight = {{cvt|NNN|-|NNNN|kg|lb|0}}
+| predecessor =
+| successor =
+| sp = us
+| module = <!--other templates can be embedded here-->
+}}
+</syntaxhighlight>
+|}
+
+=== British English ===
+{|
+! British English <br /> Vehicles designed and marketed using metric measurements !! British English <br /> Vehicles designed and marketed using Imperial measurements
+|- width="50%"
+|
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+{{Infobox automobile
+| name =
+| image =
+| caption =
+| manufacturer =
+| model_code =
+| aka =
+| production =
+| model_years =
+| assembly =
+| designer =
+| class =
+| body_style =
+| layout =
+| platform =
+| related =
+| engine =
+| transmission =
+| propulsion =
+| wheelbase = {{cvt|NNNN|mm|in|1}}
+| length = {{cvt|NNNN|mm|in|1}}
+| width = {{cvt|NNNN|mm|in|1}}
+| height = {{cvt|NNNN|mm|in|1}}
+| weight = {{cvt|NNNN|-|NNNN|kg|lb|0}}
+| predecessor =
+| successor =
+| sp = uk
+| module = <!--other templates can be embedded here-->
+}}
+</syntaxhighlight>
+| style="vertical-align: top;" |
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+{{Infobox automobile
+| name =
+| image =
+| caption =
+| manufacturer =
+| model_code =
+| aka =
+| production =
+| model_years =
+| assembly =
+| designer =
+| class =
+| body_style =
+| layout =
+| platform =
+| related =
+| engine = {{cvt|NNNN|cuin|0|order=flip}}
+| transmission =
+| propulsion =
+| wheelbase = {{cvt|NNNN|in|mm|1|order=flip}}
+| length = {{cvt|NNNN|in|mm|1|order=flip}}
+| width = {{cvt|NNNN|in|mm|1|order=flip}}
+| height = {{cvt|NNNN|in|mm|1|order=flip}}
+| weight = {{cvt|NNNN|-|NNNN|lb|kg|0|order=flip}}
+| predecessor =
+| successor =
+| sp = uk
+| module = <!--other templates can be embedded here-->
+}}
+</syntaxhighlight>
+|}
+
+== Electric and hybrid vehicles ==
+<syntaxhighlight lang="wikitext">
+| motor =
+| drivetrain =
+| battery =
+| range =
+| electric_range =
+| charging =
+</syntaxhighlight>
+
+== Infobox parameters ==
+{{Infobox automobile
+| name = Toyota XYZ
+| image = 2007 Toyota Aurion Prodigy 06 (edit 5).jpg
+| caption = 2007 Toyota XYZ sedan
+| manufacturer = [[Toyota]]
+| model_code = XV40
+| aka = Toyota ZYX
+| production = August 2006 – May 2011
+| model_years = 2007–2011
+| assembly = {{ubl
+  | Australia: [[Altona, Victoria]] ([[Toyota Australia|TMCA]])
+  | Canada: [[Cambridge, Ontario]] ([[Toyota Motor Manufacturing Canada|TMMC]])
+  | United States: [[Fremont, California]] ([[NUMMI]])
+  }}
+| designer = John Smith
+| class = [[Mid-size car|Mid-size]]
+| body_style = {{ubl
+  | 4-door [[sedan (automobile)|sedan]]
+  | 5-door [[station wagon]]
+  }}
+| layout = {{ubl
+  | [[Front-engine, front-wheel-drive layout|Transverse front-engine, front-wheel drive]]
+  | [[Front-engine, all-wheel-drive layout|Longitudinal front-engine, all-wheel drive]]
+  }}
+| platform = Toyota XYZ platform
+| related = Toyota 321
+| engine = {{ubl
+  | 1.8&nbsp;L ''Delta'' [[inline-four engine|I4]] (gasoline)
+  | 1.8&nbsp;L ''Delta'' [[inline-four engine|I4]] (gasoline [[hybrid electric vehicle|hybrid]])
+  | 2.0&nbsp;L ''Delta'' [[inline-four engine|I4]]-[[supercharger|S]] (gasoline)
+  | 3.0&nbsp;L ''Zeta'' [[V6 engine|V6]]-[[turbocharger|T]] (diesel)
+  }}
+| transmission = {{ubl
+  | 5-speed ''Alpha'' manual
+  | 6-speed ''Beta'' automatic
+  | [[continuously variable transmission|CVT]] ''Gamma'' automatic
+  }}
+| wheelbase = {{cvt|2766|mm|in|1}}
+| length = {{ubl
+  | {{cvt|4643|mm|in|1}} (sedan)
+  | {{cvt|4668|mm|in|1}} (wagon)
+  }}
+| width = {{cvt|1806|mm|in|1}}
+| height = {{ubl
+  | {{cvt|1410|-|1425|mm|in|1}} (sedan)
+  | {{cvt|1427|mm|in|1}} (wagon)
+  }}
+| weight = {{ubl
+  | {{cvt|1628|-|1703|kg|lb|0}} (sedan)
+  | {{cvt|1711|-|1768|kg|lb|0}} (wagon)
+  }}
+| predecessor = Toyota ABC
+| successor = Toyota 123
+| sp = us
+}}
+
+<syntaxhighlight lang="wikitext" style="overflow: auto">
+{{Infobox automobile
+| name = Toyota XYZ
+| image = 2007 Toyota Aurion Prodigy 06 (edit 5).jpg
+| caption = 2007 Toyota XYZ sedan
+| manufacturer = [[Toyota]]
+| model_code = XV40
+| aka = Toyota ZYX
+| production = August 2006 – May 2011
+| model_years = 2007–2011
+| assembly = {{ubl
+  | Australia: [[Altona, Victoria]] ([[Toyota Australia|TMCA]])
+  | Canada: [[Cambridge, Ontario]] ([[Toyota Motor Manufacturing Canada|TMMC]])
+  | United States: [[Fremont, California]] ([[NUMMI]])
+  }}
+| designer = John Smith
+| class = [[Mid-size car|Mid-size]]
+| body_style = {{ubl
+  | 4-door [[sedan (automobile)|sedan]]
+  | 5-door [[station wagon]]
+  }}
+| layout = {{ubl
+  | [[Front-engine, front-wheel-drive layout|Transverse front-engine, front-wheel drive]]
+  | [[Front-engine, all-wheel-drive layout|Longitudinal front-engine, all-wheel drive]]
+  }}
+| platform = Toyota XYZ platform
+| related = Toyota 321
+| engine = {{ubl
+  | 1.8{{nbsp}}L ''Delta'' [[inline-four engine|I4]] (gasoline)
+  | 1.8{{nbsp}}L ''Delta'' [[inline-four engine|I4]] (gasoline [[hybrid electric vehicle|hybrid]])
+  | 2.0{{nbsp}}L ''Delta'' [[inline-four engine|I4]]-[[supercharger|S]] (gasoline)
+  | 3.0{{nbsp}}L ''Zeta'' [[V6 engine|V6]]-[[turbocharger|T]] (diesel)
+  }}
+| transmission = {{ubl
+  | 5-speed ''Alpha'' manual
+  | 6-speed ''Beta'' automatic
+  | [[continuously variable transmission|CVT]] ''Gamma'' automatic
+  }}
+| wheelbase = {{cvt|2766|mm|in|1}}
+| length = {{ubl
+  | {{cvt|4643|mm|in|1}} (sedan)
+  | {{cvt|4668|mm|in|1}} (wagon)
+  }}
+| width = {{cvt|1806|mm|in|1}}
+| height = {{ubl
+  | {{cvt|1410|-|1425|mm|in|1}} (sedan)
+  | {{cvt|1427|mm|in|1}} (wagon)
+  }}
+| weight = {{ubl
+  | {{cvt|1628|-|1703|kg|lb|0}} (sedan)
+  | {{cvt|1711|-|1768|kg|lb|0}} (wagon)
+  }}
+| predecessor = Toyota ABC
+| successor = Toyota 123
+| sp = us
+}}
+</syntaxhighlight>
+
+=== Name ===
+:The name field states the brand and model name or brand and model series used in the original or primary market of the subject vehicle. The name appears at the top of the infobox outside the border. Generally, the data entered in this field will match the title of the article.
+
+::Examples:
+::<code><nowiki>| name = Cadillac ATS</nowiki></code>
+::<code><nowiki>| name = Honda Civic (first generation)</nowiki></code>
+::<code><nowiki>| name = BMW 3 Series (E90)</nowiki></code>
+
+=== Image{{anchor|image}} ===
+:The image field displays an image of the subject vehicle to display in the infobox. The image used in the Infobox must comply with the standards outlined in the [[Wikipedia:WikiProject Automobiles/Conventions#Images|images]] section of WikiProject Automobiles/Conventions. Use an image showing the front three-quarter view (the vehicle parked at an angle relative to the photographer so that the photo shows the front and side of the vehicle) preferably taken against a non-distracting background with appropriate lighting. Enter the image file name and file type extension only.
+
+::Examples:
+::<code><nowiki>| image = Cadillac ATS 2013.jpg</nowiki></code>
+::<code><nowiki>| image = civicgen1.jpg</nowiki></code>
+::<code><nowiki>| image = 2007 BMW E90 at LA Auto Show.jpg</nowiki></code>
+
+=== Caption ===
+:The caption field describes the vehicle pictured in the [[#image|image]] field above.
+::Examples:
+::<code><nowiki>| caption = 2013 Cadillac ATS</nowiki></code>
+::<code><nowiki>| caption = 1974 Honda Civic 5-door hatchback</nowiki></code>
+::<code><nowiki>| caption = 2007 BMW 328xi coupé</nowiki></code>
+=== Type ===
+:Vehicle type (e.g. Omnibus, truck, etc.)
+=== Manufacturer ===
+:The manufacturer field states the company, division, or subsidiary responsible for the vehicle's engineering and development, which is not necessarily the entity assembling or marketing the vehicle. Do not use this field to list assembly locations, assembly facility names or assembly company names; that data must be entered in the separate [[#assembly|assembly]] field.
+::Examples:
+::<code><nowiki>| manufacturer = [[Cadillac]]</nowiki></code>
+::<code><nowiki>| manufacturer = [[Honda]]</nowiki></code>
+::<code><nowiki>| manufacturer = [[BMW]]</nowiki></code>
+
+::You may show the parent company of a given manufacturer in parentheses after the manufacturer entry, if applicable.
+
+::<code><nowiki>| manufacturer = [[Cadillac]] ([[General Motors]])</nowiki></code>
+::<code><nowiki>| manufacturer = [[Lexus]] ([[Toyota]])</nowiki></code>
+::<code><nowiki>| manufacturer = [[Škoda]] ([[Volkswagen Group|Volkswagen]])</nowiki></code>
+
+=== Model code ===
+:The model code field states the code designated by the manufacturer to the vehicle, usually listed at the vehicle's vehicle identification plate, owner's manual book or parts catalogue. A single model may have multiple model codes to determine different engine, transmission and body style combinations. Avoid using this field to state the platform code shared with another model.
+
+::Examples:
+::<code><nowiki>| model_code = XV40</nowiki></code>
+::<code><nowiki>| model_code = KF</nowiki></code>
+
+:Use the [[Template:Unbulleted list|unbulleted list template]] to display multiple entries:
+::<syntaxhighlight lang="wikitext" inline>| model_code = {{ubl | FB1 | FB2 | FB3 | FB4 | FB5 | FB6 | FB | FG2 | FG3}}</syntaxhighlight>
+::<syntaxhighlight lang="wikitext" inline>| model_code = {{ubl | SP2 (South Korea) | SP2i (India) | SP2c (China)}}</syntaxhighlight>
+::<syntaxhighlight lang="wikitext" inline>| model_code = {{ubl | E90 (saloon) | E91 (estate) | E92 (coupé) | E93 (convertible)}}</syntaxhighlight>
+
+=== AKA ===
+:The AKA (also known as) field lists vehicles that are essentially the same as the subject vehicle, but are sold in other countries under a different brand and/or model name. Vehicles listed in this field generally do not have their own dedicated article. Not to be confused with the [[#related|related]] field as described in the [[#notes|notes]] section below.
+
+::Examples:
+::In the [[Ford Escape#Third generation (2013)|Ford Escape]] article:
+::<syntaxhighlight lang="wikitext" inline>| aka = [[Ford Kuga]]</syntaxhighlight>
+
+:Use the [[Template:Unbulleted list|unbulleted list template]] to display multiple entries:
+::In the [[Buick Regal#Fifth generation (2009–present)|Buick Regal]] article:
+::<syntaxhighlight lang="wikitext" inline>| aka = {{ubl | Chevrolet Vectra | [[Opel Insignia]] | Vauxhall Insignia}}</syntaxhighlight>
+
+=== Production ===
+:The production field states the date production started and the date production ended. Dates should be expressed in years (for example, <code>2001–2006</code>) or in months and years (for example, <code>April 2001 – November 2006</code>). Full dates should not be used in the production field of the infobox (for example, <code>7 April 2001 – 16 November 2006</code>); full dates can be stated in the body of the article.
+:If production started in any year prior to the current year and is still ongoing, <code>2008–present</code>, et cetera, is the preferred style. However, <code>{{CURRENTYEAR}}–</code> is preferable to <code>{{CURRENTYEAR}}–present</code> while we are still in {{CURRENTYEAR}}.
+:Production end dates should never be in the future (for example, <code>2001–{{#expr:{{#time:Y}}+2}}</code>), even if there are reliable sources. The end date should remain "present" until production has ended.
+:Vehicles that have not yet entered production should state, <code>{{#expr:{{#time:Y}}+2}} (to commence)</code>.
+:For vehicles sold in North America where the use of [[model year]]s is widespread, the <code>model_years</code> field of the infobox may be used in addition to <code>production</code>. See [[#model years|model years]] in this document for more information.
+::Examples:
+::<code><nowiki>| production = 2004–2011</nowiki></code>
+::<code><nowiki>| production = December 2004 – October 2011</nowiki></code>
+::<code><nowiki>| production = 2009–present</nowiki></code>
+::<code><nowiki>| production = </nowiki>{{CURRENTYEAR}}–</code>
+::<code><nowiki>| production = </nowiki>{{#expr:{{#time:Y}}+2}} (to commence)</code>
+
+=== Model years ===
+:The model year field specifies the [[model year]] designations under which the manufacturer marketed the subject vehicle. This designation is determined by the manufacturer using criteria unique to that manufacturer and may or may not correspond with the [[calendar year]]. Do not use months or half years.
+
+:<code>{{CURRENTYEAR}}–</code> is preferable to <code>{{CURRENTYEAR}}–present</code> while we are still in {{CURRENTYEAR}}.
+
+:If the first model year is any year prior to the current year and sales of the model are ongoing, <code>2006–present</code>, et cetera, is the preferred style.
+
+::Examples:
+::<code><nowiki>| model_years = </nowiki>{{CURRENTYEAR}}–</code>
+::<code><nowiki>| model_years = 2010–present</nowiki></code>
+::<code><nowiki>| model_years = 1974–1979</nowiki></code>
+
+=== Assembly{{anchor|assembly}} ===
+:The assembly field states the country of manufacture first, followed by a [[colon (punctuation)|colon]], and then the exact location, such as the city or town followed by the state or province, if applicable. If the manufacturing or assembly facility has an official name, is a legally incorporated subsidiary, is a partnership, is a joint venture or is an independent third party contractor, list that information in parentheses after the location. If the vehicle is assembled in several locations in the same country, seperate enties with a semicolon.
+::Examples:
+::<syntaxhighlight lang="wikitext" inline>| assembly = Japan: [[Suzuka, Mie]]</syntaxhighlight>
+::<syntaxhighlight lang="wikitext" inline>| assembly = United States: [[Lansing, Michigan]] ([[Lansing Grand River Assembly]])</syntaxhighlight>
+::<syntaxhighlight lang="wikitext" inline>| assembly = United States: [[North Tarrytown, New York]] ([[North Tarrytown Assembly]]); [[Ypsilanti, Michigan]] ([[Willow Run Assembly]])</syntaxhighlight>
+
+:Use the [[Template:Unbulleted list|unbulleted list template]] to display multiple entries:
+::<syntaxhighlight lang="wikitext" inline>| assembly = {{ubl | Germany: [[Rüsselsheim]] | Finland: [[Uusikaupunki]] ([[Valmet Automotive]]) | Canada: [[Cambridge, Ontario]] ([[Toyota Motor Manufacturing Canada|TMMC]])}}</syntaxhighlight>
+
+=== Designer ===
+:The designer field is used to record the name(s) of the vehicle's exterior designer(s).
+=== Class ===
+:The class field states the [[car classification|class]] segment to which the subject vehicle belongs. See also the [[Wikipedia:WikiProject Automobiles/Conventions#Classification|classification]] guidelines of WikiProject Automobiles/Conventions.
+::Example:
+::<code><nowiki>| class = [[Mid-size car|Mid-size]]</nowiki></code>
+=== Body style ===
+:The body style field lists the different available [[Car body style|body styles]] of the article subject. State the number of doors as a numeral and the body style. Note: [[station wagon]]s, [[hatchback]]s, etc, are given an extra door to signify their larger rear openings compared to [[coupé]]s and [[sedan (automobile)|sedans]], etc.
+::Examples:
+::<syntaxhighlight lang="wikitext" inline>| body_style = 4-door [[sedan (automobile)|sedan]]</syntaxhighlight>
+::<syntaxhighlight lang="wikitext" inline>| body_style = {{ubl | 2-door [[pickup truck|pickup]] | 2-door [[coupé]] | 3-door [[hatchback]] | 4-door [[sedan (automobile)|sedan]] | 5-door [[station wagon]] }}</syntaxhighlight>
+
+=== Layout ===
+:The [[car layout|layout]] field states subject vehicle's [[powertrain|drivetrain / powertrain]] configuration. That is; whether the engine is mounted [[transverse engine|transversely]] or [[longitudinal engine|longitudinally]], and then if it is mounted at the front, middle, or rear of the vehicle. Furthermore, the [[drive wheel]]s need to be denoted; that is, [[front-wheel drive|front-]], [[rear-wheel drive|rear-]], or [[four-wheel drive]].
+::Examples:
+::<syntaxhighlight lang="wikitext" inline>| layout = [[Front-engine, front-wheel-drive layout|Transverse front-engine, front-wheel drive]]</syntaxhighlight>
+::<syntaxhighlight lang="wikitext" inline>| layout = {{ubl | ([[Front-engine, rear-wheel drive layout|Longitudinal front-engine, rear-wheel drive]]) | ([[Front-engine, four-wheel drive layout|Longitudinal front-engine, four-wheel drive]])}}</syntaxhighlight>
+
+=== Platform ===
+:The [[car platform|platform]] field states the name of the platform, architecture or module upon which the subject vehicle is built. If the subject vehicle is not based on a platform, architecture or module, or if the manufacturer has not disclosed this information, leave this field blank.
+
+=== Related ===
+:The related field lists similar vehicles that share considerable componentry with the subject vehicle. Do not list vehicles that merely share the same [[automobile platform|platform]]. Not to be confused with the [[#AKA|aka]] field as described in the [[#notes|notes]] section below.
+
+=== Engines ===
+:The engine field lists an engine's displacement, the engine name/code in italics, the [[engine configuration#categorisation by piston motion|cylinder arrangement]] and cylinder count, and then in parentheses, the type of forced induction (if applicable) and [[internal combustion engine#fuels|fuel type]]. Engine outputs and other data should be excluded. For fuel type, the terms "gasoline" (American English) or "petrol" (British English) should be used depending upon the spelling convention of the article.
+:The displacement should be written in liters (L) or cubic centimeters (cc) unless the engine was originally engineered, designated, and marketed in cubic inches (see below).
+::Examples in liters (L):
+::<syntaxhighlight lang="wikitext" inline>| engine = 0.8&nbsp;L ''Alpha'' [[straight-three engine|I3]] (gasoline)</syntaxhighlight>
+::<syntaxhighlight lang="wikitext" inline>| engine = 1.8&nbsp;L ''Delta'' [[inline-four engine|I4]] (gasoline)</syntaxhighlight>
+::<syntaxhighlight lang="wikitext" inline>| engine = 1.8&nbsp;L ''Delta'' [[inline-four engine|I4]] (gasoline [[hybrid electric vehicle|hybrid]])</syntaxhighlight>
+::<syntaxhighlight lang="wikitext" inline>| engine = 2.0&nbsp;L ''Delta'' [[inline-four engine|I4]]-[[supercharger|S]] (gasoline)</syntaxhighlight>
+::<syntaxhighlight lang="wikitext" inline>| engine = 3.0&nbsp;L ''Zeta'' [[V6 engine|V6]]-[[turbocharger|T]] (diesel)</syntaxhighlight>
+:Use the [[Template:Unbulleted list|unbulleted list template]] to display multiple entries:
+::<syntaxhighlight lang="wikitext" inline>| engine = {{ubl | 2.0&nbsp;L ''Delta'' [[inline-four engine|I4]]-[[supercharger|S]] (gasoline) | 3.0&nbsp;L ''Zeta'' [[V6 engine|V6]]-[[turbocharger|T]] (diesel) }}</syntaxhighlight>
+:Cubic centimeters (cc) may be used where appropriate.
+::Examples in cubic centimeters (cc):
+::<syntaxhighlight lang="wikitext" inline>| engine = 789&nbsp;cc ''Alpha'' [[straight-three engine|I3]] (gasoline)</syntaxhighlight>
+::<syntaxhighlight lang="wikitext" inline>| engine = 1,794&nbsp;cc ''Delta'' [[inline-four engine|I4]] (gasoline)</syntaxhighlight>
+:Cubic inches (cu in) may be used if the engine was originally engineered, designated, and marketed in cubic inches. When working with cubic inches, use the convert template <syntaxhighlight lang="wikitext" inline>{{convert|NNN|cuin|L|0|abbr=on|order=flip}}</syntaxhighlight>. We abbreviate cubic inches using ''{{nowrap|cu&nbsp;in}}'' rather than ''in<sup>3</sup>'' or ''CID''.
+::Example in cubic inches (cu in):
+::<syntaxhighlight lang="wikitext" inline>| engine = {{convert|350|cuin|0|abbr=on|order=flip}} ''Gamma'' [[V8 engine|V8]] (gasoline)</syntaxhighlight>
+
+=== [[Electric motor|Motor]] ===
+:The motor field states the power output and type of electric motor(s) installed in the vehicle
+::Example:
+::<code><nowiki>| motor = Three-phase [[AC induction motor]]</nowiki></code>
+=== Transmissions ===
+:The transmission field states the number of forward-propulsion gears, the transmission name/code in italics, and the transmission type. The number of forward-propulsion gears should be expressed numerically (for example: 5-speed), not alphabetically (for example: five-speed).
+::Examples:
+::<syntaxhighlight lang="wikitext" inline>| transmission = 5-speed ''Alpha'' manual</syntaxhighlight>
+::<syntaxhighlight lang="wikitext" inline>| transmission = 6-speed ''Beta'' automatic</syntaxhighlight>
+::<syntaxhighlight lang="wikitext" inline>| transmission = [[continuously variable transmission|CVT]] ''Gamma'' automatic</syntaxhighlight>
+:Use the [[Template:Unbulleted list|unbulleted list template]] to display multiple entries:
+::<syntaxhighlight lang="wikitext" inline>|transmission = {{ubl | 6-speed ''[[Transmission Technologies Corporation|Tremec]] M3L TR-3160'' manual | 6-speed ''[[Hydramatic|Hydra-Matic]] 6L45'' automatic}}</syntaxhighlight>
+
+=== Propulsion ===
+:For non-wheeled vehicles; e.g. "Track"
+
+=== Drivetrain ===
+:The drivetrain field states what connects engines and motors to drive wheels. For compatibility with [[Template:Infobox automobile]], you may continue to use ''transmission'' to describe multi-speed gearboxes (e.g. 6-speed manual).
+::Example:
+::::<code><nowiki>| drivetrain = [[Hybrid vehicle drivetrain#Series hybrid|Series hybrid]]</nowiki></code>
+
+=== [[Electric battery|Battery]] ===
+:The battery field states both the capacity and chemistry of the propulsion battery used in the vehicle. Do ''not'' include information about lead-acid, 12{{nbsp}}V batteries ("SLI" or "[[Automotive battery|starting, lighting and ignition" batteries]]) typically used with internal combustion engines that may be present in a hybrid electric vehicle.
+::Example:
+::<syntaxhighlight lang="wikitext" inline>| battery = 60 or 85{{nbsp}}[[kWh]] [[lithium-ion battery|lithium-ion]]</syntaxhighlight>
+
+=== Range ===
+:The range field states the maximum range of the vehicle, combining all available on-board fuel and power sources. State both the range and the applicable certifying body or test regimen, for example, the [[Worldwide Harmonised Light Vehicles Test Procedure|WLTP]], [[FTP-75|EPA]] or [[New European Driving Cycle|NEDC]]
+::Example:
+::<syntaxhighlight lang="wikitext" inline>| range = {{convert|379|mi}}{{nbsp}}[[FTP-75|EPA]]</syntaxhighlight>
+::<syntaxhighlight lang="wikitext" inline>| range = {{convert|366|mi}}{{nbsp}}[[New European Driving Cycle|NEDC]]</syntaxhighlight>
+
+=== [[All-electric range|Electric range]] ===
+:The electric range field states the maximum range of the electric propulsion system, unassisted by any internal combustion engine that may be installed in the vehicle. State both the range and the applicable certifying body or test regimen, for example, the [[Worldwide Harmonised Light Vehicles Test Procedure|WLTP]], EPA or NEDC
+::Examples:
+::<syntaxhighlight lang="wikitext" inline>| range = {{ubl | {{convert|265|mi|abbr=on}}{{nbsp}}[[FTP-75|EPA]] }}</syntaxhighlight>
+::<syntaxhighlight lang="wikitext" inline>| range = {{ubl | 85{{nbsp}}kWh {{convert|265|mi|abbr=on}}{{nbsp}}[[FTP-75|EPA]], {{convert|300|mi|abbr=on}}{{nbsp}}Tesla Motors, {{convert|310|mi|abbr=on}}{{nbsp}}[[New European Driving Cycle|NEDC]] | 60{{nbsp}}kWh {{convert|208|mi|abbr=on}}{{nbsp}}EPA {{convert|230|mi|abbr=on}}{{nbsp}}Tesla Motors {{convert|233|mi|abbr=on}}{{nbsp}}NEDC }}</syntaxhighlight>
+
+=== [[Electric vehicle#Charging|Charging]] ===
+:The charging field states the type of plug-in connector (e.g. [[Combined Charging System|CCS]] Combo 2, CHAdeMO, SAE J1772, IEC Type 2) and the vehicle's charging system limits (e.g. 50{{nbsp}}kW DC)
+::Examples:
+::<code><nowiki>| charging = {{ubl | 11{{nbsp}}kW 85{{ndash}}265{{nbsp}}V onboard charger for 1ϕ 40{{nbsp}}A or 3ϕ 16{{nbsp}}A | Optional "Twin Charger" for 22{{nbsp}}kW for 1ϕ 80{{nbsp}}A or 3ϕ 32{{nbsp}}A | Optional supercharger for 100{{nbsp}}kW DC offboard charging, adapters for domestic AC sockets (120{{ndash}}240{{nbsp}}V) }}</nowiki></code>
+
+=== Dimensions and weight ===
+:The wheelbase, length, width, height and weight fields are used to state dimensions and weights. Dimensions and weight may be stated as a range, when appropriate. For example, for a particular body style, the base model with the small engine usually weighs the least, while the same body style with a bigger, optional engine usually weighs more. If this is the case, the infobox shows the lowest weight and highest weight for a particular body style as a range. Moreover, different trim levels may be fitted with different [[bumper (automobile)|bumpers]], and this, among other reasons may contribute to different exterior dimensions that should likewise be expressed as a range.
+:Do list separate data for each body style (coupé, sedan, station wagon, etc), but do ''not'' list separate data for each trim or option level. Use the [[Template:Unbulleted list|unbulleted list template]] to display multiple entries:
+::Examples:
+::<code><nowiki>| wheelbase = {{convert|2766|mm|in|1|abbr=on}}</nowiki></code><br />
+::<code><nowiki>| length = {{convert|4643|mm|in|1|abbr=on}}</nowiki></code><br />
+::<code><nowiki>| width = {{convert|1806|mm|in|1|abbr=on}}</nowiki></code><br />
+::<code><nowiki>| height = {{convert|1410|mm|in|1|abbr=on}}</nowiki></code><br />
+::<code><nowiki>| weight = {{convert|1628|-|1703|kg|lb|0|abbr=on}}</nowiki></code>
+::OR
+::<code><nowiki>| wheelbase = {{ubl | {{convert|2766|mm|in|1|abbr=on}} (sedan) | {{convert|2766|mm|in|1|abbr=on}} (wagon) }}</nowiki></code><br />
+::<code><nowiki>| length = {{ubl | {{convert|4643|mm|in|1|abbr=on}} (sedan) | {{convert|4668|mm|in|1|abbr=on}} (wagon) }}</nowiki></code><br />
+::<code><nowiki>| width = {{ubl | {{convert|1806|mm|in|1|abbr=on}} (sedan) | {{convert|1806|mm|in|1|abbr=on}} (wagon) }}</nowiki></code><br />
+::<code><nowiki>| height = {{ubl | {{convert|1410|-|1425|mm|in|1|abbr=on}} (sedan) | {{convert|1425|in|1|mm|abbr=on}} (wagon) }}</nowiki></code><br />
+::<code><nowiki>| weight = {{ubl | {{convert|1628|-|1703|kg|lb|0|abbr=on}} (sedan) | {{convert|1711|-|1768|kg|0|abbr=on}} (wagon) }}</nowiki></code>
+
+=== Predecessor ===
+:The predecessor field states the manufacturer and model name of the vehicle that the subject vehicle replaced, if applicable. Wikilink the entry as appropriate.
+=== Successor ===
+:The successor field states the manufacturer and model name of the vehicle that replaced the subject vehicle, if applicable. Wikilink the entry as appropriate.
+
+=== Sp ===
+:The ''sp'' field controls the display spelling of the [[curb weight]] / kerb weight parameter in the infobox to match the spelling convention of the article.
+:Enter <code>us</code> for American English (default); enter <code>uk</code> for British English.
+
+=== Notes ===
+* '''[[#aka|Aka]]''' versus '''[[#related|related]]''': ''aka'' is intended for alternate names such as the name give in other countries [[market (economics)|markets]], where the subject vehicle is offered under a different brand and/or model name. Vehicles listed the AKA field typically do not have their own articles, instead redirecting to the original article. ''Related'' is intended for listing similar vehicles that share considerable componentry (but beyond mere [[car platform|platform]] sharing). Vehicles in the related field usually have their own articles.
+
+== Tracking category ==
+{{infobox tracking categories}}
+
+== Microformat ==
+{{UF-hprod}}
+
+== TemplateData ==
+{{TemplateData header}}
+<templatedata>
+{
+	"description": "This template is used in articles about motor vehicles including, but not necessarily limited to, cars, vans, buses and trucks.",
+	"params": {
+		"name": {
+			"required": false,
+			"label": "Name",
+			"type": "line",
+			"description": "The name field states the brand and model name or brand and model series used in the original or primary market of the subject vehicle. The name appears at the top of the infobox outside the border. Generally, the data entered in this field will match the title of the article."
+		},
+		"image": {
+			"required": false,
+			"label": "Image",
+			"type": "wiki-file-name",
+			"description": "The image field displays an image of the subject vehicle to display in the infobox. The image used in the Infobox must comply with the standards outlined in the images section of WikiProject Automobiles/Conventions. Use an image showing the front three-quarter view (the vehicle parked at an angle relative to the photographer so that the photo shows the front and side of the vehicle) preferably taken against a non-distracting background with appropriate lighting. Enter the image file name and file type extension only."
+		},
+		"image_size": {
+			"required": false,
+			"label": "Image size",
+			"type": "line",
+			"description": "Image size."
+		},
+		"alt": {
+			"required": false,
+			"label": "Alt text for image",
+			"type": "string",
+			"description": "Alt text for people who cannot see the image."
+		},
+		"caption": {
+			"required": false,
+			"label": "Caption",
+			"type": "string",
+			"description": "The caption field describes the vehicle pictured in the Image field above."
+		},
+		"type": {
+			"required": false,
+			"label": "Type",
+			"type": "line",
+			"description": "Type of vehicle, e.g. omnibus, truck, etc."
+		},
+		"manufacturer": {
+			"required": false,
+			"label": "Manufacturer",
+			"type": "line",
+			"description": "The manufacturer field states the company, division, or subsidiary responsible for the vehicle's engineering and development, which is not necessarily the entity assembling or marketing the vehicle. Do not use this field to list assembly locations, assembly facility names or assembly company names; that data must be entered in the separate Assembly field. You may show the parent company of a given manufacturer in parentheses after the manufacturer entry, if applicable."
+		},
+		"model_code": {
+			"required": false,
+			"label": "Model code",
+			"type": "line",
+			"description": "The model code field lists the designations given to the vehicle by its manufacturer, which typically consists of 2–6 characters. Model codes are usually specific to the vehicle. If the manufacturer has not disclosed this information, leave this field blank."
+		},
+		"aka": {
+			"required": false,
+			"label": "Also known as",
+			"type": "string",
+			"description": "The AKA (also known as) field lists vehicles that are essentially the same as the subject vehicle, but are sold in other countries under a different brand and/or model name. Vehicles listed in this field generally do not have their own dedicated article. Not to be confused with the Related field."
+		},
+		"production": {
+			"required": false,
+			"label": "Production date",
+			"type": "line",
+			"description": "The production field states the date production started and the date production ended. Dates should be expressed in years (for example, 2001–2006) or in months and years (for example, April 2001 – November 2006). Full dates should not be used in the production field of the infobox (for example, 7 April 2001 – 16 November 2006); full dates can be stated in the body of the article. If production started in any year prior to the current year and is still ongoing, 2008–present, et cetera, is the preferred style. However, 2013– is preferable to 2013–present while we are still in 2013. Vehicles that have not yet entered production should state, 2015 (to commence)."
+		},
+		"model_years": {
+			"required": false,
+			"label": "Model years",
+			"type": "line",
+			"description": "The model year field specifies the model year designations under which the manufacturer marketed the subject vehicle. This designation is determined by the manufacturer using criteria unique to that manufacturer and may or may not correspond with the calendar year. Do not use months or half years. 2013– is preferable to 2013–present while we are still in 2013. If the first model year is any year prior to the current year and sales of the model are ongoing, 2006–present, et cetera, is the preferred style."
+		},
+		"assembly": {
+			"required": false,
+			"label": "Assembly",
+			"type": "string",
+			"description": "The assembly field states the country of manufacture first, followed by a colon, and then the exact location, such as the city or town followed by the state or province, if applicable. If the manufacturing or assembly facility has an official name, is a legally incorporated subsidiary, is a partnership, is a joint venture or is an independent third party contractor, list that information in parentheses after the location. Use the unbulleted list template ({{ubl}}) to display multiple entries."
+		},
+		"factory": {
+			"required": false,
+			"label": "Factory",
+			"type": "line",
+			"description": "Factory of manufacture."
+		},
+		"designer": {
+			"required": false,
+			"label": "Designer",
+			"type": "string",
+			"description": "The designer field is used to record the name(s) of the vehicle's exterior designer(s)."
+		},
+		"class": {
+			"required": false,
+			"label": "Class",
+			"type": "line",
+			"description": "The class field states the class segment to which the subject vehicle belongs. See also the classification guidelines of WikiProject Automobiles/Conventions."
+		},
+		"body_style": {
+			"required": false,
+			"label": "Body style",
+			"type": "string",
+			"description": "The body style field lists the different available body styles of the article subject. State the number of doors as a numeral and the body style. Note: station wagons, hatchbacks, etc, are given an extra door to signify their larger rear openings compared to coupés and sedans, etc."
+		},
+		"platform": {
+			"required": false,
+			"label": "Platform",
+			"type": "line",
+			"description": "The platform field states the name of the platform, architecture or module upon which the subject vehicle is built. If the subject vehicle is not based on a platform, architecture or module, or if the manufacturer has not disclosed this information, leave this field blank."
+		},
+		"floortype": {
+			"required": false,
+			"label": "Floor type",
+			"type": "string",
+			"description": "Floor type."
+		},
+		"chassis": {
+			"required": false,
+			"label": "Chassis type",
+			"type": "string",
+			"description": "Chassis type."
+		},
+		"related": {
+			"required": false,
+			"label": "Related vehicles",
+			"type": "string",
+			"description": "The related field lists similar vehicles that share considerable componentry with the subject vehicle. Do not list vehicles that merely share the same platform. Not to be confused with the AKA field."
+		},
+		"layout": {
+			"required": false,
+			"label": "Layout",
+			"type": "string",
+			"description": "The layout field states subject vehicle's drivetrain / powertrain configuration. That is; whether the engine is mounted transversely or longitudinally, and then if it is mounted at the front, middle, or rear of the vehicle. Furthermore, the drive wheels need to be denoted; that is, front-, rear-, or four-wheel drive."
+		},
+		"engine": {
+			"required": false,
+			"label": "Engines",
+			"type": "string",
+			"description": "The engine field lists an engine's displacement, the engine name/code in italics, the cylinder arrangement and cylinder count, and then in parentheses, the type of forced induction (if applicable) and fuel type. Engine outputs and other data should be excluded. For fuel type, the terms \"gasoline\" (American English) or \"petrol\" (British English) should be used depending upon the spelling convention of the article. The displacement should be written in liters (L) or cubic centimeters (cc) unless the engine was originally engineered, designated, and marketed in cubic inches (see below)."
+		},
+		"motor": {
+			"required": false,
+			"label": "Motor",
+			"type": "line",
+			"description": "The motor field states the power output and type of electric motor(s) installed in the vehicle"
+		},
+		"powerout": {
+			"required": false,
+			"label": "Power output",
+			"type": "line",
+			"aliases": [
+				"Power"
+			],
+			"description": "Power output of the drivetrain."
+		},
+		"transmission": {
+			"required": false,
+			"label": "Transmission",
+			"type": "string",
+			"description": "The transmission field states the number of forward-propulsion gears, the transmission name/code in italics, and the transmission type. The number of forward-propulsion gears should be expressed numerically (for example: 5-speed), not alphabetically (for example: five-speed)."
+		},
+		"propulsion": {
+			"required": false,
+			"label": "Propulsion",
+			"type": "string",
+			"description": "For non-wheeled vehicles",
+			"example": "Tracks (continuous track)"
+		},
+		"drivetrain": {
+			"required": false,
+			"label": "Drivetrain",
+			"type": "string",
+			"description": "The drivetrain field states what connects engines and motors to drive wheels. For compatibility with Template:Infobox automobile, you may continue to use transmission to describe multi-speed gearboxes (e.g. 6-speed manual)."
+		},
+		"battery": {
+			"required": false,
+			"label": "Battery",
+			"type": "string",
+			"description": "The battery field states both the capacity and chemistry of the propulsion battery used in the vehicle. Do not include information about lead-acid, 12V batteries (\"SLI\" or \"starting, lighting and ignition\" batteries) typically used with internal combustion engines that may be present in a hybrid electric vehicle."
+		},
+		"range": {
+			"required": false,
+			"label": "Range",
+			"type": "line",
+			"description": "The range field states the maximum range of the vehicle, combining all available on-board fuel and power sources. State both the range and the applicable certifying body or test regimen, for example, the EPA or NEDC"
+		},
+		"electric_range": {
+			"required": false,
+			"label": "Electric range",
+			"type": "string",
+			"description": "The electric range field states the maximum range of the electric propulsion system (100% electric propulsion), so unassisted by any internal combustion engine that may be installed in the vehicle. State both the range and the applicable certifying body or test regimen, for example, the WLTP, EPA or NEDC"
+		},
+		"charging": {
+			"required": false,
+			"label": "Charging",
+			"type": "string",
+			"description": "The charging field states the type of plug-in connector (e.g. CCS Combo2, Chademo, SAEJ1772, IEC Type 2) and the vehicle's charging system limits (e.g. 50 kW DC)"
+		},
+		"wheelbase": {
+			"required": false,
+			"label": "Wheelbase",
+			"type": "string",
+			"description": "Wheelbase of vehicle; may be stated as a range, when appropriate. Do list separate data for each body style (coupé, sedan, station wagon, etc), but do not list separate data for each trim or option level. Use the unbulleted list template to display multiple entries.\nExample entry: {{convert|2766|mm|in|1|abbr=on}}"
+		},
+		"length": {
+			"required": false,
+			"label": "Length",
+			"type": "string",
+			"description": "Length of vehicle; may be stated as a range, when appropriate. Do list separate data for each body style (coupé, sedan, station wagon, etc), but do not list separate data for each trim or option level. Use the unbulleted list template to display multiple entries.\nExample entry: {{convert|4643|mm|in|1|abbr=on}}"
+		},
+		"width": {
+			"required": false,
+			"label": "Width",
+			"type": "string",
+			"description": "Width of vehicle; may be stated as a range, when appropriate. Do list separate data for each body style (coupé, sedan, station wagon, etc), but do not list separate data for each trim or option level. Use the unbulleted list template to display multiple entries.\nExample entry: {{convert|1806|mm|in|1|abbr=on}}"
+		},
+		"height": {
+			"required": false,
+			"label": "Height",
+			"type": "string",
+			"description": "Height of vehicle; may be stated as a range, when appropriate. Do list separate data for each body style (coupé, sedan, station wagon, etc), but do not list separate data for each trim or option level. Use the unbulleted list template to display multiple entries.\nExample entry: {{convert|1410|mm|in|1|abbr=on}}"
+		},
+		"weight": {
+			"required": false,
+			"label": "Weight",
+			"type": "string",
+			"description": "Weight of vehicle; may be stated as a range, when appropriate. Do list separate data for each body style (coupé, sedan, station wagon, etc), but do not list separate data for each trim or option level. Use the unbulleted list template to display multiple entries.\nExample entry: {{convert|1628|-|1703|kg|lb|0|abbr=on}}"
+		},
+		"sp": {
+			"required": false,
+			"label": "Display spelling style",
+			"default": "us",
+			"type": "line",
+			"description": "The sp field controls the display spelling of the curb weight / kerb weight parameter in the infobox to match the spelling convention of the article.\nEnter us for American English (default); enter uk for British English."
+		},
+		"predecessor": {
+			"required": false,
+			"label": "Predecessor",
+			"type": "string",
+			"description": "The predecessor field states the manufacturer and model name of the vehicle that the subject vehicle replaced, if applicable. Wikilink the entry as appropriate. Do not include spiritual successors to the infobox."
+		},
+		"successor": {
+			"required": false,
+			"label": "Successor",
+			"type": "string",
+			"description": "The successor field states the manufacturer and model name of the vehicle that replaced the subject vehicle, if applicable. Wikilink the entry as appropriate. Do not add spiritual successors to the infobox."
+		},
+		"doors": {
+			"type": "string",
+			"label": "Number of doors",
+			"description": "Number of doors."
+		},
+		"capacity": {
+			"required": false,
+			"label": "Powertrain capacity",
+			"type": "line",
+			"description": "Powertrain capacity."
+		}
+	},
+	"format": "block"
+}
+</templatedata><includeonly>{{Sandbox other||
+<!-- Categories below this line, please; interwikis at Wikidata -->
+[[Category:Automotive infobox templates|Automobile]]
+[[Category:Infobox templates with module parameter|Automobile]]
+[[Category:Templates that add a tracking category]]
+}}</includeonly>

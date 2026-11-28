@@ -1,0 +1,410 @@
+{{Documentation subpage}}
+<!--Categories where indicated at the bottom of this page, please; interwikis at Wikidata (see [[Wikipedia:Wikidata]])-->
+
+== Parameters ==
+{{Infobox political system
+| name                          = {{{name}}}
+| native_name                   = {{{native_name}}}
+| image                         = {{{image}}}
+| image_size                    = {{{image_size}}}
+| caption                       = {{{caption}}}
+| jurisdiction                  = {{{jurisdiction}}}
+| type                          = {{{type}}}
+| constitution                  = {{{constitution}}}
+| motto                         = {{{motto}}}
+| date_established              = {{{date_established}}}
+| date_dissolved                = {{{date_dissolved}}}
+| preceded_by                   = {{{preceded_by}}}
+| succeeded_by                  = {{{succeeded_by}}}
+| legislature                   = {{{legislature}}}
+| legislature_type              = {{{legislature_type}}}
+| legislature_seat              = {{{legislature_seat}}}
+| legislature_leader_title      = {{{legislature_leader_title}}}
+| legislature_leader            = {{{legislature_leader}}}
+| legislature_leader_appointer  = {{{legislature_leader_appointer}}}
+| house                         = {{{house}}}
+| house_type                    = {{{house_type}}}
+| house_leader_title            = {{{house_leader_title}}}
+| house_leader                  = {{{house_leader}}}
+| house_leader_appointer        = {{{house_leader_appointer}}}
+| house1                        = {{{house1}}}
+| house_type1                   = {{{house_type1}}}
+| house_leader_title1           = {{{house_leader_title1}}}
+| house_leader1                 = {{{house_leader1}}}
+| house_leader_appointer1       = {{{house_leader_appointer1}}}
+| house2                        = {{{house2}}}
+| house_type2                   = {{{house_type2}}}
+| house_leader_title2           = {{{house_leader_title2}}}
+| house_leader2                 = {{{house_leader2}}}
+| house_leader_appointer2       = {{{house_leader_appointer2}}}
+| executive                     = {{{executive}}}
+| executive_seat                = {{{executive_seat}}}
+| leader_title                  = {{{leader_title}}}
+| leader                        = {{{leader}}}
+| leader_appointer              = {{{leader_appointer}}}
+| leader_title1                 = {{{leader_title1}}}
+| leader1                       = {{{leader1}}}
+| leader_appointer1             = {{{leader_appointer1}}}
+| leader_title2                 = {{{leader_title2}}}
+| leader2                       = {{{leader2}}}
+| leader_appointer2             = {{{leader_appointer2}}}
+| leader_title3                 = {{{leader_title3}}}
+| leader3                       = {{{leader3}}}
+| leader_appointer3             = {{{leader_appointer3}}}
+| leader_title4                 = {{{leader_title4}}}
+| leader4                       = {{{leader4}}}
+| leader_appointer4             = {{{leader_appointer4}}}
+| judiciary                     = {{{judiciary}}}
+| courts                        = {{{courts}}}
+| court                         = {{{court}}}
+| court_leader_title            = {{{court_leader_title}}}
+| court_leader                  = {{{court_leader}}}
+| court_seat                    = {{{court_seat}}}
+| court1                        = {{{court1}}}
+| court_leader_title1           = {{{court_leader_title1}}}
+| court_leader1                 = {{{court_leader1}}}
+| court_seat1                   = {{{court_seat1}}}
+| civil                         = {{{civil}}}
+| civil_leader_title            = {{{civil_leader_title}}}
+| civil_leader                  = {{{civil_leader}}}
+| auditory                      = {{{auditory}}}
+| auditory_leader_title         = {{{auditory_leader_title}}}
+| auditory_leader               = {{{auditory_leader}}}
+| footnotes                     = {{{footnotes}}}
+| module                        = {{{module}}}
+}}
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+{{Infobox political system
+| name                          = 
+| native_name                   = 
+| image                         = 
+| image_size                    = 
+| caption                       = 
+| jurisdiction                  = 
+| type                          = 
+| constitution                  = 
+| motto                         = 
+| date_established              = 
+| date_dissolved                = 
+| preceded_by                   = 
+| succeeded_by                  = 
+| legislature                   = 
+| legislature_type              = 
+| legislature_seat              = 
+| legislature_leader_title      = 
+| legislature_leader            = 
+| legislature_leader_appointer  = 
+| house                         = 
+| house_type                    = 
+| house_leader_title            = 
+| house_leader                  = 
+| house_leader_appointer        = 
+| house1                        = 
+| house_type1                   = 
+| house_leader_title1           = 
+| house_leader1                 = 
+| house_leader_appointer1       = 
+| house2                        = 
+| house_type2                   = 
+| house_leader_title2           = 
+| house_leader2                 = 
+| house_leader_appointer2       = 
+| executive                     = 
+| executive_seat                = 
+| leader_title                  = 
+| leader                        = 
+| leader_appointer              = 
+| leader_title1                 = 
+| leader1                       = 
+| leader_appointer1             = 
+| leader_title2                 = 
+| leader2                       = 
+| leader_appointer2             = 
+| leader_title3                 = 
+| leader3                       = 
+| leader_appointer3             = 
+| leader_title4                 = 
+| leader4                       = 
+| leader_appointer4             = 
+| judiciary                     = 
+| courts                        = 
+| court                         = 
+| court_leader_title            = 
+| court_leader                  = 
+| court_seat                    = 
+| court1                        = 
+| court_leader_title1           = 
+| court_leader1                 = 
+| court_seat1                   = 
+| civil                         = 
+| civil_leader_title            = 
+| civil_leader                  = 
+| auditory                      = 
+| auditory_leader_title         = 
+| auditory_leader               = 
+| footnotes                     = 
+| module                        = 
+}}
+</syntaxhighlight>
+
+== Parameter usage ==
+* '''name''' – official term of the country's political system, or the name of the article if no official term exists
+* '''native_name''' – native term of the country's political system
+* '''image''' – country's coat of arms, or national flag if there are not coat of arms
+* '''image_size''' – used to override the default image size of 100 pixels
+* '''caption''' – text to be placed below the image
+* '''type''' – state's [[system of government]]
+* '''constitution''' – name of the [[constitution]] or supreme law
+* '''legislature''' – name of the national legislative body
+* '''legislature_type''' – type of the legislature ([[Unicameralism|unicameral]], [[Bicameralism|bicameral]])
+* '''legislature_speaker''' – name of the presiding officer of a unicameral legislature
+* '''legislature_speaker_title''' – title of the presiding officer of a unicameral legislature
+* '''upperhouse''' – name of the upper house
+* '''upperhouse_speaker''' – name of the presiding officer of the upper house
+* '''upperhouse_speaker_title''' – title of the presiding officer of the upper house
+* '''upperhouse_appointer''' – appointer of the upper house
+* '''lowerhouse''' – name of the lower house
+* '''lowerhouse_speaker''' – name of the presiding officer of the lower house
+* '''lowerhouse_speaker_title''' – title of the presiding officer of the lower house
+* '''lowerhouse_appointer''' – appointer of the lower house
+* '''title_hos''' – office with the status of head of state
+* '''current_hos''' – name of the current head of state
+* '''appointer_hos''' – appointer of the head of state
+* '''title_hog''' – office with the status of head of government
+* '''current_hog''' – name of the current head of government
+* '''appointer_hog''' – appointer of the head of government
+* '''title_hosag''' – office with the status of head of state and government
+* '''current_hosag''' – name of the current head of state and government
+* '''appointer_hosag''' – appointer of the head of state and government
+* '''cabinet''' – country's cabinet
+* '''current_cabinet''' – name of the current cabinet
+* '''cabinet_leader''' – leader of the cabinet
+* '''cabinet_deputyleader''' – deputy leader of the cabinet
+* '''cabinet_appointer''' – appointer of the cabinet
+* '''cabinet_hq''' – headquarters of the cabinet
+* '''cabinet_ministries''' – amount of ministries
+* '''judiciary''' – name of the judiciary
+* '''judiciary_head''' – current head of the nation's judiciary
+* '''judiciary_head_title''' – title of the head of the nation's judiciary
+* '''courts''' – courts of the country
+* '''court''' – name of a supreme court
+* '''chief_judge''' – chief judge of a supreme court
+* '''court_seat''' – seat of a supreme court
+* '''court1''' – ''up to court5''
+* '''chief_judge1''' – ''up to chief_judge5''
+* '''court_seat1''' – ''up to court_seat5''
+
+== Examples ==
+=== United States ===
+{{Infobox political system
+| name                          = Politics of the United States
+| native_name                   = 
+| image                         = Greater coat of arms of the United States.svg
+| image_size                    = 150
+| caption                       = 
+| government                    = [[Federalism|Federal]] [[Presidential system|presidential]] constitutional republic
+| constitution                  = [[Constitution of the United States]]
+| formation                     = {{start date and age|1789|03|04}}
+| dissolution                   = 
+| website                       = {{url|www.usa.gov}}
+| legislature                   = [[United States Congress|Congress]]
+| legislature_type              = [[Bicameralism|Bicameral]]
+| legislature_place             = [[United States Capitol|Capitol]]
+| upperhouse                    = [[United States Senate|Senate]]
+| upperhouse_speaker            = [[JD Vance]]
+| upperhouse_speaker_title      = [[Vice President of the United States|Vice President & President of the Senate]]
+| upperhouse_appointer          = [[United States Electoral College|Electoral College]]
+| lowerhouse                    = [[United States House of Representatives|House of Representatives]]
+| lowerhouse_speaker            = [[Mike Johnson]]
+| lowerhouse_speaker_title      = [[Speaker of the United States House of Representatives|Speaker of the House of Representatives]]
+| lowerhouse_appointer          = [[Exhaustive ballot]]
+| title_hosag                   = [[President of the United States|President]]
+| current_hosag                 = [[Donald Trump]]
+| appointer_hosag               = [[United States Electoral College|Electoral College]]
+| cabinet                       = [[Cabinet of the United States]]
+| current_cabinet               = [[Second cabinet of Donald Trump]]
+| cabinet_leader                = President
+| cabinet_deputyleader          = [[Vice President of the United States|Vice President]]
+| cabinet_appointer             = President
+| cabinet_hq                    = [[White House]]
+| cabinet_ministries            = [[United States federal executive departments|15]]
+| judiciary                     = [[Federal judiciary of the United States]]
+| judiciary_head                = [[John Roberts]]
+| judiciary_head_title          = [[Chief Justice of the United States|Chief Justice]]
+| courts                        = [[List of courts of the United States|Courts of the United States]]
+| court                         = [[Supreme Court of the United States|Supreme Court]]
+| chief_judge                   = [[John Roberts]]
+| court_seat                    = [[United States Supreme Court Building|Supreme Court Building]] 
+}}
+<syntaxhighlight lang="wikitext" style=" overflow:auto;">
+{{Infobox political system
+| name                          = Politics of the United States
+| native_name                   = 
+| image                         = Greater coat of arms of the United States.svg
+| image_size                    = 150
+| caption                       = 
+| government                    = [[Federalism|Federal]] [[Presidential system|presidential]] constitutional republic
+| constitution                  = [[Constitution of the United States]]
+| formation                     = {{start date and age|1789|03|04}}
+| dissolution                   = 
+| website                       = {{url|www.usa.gov}}
+| legislature                   = [[United States Congress|Congress]]
+| legislature_type              = [[Bicameralism|Bicameral]]
+| legislature_place             = [[United States Capitol|Capitol]]
+| upperhouse                    = [[United States Senate|Senate]]
+| upperhouse_speaker            = [[JD Vance]]
+| upperhouse_speaker_title      = [[Vice President of the United States|Vice President & President of the Senate]]
+| upperhouse_appointer          = [[United States Electoral College|Electoral College]]
+| lowerhouse                    = [[United States House of Representatives|House of Representatives]]
+| lowerhouse_speaker            = [[Mike Johnson]]
+| lowerhouse_speaker_title      = [[Speaker of the United States House of Representatives|Speaker of the House of Representatives]]
+| lowerhouse_appointer          = [[Exhaustive ballot]]
+| title_hosag                   = [[President of the United States|President]]
+| current_hosag                 = [[Donald Trump]]
+| appointer_hosag               = [[United States Electoral College|Electoral College]]
+| cabinet                       = [[Cabinet of the United States]]
+| current_cabinet               = [[Second cabinet of Donald Trump]]
+| cabinet_leader                = President
+| cabinet_deputyleader          = [[Vice President of the United States|Vice President]]
+| cabinet_appointer             = President
+| cabinet_hq                    = [[White House]]
+| cabinet_ministries            = [[United States federal executive departments|15]]
+| judiciary                     = [[Federal judiciary of the United States]]
+| judiciary_head                = [[John Roberts]]
+| judiciary_head_title          = [[Chief Justice of the United States|Chief Justice]]
+| courts                        = [[List of courts of the United States|Courts of the United States]]
+| court                         = [[Supreme Court of the United States|Supreme Court]]
+| chief_judge                   = [[John Roberts]]
+| court_seat                    = [[United States Supreme Court Building|Supreme Court Building]] 
+}}
+</syntaxhighlight>
+
+=== Germany ===
+{{Infobox political system
+| name                    = [[Politics of Germany|Political System of the Federal Republic of Germany]]
+| native_name             = Politisches System der Bundesrepublik Deutschland
+| image                   = Coat of arms of Germany.svg
+| image_size              = 130
+| caption                 = [[Coat of arms of Germany]]
+| type                    = [[Federalism|Federal]] [[Democracy|democratic]] [[Parliamentary system|parliamentary]] [[republic]]
+| constitution            = [[Basic Law for the Federal Republic of Germany|Basic Law for Germany]] 
+| legislature             = [[Bundestag]]
+| legislature_type        = Unicameral
+| legislature_place       = [[Reichstag building]] 
+| legislature_speaker     = [[Wolfgang Schäuble]]
+| legislature_speaker_title = [[President of the Bundestag]]
+| title_hos               = [[President of Germany|Federal President]] 
+| current_hos             = [[Frank-Walter Steinmeier]]
+| appointer_hos           = [[Federal Convention (Germany)|Bundesversammlung]]
+| title_hog               = [[Chancellor of Germany|Federal Chancellor]] 
+| current_hog             = [[Angela Merkel]]
+| appointer_hog           = President
+| cabinet                 = [[Cabinet of Germany]] 
+| current_cabinet         = [[Fourth Merkel cabinet|Cabinet Merkel IV]]
+| cabinet_leader          = [[Chancellor of Germany|Chancellor]]
+| cabinet_deputyleader    = [[Vice-Chancellor of Germany|Vice Chancellor]]
+| cabinet_appointer       = President
+| cabinet_hq              = [[Federal Chancellery (Berlin)|Chancellery]] 
+| cabinet_ministries      = 15
+| judiciary               = [[Judiciary of Germany]] 
+| law                     = [[Law of Germany]]
+| court                   = [[Federal Constitutional Court]]
+| chief_judge             = [[Andreas Voßkuhle]] 
+| court_seat              = Seat of the Court, [[Karlsruhe]]
+}}
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+{{Infobox political system
+| name                    = Political System of the Federal Republic of Germany
+| native_name             = Politisches System der Bundesrepublik Deutschland
+| image                   = Coat of arms of Germany.svg
+| image_size              = 130
+| caption                 = [[Coat of arms of Germany]]
+| type                    = [[Federalism|Federal]] [[Democracy|democratic]] [[Parliamentary system|parliamentary]] [[republic]]
+| constitution            = [[Basic Law for the Federal Republic of Germany|Basic Law for Germany]] 
+| legislature             = [[Bundestag]]
+| legislature_type        = Unicameral
+| legislature_place       = [[Reichstag building]] 
+| legislature_speaker     = [[Wolfgang Schäuble]]
+| legislature_speaker_title = [[President of the Bundestag]]
+| title_hos               = [[President of Germany|Federal President]] 
+| current_hos             = [[Frank-Walter Steinmeier]]
+| appointer_hos           = [[Federal Convention (Germany)|Bundesversammlung]]
+| title_hog               = [[Chancellor of Germany|Federal Chancellor]] 
+| current_hog             = [[Angela Merkel]]
+| appointer_hog           = President
+| cabinet                 = [[Cabinet of Germany]] 
+| current_cabinet         = [[Fourth Merkel cabinet|Cabinet Merkel IV]]
+| cabinet_leader          = [[Chancellor of Germany|Chancellor]]
+| cabinet_deputyleader    = [[Vice-Chancellor of Germany|Vice Chancellor]]
+| cabinet_appointer       = President
+| cabinet_hq              = [[Federal Chancellery (Berlin)|Chancellery]] 
+| cabinet_ministries      = 15
+| judiciary               = [[Judiciary of Germany]] 
+| law                     = [[Law of Germany]]
+| court                   = [[Federal Constitutional Court]]
+| chief_judge             = [[Andreas Voßkuhle]] 
+| court_seat              = Seat of the Court, [[Karlsruhe]]
+}}
+</syntaxhighlight>
+
+<includeonly>{{Sandbox other||Politics and government Infobox templates}}</includeonly>
+<templatedata>
+{
+	"params": {
+		"name": {},
+		"native_name": {},
+		"image": {},
+		"image_size": {},
+		"caption": {},
+		"type": {},
+		"constitution": {},
+		"legislature": {},
+		"legislature_type": {},
+		"legislature_place": {},
+		"legislature_speaker": {},
+		"legislature_speaker_title": {},
+		"upperhouse": {},
+		"upperhouse_speaker": {},
+		"upperhouse_speaker_title": {},
+		"upperhouse_appointer": {},
+		"lowerhouse": {},
+		"lowerhouse_speaker": {},
+		"lowerhouse_speaker_title": {},
+		"lowerhouse_appointer": {},
+		"office_hos": {},
+		"current_hos": {},
+		"appointer_hos": {},
+		"office_hog": {},
+		"current_hog": {},
+		"appointer_hog": {},
+		"office_hosag": {},
+		"current_hosag": {},
+		"appointer_hosag": {},
+		"cabinet": {},
+		"current_cabinet": {},
+		"cabinet_leader": {},
+		"cabinet_deputyleader": {},
+		"cabinet_appointer": {},
+		"cabinet_hq": {},
+		"cabinet_ministries": {},
+		"judiciary": {},
+		"judiciary_head": {},
+		"courts": {},
+		"court": {},
+		"chief_judge": {},
+		"court_seat": {},
+		"court1": {},
+		"chief_judge1": {},
+		"court_seat1": {},
+		"civil_service": {},
+		"leader_cs": {},
+		"chief_cs": {},
+		"membership_cs": {},
+		"auditory": {},
+		"leader_auditory": {},
+		"chief_auditory": {},
+		"membership_auditory": {}
+	},
+	"format": "block"
+}
+</templatedata>

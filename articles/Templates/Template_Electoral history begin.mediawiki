@@ -1,0 +1,23 @@
+<!-- Electoral history template (adapted for TALOD)
+     See Template:Electoral history election for usage
+     -->{| class="wikitable plainrowheaders" {{<includeonly>safesubst:</includeonly>#switch:{{{float|}}}
+ |left=style="float:left;clear:left;margin-right:1em"
+ |right=style="float:right;clear:right;margin-left:1em"
+ |center|centre=style="margin-left:auto;margin-right:auto"
+ }}
+|+ {{{title}}}
+|-
+! rowspan="2" style="max-width:35px" | Year
+! rowspan="2" style="min-width:120px" | Electorate
+! colspan="2" rowspan="2" | Party
+! colspan="3" | Votes
+! rowspan="2" style="min-width:75px" | Result
+|-
+! style="min-width:55px" | Votes
+! style="min-width:35px" | %
+! style="min-width:50px" | {{Tooltip|±%|Change in percentage since previous election}}
+|-
+<noinclude>
+|}
+{{documentation}}
+</noinclude>

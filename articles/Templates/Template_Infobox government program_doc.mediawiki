@@ -1,0 +1,438 @@
+{{Documentation subpage}}
+<!-- Please place categories where indicated at the bottom of this page. -->
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Check for unknown parameters}}
+
+This template is used to display an infobox for government programs, initiatives, and policy schemes. It is designed to be flexible across different governmental structures and administrative traditions.
+
+== Usage ==
+
+=== Basic usage ===
+
+<syntaxhighlight lang="wikitext">
+{{Infobox government program
+| name = Iniciativa de Colocaçon Solidária
+| native_name = Solidarity Placement Initiative
+| established = 1 June 2015
+| jurisdiction = [[Baliscan Confederation]]
+| government = [[Confederal Council of Balisca]]
+| secretariat = [[Confederal Secretariat of Migration and Solidarity]]
+| budget = S/ 2.3 billion (2024)
+| participants = 847,000 (cumulative, 2015–2024)
+| website = www.colocaconsolidaria.bal
+}}
+</syntaxhighlight>
+
+=== Full usage with all parameters ===
+
+<syntaxhighlight lang="wikitext">
+{{Infobox government program
+| name = 
+| native_name = 
+| native_name_lang = 
+| type = 
+| established = 
+| disbanded = 
+| superseded_by = 
+| jurisdiction = 
+| government = 
+| agency = 
+| secretariat = 
+| ministry = 
+| department = 
+| administration = 
+| bureau = 
+| office = 
+| service = 
+| authority = 
+| parent_agency = 
+| parent_secretariat = 
+| parent_ministry = 
+| parent_department = 
+| key_people = 
+| budget = 
+| funding = 
+| employees = 
+| volunteers = 
+| participants = 
+| beneficiaries = 
+| clients = 
+| website = 
+| footnotes = 
+}}
+</syntaxhighlight>
+
+== Parameter descriptions ==
+
+=== Basic information ===
+
+; name
+: The official name of the program. This is the only required parameter.
+; native_name
+: The name of the program in its native language(s), if different from the English name.
+; native_name_lang
+: ISO 639-2 code for the native name language (e.g., <code>bl</code> for Baliscano, <code>ca</code> for Volisanian).
+; type
+: The type of program (e.g., Government program, Federal initiative, Pilot program). Defaults to "Government program".
+
+=== Temporal information ===
+
+; established / launched
+: Date or year the program was established or launched.
+; disbanded
+: Date or year the program was disbanded, if applicable.
+; superseded_by
+: Name of program or policy that superseded this one, if applicable.
+
+=== Jurisdictional information ===
+
+; jurisdiction
+: The jurisdiction where the program operates (e.g., Baliscan Confederation).
+; government
+: The government that established or administers the program.
+
+=== Administrative agency (flexible naming) ===
+
+The template accepts multiple terms for administrative agencies to accommodate different governmental structures. Use only the one appropriate for your context:
+
+; agency
+: Generic administrative agency.
+; secretariat
+: For secretariat-level administration (e.g., Confederal Secretariat of Migration and Solidarity).
+; ministry
+: For ministry-level administration.
+; department
+: For department-level administration.
+; administration
+: For administration-level bodies.
+; bureau
+: For bureau-level bodies.
+; office
+: For office-level bodies.
+; service
+: For service-level bodies.
+; authority
+: For authority-level bodies.
+
+; parent_agency / parent_secretariat / parent_ministry / parent_department
+: The parent body, if applicable, using the appropriate terminology.
+
+=== Personnel ===
+
+; key_people
+: Key individuals associated with the program (directors, founders, notable administrators).
+
+=== Financial and operational data ===
+
+; budget
+: Annual budget of the program.
+; funding
+: Source(s) of funding, if specific.
+; employees
+: Number of employees.
+; volunteers
+: Number of volunteers.
+
+=== Program reach ===
+
+; participants
+: Number of program participants.
+; beneficiaries
+: Number of beneficiaries (if different from participants).
+; clients
+: Number of clients (if different from above).
+
+=== Contact information ===
+
+; website / url
+: Official website or URL of the program.
+
+=== Footnotes ===
+
+; footnotes
+: Any footnotes or references.
+
+== Examples ==
+
+=== Example 1: Basic program ===
+
+<syntaxhighlight lang="wikitext">
+{{Infobox government program
+| name = Iniciativa de Colocaçon Solidária
+| native_name = Solidarity Placement Initiative
+| established = 1 June 2015
+| jurisdiction = [[Baliscan Confederation]]
+| government = [[Confederal Council of Balisca]]
+| secretariat = [[Confederal Secretariat of Migration and Solidarity]]
+| budget = S/ 2.3 billion (2024)
+| participants = 847,000 (cumulative, 2015–2024)
+| website = www.colocaconsolidaria.bal
+}}
+</syntaxhighlight>
+
+=== Example 2: Program with parent agency ===
+
+<syntaxhighlight lang="wikitext">
+{{Infobox government program
+| name = Community Revitalization Fund
+| established = 2018
+| jurisdiction = [[Baliscan Confederation]]
+| ministry = [[Confederal Ministry of Urban Development]]
+| parent_ministry = [[Confederal Secretariat of Economic Planning]]
+| budget = S/ 890 million (2024)
+| employees = 2,340
+| participants = 156,000
+}}
+</syntaxhighlight>
+
+== TemplateData ==
+
+<templatedata>
+{
+	"description": "Infobox for government programs, initiatives, and policy schemes. Designed to be flexible across different governmental structures and administrative traditions.",
+	"params": {
+		"name": {
+			"label": "Name",
+			"description": "The official name of the program. This is the only required parameter.",
+			"type": "string",
+			"required": true
+		},
+		"native_name": {
+			"label": "Native name",
+			"description": "The name of the program in its native language(s), if different from the English name.",
+			"type": "string",
+			"required": false
+		},
+		"native_name_lang": {
+			"label": "Native name language code",
+			"description": "ISO 639-2 code for the native name language (e.g., 'bl' for Baliscano, 'ca' for Volisanian).",
+			"type": "string",
+			"required": false
+		},
+		"type": {
+			"label": "Type",
+			"description": "The type of program (e.g., Government program, Federal initiative, Pilot program). Defaults to 'Government program'.",
+			"type": "string",
+			"required": false,
+			"default": "Government program"
+		},
+		"established": {
+			"label": "Established",
+			"description": "Date or year the program was established or launched.",
+			"type": "string",
+			"required": false
+		},
+		"disbanded": {
+			"label": "Disbanded",
+			"description": "Date or year the program was disbanded, if applicable.",
+			"type": "string",
+			"required": false
+		},
+		"superseded_by": {
+			"label": "Superseded by",
+			"description": "Name of program or policy that superseded this one, if applicable.",
+			"type": "string",
+			"required": false
+		},
+		"jurisdiction": {
+			"label": "Jurisdiction",
+			"description": "The jurisdiction where the program operates (e.g., Baliscan Confederation).",
+			"type": "string",
+			"required": false
+		},
+		"government": {
+			"label": "Government",
+			"description": "The government that established or administers the program.",
+			"type": "string",
+			"required": false
+		},
+		"agency": {
+			"label": "Agency",
+			"description": "Generic administrative agency responsible for the program.",
+			"type": "string",
+			"required": false
+		},
+		"secretariat": {
+			"label": "Secretariat",
+			"description": "Secretariat-level administration responsible for the program (e.g., Confederal Secretariat of Migration and Solidarity).",
+			"type": "string",
+			"required": false
+		},
+		"ministry": {
+			"label": "Ministry",
+			"description": "Ministry-level administration responsible for the program.",
+			"type": "string",
+			"required": false
+		},
+		"department": {
+			"label": "Department",
+			"description": "Department-level administration responsible for the program.",
+			"type": "string",
+			"required": false
+		},
+		"administration": {
+			"label": "Administration",
+			"description": "Administration-level body responsible for the program.",
+			"type": "string",
+			"required": false
+		},
+		"bureau": {
+			"label": "Bureau",
+			"description": "Bureau-level body responsible for the program.",
+			"type": "string",
+			"required": false
+		},
+		"office": {
+			"label": "Office",
+			"description": "Office-level body responsible for the program.",
+			"type": "string",
+			"required": false
+		},
+		"service": {
+			"label": "Service",
+			"description": "Service-level body responsible for the program.",
+			"type": "string",
+			"required": false
+		},
+		"authority": {
+			"label": "Authority",
+			"description": "Authority-level body responsible for the program.",
+			"type": "string",
+			"required": false
+		},
+		"parent_agency": {
+			"label": "Parent agency",
+			"description": "Parent agency, if applicable.",
+			"type": "string",
+			"required": false
+		},
+		"parent_secretariat": {
+			"label": "Parent secretariat",
+			"description": "Parent secretariat, if applicable.",
+			"type": "string",
+			"required": false
+		},
+		"parent_ministry": {
+			"label": "Parent ministry",
+			"description": "Parent ministry, if applicable.",
+			"type": "string",
+			"required": false
+		},
+		"parent_department": {
+			"label": "Parent department",
+			"description": "Parent department, if applicable.",
+			"type": "string",
+			"required": false
+		},
+		"key_people": {
+			"label": "Key people",
+			"description": "Key individuals associated with the program (directors, founders, notable administrators).",
+			"type": "string",
+			"required": false
+		},
+		"budget": {
+			"label": "Budget",
+			"description": "Annual budget of the program.",
+			"type": "string",
+			"required": false
+		},
+		"funding": {
+			"label": "Funding",
+			"description": "Source(s) of funding, if specific.",
+			"type": "string",
+			"required": false
+		},
+		"employees": {
+			"label": "Employees",
+			"description": "Number of employees.",
+			"type": "string",
+			"required": false
+		},
+		"volunteers": {
+			"label": "Volunteers",
+			"description": "Number of volunteers.",
+			"type": "string",
+			"required": false
+		},
+		"participants": {
+			"label": "Participants",
+			"description": "Number of program participants.",
+			"type": "string",
+			"required": false
+		},
+		"beneficiaries": {
+			"label": "Beneficiaries",
+			"description": "Number of beneficiaries (if different from participants).",
+			"type": "string",
+			"required": false
+		},
+		"clients": {
+			"label": "Clients",
+			"description": "Number of clients (if different from above).",
+			"type": "string",
+			"required": false
+		},
+		"website": {
+			"label": "Website",
+			"description": "Official website or URL of the program.",
+			"type": "string",
+			"required": false
+		},
+		"url": {
+			"label": "URL",
+			"description": "Alternative parameter for website.",
+			"type": "string",
+			"required": false
+		},
+		"footnotes": {
+			"label": "Footnotes",
+			"description": "Any footnotes or references.",
+			"type": "string",
+			"required": false
+		}
+	}
+}
+</templatedata>
+
+{{Infobox template documentation
+| name = Infobox government program
+| purpose = To display information about government programs, initiatives, and policy schemes
+| format = {{Infobox government program
+| name = 
+| native_name = 
+| logo = 
+| image = 
+| caption = 
+| established = 
+| disbanded = 
+| superseded_by = 
+| jurisdiction = 
+| government = 
+| secretariat = 
+| ministry = 
+| department = 
+| administration = 
+| bureau = 
+| office = 
+| service = 
+| authority = 
+| parent_secretariat = 
+| parent_ministry = 
+| key_people = 
+| budget = 
+| funding = 
+| employees = 
+| volunteers = 
+| participants = 
+| beneficiaries = 
+| website = 
+}}
+| parameters = See TemplateData above for full parameter descriptions
+| notes = This template is designed to be flexible across different governmental structures. Use the most appropriate administrative term for your context (secretariat, ministry, department, etc.). Only one administrative parameter should typically be used; if multiple are provided, the template will display the first one found in the order: agency, secretariat, ministry, department, administration, bureau, office, service, authority.
+| see_also = 
+* [[Template:Infobox legislation]]
+* [[Template:Infobox organization]]
+* [[Template:Infobox treaty]]
+}}
+
+[[Category:Infobox templates]]
+[[Category:Politics and government infobox templates]]

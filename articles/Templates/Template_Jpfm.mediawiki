@@ -1,0 +1,12 @@
+<includeonly>{{#switch: {{{first|1}}}|2
+|4={{{!}}table border=0 cellspacing=0 cellpadding=3|}}|-
+{{#if: {{{Lspan|{{{lspan|{{{span|}}}}}}}}}|{{!}}rowspan={{{Lspan|{{{lspan|{{{span}}}}}}}}} height={{#expr: 45*{{{Lspan|{{{lspan|{{{span}}}}}}}}}}} width={{{Lwidth|30}}} style="text-align:center; {{#switch: {{{first|1}}}|2
+|4=border-top:solid 1px gray;|}} border-bottom:solid 1px gray;"{{!}}'''{{{pfn|}}}'''|{{#if:{{{pfn|}}}|{{!}}height=45 width={{{Lwidth|30}}} style="text-align:center; {{#switch: {{{first|1}}}|2
+|4=border-top:solid 1px gray;|}} border-bottom:solid 1px gray;"{{!}}'''{{{pfn|}}}'''}}}}
+{{#if: {{{Cspan|}}}|{{!}}rowspan={{{Cspan}}} height={{#expr: 45*{{{Cspan}}}}} width={{{Cwidth|145}}} style=" {{ #switch: {{{first|1}}}|2
+|4=border-top:solid 1px gray;|}}  border-bottom:solid 1px gray;"{{!}}{{#if: {{{imgfile|{{{symbol|}}}}}}|{{{imgfile|{{{symbol}}}}}}|{{#if: {{{col|}}}|<span style="color:{{{col}}}">&#9632;</span>|<span style="color:{{{col1|white}}}">&#9632;</span>{{#if: {{{col2|}}}|<span style="color:{{{col2}}}">&#9632;</span>}}}}}}&nbsp;{{{name|}}}|{{#if:{{{name|}}}|{{!}}height=45 width={{{Cwidth|145}}} style=" {{ #switch: {{{first|1}}}|2
+|4=border-top:solid 1px gray;|}}  border-bottom:solid 1px gray;"{{!}}{{#if: {{{imgfile|{{{symbol|}}}}}}|{{{imgfile|{{{symbol}}}}}}|{{#if: {{{col|}}}|<span style="color:{{{col}}}">&#9632;</span>|<span style="color:{{{col1|white}}}">&#9632;</span>{{#if: {{{col2|}}}|<span style="color:{{{col2}}}">&#9632;</span>}}}}}}&nbsp;{{{name|}}}}}}}
+{{#if: {{{Rspan|}}}|{{!}}rowspan="{{{Rspan}}}" height={{#expr: 45*{{{Rspan}}}}} width={{{Rwidth|430}}} style=" {{ #switch: {{{first|1}}}|2
+|4=border-top:solid 1px gray;|}} border-bottom:solid 1px gray;"{{!}}{{{dir|}}}|{{#if:{{{dir|}}}|{{!}}height=45 width={{{Rwidth|430}}} style=" {{ #switch: {{{first|1}}}|2
+|4=border-top:solid 1px gray;|}} border-bottom:solid 1px gray;"{{!}}{{{dir|}}}}}}}
+{{ #switch: {{{first}}}|3|4={{!}}}|}}</includeonly><noinclude>{{documentation}}</noinclude>

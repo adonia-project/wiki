@@ -6,20 +6,28 @@
 {| style="width:280px; border:none; background:none;"
 | style="width:280px; text-align:center; white-space:nowrap; color:#000;" |
 <div style="font-size:162%; border:none; margin:0; padding:.1em; color:#000;">Welcome to TALOD Wiki,</div>
-<div style="top:+0.2em; font-size:95%;">the free TALOD [[wikipedia:Encyclopedia|Encyclopedia]].</div>
+<div style="top:+0.2em; font-size:95%;">the hub for all things Adonia.</div>
 <div id="articlecount" style="font-size:85%;">[[Special:Statistics|{{NUMBEROFARTICLES}}]] articles in [[wikipedia:English language|Mercian]]</div>
 |}
 <!--        PORTAL LIST ON RIGHT-HAND SIDE        -->
 | style="width:13%; font-size:95%;" |
 * [[Special:Random|Explore]]
 * [[Adonia]]
-* [[Basis]]
 | style="width:13%; font-size:95%;" |
 * 
-* [[Sant Cristòfor|Featured Article]]
-* [[:File:Tanren_Forging_Discipline.png|Featured Picture]]
+* [[Aishio Current|Featured Article]]
+* [[:File:Diet of Okaiken.png|Featured Picture]]
 |}
 <!--        TODAY'S FEATURED CONTENT        -->
+{| id="mp-map" style="margin:4px 0 0 0; width:100%; background:none; border-spacing: 0px;"
+| class="MainPageBG" style="width:100%; border:1px solid #cedff2; background:#f5faff; vertical-align:top; color:#000;" |
+{| id="mp-map-inner" style="width:100%; vertical-align:top; background:#f5faff; color:#000;"
+| style="padding:2px;" | <h2 id="mp-map-h2" style="margin:3px; background:#cedff2; font-size:120%; font-weight:bold; border:1px solid #a3b0bf; text-align:left; color:#000; padding:0.2em 0.4em;">The World of Adonia</h2>
+|-
+| style="color:#000; padding:2px;" | <div id="mp-map-content" style="text-align:center;">[[File:Adonia blank map.png|900px|center|link=Adonia]]</div>
+|}
+|}
+
 {| id="mp-upper" style="width: 100%; margin:4px 0 0 0; background:none; border-spacing: 0px;"
 <!--        TODAY'S FEATURED ARTICLE; DID YOU KNOW        -->
 | class="MainPageBG" style="width:50%; border:1px solid #cedff2; background:#f5faff; vertical-align:top; color:#000;" |
@@ -68,3 +76,4 @@
 __NOTOC__
 __NOTOC__
 __NOTOC__
+<!-- news refresh 2026-11-26b -->

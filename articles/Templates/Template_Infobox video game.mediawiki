@@ -1,0 +1,81 @@
+{{main other|{{short description|2=noreplace|{{if both|{{if empty|{{{released|}}}|{{{release|}}}}}|{{#invoke:String|match|{{if empty|{{{released|}}}|{{{release|}}}}}|[12]%d%d%d|match=1|nomatch=}}|{{#invoke:String|match|{{if empty|{{{released|}}}|{{{release|}}}}}|[12]%d%d%d|match=1|nomatch=}} video game|Video game}}}}}}{{#invoke:infobox|infoboxTemplate
+<!-- Start and styling -->
+| child          = {{{child|}}}
+| subbox         = {{{subbox|}}}
+| bodyclass      = ib-video-game hproduct {{#ifeq:{{{collapsible|}}}|yes|collapsible {{if empty|{{{state|}}}|autocollapse}}}}
+| templatestyles = Infobox video game/styles.css
+| aboveclass     = fn
+| italic title   = {{{italic title|<noinclude>no</noinclude>}}}
+
+<!-- Title -->
+| above          = <includeonly>{{{title|{{#if:{{#invoke:WikidataIB|label}}|{{#invoke:WikidataIB|label}}|{{PAGENAMEBASE}}}}}}}</includeonly>
+
+<!-- Image -->
+| image          = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|{{#invoke:WikidataIB|getValue|rank=best|P18|name=image|qid={{{qid|}}}|suppressfields={{{suppressfields|}}}|fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}}|onlysourced=no|noicon=yes}}}}}|sizedefault=frameless|upright={{if empty|{{{image_upright|}}}|1}}|alt={{{alt|}}}|border={{{border|}}}|suppressplaceholder=yes|class={{{image_class|}}}}}
+
+| caption        = {{#if:{{{image|}}}|{{{caption|}}}|{{if empty|{{{caption|}}}|{{#invoke:WikidataIB|getValue|P18|qual=P2096|qualsonly=y|fwd=ALL}}}}}}
+
+<!-- Start of content -->
+| label2  = [[Video game developer|Developer]]{{pluralize from text|{{{developer|}}}|plural=s}}
+| data2   = {{{developer|{{If first display both|{{#invoke:WikidataIB|getValue|rank=best|P178|qid={{{qid|}}}|name=developer|suppressfields={{{suppressfields|}}}|fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}}|onlysourced={{if empty|{{{onlysourced|}}}|yes}}|noicon={{if empty|{{{noicon|}}}|no}}|list=ubl|sorted=yes|{{{developer|}}} }}|{{#ifeq:{{if empty|{{{refs|}}}|no}}|yes|{{wikidata|references|normal+|{{{qid|}}}|P178}}}}}}}}}
+
+| label3  = [[Video game publisher|Publisher]]{{pluralize from text|{{{publisher|}}}|plural=s}}
+| data3   = {{{publisher|{{If first display both|{{#invoke:WikidataIB|getValue|rank=best|P123|qid={{{qid|}}}|name=publisher|suppressfields={{{suppressfields|}}}|fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}}|onlysourced={{if empty|{{{onlysourced|}}}|yes}}|noicon={{if empty|{{{noicon|}}}|no}}|list=ubl|sorted=yes|{{{publisher|}}} }}|{{#ifeq:{{if empty|{{{refs|}}}|no}}|yes|{{wikidata|references|normal+|{{{qid|}}}|P123}}}}}}}}}
+
+| label4  = [[Video game creative director|Director]]{{pluralize from text|{{{director|}}}|plural=s}}
+| data4   = {{{director|{{If first display both|{{#invoke:WikidataIB|getValue|rank=best|P57|qid={{{qid|}}}|name=director|suppressfields={{{suppressfields|}}}|fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}}|onlysourced={{if empty|{{{onlysourced|}}}|yes}}|noicon={{if empty|{{{noicon|}}}|no}}|list=ubl|sorted=yes|{{{director|}}} }}|{{#ifeq:{{if empty|{{{refs|}}}|no}}|yes|{{wikidata|references|normal+|{{{qid|}}}|P57}}}}}}}}}
+
+| label5  = [[Video game producer|Producer]]{{pluralize from text|{{{producer|}}}|plural=s}}
+| data5   = {{{producer|{{If first display both|{{#invoke:WikidataIB|getValue|rank=best|P162|qid={{{qid|}}}|name=producer|suppressfields={{{suppressfields|}}}|fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}}|onlysourced={{if empty|{{{onlysourced|}}}|yes}}|noicon={{if empty|{{{noicon|}}}|no}}|list=ubl|sorted=yes|{{{producer|}}} }}|{{#ifeq:{{if empty|{{{refs|}}}|no}}|yes|{{wikidata|references|normal+|{{{qid|}}}|P162}}}}}}}}}
+
+| label6  = [[Video game designer|Designer]]{{pluralize from text|{{{designer|}}}|plural=s}}
+| data6   = {{{designer|{{If first display both|{{#invoke:WikidataIB|getValue|rank=best|P287|qid={{{qid|}}}|name=designer|suppressfields={{{suppressfields|}}}|fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}}|onlysourced={{if empty|{{{onlysourced|}}}|yes}}|noicon={{if empty|{{{noicon|}}}|no}}|list=ubl|sorted=yes|{{{designer|}}} }}|{{#ifeq:{{if empty|{{{refs|}}}|no}}|yes|{{wikidata|references|normal+|{{{qid|}}}|P287}}}}}}}}}
+
+| label7  = [[Video game programmer|Programmer]]{{pluralize from text|{{{programmer|}}}|plural=s}}
+| data7   = {{{programmer|{{If first display both|{{#invoke:WikidataIB|getValue|rank=best|P943|qid={{{qid|}}}|name=programmer|suppressfields={{{suppressfields|}}}|fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}}|onlysourced={{if empty|{{{onlysourced|}}}|yes}}|noicon={{if empty|{{{noicon|}}}|no}}|list=ubl|sorted=yes|{{{programmer|}}} }}|{{#ifeq:{{if empty|{{{refs|}}}|no}}|yes|{{wikidata|references|normal+|{{{qid|}}}|P943}}}}}}}}}
+
+| label8  = [[Video game artist|Artist]]{{pluralize from text|{{{artist|}}}|plural=s}}
+| data8   = {{{artist|{{If first display both|{{#invoke:WikidataIB|getValue|rank=best|P3080|qid={{{qid|}}}|name=artist|suppressfields={{{suppressfields|}}}|fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}}|onlysourced={{if empty|{{{onlysourced|}}}|yes}}|noicon={{if empty|{{{noicon|}}}|no}}|list=ubl|sorted=yes|{{{artist|}}} }}|{{#ifeq:{{if empty|{{{refs|}}}|no}}|yes|{{wikidata|references|normal+|{{{qid|}}}|P3080}}}}}}}}}
+
+| label9  = [[Video game writer|Writer]]{{pluralize from text|{{{writer|}}}|plural=s}}
+| data9   = {{{writer|{{If first display both|{{#invoke:WikidataIB|getValue|rank=best|P50|qid={{{qid|}}}|name=writer|suppressfields={{{suppressfields|}}}|fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}}|onlysourced={{if empty|{{{onlysourced|}}}|yes}}|noicon={{if empty|{{{noicon|}}}|no}}|list=ubl|sorted=yes|{{{writer|}}} }}|{{#ifeq:{{if empty|{{{refs|}}}|no}}|yes|{{wikidata|references|normal+|{{{qid|}}}|P50}}}}}}}}}
+
+| label10 = [[Video game composer|Composer]]{{pluralize from text|{{{composer|}}}|plural=s}}
+| data10  = {{{composer|{{If first display both|{{#invoke:WikidataIB|getValue|rank=best|P86|qid={{{qid|}}}|name=composer|suppressfields={{{suppressfields|}}}|fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}}|onlysourced={{if empty|{{{onlysourced|}}}|yes}}|noicon={{if empty|{{{noicon|}}}|no}}|list=ubl|sorted=yes|{{{composer|}}} }}|{{#ifeq:{{if empty|{{{refs|}}}|no}}|yes|{{wikidata|references|normal+|{{{qid|}}}|P86}}}}}}}}}
+
+| label11 = Series
+| data11  = {{{series|{{If first display both|{{#invoke:WikidataIB|getValue|rank=best|P179|qid={{{qid|}}}|name=series|suppressfields={{{suppressfields|}}}|fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}}|onlysourced={{if empty|{{{onlysourced|}}}|yes}}|noicon={{if empty|{{{noicon|}}}|no}}|list=ubl|sorted=yes|prefix=''|postfix=''|{{{series|}}}}}|{{#ifeq:{{if empty|{{{refs|}}}|no}}|yes|{{wikidata|references|normal+|{{{qid|}}}|P179}}}}}}}}}
+
+| label12 = [[Game engine|Engine]]
+| data12  = {{{engine|{{If first display both|{{#invoke:WikidataIB|getValue|rank=best|P408|qid={{{qid|}}}|name=engine|suppressfields={{{suppressfields|}}}|fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}}|onlysourced={{if empty|{{{onlysourced|}}}|yes}}|noicon={{if empty|{{{noicon|}}}|no}}|list=ubl|sorted=yes|{{{engine|}}} }}|{{#ifeq:{{if empty|{{{refs|}}}|no}}|yes|{{wikidata|references|normal+|{{{qid|}}}|P408}}}}}}}}}
+
+| label13 = [[Computing platform|Platform]]{{pluralize from text|{{if empty|{{{platform|}}}|{{{platforms|}}}}}|plural=s}}
+| data13  = {{if empty|{{{platform|}}}|{{{platforms|}}}|{{If first display both|{{#invoke:WikidataIB|getValue|rank=best|P400|qid={{{qid|}}}|name=platform|suppressfields={{{suppressfields|}}}|fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}}|onlysourced={{if empty|{{{onlysourced|}}}|yes}}|noicon={{if empty|{{{noicon|}}}|no}}|list=ubl|sorted=yes|{{if empty|{{{platform|}}}|{{{platforms|}}}}} }}|{{#ifeq:{{if empty|{{{refs|}}}|no}}|yes|{{wikidata|references|normal+|{{{qid|}}}|P400}}}}}}}}
+
+| label14 = Release
+| data14  = {{if empty|{{{released|}}}|{{{release|}}}}}
+
+| label15 = [[Video game genre|Genre]]{{pluralize from text|{{{genre|}}}|plural=s}}
+| data15  = {{{genre|{{If first display both|{{#invoke:String2 |ucfirst |{{#invoke:WikidataIB|getValue|rank=best|P136|qid={{{qid|}}}|name=genre|suppressfields={{{suppressfields|}}}|fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}}|onlysourced={{if empty|{{{onlysourced|}}}|yes}}|noicon={{if empty|{{{noicon|}}}|no}}|list=ubl|sorted=yes|shortname=yes|{{{genre|}}} }} }}|{{#ifeq:{{if empty|{{{refs|}}}|no}}|yes|{{wikidata|references|normal+|{{{qid|}}}|P136}}}}}}}}}
+
+| label16 = Mode{{pluralize from text|{{{modes|}}}|plural=s}}
+| data16  = {{{modes|{{If first display both|{{#invoke:String2 |ucfirst |{{#invoke:WikidataIB|getValue|rank=best|P404|qid={{{qid|}}}|name=modes|suppressfields={{{suppressfields|}}}|fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}}|onlysourced={{if empty|{{{onlysourced|}}}|yes}}|noicon={{if empty|{{{noicon|}}}|no}}|list=ubl|sorted=yes|shortname=yes|{{{modes|}}} }} }}|{{#ifeq:{{if empty|{{{refs|}}}|no}}|yes|{{wikidata|references|normal+|{{{qid|}}}|P404}}}}}}}}}
+
+| label17 = [[Arcade system board|Arcade system]]
+| data17  = {{{arcade system|{{If first display both|{{#invoke:WikidataIB|getQualifierValue|P2670|pval=Q631229|qual=P31|qid={{{qid|}}}|name=arcade_system|suppressfields={{{suppressfields|}}}|fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}}|onlysourced={{if empty|{{{onlysourced|}}}|yes}}|noicon={{if empty|{{{noicon|}}}|no}}|list=ubl|sorted=yes|{{{arcade system|}}} }}|{{#ifeq:{{if empty|{{{refs|}}}|no}}|yes|{{wikidata|references|normal+|{{{qid|}}}|P2670|Q631229}}}}}}}}}
+
+<!-- For embedded infoboxes -->
+| data30  = {{{embedded|{{{module|}}}}}}
+
+| below     = <includeonly>{{Edit on Wikidata|noicon={{if empty|{{{noicon|}}}|no}}|qid={{{qid|}}}}}</includeonly>
+
+<!-- Checking code and closing -->
+}}{{main other|{{#ifeq:{{lc:{{{italic title|}}}}}|no||{{italic title}}}}
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox video game with unknown parameters|_VALUE_{{PAGENAME}}]]}}|ignoreblank=1|preview=Page using [[Template:Infobox video game]] with unknown parameter "_VALUE_"| alt | arcade system | artist | caption | border | child | collapsible | commons | composer | designer | developer | director | embedded | engine | fetchwikidata | genre | image | image_size | image_upright | image_class | italic title | modes | module | noicon | onlysourced | platform | platforms | producer | programmer | publisher | qid | refs | release | released | series | state | subbox | suppressfields | title | writer }}<includeonly>{{main other|{{#if:{{safesubst:#invoke:Check for unknown parameters|check|unknown=1|preview=1|embedded|image}}|[[Category:Articles using Infobox video game using locally defined parameters]]|[[Category:Articles with infoboxes completely from Wikidata]]}}}}{{#if:{{{image|}}}|[[Category:Articles using Wikidata infoboxes with locally defined images]]}}</includeonly>{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox video game]]
+| cat = {{main other|Category:Pages using infobox video game with conflicting parameters}}
+| released; release 
+| platform; platforms 
+}}<noinclude><!-- NOTE: The {{#if:1| ... }} syntax allows for list markup to be included in the data fields -->
+{{documentation}}<!-- Add cats and interwikis to the /doc subpage, not here! -->
+</noinclude>

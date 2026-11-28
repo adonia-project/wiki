@@ -1,6 +1,4 @@
-<div class="reflist reflist-lower-alpha" style="font-size: 90%;">
-<references group="lower-alpha" />
-</div>
+<div class="reflist reflist-{{{group|lower-alpha}}}" style="font-size: 90%; {{#if:{{{colwidth|}}}|column-width: {{{colwidth}}};}}">{{#tag:references||group={{{group|lower-alpha}}}}}</div>
 <noinclude>
 {{Documentation}}
 </noinclude>

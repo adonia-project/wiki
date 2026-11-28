@@ -1,0 +1,3 @@
+{{#if:{{{term|}}}|<dfn>{{{term|}}}</dfn>&#32;}}<span class="{{#ifeq:{{{mode}}}|wikt|gloss-brac|gloss-quot}}">{{#if:{{{mode|{{{term|}}}}}}|{{gloss/brac-start|brac={{{mode|{{{quot}}}}}}|term={{{term}}}}}|<nowiki>'</nowiki>}}</span><span class="{{#ifeq:{{{mode}}}|wikt|gloss-content|gloss-text}}">{{{1}}}</span><span class="{{#ifeq:{{{mode}}}|wikt|gloss-brac|gloss-quot}}">{{#if:{{{mode|{{{term|}}}}}}|{{gloss/brac-end|brac={{{mode|{{{quot}}}}}}|term={{{term}}}}}|<nowiki>'</nowiki>}}</span><noinclude>
+<!-- Categories go in the /doc page -->
+{{Documentation}}</noinclude>

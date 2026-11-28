@@ -1,0 +1,302 @@
+{{Documentation subpage}}
+<!-- Add categories where indicated at the bottom of this page and interwikis at Wikidata -->
+{{High-use}}
+{{Auto short description}}
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Infobox mapframe|Module:Type in location|Module:Check for unknown parameters}}
+
+This template can be used to provide at-a-glance comparative information for [[shopping mall]]s (shopping centres).
+
+== Usage ==
+{{Parameter names example
+| address | architect | caption | closing_date | coordinates | demolished_date | developer | embed | embedded | floor_area | floors | footnotes | image | image_alt | image_width | location | logo | logo_alt| logo_width | manager | name | native_name | native_name_lang | number_of_anchors | number_of_stores | opening_date | owner | parking | previous_names | publictransit | website | shopping_mall_name | mapframe-caption | renovated_date | mapframe-coord={{coord|12.3|N|4.56|E}}
+}}
+
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+{{Infobox shopping mall
+| name               = 
+| native_name        = 
+| native_name_lang   = 
+| logo               = 
+| logo_alt           = 
+| logo_width         = 
+| image              = 
+| image_alt          = 
+| image_width        = 
+| caption            = 
+| location           = 
+| coordinates        = <!-- {{Coord|}} -->
+| address            = 
+| opening_date       = 
+| renovated_date     = 
+| closing_date       = 
+| demolished_date    = 
+| previous_names     = 
+| developer          = 
+| manager            = 
+| owner              = 
+| architect          = 
+| number_of_stores   = 
+| number_of_anchors  = 
+| floor_area         = 
+| floors             = 
+| parking            = 
+| publictransit      = 
+| website            = 
+| footnotes          = 
+| embedded           = 
+}}
+</syntaxhighlight>
+{{clear}}
+
+== Parameters ==
+{| class="wikitable" style="background-color: white;color:inherit;"
+! style="background-color: whitesmoke;color:inherit;" | Field Name
+! style="background-color: whitesmoke;color:inherit;" | Required
+! style="background-color: whitesmoke;color:inherit;" | Description
+! style="background-color: whitesmoke;color:inherit;" | Values
+|-
+| name               || yes || Name of shopping centre || wikitext
+|-
+| native_name        || no  || Name of the shopping centre in the native language || wikitext
+|-
+| native_name_lang   || no  || ISO code for the language used in the native name field ||
+|-
+| logo               || no || Logo of the shopping centre || filename
+|-
+| logo_width         || no || Width of logo as a numerical value || 
+|-
+| image              || no || Image of the shopping centre || filename
+|-
+| image_width         || no || Width of image as a numerical value || 
+|-
+| caption            || no || Caption for image || wikitext (can contain links)
+|-
+| location           || no || Location of the shopping centre || wikitext (can contain links)
+|-
+| coordinates        || no || Geographic coordinates of location || Use {{tl|coord}} with ''display=inline,title''.
+|-
+| address            || no || Street address || wikitext (can contain links)
+|-
+| opening_date       || no || Date of opening || E.g.; 25 January 2007
+|-
+| renovated_date     || no || Date of renovations || E.g.; 25 January 2007
+|-
+| closing_date       || no || Date centre closed || E.g.; 25 January 2007
+|-
+| demolished_date    || no || Date building demolished || E.g.; 25 January 2007
+|-
+| developer          || no || Name of original centre developer || wikitext (can contain links)
+|-
+| manager            || no || Name of current centre manager || wikitext (can contain links)
+|-
+| owner              || no || Name(s) of current owner(s) || wikitext (can contain links)
+|-
+| architect          || no || Name(s) of current architect(s) || wikitext (can contain links)
+|-
+| number_of_stores   || no || Number of stores expressed as a numerical value || 
+|-
+| number_of_anchors  || no || Number of [[anchor tenant]]s expressed as a numerical value (must be sourced, as per [[WP:TENANTS]])|| 
+|-
+| floor_area         || no || [[Floor area#Gross leasable area|Gross leasable area]] of the centre, expressed as a numerical value || For best practice, use {{tl|convert}} in this field.
+|-
+| floors             || no || Number of floors expressed as a numerical value || 
+|-
+| parking            || no || Number of parking bays expressed as a numerical value, or e.g. 0 (valet only). || Mixed or unusual parking types covered/uncovered, underground, municipal lot, paid & validated, etc. are explained in the article body.
+|-
+| publictransit      || no || The nearest public transport stop || <nowiki>[[Roosevelt/State (CTA)|Roosevelt Station]], [[Chicago Transit Authority]]</nowiki>
+|-
+| website            || no || URL || <nowiki>{{URL|url.com.au}}</nowiki>
+|-
+| footnotes          || no || Footnotes and citations for information within infobox || wikitext (can contain links)
+|-
+| embedded           || no || An infobox to embed (see [[Wikipedia:WikiProject Infoboxes/embed]]) || an infobox template
+|}
+
+===Mapframe maps===
+A [[Template:Mapframe|Mapframe]] map is automatically included if:
+* There are coordinates specified on the page's Wikidata item
+* It has not been turned off by setting {{para|mapframe|no}}
+
+{{Infobox mapframe/doc/parameters|mapframe=yes}}
+
+== TemplateData ==
+{{TemplateData header}}
+<templatedata>
+{
+	"params": {
+		"name": {
+			"description": "Name of shopping centre",
+			"required": true
+		},
+		"native_name": {
+			"description": "Name of the shopping centre in the native language",
+			"label": "Native name"
+		},
+		"logo": {
+			"description": "Logo of the shopping centre",
+			"type": "wiki-file-name"
+		},
+		"image": {
+			"description": "Image of the shopping centre",
+			"type": "wiki-file-name"
+		},
+		"caption": {
+			"description": "Caption for image"
+		},
+		"location": {
+			"description": "Location of the shopping centre",
+			"example": "[[Joondalup, Western Australia]], [[Australia]]"
+		},
+		"address": {
+			"description": "Street address"
+		},
+		"coordinates": {
+			"description": "Geographic coordinates of location; use {{coord}} with display=inline,title.",
+			"type": "wiki-template-name"
+		},
+		"opening_date": {
+			"description": "Date of opening",
+			"example": "25 January 2007",
+			"label": "Opening date"
+		},
+		"closing_date": {
+			"description": "Date centre closed",
+			"example": "25 January 2007",
+			"label": "Closing date"
+		},
+		"developer": {
+			"description": "Name of original centre developer"
+		},
+		"manager": {
+			"description": "Name of current centre manager"
+		},
+		"owner": {
+			"description": "Name(s) of current owner(s)"
+		},
+		"architect": {
+			"description": "Name(s) of current architect(s)"
+		},
+		"number_of_stores": {
+			"description": "Number of stores",
+			"type": "number",
+			"label": "Number of stores"
+		},
+		"number_of_anchors": {
+			"description": "Number of [[anchor store|anchor tenants]] (must be sourced, as per [[Wikipedia:ANC|WP:ANC]])",
+			"type": "number",
+			"label": "Number of anchors"
+		},
+		"floor_area": {
+			"description": "[[Gross leasable area]] of the centre; for best practice, use {{convert}} in this field.",
+			"type": "number",
+			"label": "Floor area"
+		},
+		"floors": {
+			"description": "Number of floors",
+			"type": "number"
+		},
+		"parking": {
+			"description": "Number of parking bays, or 0 (valet only). Mixed or unusual parking types covered/uncovered, underground, municipal lot, paid & validated, etc. are explained in the article body.",
+			"type": "number"
+		},
+		"publictransit": {
+			"description": "The nearest public transport stop",
+			"example": "[[Roosevelt/State (CTA)|Roosevelt Station]], [[Chicago Transit Authority]]",
+			"label": "Public transit"
+		},
+		"website": {
+			"description": "URL",
+			"example": "{{URL|url.com.au}}",
+			"type": "url"
+		},
+		"footnotes": {
+			"description": "Footnotes and citations for information within infobox"
+		},
+		"embedded": {
+			"description": "An infobox to embed (see [[Wikipedia:WikiProject Infoboxes/embed]])",
+			"type": "wiki-template-name"
+		},
+		"native_name_lang": {
+			"description": "ISO code for the language used in the native name field",
+			"type": "string",
+			"label": "Language of native name"
+		},
+		"logo_width": {
+			"description": "Width of logo as a numerical value",
+			"label": "Logo width"
+		},
+		"image_width": {
+			"description": "Width of image as a numerical value",
+			"label": "Image width"
+		},
+		"logo_alt": {},
+		"image_alt": {},
+		"previous_names": {},
+		"renovated_date": {
+			"label": "Renovated date",
+			"description": "Date of renovation(s)",
+			"example": "25 January 2007",
+			"type": "date"
+		},
+		"demolished_date": {
+			"label": "Demolished date",
+			"description": "The date that the building was demolished",
+			"example": "25 January 2007",
+			"type": "date"
+		}
+	},
+	"description": "This template can be used to provide at-a-glance comparative information for [[shopping mall|shopping malls]] (shopping centres).",
+	"paramOrder": [
+		"name",
+		"native_name",
+		"native_name_lang",
+		"logo",
+		"logo_alt",
+		"logo_width",
+		"image",
+		"image_alt",
+		"image_width",
+		"caption",
+		"location",
+		"coordinates",
+		"address",
+		"opening_date",
+		"renovated_date",
+		"closing_date",
+		"demolished_date",
+		"previous_names",
+		"developer",
+		"manager",
+		"owner",
+		"architect",
+		"number_of_stores",
+		"number_of_anchors",
+		"floor_area",
+		"floors",
+		"parking",
+		"publictransit",
+		"website",
+		"footnotes",
+		"embedded"
+	],
+	"format": "block"
+}
+</templatedata>
+
+== Microformat ==
+{{UF-hcard-geo}}
+
+== Tracking category ==
+* {{clc|Pages using infobox shopping mall with unknown parameters}}
+
+== See also ==
+{{Buildings and structures infobox templates}}
+
+<includeonly>{{sandbox other||
+<!-- Categories below this line; interwikis at Wikidata -->
+[[Category:Shopping mall templates| ]]
+[[Category:Buildings and structures infobox templates|Shopping mall]]
+[[Category:Business infobox templates|Shopping mall]]
+[[Category:Embeddable templates]]
+[[Category:Templates that add a tracking category]]
+}}</includeonly>

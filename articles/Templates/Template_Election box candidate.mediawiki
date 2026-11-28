@@ -1,0 +1,15 @@
+<noinclude><!-- Election candidates and results template (adapted for TALOD)
+     -->{{Election box begin}}
+</noinclude>|- class="vcard"
+{{!}} style="color:inherit;background-color:{{{colour|{{{color|#E9E9E9}}}}}}" {{!}}
+{{!}} class="org" style="width:130px" {{!}} {{{party}}}
+!scope=row style="text-align:left; font-weight:normal; color:inherit; background:inherit;" class="fn" {{!}} {{{candidate}}}
+{{!}} style="text-align:right;" {{!}} {{{votes}}}
+{{!}} style="text-align:right;" {{!}} {{{percentage}}}
+{{!}} style="text-align:right;" {{!}} {{{change|}}}
+|-
+<noinclude>
+{{Election box end}}
+{{documentation}}
+[[Category:Election templates|Election box candidate]]
+</noinclude>

@@ -1,0 +1,179 @@
+{{Infobox
+| bodyclass  = vcard
+| child      = {{{child|}}}
+| subbox     = {{{embed|}}}
+
+| titleclass = fn org
+| title      = {{Br separated entries
+ | 1 = {{if empty|{{{name|}}}|{{{team|}}}|{{{title|}}}|{{{clubname|}}}|{{PAGENAMEBASE}}}}
+ | 2 = {{#if:{{{native_name|}}}|{{#if:{{{native_name_lang|}}}|<div class="nickname" lang="{{{native_name_lang}}}">}}{{{native_name}}}{{#if:{{{native_name_lang|}}}|</div>}}}}
+ }}
+
+| image      = {{#invoke:InfoboxImage|InfoboxImage|image={{if empty|{{{logo|}}}|{{{image|}}}}}|size={{if empty|{{{logo_size|}}}|{{{pixels|}}}}}|sizedefault=frameless|upright={{{upright|}}}|alt={{{alt|}}}}}
+| caption    = {{{caption|}}}
+
+| label1     = Full name
+| data1      = {{if empty|{{{full_name|}}}|{{{fullname|}}}}}
+| label2     = {{#if:{{{nickname|}}}|Nickname|Nicknames}}
+| data2      = {{if empty|{{{nickname|}}}|{{{nicknames|}}}}}
+| label3     = Short name
+| data3      = {{if empty|{{{short_name|}}}|{{{shortname|}}}}}
+| label4     = {{if empty|{{{sport_label|}}}|{{#if:{{{game|}}}|Game|{{#if:{{{games|}}}|Games|{{#if:{{{sport|}}}|Sport|Sports}}}}}}}}
+| data4      = {{if empty|{{{game|}}}|{{{games|}}}|{{{sport|}}}|{{{sports|}}}}}
+| label5     = School
+| data5      = {{{school|}}}
+| label6     = Founded
+| data6      = {{{founded|}}}
+| label7     = First season
+| data7      = {{{first_season|}}}
+| label8     = {{#if:{{{folded|}}}|Folded|{{#if:{{{disbanded|}}}|Disbanded|{{#if:{{{closed|}}}|Closed|Dissolved}} }} }}
+| data8      = {{if empty|{{{folded|}}}|{{{disbanded|}}}|{{{closed|}}}|{{{dissolved|}}}}}
+| label9     = Last season
+| data9      = {{{last_season|}}}
+| label10    = Association
+| data10     = {{{association|}}}
+| label11    = [[Sports league|League]]
+| data11     = {{{league|}}}
+| label12    = [[Athletic conference|Conference]]
+| data12     = {{{conference|}}}
+| label13    = [[Division (sport)|Division]]
+| data13     = {{{division|}}}
+| label14    = Region
+| data14     = {{{region|}}}
+| label15    = Team history
+| data15     = {{{history|}}}
+| label16    = Based in
+| data16     = {{{city|}}}
+| class16    = label
+| label17    = Location
+| data17     = {{{location|}}}
+| label18    = Arena
+| data18     = {{{arena|}}}
+| label19    = Ballpark
+| data19     = {{{ballpark|}}}
+| label20    = {{#if:{{{home_ground|}}}{{{ground|}}}|Home ground|{{#if:{{{stadiums|}}}|Stadiums|Stadium}}}}
+| data20     = {{if empty|{{{home_ground|}}}|{{{ground|}}}|{{{stadiums|}}}|{{{stadium|}}}}}
+| label21    = {{#if:{{{colors|}}}|Colors|Colours}}
+| data21     = {{if empty|{{{colors|}}}|{{{colours|}}}}}
+| label22    = Anthem
+| data22     = {{if empty|{{{anthem|}}}|{{{song|}}}}}
+| label23    = {{#if:{{{owntitle|}}}|{{{owntitle}}}|Owner{{#if:{{{owners|}}}|s}}}}
+| data23     = {{if empty|{{{owners|}}}|{{{owner|}}}}}
+| label24    = President
+| data24     = {{{president|}}}
+| label25    = Chairman
+| data25     = {{{chairman|}}}
+| label26    = CEO
+| data26     = {{{ceo|}}}
+| label27    = Director general
+| data27     = {{{director_general|}}}
+| label28    = Managing director
+| data28     = {{{managing_director|}}}
+| label29    = {{#if:{{{coach_label|}}}|{{{coach_label}}}|{{#if:{{{coaches|}}}|Coaches|Head coach}}}}
+| data29     = {{if empty|{{{coaches|}}}|{{{coach|}}}}}
+| label30    = Manager
+| data30     = {{{manager|}}}
+| label31    = General manager
+| data31     = {{{gm|}}}
+| label32    = Secretary
+| data32     = {{{secretary|}}}
+| label33    = [[Captain (sports)|Captain]]
+| data33     = {{{captain|}}}
+| label34    = Divisions
+| data34     = {{{divisions|}}}
+| label35    = Affiliation{{pluralize from text|{{{affiliations|}}}|plural=s}}
+| data35     = {{{affiliations|}}}
+| label36    = Overall record
+| data36     = {{{record|}}}
+| label37    = {{#if:{{{nat_championships|}}}|National championships|Championships}}
+| data37     = {{if empty|{{{nat_championships|}}}|{{{championships|}}}}}
+| label38    = Titles
+| data38     = {{if empty|{{{club_titles|}}}|{{{team_titles|}}}}}
+| label39    = League titles
+| data39     = {{{league_titles|}}}
+| label40    = Conference titles
+| data40     = {{{conference_titles|}}}
+| label41    = {{if empty|{{{titles_label|}}}|Division titles}}
+| data41     = {{if empty|{{{titles|}}}|{{{division_titles|}}}}}
+| label42    = Stage titles
+| data42     = {{{stage_titles|}}}
+| label43    = Playoff berths
+| data43     = {{{playoff_berths|}}}
+| label44    = Cheerleaders
+| data44     = {{{cheerleaders|}}}
+| label45    = Dancers
+| data45     = {{{dancers|}}}
+| label46    = [[Mascot#Sports mascots|Mascot]]
+| data46     = {{{mascot|}}}
+| label47    = Official [[fan club]]
+| data47     = {{{fanclub|}}}
+| label48    = [[Broadcasting of sports events|Broadcasters]]
+| data48     = {{{broadcasters|}}}
+| label49    = Local media
+| data49     = {{{media|}}}
+| label50    = {{{season}}}
+| data50     = {{#if:{{{season|}}}|{{{position|}}}}}
+
+| label52    = Branches
+| data52     = {{{branches|}}}
+
+| label53    = Members
+| data53     = {{{members|}}}
+
+| label54    = Partners
+| data54     = {{{partners|}}}
+
+| label55    = Main sponsor
+| data55     = {{{main_sponsor|}}}
+
+| label56    = Parent group
+| data56     = {{{parent_group|}}}
+
+| label61    = {{{blank_label|}}}
+| data61     = {{#if:{{{blank_label|}}}|{{{blank_data|}}}}}
+
+| label62    = {{{blank_label1|}}}
+| data62     = {{#if:{{{blank_label1|}}}|{{{blank_data1|}}}}}
+
+| label63    = {{{blank_label2|}}}
+| data63     = {{#if:{{{blank_label2|}}}|{{{blank_data2|}}}}}
+
+| label64    = {{{blank_label3|}}}
+| data64     = {{#if:{{{blank_label3|}}}|{{{blank_data3|}}}}}
+
+| label65    = Website
+| data65     = {{{website|}}}
+
+| header66   = {{#if:{{{uniforms|}}}|Uniforms|{{#if:{{{strip|}}}|Strip}}}}
+| data67     = {{#if:{{{uniforms|}}}|{{#invoke:InfoboxImage|InfoboxImage|image={{{uniforms|}}} }}|{{{strip|}}} }}
+
+| data68      = {{{module|}}}
+| data69      = {{{module1|}}}
+| data70      = {{{module2|}}}
+
+| data71      = {{#if:{{{prevseason|}}}{{{nextseason|}}}|{{succession links| left = {{{prevseason|}}}| right = {{{nextseason|}}} }} }}
+
+| belowstyle = text-align:left
+| below      = {{{footnotes|}}}{{#if:{{{current|}}}|<div style="text-align: center;">{{Current sports event icon|sport={{if empty|{{{current_icon|}}}|{{{sport|}}}}}|size=33px}} ''[[{{{current}}}|Current season]]''</div>}}
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox sports team with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox sports team]] with unknown parameter "_VALUE_"|ignoreblank=y| affiliations | alt | anthem | arena | association | ballpark | blank_data | blank_data1 | blank_data2 | blank_data3 | blank_label | blank_label1 | blank_label2 | blank_label3 | branches | broadcasters | captain | caption | ceo | chairman | championships | cheerleaders | child | city | closed | club_titles | clubname | coach | coach_label | coaches | colors | colours | conference | conference_titles | current | current_icon | dancers | director_general | disbanded | dissolved | division | division_titles | divisions | embed | fanclub | first_season | folded | footnotes | founded | full_name | fullname | game | games | gm | ground | history | home_ground | image | last_season | league | league_titles | location | logo | logo_size | main_sponsor | manager | managing_director | mascot | media | members | module | module1 | module2 | name | nat_championships | native_name | native_name_lang | nextseason | nickname | nicknames | owner | owners | owntitle | parent_group | partners | pixels | playoff_berths | position | president | prevseason | record | region | school | season | secretary | short_name | shortname | song | sport | sport_label | sports | stadium | stadiums | stage_titles | strip | team | team_titles | title | titles | titles_label | uniforms | upright | website }}{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox sports team]]
+| cat = {{main other|Category:Pages using infobox sports team with conflicting parameters}}
+| logo; image 
+| logo_size; pixels 
+| full_name; fullname 
+| nickname; nicknames 
+| short_name; shortname 
+| game; games; sport; sports 
+| folded; disbanded; closed; dissolved 
+| home_ground; ground; stadiums; stadium 
+| colors; colours 
+| anthem; song 
+| owners; owner 
+| coaches; coach 
+| nat_championships; championships 
+| club_titles; team_titles 
+| titles; division_titles 
+| current_icon; sport 
+}}<noinclude>
+{{documentation}}<!-- place categories on the /doc sub-page, not here -->
+</noinclude>

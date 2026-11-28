@@ -1,0 +1,58 @@
+{{Documentation subpage}}
+<!-- Please place categories where indicated at the bottom of this page and interwikis at Wikidata (see [[Wikipedia:Wikidata]]) -->
+
+{{Substitution|{{red|always}}|''prior to'' moving the talk page ''or'' archiving}}
+
+==Usage==
+* In a requested move discussion (RM), if the closure result is '''moved''' (which indicates a page move), then this template must be saved and in place ''before'' the page is moved. So a requested move discussion ''must be closed'' before the page is moved.
+
+* Before closure of a requested move, near the top of the section's edit screen there is a template:
+*: <code><nowiki>{{Requested move/dated|</nowiki><small>(suggested page move or multiple page moves)</small>}}</code>
+
+: That template may be completely removed during closure, or it can be replaced by this template ''substituted'' in the following manner:
+:: <code><nowiki>{{</nowiki>[[WP:Substitution|Subst]]:Requested move/end|result=<small>(result)</small><nowiki>|</nowiki><small>(suggested page move or multiple page moves)</small>}}</code>
+
+* If the {{para|result}} parameter is not used, then the template will appear as it does at the top of this page. The usual options for the {{para|result}} parameter are:
+:* '''Moved.''' (closer's comment)
+:* '''Not moved.''' (closer's comment)
+:* '''No consensus.''' (closer's comment)
+:* '''Procedural close.''' (closer's comment)
+* After the closer's comment, a non-admin template such as {{tl|RMnac}} may be used, followed by the closing editor's signature, usually four tildes (<nowiki>~~~~</nowiki>).
+;Example
+:When the {{para|result}} parameter is used, as in:
+:: <code><nowiki>{{Subst:Requested move/end|result='''Moved.''' See consensus below to rename this article per cited policies and guidelines. ~~~~|</nowiki><small>(suggested page move or multiple page moves)</small>}}</code>
+: the template's wording becomes:
+{{Requested move/end|result='''Moved.''' See general agreement below to rename this article per cited policies and guidelines. <nowiki>~~~~</nowiki>|demo=y|<small>(suggested page move or multiple page moves)</small>}}
+
+'''User template'''
+
+:Suggested usage:
+<pre>
+<div class="boilerplate" style="background-color: #efe; margin: 2em 0 0 0; padding: 0 10px 0 10px; border: 1px dotted #aaa;"><!-- Template:RM top (modified) -->
+:''The following is a closed discussion of a [[WP:requested moves|requested move]]. <span style="color:red">'''Please do not modify it.'''</span> Subsequent comments should be made in a new section on the talk page. Editors desiring to contest the closing decision should consider a [[Wikipedia:move review|move review]] after discussing it on the closer's talk page. No further edits should be made to this section. ''
+----
+
+{{Subst:Requested move/end|...|result='''Not moved (or) No consensus (or) Moved.''' (Closer's comment.) ~~~~}}
+
+< discussion >
+
+{{subst:RM bottom}}
+</pre>
+
+* Please ensure that you have read and you understand [[WP:RMCI]].
+
+* After copying and pasting the above to the TOP of the move request's code just ''after'' the section header, then cut and paste the {{tls|RM bottom}} template to the very bottom of the move request's code. Replace the ellipsis (...) with all information found in the parameter(s) that follow(s) "<code>/dated|</code>" in the <code><nowiki>{{Requested move/dated|...}}</nowiki></code> template. For multiple proposals, if there is a pipe after the text, that pipe should be omitted.
+
+* Refine {{para|result}} with your decision and a concise explanatory comment. Remember your sig, and to erase the entire <code><nowiki>{{Requested move/dated|...}}</nowiki></code> template. Also erase "< discussion >", leave an edit summary, and finally, click the {{Clickable button|Publish changes|color=blue|link=no}} button.
+
+* Proceed to take whatever actions necessary to follow up your decision.
+
+==See also==
+* [[Template:Requested move/dated]]
+* <span class="plainlinks">[https://en.wikipedia.org/wiki/Special:ComparePages?page1=Template%3ARequested+move%2Fdated&rev1=&page2=Template%3ARequested+move%2Fend&rev2=&action=&diffonly=&unhide= Compare '''/dated''' and '''/end''']</span>
+
+<includeonly>{{Sandbox other||
+<!-- Categories below this line, please; interwikis at Wikidata -->
+[[Category:Wikipedia page-name maintenance templates]]
+
+}}</includeonly>

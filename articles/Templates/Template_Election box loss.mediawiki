@@ -1,0 +1,10 @@
+<noinclude><!-- Election box loss (adapted for TALOD)
+     -->{{Election box begin}}
+</noinclude>|-
+| colspan="6" | {{#if:{{{swing|}}}|'''Loss to {{{winner|}}}''': Swing {{{swing}}}|{{#if:{{{winner|}}}|'''Loss to {{{winner|}}}'''|'''Loss'''}}}}
+|-
+<noinclude>
+{{Election box end}}
+{{documentation}}
+[[Category:Election templates|Election box loss]]
+</noinclude>

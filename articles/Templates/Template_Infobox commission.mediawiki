@@ -1,0 +1,95 @@
+<includeonly>{{Infobox
+| bodyclass = vcard
+| bodystyle = width:22em; text-align:left; font-size:88%; line-height:1.4em;
+| above = {{{name|{{PAGENAMEBASE}}}}}
+| abovestyle = font-size:115%; font-weight:bold;
+| subheader = {{{longtitle|}}}
+| subheaderstyle = font-size:90%; font-weight:normal; font-style:italic;
+
+| image = {{#if:{{{image|}}}|[[File:{{{image}}}|{{#if:{{{image_size|}}}|{{{image_size}}}|220px}}|alt={{{alt|}}}]]}}
+| captionstyle = font-size:90%;
+| caption = {{{caption|}}}
+
+| headerstyle = background:#cddeff; font-weight:bold; font-size:90%;
+| labelstyle = font-size:90%; white-space:nowrap;
+| datastyle = font-size:90%;
+
+| header1 = {{#if:{{{type|}}}{{{status|}}}{{{established|}}}{{{dissolved|}}}{{{authority|}}}|Overview}}
+
+| label2 = Type
+| data2 = {{{type|}}}
+
+| label3 = Status
+| data3 = {{{status|}}}
+
+| label4 = Established
+| data4 = {{{established|}}}
+
+| label5 = Dissolved
+| data5 = {{{dissolved|}}}
+
+| label6 = Legal authority
+| data6 = {{{authority|}}}
+
+| label7 = Country
+| data7 = {{{country|}}}
+
+| label8 = Jurisdiction
+| data8 = {{{jurisdiction|}}}
+
+| header9 = {{#if:{{{chairperson|}}}{{{vice_chair|}}}{{{secretary|}}}{{{members_number|}}}{{{members|}}}|Leadership and membership}}
+
+| label10 = Chairperson
+| data10 = {{{chairperson|}}}
+
+| label11 = Vice Chair
+| data11 = {{{vice_chair|}}}
+
+| label12 = Secretary
+| data12 = {{{secretary|}}}
+
+| label13 = Members
+| data13 = {{{members_number|}}}
+
+| label14 = Key members
+| data14 = {{{members|}}}
+
+| header15 = {{#if:{{{parent_organization|}}}{{{reports_to|}}}{{{headquarters|}}}{{{budget|}}}{{{website|}}}|Administration}}
+
+| label16 = Parent organization
+| data16 = {{{parent_organization|}}}
+
+| label17 = Reports to
+| data17 = {{{reports_to|}}}
+
+| label18 = Headquarters
+| data18 = {{{headquarters|}}}
+
+| label19 = Budget
+| data19 = {{{budget|}}}
+
+| label20 = Website
+| data20 = {{{website|}}}
+
+| header21 = {{#if:{{{purpose|}}}{{{policy_areas|}}}{{{summary|}}}|Mandate}}
+
+| label22 = Purpose
+| data22 = {{{purpose|}}}
+
+| label23 = Policy areas
+| data23 = {{{policy_areas|}}}
+
+| label24 = Key findings
+| data24 = {{{summary|}}}
+
+| header25 = {{#if:{{{predecessor|}}}{{{successor|}}}|History}}
+
+| label26 = Predecessor
+| data26 = {{{predecessor|}}}
+
+| label27 = Successor
+| data27 = {{{successor|}}}
+
+}}[[Category:Infobox templates]][[Category:Commission templates]]</includeonly><noinclude>
+{{Documentation}}
+</noinclude>

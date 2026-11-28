@@ -1,0 +1,17 @@
+{| class="wikitable {{#if:{{{collapsed|}}}|mw-collapsible mw-collapsed}}" style="{{#if:{{{collapsed|}}}|min-width:50em}}; margin-right:1em; font-size:95%"
+|+ colspan="11" style="background-color:#EAECF0;margin-bottom:-1px;border:1px solid #aaa;padding:.2em .4em" | {{{title}}}
+|-
+! scope=col colspan="2" style="width:230px"|Party
+! scope=col style="width:30px"|Seats
+! scope=col style="width:30px"|Gains
+! scope=col style="width:30px"|Losses
+! scope=col style="width:30px"|Net gain/loss
+! scope=col style="width:30px"|Seats %
+! scope=col style="width:30px"|Votes %
+! scope=col style="width:60px"|Votes
+! scope=col style="width:4em"|+/−
+|-
+<noinclude>
+|}
+{{doc}}
+</noinclude>

@@ -1,0 +1,82 @@
+<includeonly>{{#if:{{Has short description}}||{{short description|Strait{{#if:{{{countries|}}}|&#32;between {{delink|{{{countries|}}}}}}}}}}}}{{infobox
+| bodyclass      = vcard
+| bodystyle      = {{#ifeq:{{{align}}}|left|float: {{{align}}}; clear: {{{align}}}; margin-left:0; margin-right: 1em; }}
+| headerstyle    = border-bottom: #cedeff 1px solid
+
+| abovestyle     = background-color: #cedeff; font-size: 125%; color:black;
+| aboveclass     = fn org
+| above          = {{if empty|{{{name|}}}|{{PAGENAMEBASE}}}}
+
+| subheaderstyle = font-size:100%; border-bottom: 1px solid #cedeff;
+| subheader      = {{{other_name|}}}
+| subheader2     = {{{native_name|}}}
+
+| imagestyle     = line-height: 1.2; border-bottom: 1px solid #cedeff;
+| image    = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|sizedefault=264px|maxsize=296px|alt={{{alt|}}} }}
+| caption  = {{{caption|}}}
+
+| image2   = {{#invoke:InfoboxImage|InfoboxImage|image={{{image_map|}}}|size={{if empty|{{{map_size|}}}|{{{image_size|}}}}}|sizedefault=256px|maxsize=296px|alt={{{alt_map|}}}}}
+| caption2 = {{{caption_map|}}}
+
+| label1  = Location
+| data1   = {{{location|}}}
+
+| label2  = <span title="Geographical coordinates">Coordinates</span>
+| data2   = {{#if:{{{coordinates|}}}|{{#invoke:Coordinates|coordinsert|{{{coordinates|}}}|type:waterbody}}}}
+
+| label3  = Type
+| data3   = {{{type|[[Strait]]}}}
+
+| label4  = Connects to
+| data4   = {{{connects_to|}}}
+
+| label5  = Basin countries
+| data5   = {{{countries|}}}
+
+| label6  = Min. width
+| data6   = {{{min_width|}}}
+
+| label7  = Max. depth
+| data7   = {{{max_depth|}}}
+
+| label8  = Tides
+| data8   = {{{tides|}}}
+
+| label9  = Islands
+| data9   = {{{islands|}}}
+
+| label10 = Settlements
+| data10  = {{{settlements|}}}
+
+| belowstyle = border-bottom: 1px solid #cedeff; border-top: 1px solid #cedeff
+| below      = {{{footnote|}}}
+}}</includeonly><noinclude>
+{{Documentation|content=
+== Usage ==
+<pre>
+{{Infobox strait
+| name        = 
+| native_name = 
+| other_name  = 
+| image       = 
+| image_size  = 
+| alt         = 
+| caption     = 
+| image_map   = 
+| map_size    = 
+| alt_map     = 
+| caption_map = 
+| coordinates = 
+| type        = Strait
+| location    = 
+| connects_to = 
+| countries   = 
+| min_width   = 
+| max_depth   = 
+| tides       = 
+| islands     = 
+| settlements = 
+| footnote    = 
+}}
+</pre>
+}}</noinclude>

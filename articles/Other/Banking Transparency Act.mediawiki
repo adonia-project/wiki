@@ -1,0 +1,238 @@
+{{Short description|2024 financial regulatory reform act in Okaiken}}
+{{Infobox legislation
+| name = Banking Transparency Act
+| long_name = Act on Transparency and Supervision of Banking and Financial Conglomerates
+| native_name = 銀行透明性法
+| native_name_lang = ja
+| image =
+| caption =
+| country = [[Okaiken]]
+| legislature = [[Diet of Okaiken]]
+| introduced_by = [[Honda Shigetsuma|Honda Cabinet]] ([[Liberal Democratic Party (Okaiken)|LDP]])
+| introduced_in = [[House of Commoners of Okaiken]]
+| date_introduced = 15 January 2024
+| passed_house = 28 February 2024
+| passed_senate = 20 March 2024
+| monarch = Masahito
+| date_assented = 28 March 2024
+| commencement = 1 April 2024 (Phase 1); 1 October 2024 (Phase 2); 1 April 2025 (Phase 3)
+| status = Active
+| amended =
+| governing_body = [[Financial Services Agency (Okaiken)|Financial Services Agency]]
+| constitutional_basis = [[Constitution of Okaiken|Article 29]] (commercial regulation)
+| related = [[Banking in Okaiken]]<br>[[Financial regulation in Okaiken]]<br>[[Insurance law in Okaiken]]<br>[[Matsudaira Financial Group]]<br>[[Guided Capitalism (Okaiken)|Guided Capitalism]]<br>[[Ministry of Finance (Okaiken)|Ministry of Finance]]
+| keywords = Banking regulation, Matsudaira scandal, off-balance-sheet, SPV, consolidated supervision, actuarial certification, whistleblower, FSA enforcement, financial conglomerate
+}}
+
+The '''Banking Transparency Act''' ({{nihongo|銀行透明性法|Ginkō Tōmeisei Hō}}), formally the '''Act on Transparency and Supervision of Banking and Financial Conglomerates''', is a financial regulatory statute enacted on 28 March 2024 by the [[Honda Shigetsuma|Honda government]] in direct response to the [[Matsudaira Financial Group]] scandal of 2023–2024. The Act represents the most significant reform of the Sanese financial regulatory framework since the establishment of the [[Financial Services Agency (Okaiken)|Financial Services Agency]] in 1998.
+
+The scandal revealed that the [[Matsudaira Financial Group]]—the nation's largest financial institution, with ¥4.1 trillion in assets—had systematically concealed approximately ¥180 billion in non-performing loans through a network of 23 special purpose vehicles (SPVs) dubbed the "Aizawa Ghost Fleet" by the financial press. Concurrently, the group's insurance subsidiary, [[Matsudaira Life]], was found to have under-reserved for long-term life insurance liabilities by approximately ¥220 billion through aggressive mortality assumption adjustments and off-balance-sheet liability transfers.
+
+The Act's principal innovations are: mandatory consolidated supervision of financial conglomerates, off-balance-sheet disclosure requirements, independent actuarial certification with mandatory firm rotation, whistleblower protection for financial sector employees, and enhanced enforcement authority for the Financial Services Agency, including the power to impose civil monetary penalties without referral to the Ministry of Finance. The Act also established the '''Financial Conglomerate Oversight Committee''' (金融持株会社監視委員会, ''Kin'yū Mochikabu Kaisha Kanshi Iinkai'') within the FSA, with cross-bureau authority over banking, securities, and insurance subsidiaries of the same group.
+
+==Background==
+
+===The Matsudaira Financial Group===
+
+{{main|Matsudaira Financial Group}}
+
+The [[Matsudaira Financial Group]] (松平金融グループ) is the largest financial institution in [[Okaiken]] by total assets (¥4.1 trillion) and the flagship of the [[Sangoku Group]] ''[[keiretsu]]''. The group traces its origins to the [[Honda Shogunate]] period, when the Matsudaira clan—relatives of the ruling Honda dynasty—established the first merchant bank in [[Okami]] in 1683. The bank was formally incorporated during the [[Saito Restoration]] in 1872 and became the primary financial engine of the [[Sanese Industrial Miracle]], directing credit to the steel, shipbuilding, and automotive sectors under the guidance of the Ministry of International Trade and Industry.
+
+The group operates through three core subsidiaries:
+* '''Matsudaira Bank''' — Commercial banking (deposits, lending, foreign exchange)
+* '''Matsudaira Trust and Banking''' — Asset management, pension fund administration, fiduciary services
+* '''Matsudaira Securities''' — Investment banking, brokerage, capital markets
+* '''Matsudaira Life''' — Life insurance (41% market share)
+
+The group's dominance extends beyond banking. Matsudaira Trust is the largest institutional investor in the [[Okami Stock Exchange]], managing approximately ¥1.8 trillion in pension fund assets. Matsudaira Securities is the lead underwriter for approximately 35% of all corporate bond issuances in Okaiken. The group's headquarters in the [[Matsudaira Tower]], [[Chiyoda-ku, Okami|Chiyoda-ku]], is the tallest building in the capital and a symbol of the financial establishment's power.
+
+The Matsudaira group's influence over the Sangoku Group keiretsu is exercised through the main bank system: Matsudaira Bank holds significant equity stakes in [[Sangoku Heavy Industries]], [[Yonezawa Motors]], and other Sangoku member companies, and the group's chairman traditionally serves as vice-chairman of the Keiretsu Council.
+
+===The scandal===
+
+====Discovery====
+
+In September 2023, the [[Financial Services Agency (Okaiken)|Financial Services Agency]] conducted a routine inspection of Matsudaira Bank's loan portfolio and discovered discrepancies between the bank's reported non-performing loan (NPL) ratio (2.1%) and the actual ratio (approximately 6.8%). The inspection team, led by FSA examiner [[Reiko Fujimura]], initially attributed the discrepancy to a data processing error. However, a detailed review of the bank's SPV structure revealed that Matsudaira had transferred approximately ¥180 billion in non-performing loans to a network of 23 special purpose vehicles that were nominally independent but were managed by Matsudaira executives and funded by Matsudaira Bank itself.
+
+The SPVs—named after [[Aizawa]] historical figures (the "Aizawa Ghost Fleet," as the financial press dubbed them)—allowed Matsudaira to remove bad loans from its balance sheet while continuing to extend credit to the same borrowers, effectively creating a circular lending structure that inflated both the bank's reported asset quality and its borrowers' apparent creditworthiness. The scheme had been operating since approximately 2015 and had been concealed from both the FSA and the bank's external auditors.
+
+====The Matsudaira Life under-reservation====
+
+The FSA's investigation of Matsudaira Bank's SPV network led to a concurrent examination of Matsudaira Life, the group's insurance subsidiary. The examination, conducted in October–November 2023, revealed that Matsudaira Life had systematically under-reserved for long-term life insurance liabilities by approximately ¥220 billion over a period of at least seven years. The under-reservation was achieved through two mechanisms:
+
+# '''Aggressive mortality assumption adjustments''': Matsudaira Life repeatedly lowered its assumed mortality rates in its actuarial models, reducing the reserves required for life insurance payouts. The adjustments were not supported by actual mortality experience and were made without actuarial certification. The company's actuarial department had raised concerns about the adjustments in internal memoranda as early as 2018, but the concerns were overruled by senior management.
+# '''Off-balance-sheet liability transfers''': Matsudaira Life transferred life insurance liabilities to special-purpose entities that were nominally independent but were funded by loans from Matsudaira Bank. The transfers removed the liabilities from Matsudaira Life's balance sheet without transferring the actual risk.
+
+The combined concealment—¥180 billion in non-performing loans at Matsudaira Bank and ¥220 billion in under-reserved liabilities at Matsudaira Life—represented a total of ¥400 billion in hidden financial exposure, approximately 10% of the group's total assets.
+
+====Political dimension====
+
+The scandal's political dimension was explosive. The Matsudaira group was the primary financial backer of the [[Liberal Democratic Party (Okaiken)|LDP]], having donated approximately ¥620 million to LDP politicians in the 2021–2025 electoral cycle. The SPVs had been used to funnel loans to LDP-connected construction companies and real estate developers, including several companies owned by relatives of LDP Diet members.
+
+The [[Sanese Communist Party]] demanded a full criminal investigation, and the [[Progressive Party of Okaiken|PPO]] called for the nationalization of Matsudaira Bank. The [[Honda Shigetsuma|Honda government]], itself an LDP government, was placed in the politically awkward position of investigating its own party's primary financial backer. Honda's response—appointing a special prosecutor and supporting the Banking Transparency Act—was widely credited with preventing the scandal from becoming a constitutional crisis.
+
+====Resignations and penalties====
+
+The scandal led to:
+* The resignation of Matsudaira Chairman [[Kenji Matsudaira]] (the 14th member of the Matsudaira family to lead the bank)
+* A ¥45 billion fine imposed by the FSA—the largest regulatory penalty in Okaiken's history
+* The appointment of a government-appointed restructuring committee to oversee the bank's cleanup
+* Criminal charges against three Matsudaira executives for securities fraud and false reporting
+* The dismissal of the bank's external auditing firm, [[Okami Audit Partners]], which had certified the bank's financial statements without identifying the SPV network
+
+==Legislative history==
+
+===Drafting===
+
+The Banking Transparency Act was drafted by the Ministry of Finance in October–December 2023, in the immediate aftermath of the scandal's revelation. The drafting process was led by Vice-Minister of Finance [[Yōichi Miyamoto]], who had been appointed to the position specifically to manage the regulatory response. Miyamoto, a career bureaucrat with a reputation for independence from the financial industry, assembled a drafting team that included officials from the FSA's Banking Bureau, Securities and Exchange Bureau, and Insurance Bureau—a cross-bureau collaboration that was itself a departure from the traditional siloed approach to financial regulation.
+
+The drafting team's principal challenge was addressing the regulatory coordination failure that had allowed the scandal to occur. The FSA's Banking Bureau had reviewed Matsudaira Bank's solvency annually but had not examined the SPV network because the SPVs were technically independent entities. The Insurance Bureau had reviewed Matsudaira Life's reserve ratios but had not examined the actuarial assumptions underlying the reserve calculations. The off-balance-sheet transfers had been reviewed by the Banking Bureau (which was focused on the banking implications) but not by the Insurance Bureau (which was focused on the insurance implications). No single bureau had a complete picture of the group's financial position.
+
+The Act's solution was consolidated supervision: the requirement that the FSA examine banking, securities, and insurance subsidiaries of the same financial group as a single entity, with a single lead examiner responsible for the group's overall financial health.
+
+===Passage===
+
+The Act was introduced to the [[House of Commoners of Okaiken|House of Commoners]] on 15 January 2024. The bill passed the Commoners on 28 February 2024 with bipartisan support: the LDP supported the bill as a government initiative, the PPO supported it as a necessary reform, and the SCP supported it with reservations about its enforcement provisions. The [[Social Democratic Party (Okaiken)|SDP]] and the [[Okaiken Socialist Party|OSP]] supported the bill while arguing for stronger provisions.
+
+The bill passed the [[House of Officers]] on 20 March 2024 after amendments proposed by the PPO were incorporated. The PPO's amendments strengthened the whistleblower protection provisions and added the mandatory actuarial firm rotation requirement. The Act was given Royal Assent by Emperor Masahito on 28 March 2024.
+
+The Act's passage was remarkably fast by Sanese legislative standards—74 days from introduction to assent—reflecting the political urgency created by the scandal and the broad consensus that regulatory reform was necessary. The speed came at a cost: several provisions were drafted with insufficient specificity, leading to implementation challenges that the FSA has addressed through supplementary guidance.
+
+==Key provisions==
+
+===Phase 1: Consolidated supervision (effective 1 April 2024)===
+
+The Act's first phase established the framework for consolidated supervision of financial conglomerates:
+
+* '''Financial holding company designation''': Any group that controls a bank, a securities firm, and an insurance company—or any two of the three—is designated as a "financial conglomerate" subject to consolidated supervision. The designation triggers the appointment of a '''lead examiner''' within the FSA who is responsible for the group's overall financial health.
+* '''Cross-bureau information sharing''': The FSA's Banking Bureau, Securities and Exchange Bureau, and Insurance Bureau are required to share examination findings, risk assessments, and enforcement actions related to any entity within a designated conglomerate. The Act established the '''Financial Conglomerate Oversight Committee''' (FCOC) as the cross-bureau coordinating body.
+* '''Single point of contact''': Each designated conglomerate is assigned a single FSA liaison through whom all regulatory communications must flow. The provision is designed to prevent the regulatory arbitrage that allowed Matsudaira to exploit gaps between bureau jurisdictions.
+
+===Phase 2: Disclosure and certification (effective 1 October 2024)===
+
+The Act's second phase introduced transparency requirements:
+
+* '''Off-balance-sheet disclosure''': All financial institutions are required to disclose all off-balance-sheet exposures, including special purpose vehicles, structured investment vehicles, and other entities that transfer assets or liabilities off the balance sheet. The disclosure must include the name, ownership structure, funding source, and asset/liability composition of each off-balance-sheet entity.
+* '''SPV independence certification''': Any special purpose vehicle used by a financial institution must be certified as genuinely independent by an external auditor. The certification must confirm that the SPV's management, funding, and decision-making are not controlled by the sponsoring institution. The provision directly addresses the "Aizawa Ghost Fleet" structure, in which SPVs were nominally independent but effectively controlled by Matsudaira.
+* '''Actuarial certification''': Insurance companies are required to obtain independent actuarial certification of mortality and morbidity assumptions, with mandatory rotation of actuarial firms every five years. The provision addresses the Matsudaira Life under-reservation, which was achieved through unsupported mortality assumption adjustments.
+* '''Related-party transaction disclosure''': Financial institutions are required to disclose all transactions with related parties, including subsidiaries, affiliates, and entities controlled by senior management. The provision addresses the circular lending structure that allowed Matsudaira to funnel loans to LDP-connected companies through its SPV network.
+
+===Phase 3: Enforcement and whistleblower protection (effective 1 April 2025)===
+
+The Act's third phase strengthened the FSA's enforcement authority:
+
+* '''Civil monetary penalties''': The FSA is authorized to impose civil monetary penalties for regulatory violations, removing the previous requirement that all enforcement actions be referred to the Ministry of Finance for adjudication. Penalties may be imposed for: false reporting, failure to disclose off-balance-sheet exposures, failure to obtain actuarial certification, and retaliation against whistleblowers. The maximum penalty is ¥500 million per violation or 1% of the institution's total assets, whichever is greater.
+* '''Cease-and-desist orders''': The FSA is authorized to issue cease-and-desist orders without prior notice for violations that pose an imminent threat to financial stability. The provision is designed to allow the FSA to act quickly in situations where the traditional administrative guidance process would be too slow.
+* '''Whistleblower protection''': Financial institutions are required to establish internal whistleblower programs with protections against retaliation. Whistleblowers who report regulatory violations to the FSA are protected from dismissal, demotion, transfer, or other adverse employment actions. The FSA is required to maintain the confidentiality of whistleblower identities. Institutions that retaliate against whistleblowers are subject to civil penalties of up to ¥100 million.
+* '''Individual accountability''': Senior managers of financial institutions are personally liable for regulatory violations committed under their supervision. The provision reverses the traditional practice of holding only the institution liable, not the individuals responsible for the violation.
+
+==Implementation==
+
+===The Matsudaira restructuring===
+
+The Act's first major implementation challenge was the restructuring of the Matsudaira Financial Group. The government-appointed restructuring committee, led by former FSA Commissioner [[Haruki Endō]], ordered the following actions:
+
+* '''SPV unwinding''': All 23 SPVs in the "Aizawa Ghost Fleet" were dissolved, and the ¥180 billion in non-performing loans was returned to Matsudaira Bank's balance sheet. The bank's NPL ratio was restated from 2.1% to 6.8%, triggering a ¥45 billion regulatory penalty.
+* **Capital injection''': The Matsudaira family was required to inject ¥200 billion in new capital to restore the bank's capital adequacy ratio above the regulatory minimum. The injection reduced the family's ownership stake from 18% to 9%—the first time in the bank's 341-year history that the Matsudaira family did not hold a controlling stake.
+* '''Management replacement''': The restructuring committee replaced the bank's CEO, CFO, and head of risk management with external appointments. The committee also established a '''compliance oversight committee''' within the bank's board of directors, chaired by an independent director.
+* '''Matsudaira Life recapitalization''': Matsudaira Life was required to increase its reserves by ¥220 billion and to obtain new actuarial certification from a rotated firm. The recapitalization was funded through a combination of retained earnings and a capital injection from the parent group.
+
+The restructuring was completed in March 2025, 18 months after the scandal's discovery. The bank returned to profitability in FY 2025, reporting net income of ¥38 billion—a significant decline from the pre-scandal average of ¥85 billion but sufficient to maintain solvency.
+
+===Enforcement record===
+
+As of August 2026, the FSA has used its new enforcement authority sparingly:
+
+* '''Three civil monetary penalties''' have been imposed, all against smaller institutions:
+** ¥120 million against [[Toyozawa Credit Bank]] for failure to disclose two off-balance-sheet vehicles (December 2024)
+** ¥85 million against [[Ishijima Commercial Bank]] for inadequate related-party transaction disclosure (March 2025)
+** ¥200 million against [[Heiji Securities]] for failure to maintain whistleblower confidentiality (September 2025)
+* '''No penalty has been imposed against a major financial group'''. The FSA's enforcement record has been criticized by the SCP and the SDP, who argue that the agency is continuing the Guided Capitalism tradition of administrative guidance over formal enforcement. The FSA has defended its record, arguing that the threat of penalties has been sufficient to induce compliance and that formal enforcement against major institutions would create systemic risk.
+
+===The whistleblower provision's first test===
+
+In September 2025, a former compliance officer at [[Heiji Securities]] filed a whistleblower complaint with the FSA, alleging that the firm had failed to disclose related-party transactions with its parent company's real estate subsidiary. The firm retaliated by filing a defamation lawsuit against the whistleblower—a tactic that, while legally distinct from employment retaliation, had the same chilling effect.
+
+The FSA imposed a ¥200 million penalty on Heiji Securities for failure to maintain whistleblower confidentiality—the first enforcement of the Act's whistleblower protection provisions. The FSA also referred the defamation lawsuit to the Ministry of Justice, which filed an amicus brief arguing that the lawsuit constituted retaliation under the Act. The court dismissed the defamation lawsuit in January 2026, ruling that the Act's whistleblower protections extend to legal actions that would have the effect of silencing future whistleblowers.
+
+The case established an important precedent: the Act's whistleblower protections are not limited to direct employment actions but extend to any action, including litigation, that would have the effect of discouraging whistleblowers from reporting regulatory violations.
+
+==Impact on the Guided Capitalism system==
+
+The Banking Transparency Act represents the most significant challenge to the Guided Capitalism system's traditional approach to financial regulation since the system's inception. The Act's provisions address three structural features of Guided Capitalism that enabled the Matsudaira scandal:
+
+===Administrative guidance vs. formal enforcement===
+
+The Guided Capitalism system's preference for administrative guidance over formal enforcement is the structural feature most directly challenged by the Act. The FSA's pre-Act enforcement authority was limited to referring cases to the Ministry of Finance for adjudication—a process so slow and politically constrained that it was rarely used. The Act's civil monetary penalty authority gives the FSA the power to enforce regulations without relying on the Ministry of Finance's political will.
+
+However, the FSA's sparing use of its new authority suggests that the cultural shift from administrative guidance to formal enforcement is incomplete. The Act changed the legal framework; the regulatory culture has been slower to change.
+
+===The amakudari pipeline===
+
+The Act's two-year cooling-off period for senior FSA officials taking positions in institutions they directly supervised is the first statutory restriction on the ''amakudari'' practice. The provision does not eliminate ''amakudari''—officials can still take positions in institutions they did not directly supervise, and the cooling-off period expires after two years—but it represents the first legislative acknowledgment that the practice creates a structural conflict of interest.
+
+The provision's impact has been limited: between April 2024 and August 2026, only two senior FSA officials were affected by the cooling-off period. The broader ''amakudari'' pipeline—34 senior FSA officials took positions in regulated institutions between 2015 and 2025—continues to operate, albeit with greater public scrutiny.
+
+===Cross-shareholding and regulatory capture===
+
+The Act's related-party transaction disclosure requirement addresses the information asymmetry created by the keiretsu cross-shareholding system. By requiring financial institutions to disclose all transactions with related parties, the Act makes the cross-shareholding network's financial flows visible to regulators and the public for the first time.
+
+The provision's impact has been significant: the FSA's 2025 review of related-party transaction disclosures identified ¥340 billion in previously undisclosed transactions between keiretsu members—a finding that has prompted calls for further reform of the cross-shareholding system.
+
+==Connection to other reforms==
+
+The Banking Transparency Act is the first of three proposed financial regulatory reforms. The Act addresses banking regulation and consolidated supervision; the proposed '''Chain Sales Regulation Act''' would address MLMs; and the proposed '''Insurance Consumer Protection Act''' would address insurance consumer protection. Together, the three statutes would constitute the most comprehensive overhaul of financial regulation since the post-war period.
+
+The Act is also connected to the broader coalition reform agenda through the [[Anti-Discrimination Framework Reform Bill]]'s introduction of identity categories. The Act's whistleblower protection provisions and the Anti-Discrimination Framework Reform Bill's National Human Rights Commission both represent expansions of the state's capacity to address harms that the behavior-and-relationship framework has historically been unable to reach.
+
+==Issues and unresolved problems==
+
+===Issue 1: Enforcement discretion and regulatory culture===
+
+The FSA's sparing use of its civil monetary penalty authority—three penalties against minor institutions in two years—suggests that the Act's enforcement provisions have not yet produced the cultural shift from administrative guidance to formal enforcement that the Act's drafters intended. The gap between the Act's legal authority and the FSA's actual enforcement behavior reflects the institutional inertia of a regulatory system built on informal coordination.
+
+===Issue 2: The SPV definition gap===
+
+The Act's SPV independence certification requirement defines an SPV as an entity that is "nominally independent but effectively controlled by the sponsoring institution." The definition does not cover entities that are genuinely independent but that have significant commercial relationships with the sponsoring institution—a gap that financial institutions can exploit by structuring transactions through genuinely independent entities that are economically dependent on the sponsoring institution without being legally controlled by it.
+
+===Issue 3: The actuarial rotation cost===
+
+The mandatory five-year rotation of actuarial firms has increased the cost of actuarial certification for insurance companies by approximately 40%, as new firms must build institutional knowledge of the insurer's business before they can certify its assumptions. The increased cost has been particularly burdensome for smaller insurers, and the [[Okami Mutual Life]] has publicly warned that the rotation requirement may force smaller insurers to consolidate—a result that would increase market concentration in the insurance sector.
+
+===Issue 4: The cross-border gap===
+
+The Act's provisions apply to financial institutions registered in Okaiken. The Matsudaira group's SPV network included three entities registered in Yanbaru that were used to channel loans to Nakamizun real estate developers. The Act's consolidated supervision provisions do not extend to foreign-registered entities within a conglomerate's network, creating a gap that can be exploited through cross-border structuring.
+
+===Issue 5: The political funding gap===
+
+The Act's related-party transaction disclosure requirement makes keiretsu financial flows visible to regulators, but it does not address the political funding dimension of the Matsudaira scandal. The SPVs were used to funnel loans to LDP-connected companies, but the Act does not require disclosure of political donations by entities that receive loans from financial institutions. The gap between financial regulation and political funding regulation remains unaddressed.
+
+===Issue 6: The Matsudaira concentration problem===
+
+The Act strengthened consolidated supervision but did not introduce market share caps for financial conglomerates. The Matsudaira group's dominance across banking (34% of assets), life insurance (41% of premiums), and securities (35% of bond underwriting) exceeds the Guided Capitalism system's traditional tolerance for industrial concentration. The [[Idol Liberation Act (Okaiken)|Idol Liberation Act]]'s 15% concentration cap was specific to the entertainment industry; no equivalent cap exists for the financial sector. The Banking Transparency Act addressed the symptoms of Matsudaira's dominance (regulatory capture, concealment) but not the cause (market concentration).
+
+==See also==
+
+* [[Banking in Okaiken]]
+* [[Financial regulation in Okaiken]]
+* [[Insurance law in Okaiken]]
+* [[MLMs in Okaiken]]
+* [[Matsudaira Financial Group]]
+* [[Guided Capitalism (Okaiken)|Guided Capitalism]]
+* [[Ministry of Finance (Okaiken)|Ministry of Finance]]
+* [[Financial Services Agency (Okaiken)|Financial Services Agency]]
+* [[Economy of Okaiken]]
+* [[Budget of Okaiken]]
+* [[Anti-Discrimination Framework Reform Bill]]
+* [[Idol Liberation Act (Okaiken)|Idol Liberation Act]]
+* [[Behavior-and-relationship framework]]
+
+==References==
+
+{{reflist}}
+
+[[Category:Law of Okaiken]]
+[[Category:Economy of Okaiken]]
+[[Category:Finance in Okaiken]]
+[[Category:Financial regulation in Okaiken]]
+[[Category:2024 in Okaiken]]

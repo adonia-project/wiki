@@ -1,0 +1,16 @@
+<includeonly>{{#switch:{{lc:{{#titleparts:{{Delink|{{{1|}}}}}|1|1}} }}
+|animalia|animal = rgb(235,235,210)
+|archaea|nanoarchaeota|nanarchaeota|euryarchaeota|crenarchaeota|thaumarchaeota|korarchaeota = rgb(195,245,250)
+|archaeplastida|plantae|plant|viridiplantae = rgb(180,250,180)
+|bacteria|firmicutes|eubacteria = rgb(220,235,245)
+|eukaryota|eukarya|excavata|excavates|protista|protists|amoebozoa|opisthokonta|choanozoa = rgb(245,215,255)
+|fungi = rgb(145,250,250)
+|ichnos = rgb(230,222,214)
+|incertae sedis|''incertae sedis''|acritarcha = rgb(250,240,230)
+|sar|chromalveolata|harosa = rgb(200,250,80)
+|veterovata = rgb(250,250,220)
+|virus|viruses|i|ii|iii|iv|v|vi|vi/vii|vii|viii|viroid|viroids = rgb(250,250,190)
+|life|=transparent
+|#default = {{Taxobox/Error colour}}<!--
+-->}}</includeonly><noinclude>
+{{template doc}}</noinclude>

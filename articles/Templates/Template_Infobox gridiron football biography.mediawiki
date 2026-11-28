@@ -1,0 +1,585 @@
+{{#invoke:Infobox|infoboxTemplate
+| child       = {{lc:{{{embed|}}}}}
+| bodyclass   = vcard
+
+| bodystyle   = width: 25em
+| headerstyle = line-height: 1.5em; {{#switch:{{lc:{{#invoke:if empty|main|{{{current_team|}}}|{{{currentteam|}}}|{{{team|}}}|{{{school|}}}}}}}
+  |free agent | fa | = background: #DCDCDC;color:inherit; border: 2px solid #DCDCDC;
+  |#default = 
+    {{#switch:{{Gridiron primary color|{{#invoke:if empty|main|{{{current_team|}}}|{{{currentteam|}}}|{{{team|}}}|{{{school|}}}}}}}
+     | {{Gridiron primary color|#default}} = {{#invoke:college color|header1|1={{#invoke:if empty|main|{{{current_team|}}}|{{{currentteam|}}}|{{{team|}}}|{{{school|}}}}}|border=2}}
+     | #default = {{Gridiron primary style|{{#invoke:if empty|main|{{{current_team|}}}|{{{currentteam|}}}|{{{team|}}}|{{{school|}}}}}|border=2}};
+    }}
+ }}
+| labelstyle  = text-align: left; width: 30%;
+
+| title   = {{#ifeq:{{lc:{{{embed|}}}}}|yes|'''Football career'''|{{#invoke:if empty|main|{{{name|}}}|{{PAGENAMEBASE}}}}}}
+| titleclass  = fn
+| titlestyle  = line-height: initial; {{#ifeq:{{lc:{{{embed|}}}}}|yes||font-size: 125%;}}
+
+| image   = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|{{#ifeq:{{lc:{{{embed|}}}}}|yes||{{#invoke:Wikidata|claim|P18}}}}}}}|sizedefault=frameless|upright={{#invoke:if empty|main|{{{upright|}}}|{{{image_upright|}}}|1}}|alt={{{alt|}}}|suppressplaceholder=yes}}
+| caption = <div style="margin-top:0.2em;">{{{caption|{{#ifeq:{{lc:{{{embed|}}}}}|yes||{{#invoke:Wikidata |getImageLegend|FETCH_WIKIDATA}}}}}}}</div>
+
+| header1 = {{#if:{{{position|}}}{{{title|}}}{{{Position|}}}{{{position1|}}}{{{currentposition|}}}
+| {{#invoke:Separated entries|main|separator={{space}}–{{space}}
+    | {{#if:{{#switch:{{#invoke:if empty|main|{{{number|}}}|{{{uniform_number|}}}|{{{currentnumber|}}}}}|--|-|–|=|#default=1}}
+        | No. {{#invoke:if empty|main|{{{number|}}}|{{{uniform_number|}}}|{{{currentnumber|}}}}}
+        | {{#if:{{#switch:{{lc:{{#invoke:if empty|main|{{{current_team|}}}|{{{currentteam|}}}|{{{team|}}}|{{{school|}}}}}}}|free agent|fa|=|#default=1}} | | Profile}}
+      }}
+    | {{#switch:{{lc:{{#invoke:if empty|main|{{{current_team|}}}|{{{currentteam|}}}|{{{team|}}}|{{{school|}}}}}}}
+        | free agent|fa=
+        | #default = {{#if:{{{current_team|}}}{{{currentteam|}}}{{{team|}}}{{{school|}}}
+            | <span class="org">{{#invoke:if empty|main|{{{current_team|}}}|{{{currentteam|}}}|{{{team|}}}|{{{school|}}}}}</span>
+          }}
+      }}
+  }}
+}}
+
+| label2 = {{#if:{{Both|{{#invoke:if empty|main|{{{current_team|}}}|{{{currentteam|}}}|{{{team|}}}|{{{school|}}}}}|{{{status|}}}}}|Position{{pluralize from text|{{#invoke:if empty|main|{{{position|}}}|{{{Position|}}}|{{{position1|}}}|{{{currentposition|}}}}}|plural=s}}{{#if:{{{position_2|}}}{{{position2|}}}{{{position_3|}}}{{{position3|}}}|s}}|{{#if:{{{career_position|}}}{{{career_position1|}}}{{Both|{{#invoke:if empty|main|{{{current_team|}}}|{{{currentteam|}}}|{{{team|}}}|{{{school|}}}}}|{{{pastcoaching|}}}}}{{Both|{{#invoke:if empty|main|{{{current_team|}}}|{{{currentteam|}}}|{{{team|}}}|{{{school|}}}}}|{{{pastexecutive|{{{pastadmin|}}}}}}}}{{Both|{{#invoke:if empty|main|{{{current_team|}}}|{{{currentteam|}}}|{{{team|}}}|{{{school|}}}}}}}{{Both|{{#invoke:if empty|main|{{{current_team|}}}|{{{currentteam|}}}|{{{team|}}}|{{{school|}}}}}|{{{administrating_team1|}}}}}{{Both|{{#invoke:if empty|main|{{{current_team|}}}|{{{currentteam|}}}|{{{team|}}}|{{{school|}}}}}|{{{coaching_team1|}}}}}|Title|Position{{pluralize from text|{{#invoke:if empty|main|{{{position|}}}|{{{Position|}}}|{{{position1|}}}|{{{currentposition|}}}}}|plural=s}}{{#if:{{{position_2|}}}{{{position2|}}}{{{position_3|}}}{{{position3|}}}|s}}}}}}
+| data2 = {{#if:{{{position|}}}{{{title|}}}{{{Position|}}}{{{position1|}}}{{{currentposition|}}}|{{Infobox gridiron football biography/position|{{#invoke:if empty|main|{{{position|}}}|{{{title|}}}|{{{Position|}}}|{{{position1|}}}|{{{currentposition|}}}}}}}}}{{#if:{{{position_2|}}}{{{position2|}}}|, <span class="nocaps" style="text-transform:lowercase;">{{Infobox gridiron football biography/position|{{#invoke:if empty|main|{{{position_2|}}}|{{{position2|}}}}} }}</span>}}{{#if:{{{position_3|}}}{{{position3|}}}|, <span class="nocaps" style="text-transform:lowercase;">{{Infobox gridiron football biography/position|{{#invoke:if empty|main|{{{position_3|}}}|{{{position3|}}}}} }}</span>}}
+
+| label3      = Class
+| data3       = {{#if:{{{status|}}}||{{{class|}}}}}
+
+| label4      = Roster status
+| data4       = {{#switch:{{{status|}}}
+   |--|-|–|=
+   |#default = {{#ifeq:{{lc:{{#invoke:if empty|main|{{{current_team|}}}|{{{currentteam|}}}|{{{team|}}}|{{{school|}}}}}}}|free agent||{{#if:{{{current_team|}}}{{{currentteam|}}}{{{team|}}}{{{school|}}}|{{#if:{{{status|}}}|{{Infobox gridiron football biography/position|{{{status|}}}}}}}|}}}}}}
+
+| label5      = CFL status
+| data5       = {{#if:{{{cflstatus|}}}{{{import|}}}|
+  {{#switch:{{{cflstatus|}}}
+   |--|-|–|=
+   |#default = {{#ifeq:{{lc:{{#invoke:if empty|main|{{{current_team|}}}|{{{currentteam|}}}|{{{team|}}}|{{{school|}}}}}}}|free agent||{{#if:{{{current_team|}}}{{{currentteam|}}}{{{team|}}}{{{school|}}}|{{#if:{{{cflstatus|}}}|{{Infobox gridiron football biography/position|{{{cflstatus|}}}}}}}|}}}}
+  }}
+  {{#if:{{{import|}}}
+    | {{#ifeq:{{lc:{{#invoke:if empty|main|{{{current_team|}}}|{{{currentteam|}}}|{{{team|}}}|{{{school|}}}}}}}|free agent||{{#if:{{{current_team|}}}{{{currentteam|}}}{{{team|}}}{{{school|}}}|{{#switch:{{lc:{{{import}}}}}
+    | =
+    | yes = Import
+    | global = [[Canadian Football League#Player designations|Global]]
+    | #default = [[Canadian Football League#Player designations|National]]
+}}}}}}}}}}
+
+| header6 = {{#if:{{{birth_date|}}}{{{birth_place|}}}{{{death_date|}}}{{{death_place|}}}{{{height_ft|}}}{{{Height_ft|}}}{{{weight|}}}{{{weight_lbs|}}}{{{weight_lb|}}}{{{Weight_lbs|}}}{{{Weight_lb|}}} | Personal information}}
+
+| label7    = Born
+| data7     = {{#invoke:Separated entries|br|dataPlural=1
+   |1={{#invoke:person date|birth}}
+   |2={{#if:{{{birth_place|}}}|<span class="birthplace">{{{birth_place|}}}</span>}}
+}}
+
+| label8  = Died
+| data8   = {{#invoke:Separated entries|br|dataPlural=1
+  |1={{#invoke:person date|death}}
+  |2={{#if:{{{death_place|}}}|<span class="deathplace">{{{death_place|}}}</span>}}
+}}
+
+| label9 = Listed height
+|  data9= {{#if:{{{height_ft|}}}{{{Height_ft|}}}{{{heightft|}}}
+ | {{Convinfobox|{{#invoke:if empty|main|{{{height_ft|}}}|{{{Height_ft|}}}|{{{heightft|}}}}}|ft|{{#invoke:if empty|main|{{{height_in|}}}|{{{Height_in|}}}|{{{heightin|}}}}}|in||m|2}}
+ }}
+| label10 = Listed weight
+|  data10 = {{#if:{{{weight|}}}{{{weight_lbs|}}}{{{weight_lb|}}}{{{Weight_lbs|}}}{{{Weight_lb|}}}
+ | {{Convinfobox| {{#invoke:if empty|main|{{{weight|}}}|{{{weight_lbs|}}}|{{{weight_lb|}}}|{{{Weight_lbs|}}}|{{{Weight_lb|}}}}} |lb||kg|0}}
+ }}
+
+| header11 = {{#if:{{{career_position|}}}{{{career_position1|}}}{{{career_number|}}}{{{high_school|}}}{{{highschool|}}}{{{amateur_title|}}}{{{college|}}}{{{College|}}}{{{pastschools|}}}{{{cis|}}}{{{CIS|}}}{{{draftyear|}}}{{{NFLDraftedYear|}}}{{{DraftedYear|}}}{{{suppdraftyear|}}}{{{NFLSuppDraftedYear|}}}{{{cfldraftyear|}}}{{{CFLDraftedYear|}}}{{{afldraftyear|}}}{{{AFLDraftedYear|}}}{{{undraftedyear|}}}{{{cflundraftedyear|}}}{{{aflundraftedyear|}}}{{{expansiondraftyear|}}}{{{ExpDraftedYear|}}}{{{CommonDraftedYear|}}}
+|Career information}}
+
+| label12 = Position{{pluralize from text|{{#invoke:if empty|main|{{{career_position|}}}|{{{career_position1|}}}}}|plural=s}}{{#if:{{{career_position_2|}}}{{{career_position2|}}}{{{career_position_3|}}}{{{career_position3|}}}|s}}
+| data12  = {{#if:{{{career_position|}}}{{{career_position1|}}}|{{Infobox gridiron football biography/position|{{#invoke:if empty|main|{{{career_position|}}}|{{{career_position1|}}}}}}}}}{{#if:{{{career_position_2|}}}{{{career_position2|}}}|, <span class="nocaps" style="text-transform:lowercase;">{{Infobox gridiron football biography/position|{{#invoke:if empty|main|{{{career_position_2|}}}|{{{career_position2|}}}}} }}</span>}}{{#if:{{{career_position_3|}}}{{{career_position3|}}}|, <span class="nocaps" style="text-transform:lowercase;">{{Infobox gridiron football biography/position|{{#invoke:if empty|main|{{{career_position_3|}}}|{{{career_position3|}}}}} }}</span>}}{{#if:{{{career_number|}}}|{{#if:{{{career_position|}}}{{{career_position1|}}}|{{space}}}}(No. {{{career_number}}})}}
+
+| label13 = High school
+| data13  = {{#invoke:if empty|main|{{{high_school|}}}|{{{highschool|}}}}}
+
+| label14 = {{{amateur_title}}}
+| data14  = {{#if:{{{amateur_title|}}}|{{{amateur_team|}}} }}
+
+| label15 = College
+| data15  = {{#invoke:if empty|main|{{{college|}}}|{{{College|}}}|{{{pastschools|}}}}}
+| class15 = plainlist
+
+| label16 = University
+| data16  = {{#invoke:if empty|main|{{{cis|}}}|{{{CIS|}}}}}
+
+| label17 = Draft
+|  data17 = {{#if:{{{draftyear|}}}{{{NFLDraftedYear|}}}{{{DraftedYear|}}}|{{#invoke:if empty|main|{{{draftyear|}}}|{{{NFLDraftedYear|}}}|{{{DraftedYear|}}}}}}}{{#if:{{{draftround|}}}{{{NFLDraftedRound|}}}{{{DraftedRound|}}}{{{draftpick|}}}{{{NFLDraftedPick|}}}{{{DraftedPick|}}}|<nowiki>: </nowiki>}}{{#if:{{{draftround|}}}{{{NFLDraftedRound|}}}{{{DraftedRound|}}}|{{Ordinal|{{#invoke:if empty|main|{{{draftround|}}}|{{{NFLDraftedRound|}}}|{{{DraftedRound|}}}}}}} round}}{{#if:{{{draftpick|}}}{{{NFLDraftedPick|}}}{{{DraftedPick|}}}|{{#if:{{{draftround|}}}{{{NFLDraftedRound|}}}{{{DraftedRound|}}}|<nowiki>, </nowiki>|}}{{#switch:{{#invoke:if empty|main|{{{draftpick|}}}|{{{NFLDraftedPick|}}}|{{{DraftedPick|}}}}} |1=1st overall pick |2=2nd overall pick |#default={{Ordinal|{{#invoke:if empty|main|{{{draftpick|}}}|{{{NFLDraftedPick|}}}|{{{DraftedPick|}}}}}}} overall pick}}}}{{#if:{{{undraftedyear|}}}|{{{undraftedyear}}}: undrafted}}
+
+| label18 = Supplemental draft
+|  data18 = {{#if:{{{suppdraftyear|}}}{{{NFLSuppDraftedYear|}}}|{{#ifexpr:{{#invoke:if empty|main|{{{suppdraftyear|}}}|{{{NFLSuppDraftedYear|}}}}}=1984|1984|[[List of NFL supplemental draft picks|{{#invoke:if empty|main|{{{suppdraftyear|}}}|{{{NFLSuppDraftedYear|}}}}}]]}}}}{{#if:{{{suppdraftround|}}}{{{NFLSuppDraftedRound|}}}{{{suppdraftpick|}}}{{{NFLSuppDraftedPick|}}}|<nowiki>: </nowiki>}}{{#if:{{{suppdraftround|}}}{{{NFLSuppDraftedRound|}}}|{{Ordinal|{{#invoke:if empty|main|{{{suppdraftround|}}}|{{{NFLSuppDraftedRound|}}}}}}} round}}{{#if:{{{suppdraftpick|}}}{{{NFLSuppDraftedPick|}}}|{{#if:{{{suppdraftround|}}}{{{NFLSuppDraftedRound|}}}|,{{space}}|}}{{Ordinal|{{#invoke:if empty|main|{{{suppdraftpick|}}}|{{{NFLSuppDraftedPick|}}}}}}} overall pick}}
+
+| label19 = CFL draft
+|  data19 = {{#if:{{{cfldraftyear|}}}{{{CFLDraftedYear|}}}|{{#invoke:if empty|main|{{{cfldraftyear|}}}|{{{CFLDraftedYear|}}}}}}}{{#if:{{{cfldraftround|}}}{{{CFLDraftedRound|}}}{{{cfldraftpick|}}}{{{CFLDraftedPick|}}}|<nowiki>: </nowiki>}}{{#if:{{{cfldraftround|}}}{{{CFLDraftedRound|}}}|{{Ordinal|{{#invoke:if empty|main|{{{cfldraftround|}}}|{{{CFLDraftedRound|}}}}}}} round}}{{#if:{{{cfldraftpick|}}}{{{CFLDraftedPick|}}}|{{#if:{{{cfldraftround|}}}{{{CFLDraftedRound|}}}|,{{space}}|}}{{Ordinal|{{#invoke:if empty|main|{{{cfldraftpick|}}}|{{{CFLDraftedPick|}}}}}}} overall pick}}{{#if:{{{cflundraftedyear|}}}|{{{cflundraftedyear}}}: undrafted}}
+
+| label20 = AFL draft
+|  data20 = {{#if:{{{afldraftyear|}}}{{{AFLDraftedYear|}}}|{{#invoke:if empty|main|{{{afldraftyear|}}}|{{{AFLDraftedYear|}}}}}}}{{#if:{{{afldraftround|}}}{{{AFLDraftedRound|}}}{{{afldraftpick|}}}{{{AFLDraftedPick|}}}|<nowiki>: </nowiki>}}{{#if:{{{afldraftround|}}}{{{AFLDraftedRound|}}}|{{Ordinal|{{#invoke:if empty|main|{{{afldraftround|}}}|{{{AFLDraftedRound|}}}}}}} round}}{{#if:{{{afldraftpick|}}}{{{AFLDraftedPick|}}}|{{#if:{{{afldraftround|}}}{{{AFLDraftedRound|}}}|,{{space}}|}}{{Ordinal|{{#invoke:if empty|main|{{{afldraftpick|}}}|{{{AFLDraftedPick|}}}}}}} overall pick}}{{#if:{{{aflundraftedyear|}}}|{{{aflundraftedyear}}}: undrafted}}
+
+| label21 = Expansion draft
+|  data21 = {{#if:{{{expansiondraftyear|}}}{{{ExpDraftedYear|}}}|[[{{#invoke:if empty|main|{{{expansiondraftyear|}}}|{{{ExpDraftedYear|}}}}} NFL expansion draft|{{#invoke:if empty|main|{{{expansiondraftyear|}}}|{{{ExpDraftedYear|}}}}}]]}}{{#if:{{{expansiondraftround|}}}{{{ExpDraftedRound|}}}{{{expansiondraftpick|}}}{{{ExpDraftedPick|}}}|<nowiki>: </nowiki>}}{{#if:{{{expansiondraftround|}}}{{{ExpDraftedRound|}}}|{{Ordinal|{{#invoke:if empty|main|{{{expansiondraftround|}}}|{{{ExpDraftedRound|}}}}}}} round}}{{#if:{{{expansiondraftpick|}}}{{{ExpDraftedPick|}}}|{{#if:{{{expansiondraftround|}}}{{{ExpDraftedRound|}}}|,{{space}}|}}{{Ordinal|{{#invoke:if empty|main|{{{expansiondraftpick|}}}|{{{ExpDraftedPick|}}}}}}} overall pick}}
+
+| label25 = Common draft
+| data25  = {{#if:{{{CommonDraftedYear|}}}|[[{{{CommonDraftedYear|}}} NFL/AFL draft|{{{CommonDraftedYear|}}}]]}}{{#if:{{{CommonDraftedRound|}}}{{{CommonDraftedPick|}}}|<nowiki>: </nowiki>}}{{#if:{{{CommonDraftedRound|}}}|{{Ordinal|{{{CommonDraftedRound|}}}}} round}}{{#if:{{{CommonDraftedPick|}}}|{{#if:{{{CommonDraftedRound|}}}|,{{space}}|}}{{Ordinal|{{{CommonDraftedPick|}}}}} overall pick}}
+
+| header32       = {{#if: {{{pastteams|}}}{{{teams|}}}{{{pastcoaching|}}}{{{pastexecutive|{{{pastadmin|}}}}}}
+  {{Both|{{{administrating_years1|}}}|{{{administrating_team1|}}}}}
+  {{Both|{{{coaching_years1|}}}|{{{coaching_team1|}}}}}
+  {{Both|{{{playing_years1|}}}|{{{playing_team1|}}}}}
+  {{Both|{{{other_years1|}}}|{{{other_team1|}}}}}
+  | Career history
+ {{Infobox|child=yes|decat=yes
+ | headerstyle = text-align: left;
+ | labelstyle  = font-weight: normal;
+ | datastyle   = text-align: left;
+
+ | header1      = {{#if: {{{pastteams|}}}{{{teams|}}}{{{playing_years1|}}}{{{playing_team1|}}}|{{#if:{{{pastcoaching|}}}{{{coaching_years1|}}}{{{coaching_years1|}}}{{{administrating_years1|}}}{{{administrating_team1|}}}{{{other_years1|}}}{{{other_team1|}}}{{{pastexecutive|{{{pastadmin|}}}}}}|{{Center|Playing}}}}}}
+
+ | data2       = {{#invoke:if empty|main|{{{pastteams|}}}|{{{teams|}}}}}
+
+| label3       = {{{playing_years1}}}
+| data3        = {{#if:{{{playing_years1|}}}|{{{playing_team1|}}}}}
+| label4       = {{{playing_years2}}}
+| data4        = {{#if:{{{playing_years2|}}}|{{{playing_team2|}}}}}
+| label5       = {{{playing_years3}}}
+| data5        = {{#if:{{{playing_years3|}}}|{{{playing_team3|}}}}}
+| label6      = {{{playing_years4}}}
+| data6       = {{#if:{{{playing_years4|}}}|{{{playing_team4|}}}}}
+| label7      = {{{playing_years5}}}
+| data7       = {{#if:{{{playing_years5|}}}|{{{playing_team5|}}}}}
+| label8      = {{{playing_years6}}}
+| data8       = {{#if:{{{playing_years6|}}}|{{{playing_team6|}}}}}
+| label9      = {{{playing_years7}}}
+| data9       = {{#if:{{{playing_years7|}}}|{{{playing_team7|}}}}}
+| label10      = {{{playing_years8}}}
+| data10       = {{#if:{{{playing_years8|}}}|{{{playing_team8|}}}}}
+| label11      = {{{playing_years9}}}
+| data11       = {{#if:{{{playing_years9|}}}|{{{playing_team9|}}}}}
+| label12      = {{{playing_years10}}}
+| data12       = {{#if:{{{playing_years10|}}}|{{{playing_team10|}}}}}
+| label13      = {{{playing_years11}}}
+| data13       = {{#if:{{{playing_years11|}}}|{{{playing_team11|}}}}}
+| label14      = {{{playing_years12}}}
+| data14       = {{#if:{{{playing_years12|}}}|{{{playing_team12|}}}}}
+| label15      = {{{playing_years13}}}
+| data15       = {{#if:{{{playing_years13|}}}|{{{playing_team13|}}}}}
+| label16      = {{{playing_years14}}}
+| data16       = {{#if:{{{playing_years14|}}}|{{{playing_team14|}}}}}
+| label17      = {{{playing_years15}}}
+| data17       = {{#if:{{{playing_years15|}}}|{{{playing_team15|}}}}}
+| label18      = {{{playing_years16}}}
+| data18       = {{#if:{{{playing_years16|}}}|{{{playing_team16|}}}}}
+| label19      = {{{playing_years17}}}
+| data19       = {{#if:{{{playing_years17|}}}|{{{playing_team17|}}}}}
+| label20      = {{{playing_years18}}}
+| data20       = {{#if:{{{playing_years18|}}}|{{{playing_team18|}}}}}
+| label21      = {{{playing_years19}}}
+| data21       = {{#if:{{{playing_years19|}}}|{{{playing_team19|}}}}}
+| label22      = {{{playing_years20}}}
+| data22       = {{#if:{{{playing_years20|}}}|{{{playing_team20|}}}}}
+
+| data25       = {{#if:{{#invoke:String |match |s=_{{{pastteams|}}}{{{teams|}}}{{{playing_team1|}}}{{{playing_team2|}}}{{{playing_team3|}}}{{{playing_team4|}}}{{{playing_team5|}}}{{{playing_team6|}}}{{{playing_team7|}}}{{{playing_team8|}}}{{{playing_team9|}}}{{{playing_team10|}}}{{{playing_team11|}}}{{{playing_team12|}}}{{{playing_team13|}}}{{{playing_team14|}}}{{{playing_team15|}}}{{{playing_team16|}}}{{{playing_team17|}}}{{{playing_team18|}}}{{{playing_team19|}}}{{{playing_team20|}}}{{{playing_team21|}}}{{{playing_team22|}}}{{{playing_team23|}}}{{{playing_team24|}}}{{{playing_team25|}}}{{{playing_team26|}}}{{{playing_team27|}}}{{{playing_team28|}}}{{{playing_team29|}}}{{{playing_team30|}}}|pattern=[a-z%)%]]%* |plain=false |nomatch=}} | {{Center|* Offseason and/or practice squad member only}}}}
+| rowstyle25    = color: var(--color-subtle, #54595d);
+
+| header27     = {{#if: {{{pastcoaching|}}}{{{coaching_years1|}}}{{{coaching_team1|}}}|{{#if:{{{pastteams|}}}{{{teams|}}}{{{playing_years1|}}}{{{playing_team1|}}}{{{administrating_years1|}}}{{{administrating_team1|}}}{{{other_years1|}}}{{{other_team1|}}}{{{pastexecutive|{{{pastadmin|}}}}}}|{{Center|Coaching}}}}}}
+
+| data28       = {{{pastcoaching|}}}
+| label29      = {{{coaching_years1}}}
+| data29       = {{#if:{{{coaching_years1|}}}|{{{coaching_team1|}}}}}
+| label30      = {{{coaching_years2}}}
+| data30       = {{#if:{{{coaching_years2|}}}|{{{coaching_team2|}}}}}
+| label31      = {{{coaching_years3}}}
+| data31       = {{#if:{{{coaching_years3|}}}|{{{coaching_team3|}}}}}
+| label32      = {{{coaching_years4}}}
+| data32       = {{#if:{{{coaching_years4|}}}|{{{coaching_team4|}}}}}
+| label33      = {{{coaching_years5}}}
+| data33       = {{#if:{{{coaching_years5|}}}|{{{coaching_team5|}}}}}
+| label34      = {{{coaching_years6}}}
+| data34       = {{#if:{{{coaching_years6|}}}|{{{coaching_team6|}}}}}
+| label35      = {{{coaching_years7}}}
+| data35       = {{#if:{{{coaching_years7|}}}|{{{coaching_team7|}}}}}
+| label36      = {{{coaching_years8}}}
+| data36       = {{#if:{{{coaching_years8|}}}|{{{coaching_team8|}}}}}
+| label37      = {{{coaching_years9}}}
+| data37       = {{#if:{{{coaching_years9|}}}|{{{coaching_team9|}}}}}
+| label38      = {{{coaching_years10}}}
+| data38       = {{#if:{{{coaching_years10|}}}|{{{coaching_team10|}}}}}
+| label39      = {{{coaching_years11}}}
+| data39       = {{#if:{{{coaching_years11|}}}|{{{coaching_team11|}}}}}
+| label40      = {{{coaching_years12}}}
+| data40       = {{#if:{{{coaching_years12|}}}|{{{coaching_team12|}}}}}
+| label41      = {{{coaching_years13}}}
+| data41       = {{#if:{{{coaching_years13|}}}|{{{coaching_team13|}}}}}
+| label42      = {{{coaching_years14}}}
+| data42       = {{#if:{{{coaching_years14|}}}|{{{coaching_team14|}}}}}
+| label43      = {{{coaching_years15}}}
+| data43       = {{#if:{{{coaching_years15|}}}|{{{coaching_team15|}}}}}
+| label44      = {{{coaching_years16}}}
+| data44       = {{#if:{{{coaching_years16|}}}|{{{coaching_team16|}}}}}
+| label45      = {{{coaching_years17}}}
+| data45       = {{#if:{{{coaching_years17|}}}|{{{coaching_team17|}}}}}
+| label46      = {{{coaching_years18}}}
+| data46       = {{#if:{{{coaching_years18|}}}|{{{coaching_team18|}}}}}
+| label47      = {{{coaching_years19}}}
+| data47       = {{#if:{{{coaching_years19|}}}|{{{coaching_team19|}}}}}
+| label48      = {{{coaching_years20}}}
+| data48       = {{#if:{{{coaching_years20|}}}|{{{coaching_team20|}}}}}
+| label49      = {{{coaching_years21}}}
+| data49       = {{#if:{{{coaching_years21|}}}|{{{coaching_team21|}}}}}
+| label50      = {{{coaching_years22}}}
+| data50       = {{#if:{{{coaching_years22|}}}|{{{coaching_team22|}}}}}
+| label51      = {{{coaching_years23}}}
+| data51       = {{#if:{{{coaching_years23|}}}|{{{coaching_team23|}}}}}
+| label52      = {{{coaching_years24}}}
+| data52       = {{#if:{{{coaching_years24|}}}|{{{coaching_team24|}}}}}
+| label53      = {{{coaching_years25}}}
+| data53       = {{#if:{{{coaching_years25|}}}|{{{coaching_team25|}}}}}
+| label54      = {{{coaching_years26}}}
+| data54       = {{#if:{{{coaching_years26|}}}|{{{coaching_team26|}}}}}
+| label55      = {{{coaching_years27}}}
+| data55       = {{#if:{{{coaching_years27|}}}|{{{coaching_team27|}}}}}
+| label56      = {{{coaching_years28}}}
+| data56       = {{#if:{{{coaching_years28|}}}|{{{coaching_team28|}}}}}
+| label57      = {{{coaching_years29}}}
+| data57       = {{#if:{{{coaching_years29|}}}|{{{coaching_team29|}}}}}
+| label58      = {{{coaching_years30}}}
+| data58       = {{#if:{{{coaching_years30|}}}|{{{coaching_team30|}}}}}
+
+| header59     = {{#if: {{{pastexecutive|{{{pastadmin|}}}}}}|{{#if:{{{pastteams|}}}{{{teams|}}}{{{playing_years1|}}}{{{playing_team1|}}}{{{pastcoaching|}}}{{{coaching_years1|}}}{{{coaching_team1|}}}{{{other_years1|}}}{{{other_team1|}}}|{{Center|Operations}}}}}}
+| data60       = {{{pastexecutive|{{{pastadmin|}}}}}}
+| label63      = {{{administrating_years1}}}
+| data63       = {{#if:{{{administrating_years1|}}}|{{{administrating_team1|}}}}}
+| label64      = {{{administrating_years2}}}
+| data64       = {{#if:{{{administrating_years2|}}}|{{{administrating_team2|}}}}}
+| label65      = {{{administrating_years3}}}
+| data65       = {{#if:{{{administrating_years3|}}}|{{{administrating_team3|}}}}}
+| label66      = {{{administrating_years4}}}
+| data66       = {{#if:{{{administrating_years4|}}}|{{{administrating_team4|}}}}}
+| label67      = {{{administrating_years5}}}
+| data67       = {{#if:{{{administrating_years5|}}}|{{{administrating_team5|}}}}}
+| label68      = {{{administrating_years6}}}
+| data68       = {{#if:{{{administrating_years6|}}}|{{{administrating_team6|}}}}}
+| label69      = {{{administrating_years7}}}
+| data69       = {{#if:{{{administrating_years7|}}}|{{{administrating_team7|}}}}}
+| label70      = {{{administrating_years8}}}
+| data70       = {{#if:{{{administrating_years8|}}}|{{{administrating_team8|}}}}}
+| label71      = {{{administrating_years9}}}
+| data71       = {{#if:{{{administrating_years9|}}}|{{{administrating_team9|}}}}}
+| label72      = {{{administrating_years10}}}
+| data72       = {{#if:{{{administrating_years10|}}}|{{{administrating_team10|}}}}}
+
+| header73     = {{#if:{{Both|{{{other_years1|}}}|{{{other_team1|}}}}}|{{Center|{{{other_title}}}}}}}
+
+ | label74       = {{{other_years1|}}}
+ | data74        = {{#if:{{{other_years1|}}}|{{{other_team1|}}}}}
+ | label75       = {{{other_years2}}}
+ | data75        = {{#if:{{{other_years2|}}}|{{{other_team2|}}}}}
+ | label76       = {{{other_years3}}}
+ | data76        = {{#if:{{{other_years3|}}}|{{{other_team3|}}}}}
+ | label77       = {{{other_years4}}}
+ | data77        = {{#if:{{{other_years4|}}}|{{{other_team4|}}}}}
+ | label78       = {{{other_years5}}}
+ | data78        = {{#if:{{{other_years5|}}}|{{{other_team5|}}}}}
+ | label79       = {{{other_years6}}}
+ | data79        = {{#if:{{{other_years6|}}}|{{{other_team6|}}}}}
+ | label80       = {{{other_years7}}}
+ | data80        = {{#if:{{{other_years7|}}}|{{{other_team7|}}}}}
+ | label81       = {{{other_years8}}}
+ | data81        = {{#if:{{{other_years8|}}}|{{{other_team8|}}}}}
+ | label82       = {{{other_years9}}}
+ | data82        = {{#if:{{{other_years9|}}}|{{{other_team9|}}}}}
+ | label83       = {{{other_years10}}}
+ | data83        = {{#if:{{{other_years10|}}}|{{{other_team10|}}}}}
+ }}
+}}
+
+| header63 = {{#if:{{{highlights|}}}{{{career_highlights|}}}
+
+| Awards and highlights {{Infobox|child=yes|decat=yes 
+
+ | headerstyle = text-align: left;
+ | datastyle   = text-align: left;
+
+ | data1         = 
+{{{highlights|}}} 
+{{#if:{{{career_highlights|}}}|<div style="text-align:left">
+{{{career_highlights}}}</div>}}
+
+}} }}
+
+| header64 = {{#if:{{Both|{{{statlabel1|}}}|{{{statvalue1|}}}}}{{Both|{{{statlabel2|}}}|{{{statvalue2|}}}}}{{Both|{{{statlabel3|}}}|{{{statvalue3|}}}}}{{Both|{{{statlabel4|}}}|{{{statvalue4|}}}}}{{Both|{{{statlabel5|}}}|{{{statvalue5|}}}}}{{Both|{{{statlabel6|}}}|{{{statvalue6|}}}}}{{Both|{{{statlabel7|}}}|{{{statvalue7|}}}}}{{Both|{{{statlabel8|}}}|{{{statvalue8|}}}}}{{Both|{{{statlabel9|}}}|{{{statvalue9|}}}}}{{Both|{{{statlabel10|}}}|{{{statvalue10|}}}}}
+ | Career {{#if:{{{statleague|}}}|{{{statleague}}}|{{#if:{{{draftyear|}}}{{{NFLDraftedYear|}}}{{{DraftedYear|}}}|X-League|{{#if:{{{undraftedyear|}}}|X-League|{{#if:{{{suppdraftyear|}}}{{{NFLSuppDraftedYear|}}}|NFL|{{#if:{{{CFL|}}}{{{CIS|}}}|CFL}}}}}}}}}} statistics {{#if:{{{statseason|}}}|as of {{#if:{{{statweek|}}}|Week {{{statweek}}},}} {{{statseason}}}}}}}
+|  data65 = {{#if:{{Both|{{{statlabel1|}}}|{{{statvalue1|}}}}}{{Both|{{{statlabel2|}}}|{{{statvalue2|}}}}}{{Both|{{{statlabel3|}}}|{{{statvalue3|}}}}}{{Both|{{{statlabel4|}}}|{{{statvalue4|}}}}}{{Both|{{{statlabel5|}}}|{{{statvalue5|}}}}}{{Both|{{{statlabel6|}}}|{{{statvalue6|}}}}}{{Both|{{{statlabel7|}}}|{{{statvalue7|}}}}}{{Both|{{{statlabel8|}}}|{{{statvalue8|}}}}}{{Both|{{{statlabel9|}}}|{{{statvalue9|}}}}}{{Both|{{{statlabel10|}}}|{{{statvalue10|}}}}}
+ | {{Infobox|bodystyle=border-collapse:collapse; border-spacing:0px; border:none; width:100%; margin:0px; font-size:100%; clear:none; float:none|labelstyle=text-align: right; width:50%;|datastyle=padding-left:3px;
+| label1 = {{{statlabel1}}}
+|  data1 = {{#if:{{{statlabel1|}}}|{{#invoke:String|replace|source={{{statvalue1|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label2 = {{{statlabel2}}}
+|  data2 = {{#if:{{{statlabel2|}}}|{{#invoke:String|replace|source={{{statvalue2|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label3 = {{{statlabel3}}}
+|  data3 = {{#if:{{{statlabel3|}}}|{{#invoke:String|replace|source={{{statvalue3|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label4 = {{{statlabel4}}}
+|  data4 = {{#if:{{{statlabel4|}}}|{{#invoke:String|replace|source={{{statvalue4|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label5 = {{{statlabel5}}}
+|  data5 = {{#if:{{{statlabel5|}}}|{{#invoke:String|replace|source={{{statvalue5|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label6 = {{{statlabel6}}}
+|  data6 = {{#if:{{{statlabel6|}}}|{{#invoke:String|replace|source={{{statvalue6|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label7 = {{{statlabel7}}}
+|  data7 = {{#if:{{{statlabel7|}}}|{{#invoke:String|replace|source={{{statvalue7|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label8 = {{{statlabel8}}}
+|  data8 = {{#if:{{{statlabel8|}}}|{{#invoke:String|replace|source={{{statvalue8|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label9 = {{{statlabel9}}}
+|  data9 = {{#if:{{{statlabel9|}}}|{{#invoke:String|replace|source={{{statvalue9|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label10 = {{{statlabel10}}}
+|  data10 = {{#if:{{{statlabel10|}}}|{{#invoke:String|replace|source={{{statvalue10|}}}|pattern=%.0$|replace=|plain=false}}}}
+|  data11 = {{#if: {{{pfr|}}}{{{PFR|}}}| '''[https://www.pro-football-reference.com/players/{{#invoke:String|replace|source={{#invoke:if empty|main|{{{pfr|}}}|{{{PFR|}}}}}|pattern=^(%u)(%a)|replace=%1/%1%2|count=1|plain=false}}.htm Stats] at [[Pro Football Reference]]'''| {{#if:{{#property:P3561}}|'''[https://www.pro-football-reference.com/players/{{#property:P3561}}.htm Stats] at [[Pro Football Reference]]'''{{EditAtWikidata|nbsp=y|pid=P3561}}}}}}
+|  data12 = {{#if:{{{regular_record|}}}{{{coachregrecord|}}}{{{playoff_record|}}}{{{coachplayoffrecord|}}}{{{overall_record|}}}{{{coachrecord|}}}||{{#if:{{{pfrcoach|}}}{{{CoachPFR|}}}
+| '''[https://www.pro-football-reference.com/coaches/{{#invoke:if empty|main|{{{pfrcoach|}}}|{{{CoachPFR|}}}}}.htm Coaching profile]{{#if:{{{pfr|}}}{{{PFR|}}}{{#property:P3561}}|{{space}}at Pro Football Reference|{{space}}at [[Pro Football Reference]]}}'''
+| {{#if:{{#property:P6836}}| '''[https://www.pro-football-reference.com/coaches/{{#property:P6836}}.htm Coaching profile]{{#if:{{{pfr|}}}{{{PFR|}}}{{#property:P3561}}|{{space}}at Pro Football Reference|{{space}}at [[Pro Football Reference]]}}'''{{EditAtWikidata|nbsp=y|pid=P6836}}
+}}}}}}
+|  data13 = {{#if:{{{regular_record|}}}{{{coachregrecord|}}}{{{playoff_record|}}}{{{coachplayoffrecord|}}}{{{overall_record|}}}{{{coachrecord|}}}||{{#if:{{{pfrexec|}}}| '''[https://www.pro-football-reference.com/executives/{{{pfrexec}}}.htm Executive profile]{{#if:{{{pfr|}}}{{{PFR|}}}{{#property:P3561}}{{{pfrcoach|}}}{{{CoachPFR|}}}{{#property:P6836}}|{{space}}at Pro Football Reference|{{space}}at [[Pro Football Reference]]}}'''}}}}
+}}}}
+
+| header66 = {{#if:{{Both|{{{cflstatlabel1|}}}|{{{cflstatvalue1|}}}}}{{Both|{{{cflstatlabel2|}}}|{{{cflstatvalue2|}}}}}{{Both|{{{cflstatlabel3|}}}|{{{cflstatvalue3|}}}}}{{Both|{{{cflstatlabel4|}}}|{{{cflstatvalue4|}}}}}{{Both|{{{cflstatlabel5|}}}|{{{cflstatvalue5|}}}}}{{Both|{{{cflstatlabel6|}}}|{{{cflstatvalue6|}}}}}{{Both|{{{cflstatlabel7|}}}|{{{cflstatvalue7|}}}}}{{Both|{{{cflstatlabel8|}}}|{{{cflstatvalue8|}}}}}{{Both|{{{cflstatlabel9|}}}|{{{cflstatvalue9|}}}}}{{Both|{{{cflstatlabel10|}}}|{{{cflstatvalue10|}}}}}
+ | Career CFL statistics {{#if:{{{cflstatseason|}}}|as of {{#if:{{{cflstatweek|}}}|Week {{{cflstatweek}}},}}{{{cflstatseason}}}}}}}
+| data67 = {{#if:{{Both|{{{cflstatlabel1|}}}|{{{cflstatvalue1|}}}}}{{Both|{{{cflstatlabel2|}}}|{{{cflstatvalue2|}}}}}{{Both|{{{cflstatlabel3|}}}|{{{cflstatvalue3|}}}}}{{Both|{{{cflstatlabel4|}}}|{{{cflstatvalue4|}}}}}{{Both|{{{cflstatlabel5|}}}|{{{cflstatvalue5|}}}}}{{Both|{{{cflstatlabel6|}}}|{{{cflstatvalue6|}}}}}{{Both|{{{cflstatlabel7|}}}|{{{cflstatvalue7|}}}}}{{Both|{{{cflstatlabel8|}}}|{{{cflstatvalue8|}}}}}{{Both|{{{cflstatlabel9|}}}|{{{cflstatvalue9|}}}}}{{Both|{{{cflstatlabel10|}}}|{{{cflstatvalue10|}}}}}
+  | {{infobox|bodystyle=border-collapse:collapse; border-spacing:0px; border:none; width:100%; margin:0px; font-size:100%; clear:none; float:none|labelstyle=text-align: right; width:50%;|datastyle=padding-left:3px;
+| label1 = {{{cflstatlabel1}}}
+|  data1 = {{#if:{{{cflstatlabel1|}}}|{{#invoke:String|replace|source={{{cflstatvalue1|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label2 = {{{cflstatlabel2}}}
+|  data2 = {{#if:{{{cflstatlabel2|}}}|{{#invoke:String|replace|source={{{cflstatvalue2|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label3 = {{{cflstatlabel3}}}
+|  data3 = {{#if:{{{cflstatlabel3|}}}|{{#invoke:String|replace|source={{{cflstatvalue3|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label4 = {{{cflstatlabel4}}}
+|  data4 = {{#if:{{{cflstatlabel4|}}}|{{#invoke:String|replace|source={{{cflstatvalue4|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label5 = {{{cflstatlabel5}}}
+|  data5 = {{#if:{{{cflstatlabel5|}}}|{{#invoke:String|replace|source={{{cflstatvalue5|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label6 = {{{cflstatlabel6}}}
+|  data6 = {{#if:{{{cflstatlabel6|}}}|{{#invoke:String|replace|source={{{cflstatvalue6|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label7 = {{{cflstatlabel7}}}
+|  data7 = {{#if:{{{cflstatlabel7|}}}|{{#invoke:String|replace|source={{{cflstatvalue7|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label8 = {{{cflstatlabel8}}}
+|  data8 = {{#if:{{{cflstatlabel8|}}}|{{#invoke:String|replace|source={{{cflstatvalue8|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label9 = {{{cflstatlabel9}}}
+|  data9 = {{#if:{{{cflstatlabel9|}}}|{{#invoke:String|replace|source={{{cflstatvalue9|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label10 = {{{cflstatlabel10}}}
+|  data10 = {{#if:{{{cflstatlabel10|}}}|{{#invoke:String|replace|source={{{cflstatvalue10|}}}|pattern=%.0$|replace=|plain=false}}}}
+|  data11 = {{#if: {{{cfl|}}}{{{CFL|}}}|'''[https://www.cfl.ca/players/{{#invoke:if empty|main|{{{cfl|}}}|{{{CFL|}}}}} Stats] at CFL.ca'''}}
+|  data12 = {{#if: {{{cfl-archive|}}}{{{CFL-archive|}}}|'''[https://www.cfl.ca/players/{{#invoke:if empty|main|{{{cfl-archive|}}}|{{{CFL-archive|}}}}} Stats] at CFL.ca (archived)'''}}
+}}}}
+
+| header72 = {{#if:{{Both|{{{aflstatlabel1|}}}|{{{aflstatvalue1|}}}}}{{Both|{{{aflstatlabel2|}}}|{{{aflstatvalue2|}}}}}{{Both|{{{aflstatlabel3|}}}|{{{aflstatvalue3|}}}}}{{Both|{{{aflstatlabel4|}}}|{{{aflstatvalue4|}}}}}{{Both|{{{aflstatlabel5|}}}|{{{aflstatvalue5|}}}}}{{Both|{{{aflstatlabel6|}}}|{{{aflstatvalue6|}}}}}{{Both|{{{aflstatlabel7|}}}|{{{aflstatvalue7|}}}}}{{Both|{{{aflstatlabel8|}}}|{{{aflstatvalue8|}}}}}{{Both|{{{aflstatlabel9|}}}|{{{aflstatvalue9|}}}}}{{Both|{{{aflstatlabel10|}}}|{{{aflstatvalue10|}}}}}
+ | Career AFL statistics {{#if:{{{aflstatseason|}}}|as of {{{aflstatseason}}}}}}}
+|  data73 = {{#if:{{Both|{{{aflstatlabel1|}}}|{{{aflstatvalue1|}}}}}{{Both|{{{aflstatlabel2|}}}|{{{aflstatvalue2|}}}}}{{Both|{{{aflstatlabel3|}}}|{{{aflstatvalue3|}}}}}{{Both|{{{aflstatlabel4|}}}|{{{aflstatvalue4|}}}}}{{Both|{{{aflstatlabel5|}}}|{{{aflstatvalue5|}}}}}{{Both|{{{aflstatlabel6|}}}|{{{aflstatvalue6|}}}}}{{Both|{{{aflstatlabel7|}}}|{{{aflstatvalue7|}}}}}{{Both|{{{aflstatlabel8|}}}|{{{aflstatvalue8|}}}}}{{Both|{{{aflstatlabel9|}}}|{{{aflstatvalue9|}}}}}{{Both|{{{aflstatlabel10|}}}|{{{aflstatvalue10|}}}}}
+ | {{infobox|bodystyle=border-collapse:collapse; border-spacing:0px; border:none; width:100%; margin:0px; font-size:100%; clear:none; float:none|labelstyle=text-align: right; width:50%;|datastyle=padding-left:3px;
+| label1 = {{{aflstatlabel1}}}
+|  data1 = {{#if:{{{aflstatlabel1|}}}|{{#invoke:String|replace|source={{{aflstatvalue1|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label2 = {{{aflstatlabel2}}}
+|  data2 = {{#if:{{{aflstatlabel2|}}}|{{#invoke:String|replace|source={{{aflstatvalue2|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label3 = {{{aflstatlabel3}}}
+|  data3 = {{#if:{{{aflstatlabel3|}}}|{{#invoke:String|replace|source={{{aflstatvalue3|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label4 = {{{aflstatlabel4}}}
+|  data4 = {{#if:{{{aflstatlabel4|}}}|{{#invoke:String|replace|source={{{aflstatvalue4|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label5 = {{{aflstatlabel5}}}
+|  data5 = {{#if:{{{aflstatlabel5|}}}|{{#invoke:String|replace|source={{{aflstatvalue5|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label6 = {{{aflstatlabel6}}}
+|  data6 = {{#if:{{{aflstatlabel6|}}}|{{#invoke:String|replace|source={{{aflstatvalue6|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label7 = {{{aflstatlabel7}}}
+|  data7 = {{#if:{{{aflstatlabel7|}}}|{{#invoke:String|replace|source={{{aflstatvalue7|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label8 = {{{aflstatlabel8}}}
+|  data8 = {{#if:{{{aflstatlabel8|}}}|{{#invoke:String|replace|source={{{aflstatvalue8|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label9 = {{{aflstatlabel9}}}
+|  data9 = {{#if:{{{aflstatlabel9|}}}|{{#invoke:String|replace|source={{{aflstatvalue9|}}}|pattern=%.0$|replace=|plain=false}}}}
+| label10 = {{{aflstatlabel10}}}
+|  data10 = {{#if:{{{aflstatlabel10|}}}|{{#invoke:String|replace|source={{{aflstatvalue10|}}}|pattern=%.0$|replace=|plain=false}}}}
+|  data11 = {{#if: {{{afl|}}}{{{AFL|}}}{{{ArenaFan|}}}| '''[http://www.arenafan.com/players/{{#invoke:if empty|main|{{{afl|}}}|{{{AFL|}}}|{{{ArenaFan|}}}}}/ Stats] at ArenaFan.com'''}}
+}}}}
+
+| header78 = {{#if:{{{regular_record|}}}{{{coachregrecord|}}}{{{playoff_record|}}}{{{coachplayoffrecord|}}}{{{overall_record|}}}{{{coachrecord|}}}
+ | Head coaching record}}
+| label79 = Regular season
+|  data79 = {{#invoke:if empty|main|{{{regular_record|}}}|{{{coachregrecord|}}}}}
+| label80 = Postseason
+|  data80 = {{#invoke:if empty|main|{{{playoff_record|}}}|{{{coachplayoffrecord|}}}}}
+| label81 = Career
+|  data81 = {{#invoke:if empty|main|{{{overall_record|}}}|{{{coachrecord|}}}}}
+|  data82 = {{#if:{{Both|{{{statlabel1|}}}|{{{statvalue1|}}}}}{{Both|{{{statlabel2|}}}|{{{statvalue2|}}}}}{{Both|{{{statlabel3|}}}|{{{statvalue3|}}}}}{{Both|{{{statlabel4|}}}|{{{statvalue4|}}}}}{{Both|{{{statlabel5|}}}|{{{statvalue5|}}}}}{{Both|{{{statlabel6|}}}|{{{statvalue6|}}}}}{{Both|{{{statlabel7|}}}|{{{statvalue7|}}}}}{{Both|{{{statlabel8|}}}|{{{statvalue8|}}}}}{{Both|{{{statlabel9|}}}|{{{statvalue9|}}}}}{{Both|{{{statlabel10|}}}|{{{statvalue10|}}}}}
+ | {{#if:{{{regular_record|}}}{{{coachregrecord|}}}{{{playoff_record|}}}{{{coachplayoffrecord|}}}{{{overall_record|}}}{{{coachrecord|}}}
+   | {{#if:{{{pfrcoach|}}}{{{CoachPFR|}}}
+| '''[https://www.pro-football-reference.com/coaches/{{#invoke:if empty|main|{{{pfrcoach|}}}|{{{CoachPFR|}}}}}.htm Coaching profile]{{#if:{{{pfr|}}}{{{PFR|}}}{{#property:P3561}}|{{space}}at Pro Football Reference|{{space}}at [[Pro Football Reference]]}}'''
+| {{#if:{{#property:P6836}}| '''[https://www.pro-football-reference.com/coaches/{{#property:P6836}}.htm Coaching profile]{{#if:{{{pfr|}}}{{{PFR|}}}{{#property:P3561}}|{{space}}at Pro Football Reference|{{space}}at [[Pro Football Reference]]}}'''{{EditAtWikidata|nbsp=y|pid=P6836}}
+}}}}
+   }}
+ | {{#if:{{{pfrcoach|}}}{{{CoachPFR|}}}
+| '''[https://www.pro-football-reference.com/coaches/{{#invoke:if empty|main|{{{pfrcoach|}}}|{{{CoachPFR|}}}}}.htm Coaching profile]{{#if:{{{pfr|}}}{{{PFR|}}}{{#property:P3561}}|{{space}}at Pro Football Reference|{{space}}at [[Pro Football Reference]]}}'''
+| {{#if:{{#property:P6836}}| '''[https://www.pro-football-reference.com/coaches/{{#property:P6836}}.htm Coaching profile]{{#if:{{{pfr|}}}{{{PFR|}}}{{#property:P3561}}|{{space}}at Pro Football Reference|{{space}}at [[Pro Football Reference]]}}'''{{EditAtWikidata|nbsp=y|pid=P6836}}
+}}}}
+}}
+
+| header89 = _BLANK_
+| data90 = {{#if:{{Both|{{{statlabel1|}}}|{{{statvalue1|}}}}}{{Both|{{{statlabel2|}}}|{{{statvalue2|}}}}}{{Both|{{{statlabel3|}}}|{{{statvalue3|}}}}}{{Both|{{{statlabel4|}}}|{{{statvalue4|}}}}}{{Both|{{{statlabel5|}}}|{{{statvalue5|}}}}}{{Both|{{{statlabel6|}}}|{{{statvalue6|}}}}}{{Both|{{{statlabel7|}}}|{{{statvalue7|}}}}}{{Both|{{{statlabel8|}}}|{{{statvalue8|}}}}}||{{#if: {{{pfr|}}}{{{PFR|}}}| '''[https://www.pro-football-reference.com/players/{{#invoke:String|replace|source={{#invoke:if empty|main|{{{pfr|}}}|{{{PFR|}}}}}|pattern=^(%u)(%a)|replace=%1/%1%2|count=1|plain=false}}.htm Stats] at [[Pro Football Reference]]'''| {{#if:{{#property:P3561}}|'''[https://www.pro-football-reference.com/players/{{#property:P3561}}.htm Stats] at [[Pro Football Reference]]'''{{EditAtWikidata|nbsp=y|pid=P3561}}}}}}}}
+| data91 = {{#if:{{{pfr|}}}{{{PFR|}}}{{#property:P3561}}||{{#if:{{{espn|}}}|ESPN stats}}}}
+| data92 = {{#if:{{Both|{{{statlabel1|}}}|{{{statvalue1|}}}}}{{Both|{{{statlabel2|}}}|{{{statvalue2|}}}}}{{Both|{{{statlabel3|}}}|{{{statvalue3|}}}}}{{Both|{{{statlabel4|}}}|{{{statvalue4|}}}}}{{Both|{{{statlabel5|}}}|{{{statvalue5|}}}}}{{Both|{{{statlabel6|}}}|{{{statvalue6|}}}}}{{Both|{{{statlabel7|}}}|{{{statvalue7|}}}}}{{Both|{{{statlabel8|}}}|{{{statvalue8|}}}}}{{Both|{{{statlabel9|}}}|{{{statvalue9|}}}}}{{Both|{{{statlabel10|}}}|{{{statvalue10|}}}}}
+ | {{#if:{{{regular_record|}}}{{{coachregrecord|}}}{{{playoff_record|}}}{{{coachplayoffrecord|}}}{{{overall_record|}}}{{{coachrecord|}}}|{{#if:{{{pfrexec|}}}| '''[https://www.pro-football-reference.com/executives/{{{pfrexec}}}.htm Executive profile]{{#if:{{{pfr|}}}{{{PFR|}}}{{#property:P3561}}{{{pfrcoach|}}}{{{CoachPFR|}}}{{#property:P6836}}|{{space}}at Pro Football Reference|{{space}}at [[Pro Football Reference]]}}'''}}}}
+ | {{#if:{{{pfrexec|}}}| '''[https://www.pro-football-reference.com/executives/{{{pfrexec}}}.htm Executive profile]{{#if:{{{pfr|}}}{{{PFR|}}}{{#property:P3561}}{{{pfrcoach|}}}{{{CoachPFR|}}}{{#property:P6836}}|{{space}}at Pro Football Reference|{{space}}at [[Pro Football Reference]]}}'''}}
+}}
+| data93 = {{#if:{{Both|{{{cflstatlabel1|}}}|{{{cflstatvalue1|}}}}}{{Both|{{{cflstatlabel2|}}}|{{{cflstatvalue2|}}}}}{{Both|{{{cflstatlabel3|}}}|{{{cflstatvalue3|}}}}}{{Both|{{{cflstatlabel4|}}}|{{{cflstatvalue4|}}}}}{{Both|{{{cflstatlabel5|}}}|{{{cflstatvalue5|}}}}}||{{#if: {{{cfl|}}}{{{CFL|}}} | '''[https://www.cfl.ca/players/{{#invoke:if empty|main|{{{cfl|}}}|{{{CFL|}}}}} Stats] at CFL.ca'''}}{{#if: {{{cfl-archive|}}}{{{CFL-archive|}}} |'''[{{#invoke:if empty|main|{{{cfl-archive|}}}|{{{CFL-archive|}}}}} Stats] at CFL.ca''' (archive)}}}}
+| data94 = {{#if:{{Both|{{{aflstatlabel1|}}}|{{{aflstatvalue1|}}}}}{{Both|{{{aflstatlabel2|}}}|{{{aflstatvalue2|}}}}}{{Both|{{{aflstatlabel3|}}}|{{{aflstatvalue3|}}}}}{{Both|{{{aflstatlabel4|}}}|{{{aflstatvalue4|}}}}}{{Both|{{{aflstatlabel5|}}}|{{{aflstatvalue5|}}}}}||{{#if: {{{afl|}}}{{{AFL|}}}{{{ArenaFan|}}} | '''[https://www.arenafan.com/players/{{#invoke:if empty|main|{{{afl|}}}|{{{AFL|}}}|{{{ArenaFan|}}}}}/ Stats] at ArenaFan.com'''}}}}
+| data95 =  {{#if: {{{HOF|}}}{{{PFHOF|}}} | <div class="pane notheme mw-no-invert" style="background-color: #ffbb00;color:inherit;">'''[http://www.profootballhof.com/players/{{#invoke:if empty|main|{{{HOF|}}}|{{{PFHOF|}}}}} Pro Football Hall of Fame]'''{{#if: {{{PFHOFYear|}}}{{{HOFYear|}}} |{{space}}(Class of {{#invoke:if empty|main|{{{PFHOFYear|}}}|{{{HOFYear|}}}}})}} </div>}}
+| data96 =  {{#if: {{{CFHOF|}}} | <div class="pane notheme mw-no-invert" style="background-color: #ffbb00;color:inherit;">'''[http://www.cfhof.ca/members/{{{CFHOF}}}/ Canadian Football Hall of Fame]'''{{#if:{{{CFHOFYear|}}}|{{space}}(Class of {{#invoke:if empty|main|{{{CFHOFYear|}}}|{{{CFBHOF_year|}}}}})}} </div>}}
+| data97 =  {{#if: {{{CollegeHOF|}}}{{{CFBHOF_id|}}} | <div class="pane notheme mw-no-invert" style="background-color: #ffbb00;color:inherit;">'''[{{College Football HoF/url|id={{{CollegeHOF}}}}} College Football Hall of Fame]'''{{#if:{{{CollegeHOFYear|}}}|{{space}}(Class of {{{CollegeHOFYear|}}})}} </div>}}
+
+| header98 = {{#if: {{{module|}}} |Other information}}
+|   data99 = {{{module|}}}
+|   data100 = {{{module2|}}}
+}}<!-- 
+  Tracking category
+ -->{{main other|{{#switch:{{#invoke:if empty|main|{{{current_team|}}}|{{{currentteam|}}}|{{{team|}}}}}
+|Arizona Cardinals =[[Category:Arizona Cardinals currentteam parameter articles]]
+|Atlanta Falcons =[[Category:Atlanta Falcons currentteam parameter articles]]
+|Baltimore Ravens =[[Category:Baltimore Ravens currentteam parameter articles]]
+|Buffalo Bills =[[Category:Buffalo Bills currentteam parameter articles]]
+|Carolina Panthers =[[Category:Carolina Panthers currentteam parameter articles]]
+|Chicago Bears =[[Category:Chicago Bears currentteam parameter articles]]
+|Cincinnati Bengals =[[Category:Cincinnati Bengals currentteam parameter articles]]
+|Cleveland Browns =[[Category:Cleveland Browns currentteam parameter articles]]
+|Dallas Cowboys =[[Category:Dallas Cowboys currentteam parameter articles]]
+|Denver Broncos =[[Category:Denver Broncos currentteam parameter articles]]
+|Detroit Lions =[[Category:Detroit Lions currentteam parameter articles]]
+|Green Bay Packers =[[Category:Green Bay Packers currentteam parameter articles]]
+|Houston Texans =[[Category:Houston Texans currentteam parameter articles]]
+|Indianapolis Colts =[[Category:Indianapolis Colts currentteam parameter articles]]
+|Jacksonville Jaguars =[[Category:Jacksonville Jaguars currentteam parameter articles]]
+|Kansas City Chiefs =[[Category:Kansas City Chiefs currentteam parameter articles]]
+|Las Vegas Raiders =[[Category:Las Vegas Raiders currentteam parameter articles]]
+|Los Angeles Chargers =[[Category:Los Angeles Chargers currentteam parameter articles]]
+|Los Angeles Rams =[[Category:Los Angeles Rams currentteam parameter articles]]
+|Miami Dolphins =[[Category:Miami Dolphins currentteam parameter articles]]
+|Minnesota Vikings =[[Category:Minnesota Vikings currentteam parameter articles]]
+|New England Patriots =[[Category:New England Patriots currentteam parameter articles]]
+|New Orleans Saints =[[Category:New Orleans Saints currentteam parameter articles]]
+|New York Giants =[[Category:New York Giants currentteam parameter articles]]
+|New York Jets =[[Category:New York Jets currentteam parameter articles]]
+|Philadelphia Eagles =[[Category:Philadelphia Eagles currentteam parameter articles]]
+|Pittsburgh Steelers =[[Category:Pittsburgh Steelers currentteam parameter articles]]
+|San Francisco 49ers =[[Category:San Francisco 49ers currentteam parameter articles]]
+|Seattle Seahawks =[[Category:Seattle Seahawks currentteam parameter articles]]
+|Tampa Bay Buccaneers =[[Category:Tampa Bay Buccaneers currentteam parameter articles]]
+|Tennessee Titans =[[Category:Tennessee Titans currentteam parameter articles]]
+|Washington Commanders =[[Category:Washington Commanders currentteam parameter articles]]
+|Alabama Vipers
+|Albany Empire
+|Arizona Hotshots
+|Atlanta Legends
+|Atlantic City Blackjacks
+|Austin Wranglers
+|Baltimore Brigade
+|Birmingham Iron
+|Bossier–Shreveport Battle Wings
+|Chicago Rush
+|Colorado Crush
+|Columbus Destroyers
+|Dallas Desperados
+|Dallas Vigilantes
+|Detroit Fury
+|Georgia Force
+|Grand Rapids Rampage
+|Indiana Firebirds
+|Kansas City Brigade
+|Kansas City Command
+|Las Vegas Outlaws
+|Los Angeles Avengers
+|Los Angeles Kiss
+|Memphis Express
+|Milwaukee Iron
+|Milwaukee Mustangs
+|Nashville Kats
+|New Orleans VooDoo
+|New York Dragons
+|Oklahoma City Yard Dawgz
+|Orlando Apollos
+|Philadelphia Soul
+|Pittsburgh Power
+|Portland Steel
+|Portland Thunder
+|Salt Lake Stallions
+|San Antonio Commanders
+|San Antonio Talons
+|San Diego Fleet
+|San Jose SaberCats
+|Tampa Bay Storm
+|Toronto Phantoms
+|Utah Blaze
+|Washington Valor =[[Category:Infobox gridiron football biography defunct leagues currentteam parameter articles]]
+|Carolina Cobras
+|Columbus Lions
+|Jacksonville Sharks
+|Jersey Flight
+|Massachusetts Pirates
+|Orlando Predators
+|West Virginia Roughriders =[[Category:National Arena League currentteam parameter articles]]
+|Arizona Rattlers
+|Bismarck Bucks
+|Cedar Rapids River Kings
+|Duke City Gladiators
+|Green Bay Blizzard
+|Iowa Barnstormers
+|Oakland Panthers
+|Quad City Steamwheelers
+|San Diego Strike Force
+|Sioux Falls Storm
+|Spokane Shock
+|Tucson Sugar Skulls =[[Category:Indoor Football League currentteam parameter articles]]
+|Free Agent
+|Free agent
+|fa
+|free agent =[[Category:Free agent currentteam parameter articles]]
+|Retired =[[Category:Retired currentteam parameter articles]]
+|#default ={{#ifeq:{{#invoke:if empty|main|{{{current_team|}}}|{{{currentteam}}}}}||[[Category:Empty currentteam parameter articles]]
+}}
+}}}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox gridiron football biography with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox gridiron football biography]] with unknown parameter "_VALUE_"|ignoreblank=y| administrating_team1 | administrating_team2 | administrating_team3 | administrating_team4 | administrating_team5 | administrating_team6 | administrating_team7 | administrating_team8 | administrating_team9 | administrating_team10 | administrating_years1 | administrating_years2 | administrating_years3 | administrating_years4 | administrating_years5 | administrating_years6 | administrating_years7 | administrating_years8 | administrating_years9 | administrating_years10 | AFL | afl | AFLDraftedPick | AFLDraftedRound | AFLDraftedYear | afldraftpick | afldraftround | afldraftyear | aflstatlabel1 | aflstatlabel2 | aflstatlabel3 | aflstatlabel4 | aflstatlabel5 | aflstatlabel6 | aflstatlabel7 | aflstatlabel8 | aflstatlabel9 | aflstatlabel10 | aflstatseason | aflstatvalue1 | aflstatvalue2 | aflstatvalue3 | aflstatvalue4 | aflstatvalue5 | aflstatvalue6 | aflstatvalue7 | aflstatvalue8 | aflstatvalue9 | aflstatvalue10 | aflundraftedyear | alt | amateur_team | amateur_title | ArenaFan | birth_date | birth_place | caption | career_highlights | career_position | career_position1 | career_position_2 | career_position2 | career_position_3 | career_position3 | career_number | CFHOF | CFHOFYear | CFL | cfl | CFL-archive | cfl-archive | CFLDraftedPick | CFLDraftedRound | CFLDraftedYear | cfldraftpick | cfldraftround | cfldraftyear | cflstatlabel1 | cflstatlabel2 | cflstatlabel3 | cflstatlabel4 | cflstatlabel5 | cflstatlabel6 | cflstatlabel7 | cflstatlabel8 | cflstatlabel9 | cflstatlabel10 | cflstatseason | cflstatus | cflstatvalue1 | cflstatvalue2 | cflstatvalue3 | cflstatvalue4 | cflstatvalue5 | cflstatvalue6 | cflstatvalue7 | cflstatvalue8 | cflstatvalue9 | cflstatvalue10 | cflstatweek | cflundraftedyear | cis | CIS | class | coaching_team1 | coaching_team2 | coaching_team3 | coaching_team4 | coaching_team5 | coaching_team6 | coaching_team7 | coaching_team8 | coaching_team9 | coaching_team10 | coaching_team11 | coaching_team12 | coaching_team13 | coaching_team14 | coaching_team15 | coaching_team16 | coaching_team17 | coaching_team18 | coaching_team19 | coaching_team20 | coaching_team21 | coaching_team22 | coaching_team23 | coaching_team24 | coaching_team25 | coaching_team26 | coaching_team27 | coaching_team28 | coaching_team29 | coaching_team30 | coaching_years1 | coaching_years2 | coaching_years3 | coaching_years4 | coaching_years5 | coaching_years6 | coaching_years7 | coaching_years8 | coaching_years9 | coaching_years10 | coaching_years11 | coaching_years12 | coaching_years13 | coaching_years14 | coaching_years15 | coaching_years16 | coaching_years17 | coaching_years18 | coaching_years19 | coaching_years20 | coaching_years21 | coaching_years22 | coaching_years23 | coaching_years24 | coaching_years25 | coaching_years26 | coaching_years27 | coaching_years28 | coaching_years29 | coaching_years30 | CoachPFR | coachplayoffrecord | coachrecord | coachregrecord | college | CFBHOF_id | CFBHOF_year | College | CollegeHOF | CollegeHOFYear | CommonDraftedPick | CommonDraftedRound | CommonDraftedYear | currentposition | currentnumber | current_team | currentteam | death_date | death_place | DraftedPick | DraftedRound | DraftedYear | draftpick | draftround | draftyear | espn | embed | expansiondraftpick | expansiondraftround | expansiondraftyear | ExpDraftedPick | ExpDraftedRound | ExpDraftedYear | height_ft | height_in | Height_ft | Height_in | heightft | heightin |  high_school | highschool | highlights | HOF | HOFYear | image | image_upright | import | module | module2 | name | NFLDraftedPick | NFLDraftedRound | NFLDraftedYear | NFLSuppDraftedPick | NFLSuppDraftedRound | NFLSuppDraftedYear | number | other_team1 | other_team2 | other_team3 | other_team4 | other_team5 | other_team6 | other_team7 | other_team8 | other_team9 | other_team10 | other_title | other_years1 | other_years2 | other_years3 | other_years4 | other_years5 | other_years6 | other_years7 | other_years8 | other_years9 | other_years10 | overall_record | pastadmin | pastcoaching | pastexecutive | pastteams | pastschools | PFHOF | PFHOFYear | pfr | pfrcoach | PFR | pfrexec | playing_team1 | playing_team2 | playing_team3 | playing_team4 | playing_team5 | playing_team6 | playing_team7 | playing_team8 | playing_team9 | playing_team10 | playing_team11 | playing_team12 | playing_team13 | playing_team14 | playing_team15 | playing_team16 | playing_team17 | playing_team18 | playing_team19 | playing_team20 | playing_years1 | playing_years2 | playing_years3 | playing_years4 | playing_years5 | playing_years6 | playing_years7 | playing_years8 | playing_years9 | playing_years10 | playing_years11 | playing_years12 | playing_years13 | playing_years14 | playing_years15 | playing_years16 | playing_years17 | playing_years18 | playing_years19 | playing_years20 | playoff_record | position | Position | position1 | position2 | position_2 | position3 | position_3 | regular_record | school |  statlabel1 | statlabel2 | statlabel3 | statlabel4 | statlabel5 | statlabel6 | statlabel7 | statlabel8 | statlabel9 | statlabel10 | statseason | statleague | status | statvalue1 | statvalue2 | statvalue3 | statvalue4 | statvalue5 | statvalue6 | statvalue7 | statvalue8 | statvalue9 | statvalue10 | statweek | suppdraftpick | suppdraftround | suppdraftyear | team | teams | title | undraftedyear | uniform_number | upright | weight | weight_lb | weight_lbs | Weight_lb | Weight_lbs }}{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox gridiron football biography]]
+| cat = {{main other|Category:Pages using infobox gridiron football biography with conflicting parameters}}
+| current_team; currentteam; team; school 
+| upright; image_upright 
+| number; uniform_number; currentnumber 
+| position; Position; position1; currentposition 
+| position; title; Position; position1; currentposition 
+| position_2; position2 
+| position_3; position3 
+| height_ft; Height_ft; heightft 
+| height_in; Height_in; heightin 
+| weight; weight_lbs; weight_lb; Weight_lbs; Weight_lb 
+| high_school; highschool 
+| college; College; pastschools 
+| cis; CIS 
+| draftyear; NFLDraftedYear; DraftedYear 
+| draftround; NFLDraftedRound; DraftedRound 
+| draftpick; NFLDraftedPick; DraftedPick 
+| suppdraftyear; NFLSuppDraftedYear 
+| suppdraftround; NFLSuppDraftedRound 
+| suppdraftpick; NFLSuppDraftedPick 
+| cfldraftyear; CFLDraftedYear 
+| cfldraftround; CFLDraftedRound 
+| cfldraftpick; CFLDraftedPick 
+| afldraftyear; AFLDraftedYear 
+| afldraftround; AFLDraftedRound 
+| afldraftpick; AFLDraftedPick 
+| expansiondraftyear; ExpDraftedYear 
+| expansiondraftround; ExpDraftedRound 
+| expansiondraftpick; ExpDraftedPick 
+| career_position; career_position1 
+| career_position_2; career_position2 
+| career_position_3; career_position3 
+| pastteams; teams 
+| pfr; PFR 
+| cfl; CFL 
+| cfl-archive; CFL-archive 
+| afl; AFL; ArenaFan 
+| regular_record; coachregrecord 
+| playoff_record; coachplayoffrecord 
+| overall_record; coachrecord 
+| pfrcoach; CoachPFR 
+| HOF; PFHOF 
+| PFHOFYear; HOFYear 
+| CFHOFYear; CFBHOF_year 
+}}<noinclude>
+{{documentation}}
+</noinclude>

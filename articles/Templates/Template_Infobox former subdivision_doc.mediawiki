@@ -1,0 +1,961 @@
+{{Documentation subpage}}
+<!--Categories where indicated at the bottom of this page, please; interwikis at Wikidata (see [[Wikipedia:Wikidata]])-->
+{{High-use}}
+{{Lua|Module:Check for unknown parameters}}
+{{Uses TemplateStyles|Template:Infobox former subdivision/styles.css}}
+{{Infobox former subdivision
+|_noautocat  = yes
+|native_name = {{{native_name}}}
+|conventional_long_name = {{{conventional_long_name}}}
+|common_name = {{{common_name}}}
+|
+|demonym     = {{{demonym}}}
+|
+|subdivision = <!-- Status: see Category list on template page -->
+|status_text = <!-- A free text to describe status and empire at the top of the infobox like: "State of the Holy Roman Empire" -->
+|nation      = <!-- The empire or country to which the entity was in a state of dependency -->
+|government_type = {{{government_type}}}
+|era         = {{{era}}}
+|
+|<!-- Rise and fall, events, years and dates -->
+|<!-- only fill in the start/end event entry if a specific article exists. Don't just say "abolition" or "declaration"-->
+|
+|year_start  = {{{year_start}}}
+|year_end    = {{{year_end}}}
+|
+|event_start = {{{event_start}}}
+|date_start  = {{{date_start}}}
+|event_end   = {{{event_end}}}
+|date_end    = {{{date_end}}}
+|
+|event1      = {{{event1}}}
+|date_event1 = {{{date_event1}}}
+|event2      = 
+|date_event2 = 
+|event3      = 
+|date_event3 = 
+|event4      = 
+|date_event4 = 
+|event5      = 
+|date_event5 = 
+|
+|event_pre   = {{{event_pre}}}
+|date_pre    = {{{date_pre}}}
+|event_post  = {{{event_post}}}
+|date_post   = {{{date_post}}}
+|
+|<!-- Flag navigation: Preceding and succeeding entities p1 to p5 and s1 to s8 -->
+|p1          = {{{p1}}}
+|flag_p1     = Flag of None.svg
+|image_p1    = <!-- Use: [[Image:Sin escudo.svg|20px|Image missing]] -->
+|p2          = 
+|flag_p2     = 
+|p3          = 
+|flag_p3     = 
+|p4          = 
+|flag_p4     = 
+|p5          = 
+|flag_p5     = 
+|s1          = {{{s1}}}
+|flag_s1     = Flag of None.svg
+|image_s1    = <!-- Use: [[Image:Sin escudo.svg|20px|Image missing]] -->
+|s2          = 
+|flag_s2     = 
+|s3          = 
+|flag_s3     = 
+|s4          = 
+|flag_s4     = 
+|s5          = 
+|flag_s5     = 
+|
+|image_flag   = Flag of None.svg
+|flag         = <!-- Link target under flag image. Default: Flag of {{{common_name}}} -->
+|flag_type    = {{{flag_type}}}<!-- Displayed text for link under flag. Default "Flag" -->
+|
+|image_coat   = Coats of arms of None.svg
+|symbol       = <!-- Link target under symbol image. Default: Coat of arms of {{{common_name}}} -->
+|symbol_type  = {{{symbol_type}}}<!-- Displayed text for link under symbol. Default "Coat of arms" -->
+|
+|image_map    = Missing map.svg
+|image_map_caption  = {{{image_map_caption}}}
+|
+|capital          = {{{capital}}}
+|coordinates = <!-- Use {{Coord}} -->
+|
+|motto   = {{{motto}}}
+|anthem  = {{{anthem}}}
+|
+|political_subdiv = {{{political_subdiv}}}
+|today = {{{today}}}
+|
+|<!-- Titles and names of the first and last leaders an their deputies -->
+|leader1      = {{{leader1}}}
+|leader2      = 
+|leader3      = 
+|leader4      = 
+|year_leader1 = {{{year_leader1}}}
+|year_leader2 = 
+|year_leader3 = 
+|year_leader4 = 
+|title_leader = 
+|deputy1      = {{{deputy1}}}
+|deputy2      = 
+|deputy3      = 
+|deputy4      = 
+|year_deputy1 = {{{year_deputy1}}}
+|year_deputy2 = 
+|year_deputy3 = 
+|year_deputy4 = 
+|title_deputy = 
+|
+|<!-- Legislature -->
+|legislature  = {{{legislature}}}
+|house1       = {{{house1}}}
+|type_house1  = 
+|house2       = {{{house2}}}
+|type_house2  = 
+|
+|<!-- Area and population of a given year -->
+|stat_year1 = 
+|stat_area1 = 
+|stat_pop1  = 
+|stat_year2 = 
+|stat_area2 = 
+|stat_pop2  = 
+|stat_year3 = 
+|stat_area3 = 
+|stat_pop3  = 
+|stat_year4 = 
+|stat_area4 = 
+|stat_pop4  = 
+|stat_year5 = 
+|stat_area5 = 
+|stat_pop5  = 
+|footnotes  = {{{footnotes}}}
+}}
+
+This infobox is part of [[WP:WikiProject Former countries|WikiProject Former countries]]. It is based on [[Template:Infobox former country]] adjusted to suit subdivisions of former countries.
+
+'''NOTE:''' This infobox should be used if the state in question was ''always'' a subdivision of some larger entity. For all other cases, use {{tl|Infobox former country}} to place articles into various "Former countries" categories that would not be suitable for subdivisions of former countries.<br />
+''Exception'': states of the Holy Roman Empire should also use {{tl|Infobox former country}} with {{para|empire|HRE}} + {{para|status|vassal}}, {{para|status|city}} or {{para|status|abbey}}, depending on the state type.
+
+=== Notes ===
+*Many variables concern generated categories. When categories are discussed below, it is referring to this [[Template:Infobox former subdivision/Categories|list of currently supported categories]].
+*This is a rather complicated template, and should be used with care to ensure functionality. Note that most fields are optional for the infobox to function correctly. If you are unsure about anything, just skip all the optional fields and ask on the talk page for help.
+*Some variables below may be marked as test variables. Use these with caution and remember that these variables may be changed or deleted without notice.
+*Certain historical entities may inspire heated debate among some people. Neutrality and sensitivity are required when implementing this infobox.
+*If you are unsure about the usage of this template, or you have any suggestions for modifications to the infobox, or if you want to know why a certain modification was made, please leave a comment at the [[Template talk:Infobox former subdivision|talk page]].
+
+While editors are welcome to implement new functionalities to the infobox, it is ideal to first test them in [[Template:Infobox former subdivision/sandbox|the sandbox]], and to reach a consensus for any major changes.
+
+=== Usage ===
+# Almost all fields are optional, some fields are more optional than others. It is not expected that you fill in every single field that is shown here.
+# Some fields are hidden but necessary for infobox functionality. Not all fields are displayed here.
+# If a state has a high number of leaders (>5), '''do not''' modify this template to fit them all in. It is not the intention of this infobox to do them all; that makes the infobox way too big (any extra slots added here without previous discussion will be reverted). Instead, list only the first and last title holder, with <code>(first)</code> or <code>(last)</code> placed after the person's name.
+# Some fields place the article into certain categories: see '''[[Template:Infobox former country/Categories|list of supported categories]]'''.
+# Area (in km²) and population statistics must be given without spaces, commas, or other code.
+# Keep event text as short as possible, ideally only 1 line in length.
+
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+{{Infobox former subdivision
+|_noautocat             = <!-- "no" for no automatic categorization -->
+|native_name            = <!-- Name in native language(s). Leave blank if name is only in English. Separate with line breaks<br /> If language uses Latin characters, place name(s) in italics. -->
+|conventional_long_name = <!-- Full name in English -->
+|common_name            = <!-- Used to resolve location within categories and name of flags and coat of arms -->
+|subdivision            = <!-- Status: see Category list on template page -->
+|nation                 = <!-- The empire or country to which the entity was in a state of dependency -->
+|demonym                = <!-- The name of the group of people residing there -->
+|status_text            = <!-- A free text to describe status the top of the infobox. Use sparingly. -->
+|government_type        = <!-- To generate categories: "Monarchy", "Republic", etc. to generate categories -->
+<!-- Titles and names of the first and last leaders and their deputies -->
+|title_leader           = <!-- Default: "King" for monarchy, otherwise leave blank for default "President" -->
+|title_deputy           = <!-- Default: "Prime minister" -->
+|leader1                = <!-- Name of leader (up to six) -->
+|year_leader1           = <!-- Years served -->
+|deputy1                = <!-- Name of prime minister (up to six) -->
+|year_deputy1           = <!-- Years served -->
+<!-- Legislature -->
+|legislature            = <!-- Name of legislature -->
+|house1                 = <!-- Name of first chamber -->
+|house2                 = <!-- Name of second chamber -->
+|type_house1            = <!-- Default: "Upper house" -->
+|type_house2            = <!-- Default: "Lower house" -->
+<!-- General information -->
+|capital                = 
+|coordinates            = <!-- Use {{Coord}} -->
+|motto                  = <!-- Accepts wikilinks -->
+|anthem                 = <!-- Accepts wikilinks -->
+|political_subdiv       = <!-- Accepts wikilinks -->
+|today                  = <!-- The countries to which this historic entity belongs today, if no more than four of these --><!-- Do NOT add flags, per MOS:INFOBOXFLAG -->
+<!-- Rise and fall, events, years and dates -->
+<!-- Only fill in the start/end event entry if a specific article exists. Don't just say "abolition" or "declaration". -->
+|year_start             = <!-- Year of establishment -->
+|year_end               = <!-- Year of disestablishment -->
+|event_start            = <!-- Default: "Established" -->
+|date_start             = <!-- Optional: Date of establishment-->
+|event_end              = <!-- Default: "Disestablished" -->
+|date_end               = <!-- Optional: Date of disestablishment -->
+|event1                 = <!-- Optional: other events between "start" and "end" -->
+|date_event1            = 
+|event2                 = 
+|date_event2            = 
+|event3                 = 
+|date_event3            = 
+|event4                 = 
+|date_event4            = 
+|event5                 = 
+|date_event5            = 
+|life_span              = 
+|era                    = <!-- Use: "Napoleonic Wars", etc. -->
+|event_pre              = <!-- Optional: A crucial event that took place before before "event_start" -->
+|date_pre               = 
+|event_post             = <!-- Optional: A crucial event that took place before after "event_end" -->
+|date_post              = 
+<!-- Images -->
+|image_flag             = <!-- Default: Flag of {{{common_name}}}.svg -->
+|image_border           = <!-- Default: "border"; for non-rectangular flag, type "no" -->
+|flag_type              = <!-- Displayed text for link under flag. Default "Flag" -->
+|flag                   = <!-- Link target under flag image. Default: Flag of {{{common_name}}} -->
+|image_coat             = <!-- Default: Coat of arms of {{{common_name}}}.svg -->
+|symbol_type            = <!-- Displayed text for link under symbol. Default "Coat of arms" -->
+|symbol                 = <!-- Link target under symbol image. Default: Coat of arms of {{{common_name}}} -->
+|image_map              = 
+|image_map_caption      = 
+<!-- Flag navigation: Preceding and succeeding entities "p1" to "p5" and "s1" to "s8" -->
+|p1                     = <!-- Name of the article for preceding entity, numbered 1–5 -->
+|flag_p1                = <!-- Default: "Flag of {{{p1}}}.svg" (size 30) -->
+|border_p1              = <!-- Default: "border"; for non-rectangular flag, type "no" -->
+|image_p1               = <!-- Use: [[Image:Sin escudo.svg|20px|Image missing]] -->
+|s1                     = <!-- Name of the article for succeeding entity, numbered 1–8 -->
+|flag_s1                = <!-- Default: "Flag of {{{s1}}}.svg" (size 30) -->
+|border_s1              = <!-- Default: "border"; for non-rectangular flag, type "no" -->
+|image_s1               = <!-- Use: [[Image:Sin escudo.svg|20px|Image missing]] -->
+<!-- Area and population of a given year (up to 5) -->
+|stat_year1             = <!-- year of the statistic, specify either area, population or both, numbered 1–5 -->
+|stat_area1             = <!-- area in square kilometres (w/o commas or spaces), area in square miles is calculated -->
+|stat_pop1              = <!-- population (w/o commas or spaces), population density is calculated if area is also given -->
+|area_lost1             = Significant areas the territory lost
+|lost_to1               = Where it transferred to
+|area_lost_year1        = The year it happened
+|area_gained1           = Significant areas the territory gained
+|gained_from1           = Where it transferred from
+|area_gained_year1      = The year it happened
+<!-- Governance -->
+|Status                 = The status(es) the unit held
+|Government             = The name of the local government
+|government_type        = The category/type of local government
+|Arms                   = Coat of arms (display option 2)
+|arms_caption           = 
+|Civic                  = Civic seal, logo or other
+|civic_caption          = 
+|HQ                     = Headquarters
+|CodeName               = Reference code series name
+|Code                   = Unique reference code for unit in the series
+<!-- Subdivisions -->
+|Divisions              = The name of the subdivision type it had, for example parishes or wards
+|DivisionsNames         = The names of the subdivisions
+|DivisionsMap           = Map of the subdivisions
+|divisions_map_caption = 
+<!-- Memberships -->
+|membership_title1      = Type of unit it was part of
+|membership1            = Name of the unit it was part of
+|membership_title2      = 
+|membership2            = 
+|membership_title3      = 
+|membership3            = 
+|membership_title4      = 
+|membership4            = 
+|membership_title5      = 
+|membership5            = 
+|footnotes              = <!-- Accepts wikilinks -->
+}}</syntaxhighlight>
+
+{{reflist}}
+
+=== Detailed instructions ===
+These are the fields of information in the Infobox former countries template with a set of instructions on how to use them. Here is a brief explanation on how to read the table:
+
+*Field name
+**the fields of information that carry information used by the template
+*Usage
+**'''required''' means that the template will not work properly if it is excluded
+**'''optional''' means that the template will work properly without it, but available information should be entered to make it as complete as possible (actively excluding or deleting information is not endorsed just because it is called optional in this table)
+*Type
+**'''variable''' means that the template will only take fixed values; this can be dates, years, numerical or according to a defined list
+**'''free''' means that the template will accept values given freely without having to adhere to the strict discipline required for variables
+**'''wikilink''' means that a working wikilink must be entered either to an article or to the file name of an image
+*Value
+**examples or lists of values accepted by variables
+**'''free text with wikilinks''' means that text and wikilinks can be entered freely without the kind of restrictions that applies to variables
+***'''label''' is a short label typically fitting in a single line (no line break)
+***'''entry''' is one or a few short labels separated by commas or line breaks (no more than a few lines)
+***'''sentence''' is a short descriptive sentence (no more than a few lines)
+**'''free text''' means that text can be entered, but wikilinks must not be used
+*Description
+**an instruction or a small guide how the particular field of information is used
+
+{| class="wikitable" style="color:inherit; background-color: white;"
+| colspan=5 style="color:inherit; background-color: orange;" |
+ 
+==== Name ====
+|-
+| style="color:inherit; background-color: whitesmoke;" | '''Field Name'''
+| style="color:inherit; background-color: whitesmoke;" | '''Usage'''
+| style="color:inherit; background-color: whitesmoke;" | '''Type'''
+| style="color:inherit; background-color: whitesmoke;" | '''Values'''
+| style="color:inherit; background-color: whitesmoke;" | '''Description'''
+|- style="vertical-align:top;"
+| '''native_name''' || optional || free || label (free text) || Name in native language(s), displayed towards the top of the infobox, underneath the full name in English. If there are multiple native languages, separate different names with line breaks. If the native language is English, leave this section blank and give the name in the next field.
+|- style="vertical-align:top;"
+| '''conventional_long_name''' || optional || free || label (free text) || Full name in English, displayed at the top of the infobox. Default to page name.
+|- style="vertical-align:top;"
+| '''common_name''' || required || variable || country name
+|This variable is a supporting variable for the infobox. The value required here is not always historically factual but this variable is very important as it has a number of important uses:
+*The value here determines how the entry is indexed within the categories that the infobox generates. 
+**''Example:'' The "Kingdom of England" should be indexed under "E (England)" instead of "K (Kingdom)". Therefore, {{para|common_name|England}}
+*Various links within the infobox are automatically generated if a certain page exists. If the article does not exist, a more generic link is produced. If the entity discussed is normally preceded by "the" (e.g. the United Kingdom), do not enter <code>the</code> in {{para||common_name}}: the template will also search for such links.
+**''Example:'' The flag and heraldry information for Croatia over its history are in the two articles "Flag of Croatia" and "Coat of arms of Croatia". By saying {{para|common_name|Croatia}}, the text underneath the flag and coat of arms images automatically links to these entries. For the Axis-controlled Independent State of Croatia, saying {{para|common_name|Independent State of Croatia}}, while historically accurate, does not generate these links because there are no "Flag/Coat of arms of (the) Independent State of Croatia" articles.
+|-
+| colspan=5 style="color:inherit; background-color: orange;" |
+
+==== Status ====
+|-
+| colspan=5 | The entries here again determine category placement. For some values, related text will be displayed in a bar underneath the name.
+|-
+| style="color:inherit; background-color: whitesmoke;" | '''Field Name'''
+| style="color:inherit; background-color: whitesmoke;" | '''Usage'''
+| style="color:inherit; background-color: whitesmoke;" | '''Type'''
+| style="color:inherit; background-color: whitesmoke;" | '''Values'''
+| style="color:inherit; background-color: whitesmoke;" | '''Description'''
+|- style="vertical-align:top;"
+| '''subdivision''' || required || variable ||
+*Empire
+*Federation
+*Confederation
+*State union
+*Client state
+*Vassal
+*Colony
+*Protectorate
+*United Nations Trust Territory
+*League of Nations Mandate
+*See also the variable {{para||[[#Politics|government_type]]}} and the [[Template:Infobox former country/Categories|categorization scheme]].
+|| {{para||Subdivision}} describes the relationship between the political entity and other entities, whether colonies to an empire, the (colonial) empire itself, countries with special status by the League of Nations or the UN, etc.
+|- style="vertical-align:top;"
+|'''nation''' || required || variable || country name || Give the ''common name'' for the ''country'' to which the entity was in a state of dependency.
+*''Example:'' British Empire colony: {{para|subdivision|Colony}}, {{para|nation|United Kingdom}}
+|- style="vertical-align:top;"
+|'''status_text'''|| optional || free || label (free text with wikilinks) || If values are given for {{para||subdivision}} and {{para||nation}}, it will be displayed by default as "[subdivision] of [(the) nation]". The {{para||status_text}} variable allows you to display more specific or accurate text alternatives without compromising category assignment (e.g. <nowiki>"State of the [[Holy Roman Empire]]", "Client state of [[First French Empire|France]]"</nowiki>).
+|-
+| colspan=5 style="color:inherit; background-color: orange;" |
+
+==== Politics ====
+|-
+| style="color:inherit; background-color: whitesmoke;" | '''Field Name'''
+| style="color:inherit; background-color: whitesmoke;" | '''Usage'''
+| style="color:inherit; background-color: whitesmoke;" | '''Type'''
+| style="color:inherit; background-color: whitesmoke;" | '''Values'''
+| style="color:inherit; background-color: whitesmoke;" | '''Description'''
+|- style="vertical-align:top;"
+|'''government_type'''|| required || variable ||
+*Monarchy
+*Constitutional monarchy
+*Principality
+*Republic
+*Socialist republic
+*See also the variable {{para||[[#Status|subdivision]]}} and the [[Template:Infobox former country/Categories|categorization scheme]].
+|This entry generates more categories and sets some defaults for other political titles (see below). If the value given here does not match any in the following list, the article will be placed in the maintenance category for further examination.<br />If a change in government takes place without the country itself changing, place the ''earlier'' government type in this field, and give the change in government as an intermediate event (e.g. {{para||event1}}).
+|- style="vertical-align:top;"
+| colspan=5 style="color:inherit; background-color: whitesmoke;" | Head of state
+|- style="vertical-align:top;"
+|'''title_leader''' || optional || free || label (free text with wikilinks) || the head of state's title. If {{para|government_type|Monarchy}} or <code>Constitutional monarchy</code>, the default "King" will be displayed, which will link to "King of <var>{common_name}</var> if that article exists. If <code>Republic</code> or <code>Federal republic</code> is given, "President" will be used instead. If a different title is used, enter it here (but keep the length to a minimum) and wikilink it to the relevant article (if any).
+*''Example:'' For the [[Kingdom of Prussia]], {{para|government_type|Monarchy}} but {{para||title_leader}} has not been given. This is because the article "[[King of Prussia]]" exists and is automatically linked to from the default word "King" in the infobox.
+*''Example:'' For the [[German Empire]], the Emperor was also the King of Prussia. But instead of giving a title of <code>Emperor of Germany, King of Prussia</code>, <code><nowiki>[[List of German monarchs|Emperor]]</nowiki></code> is used instead, which includes a link to all German monarchs.
+|- style="vertical-align:top;"
+|'''leader1, leader2, ...''' || optional || free || label (free text with wikilinks) || Leader name. Wikilinks are generated automatically, but you should create wikilinked entries for people whose entry title is long (this applies to almost all royalty). 
+*''Example:'' <code><nowiki>[[George III of the United Kingdom|George III]]</nowiki></code> instead of <code>George III</code> or <code>George III of the United Kingdom</code>. If it is not obvious that British monarchs are involved in this case, give the full <code>George III of the United Kingdom</code> (e.g. [[Congo Free State]]).
+|- style="vertical-align:top;"
+|'''year_leader1, year_leader2, ...''' || optional || free || label (free text with wikilinks) || Dates spanning rule of leader (e.g. 1801–1843). 
+*Note: If there was only one head of state, just fill in {{para||leader1}} but not {{para||year_leader1}}. It is also not intended here to list every head of state that ever was: if there were a lot of them, just list the first and the last. To assist this, each name could be followed by <code>(first)</code> and <code>(last)</code>, but then you will need to wikilink the name.
+|- style="vertical-align:top;"
+| colspan=5 style="color:inherit; background-color: whitesmoke;" | Deputy, head of government, etc.
+|- style="vertical-align:top;"
+|'''title_deputy''' || optional || free || label (free text with wikilinks) || same as for the head of state. The only difference here is the default labels given: instead of "King" the default here is "Prime Minister" 
+|- style="vertical-align:top;"
+|'''deputy1, deputy2, ...''' || optional || free || label (free text with wikilinks) || Deputy name. Wikilinks are generated automatically, but you should create wikilinked entries for people whose entry title is long
+|- style="vertical-align:top;"
+|'''year_deputy1, year_deputy2, ...''' || optional || free || label (free text with wikilinks) || Dates spanning rule of the deputy (e.g. 1801–1843). 
+|- style="vertical-align:top;"
+| colspan=5 style="color:inherit; background-color: whitesmoke;" | Legislatures and constitutions
+|- style="vertical-align:top;"
+| '''legislature''' || optional || free || label (free text with wikilinks) || The name of the legislature (required to display upper and lower hoses)
+|- style="vertical-align:top;"
+| '''house1, house2''' || optional || free || label (free text with wikilinks) || The names of upper and lower houses of the legislature
+|- style="vertical-align:top;"
+| '''type_house1, type_house2''' || optional || free || label (free text with wikilinks) || Ability to enter different labels than upper and lower houses
+|-
+| colspan=5 style="color:inherit; background-color: orange;" |
+
+==== General information ====
+|-
+| style="color:inherit; background-color: whitesmoke;" | '''Field Name'''
+| style="color:inherit; background-color: whitesmoke;" | '''Usage'''
+| style="color:inherit; background-color: whitesmoke;" | '''Type'''
+| style="color:inherit; background-color: whitesmoke;" | '''Values'''
+| style="color:inherit; background-color: whitesmoke;" | '''Description'''
+|- style="vertical-align:top;"
+|'''capital'''|| required || free || entry (free text with wikilinks) || Capital city. No wikilinking necessary. If the name of the city has changed since this period, you may display the contemporary name, using [[WP:piped link]] to the modern name, i.e. <code><nowiki>[[</nowiki>''modern name''|''former name''<nowiki>]]</nowiki></code>
+|- style="vertical-align:top;"
+|'''coordinates''' || optional || variable || coordinates || Geographical coordinates of capital city; use {{tl|Coord}}.
+|- style="vertical-align:top;"
+|'''motto''' || optional || free || entry (free text with wikilinks) || Regional motto. If not in English, place the English translation last (after a line break).
+|- style="vertical-align:top;"
+|'''anthem''' || optional || free || entry (free text with wikilinks) || Regional anthem. If not in English, place the English translation last (after a line break).
+|- style="vertical-align:top;"
+|'''political_subdiv''' || optional || free || entry (free text with wikilinks) || Political subdivisions. Add wikilinks if articles exist.
+|- style="vertical-align:top;"
+|'''today''' || optional || free || entry (free text with wikilinks) || The modern countries to which this historic entity belongs today. Do not use this parameter if there are more than four such countries. Per [[MOS:INFOBOXFLAG]], flags should not be added.
+|-
+| colspan=5 style="color:inherit; background-color: orange;" |
+
+==== History ====
+|-
+| style="color:inherit; background-color: whitesmoke;" | '''Field Name'''
+| style="color:inherit; background-color: whitesmoke;" | '''Usage'''
+| style="color:inherit; background-color: whitesmoke;" | '''Type'''
+| style="color:inherit; background-color: whitesmoke;" | '''Values'''
+| style="color:inherit; background-color: whitesmoke;" | '''Description'''
+|-
+| colspan=5 style="color:inherit; background-color: whitesmoke;" | '''Start and end'''
+|- style="vertical-align:top;"
+|'''year_start''', '''year_end''' || required || variable || year || Years of establishment and disestablishment. These years will be placed in the date bar at the top. If the values given are the same year, only one year will be displayed, but you must still enter both. Do not wikilink these years. The years given here are automatically used to assign this entity to establishment/disestablishment categories.
+|- style="vertical-align:top;"
+|'''date_start''', '''date_end''' || optional || variable || date || Give the day and month (if known) to match {{para||year_start}} and {{para||year_end}}. Do not wikilink these dates. The {{para||year_start}} and {{para||year_end}} fields ''must'' be filled in.)
+|- style="vertical-align:top;"
+|'''event_start''', '''event_end''' || optional || free || label (free text with wikilinks) || Entering the information for the above four variables (or just the year variables) will create entries in the History section of the infobox. If nothing is given for {{para||event_start}} or {{para||event_end}}, the "events" will have the corresponding default text of "Established" and "Disestablished", respectively. The variables {{para||event_start}} and {{para||event_end}} allow you to give more detail. If the value you enter is the name of an article, the wikilink is automatically generated. You are encouraged to link to the article that describes the actual event which caused the formation/dissolution of the entity, if such articles exist. To keep the infobox tidy, create a wikilink to the event article if the title of the linked article is long (e.g. <code><nowiki>[[Berlin conference|Established]]</nowiki></code>). You are discouraged from simply entering something like <code>Declaration</code> or <code>Proclamation</code> in these fields, because there are general articles with this title.
+|- style="vertical-align:top;"
+|'''life_span''' || optional || free || label (free text with wikilinks) || Some entities temporarily ceased to exist before re-establishing. Use this variable only for these entities to replace the displayed dates in the date bar. Give [[WP:Linking|unlinked]] dates with line breaks. (e.g. <nowiki>1841–1899<br />1910–1967</nowiki>). You still need to fill in the {{para||year_start}} and {{para||year_end}} fields (in this example, {{para|year_start|1841}} and {{para|year_end|1967}}) for the above-described functions to work.
+|-
+| colspan=5 style="color:inherit; background-color: whitesmoke;" | '''Events'''
+|- style="vertical-align:top;"
+| '''era''' || optional || variable ||
+*Napoleonic Wars
+*World War I
+*World War II
+| A category-assigning variable. If the value given here does not match any on the list in [[Template:Infobox former country/Categories|this table]], this article will be automatically assigned to a maintenance-category. Do not panic. If a certain {{para||era}} value is used often enough, a new category will be created by the infobox developers.
+|- style="vertical-align:top;"
+| '''event1/date_event1, event2/date_event2, ...''' || optional || free || label (free text with wikilinks) || Intermediate events. These will be listed in the History section between the start and end events. The event variables here function the same way as the {{para||event_start}}/{{para||event_end}} variables. Enter date as unlinked text (e.g. <code>3 August 1789</code>).
+|- style="vertical-align:top;"
+|'''event_pre/date_pre, event_post/date_post'''|| ''testing'' || free || label (free text with wikilinks) || Sometimes, events that take place outside the life-span of the entity are important, these two variables will place an event before {{para||event_start}} (pre) or after {{para||event_end}} (post) in the History box.
+|-
+| colspan=5 style="color:inherit; background-color: orange;" |
+
+==== Images ====
+|-
+| colspan=5 | All of these variables are optional (but some are more optional than others). If there is no available image, place the WPFC banner on the article's talk page (if it isn't there already), with the parameters {{tlp|WPFC|<nowiki>class=?|flagneeded=yes|coatneeded=yes|mapneeded=yes</nowiki>}} (including only the relevant parameters)
+|-
+| style="color:inherit; background-color: whitesmoke;" | '''Field Name'''
+| style="color:inherit; background-color: whitesmoke;" | '''Usage'''
+| style="color:inherit; background-color: whitesmoke;" | '''Type'''
+| style="color:inherit; background-color: whitesmoke;" | '''Values'''
+| style="color:inherit; background-color: whitesmoke;" | '''Description'''
+|-
+| colspan=5 style="color:inherit; background-color: whitesmoke;" | '''Flag'''
+|- style="vertical-align:top;"
+|'''image''' || optional || wikilink || file name || An image of the place, displayed at the top of the infobox (no Image: or File: prefix needed; do not add <code>thumb</code> or other image attributes) 
+|- style="vertical-align:top;"
+|'''image_caption''' || optional || free || image description || A description of the image in {{para|image}}
+|- style="vertical-align:top;"
+|'''image_flag''' || optional || wikilink || file name || The name of the flag image (no <code>Image:</code> coding needed)
+|- style="vertical-align:top;"
+|'''image_border''' || optional || yes/no || <code>no</code> || Set to <code>no</code> to turn off border around non-rectangular flags, e.g. [[:File:Flag of Ohio.svg]].
+|- style="vertical-align:top;"
+|'''flag_type'''|| optional || free || flag name || Displayed text under flag image. Useful if more than one flag was used (e.g. <code>Third flag of the Confederacy</code>) or if the flag wasn't actually called a flag (e.g. <code>Banner</code>). Default: "Flag"
+|- style="vertical-align:top;"
+|'''flag''' || optional || wikilink || || link target for text under the flag image. By default, it will link to "Flag of (the) <var>{common_name}</var>" if such an article exists.
+|-
+| colspan=5 style="color:inherit; background-color: whitesmoke;" | '''Heraldry'''
+|- style="vertical-align:top;"
+| '''image_coat''' || optional || wikilink || file name || The name of the coat of arms image (no <code>Image:</code> coding needed)
+|- style="vertical-align:top;"
+| '''symbol_type''' || optional || free || symbol name || Displayed text under coat of arms image. Useful if more than one coat of arms was used or if it wasn't actually called a coat of arms (e.g. <code>Emblem</code>). Default: "Coat of arms"
+|- style="vertical-align:top;"
+| '''symbol''' || optional || wikilink || || link target for text under the coat of arms image. By default, it will link to "Coat of arms of (the) <var>{common_name}</var>" if such an article exists.
+|-
+| colspan=5 style="color:inherit; background-color: whitesmoke;" | '''Map'''
+|- style="vertical-align:top;"
+|'''image_map''' || optional || wikilink || file name || The name of the map image (no <code>Image:</code> coding needed)
+|- style="vertical-align:top;"
+|'''image_map_caption''' || optional || free || sentence (free text with wikilinks) || Map caption 
+|-
+| colspan=5 style="color:inherit; background-color: orange;" |
+
+==== Preceding and succeeding entities ====
+|-
+| colspan=5 | These fields are optional, but very important. Entries here affect the flag-navigation feature of the date bar at the top of the infobox.
+|-
+| style="color:inherit; background-color: whitesmoke;" | '''Field Name'''
+| style="color:inherit; background-color: whitesmoke;" | '''Usage'''
+| style="color:inherit; background-color: whitesmoke;" | '''Type'''
+| style="color:inherit; background-color: whitesmoke;" | '''Values'''
+| style="color:inherit; background-color: whitesmoke;" | '''Description'''
+|- style="vertical-align:top;"
+|'''p1''' – '''p5''' || optional || wikilink || country name || Names of preceding entities (up to 5)
+|- style="vertical-align:top;"
+|'''s1''' – '''s8''' || optional || wikilink || country name || Names of succeeding entities (up to 8)
+|- style="vertical-align:top;"
+|'''flag_p1, flag_p2, ...''' || optional || wikilink || file name || Name of image of flag for the state corresponding to {{para||p1}}, {{para||p2}}, etc. (just the name, no <code>Image:</code> coding). If the preceding state had multiple flags during its existence, use the ''last'' flag that it used. The template is instructed to search for possible flag images given the name of the state, so it might not be necessary to fill in this field. If a flag is not found or defined, the default "flag unknown" image will be shown.
+|- style="vertical-align:top;"
+|'''border_p1, border_p2, ...''' || optional || yes/no || <code>no</code> || Set to <code>no</code> to turn off border around non-rectangular flags, e.g. [[:File:Flag of Ohio.svg]].
+|- style="vertical-align:top;"
+|'''flag_s1, flag_s2, ...''' || optional || wikilink || file name || Name of image of flag for the state corresponding to {{para||s1}}, {{para||s2}}, etc. (just the name, no <code>Image:</code> coding), same as the flags for previous states. If the succeeding state had multiple flags during its existence, use the ''first'' flag that it used.
+|- style="vertical-align:top;"
+|'''border_s1, border_s2, ...''' || optional || yes/no || <code>no</code> || Set to <code>no</code> to turn off border around non-rectangular flags, e.g. [[:File:Flag of Ohio.svg]].
+|- style="vertical-align:top;"
+|'''image_p1,image_s1, ...''' || optional || wikilink || file name || Going further back in history, flags were less common and coats of arms were used instead. Coat of arms images are generally narrower than flag images, so if coat of arms images are displayed at the defined image size used here for flags (i.e. <code>width=30px</code>), they appear too big. Therefore, if you have anything other than a flag/banner image to use for a previous/following entity, fill in this field. Here you must enter all wikilinking as normally done when entering an image, but set the image width to <code>20px</code> (or higher, depending on the individual image). 
+|-
+| colspan=5 |
+
+==== Which entries should I link to? ====
+It is not the intention here to list every single previous/following entity—that would make the infobox look very silly in many cases. Here are some guidleines for what to do (and what not to do). There are no strict rules so please exercise caution and common sense when using this feature.
+#For most cases, the main and/or official predecessor/successor (under international law) is sufficient, since that is what most readers would expect to see. In the case of any potential confusion, list only this.
+#*''Example:'' not every single state formed after the breakup of the Ottoman Empire should be listed in the infobox for the [[Ottoman Empire]]. Such a list is better described in the article text. Instead, only the official successor state would be given (Turkey).
+#In some cases, most readers would expect to see every state that was formed, not just the official predecessor/successor. If so, list all states. If only parts of other countries were taken to form the new entity (or if an already existing entity received some of the land from a dissolved entity), list these states only when there are not so many other states to list.
+#*''Example:'' the official successors of [[Austria-Hungary]] would be only Austria and Hungary. But from the breakup of Austria-Hungary, two other new states were completely formed (Czechoslovakia and the State of Slovenes, Croats and Serbs), one state was formed from part of Austria-Hungary (Poland, including territory ceded from Germany and relinquished from Russian rule), and two already-existing states gained territory from Austria-Hungary (Italy and Romania). This gives a total of 7 successor states, which is rather high. In order of priority, the states listed should be: [Austria and Hungary], [Czechoslovakia and the State of Slovenes, Croats and Serbs], [Poland], and finally [Italy and Romania].
+#Do not list entities that were formed/dissolved outside the life-span of the discussed state.
+#*''Example:'' the breakup of the [[Socialist Federal Republic of Yugoslavia]] does require the listing of all countries involved, since that is what people would expect. But only the states formed at the time when the SFYR broke up should be given. Therefore, <code>Serbia and Montenegro</code> is a successor entity, not <code>Serbia</code> and <code>Montenegro</code> separately since that breakup occurred later.
+#If an entity simply became a subdivision of another country (state, province, etc.), then link to that subdivision. Only do this if it the transition is very clear.
+#*''Example:'' the [[Republic of Texas]] was annexed by the USA and reconstituted as the US state of Texas. The successor here is not the USA, but the modern state of Texas.
+#If the entity did not exist for a period before reforming (specified when you use the {{para||life_span}} parameter above), do not list the intermediate states.
+#If the predecessor and successor are the same, and this predecessor/successor continued to exist during this period, do not list either. Instead make it clear what this state was, somewhere in the events section (if necessary).
+#*''Example:'' the [[Confederate States of America]] broke away from the United States of America before becoming again part of the USA after the American Civil War. Detailing predecessor and successor states here as the USA is redundant since the USA still existed in some form during this period, so say nothing.
+|-
+| colspan=5 style="color:inherit; background-color: orange;" |
+
+==== Area and population ====
+|-
+| style="color:inherit; background-color: whitesmoke;" | '''Field Name'''
+| style="color:inherit; background-color: whitesmoke;" | '''Usage'''
+| style="color:inherit; background-color: whitesmoke;" | '''Type'''
+| style="color:inherit; background-color: whitesmoke;" | '''Values'''
+| style="color:inherit; background-color: whitesmoke;" | '''Description'''
+|- style="vertical-align:top;"
+|'''stat_year1, stat_year2, ...'''|| optional (required if area or population is given) || variable || numerical || rowspan=3 | It is possible to add multiple values for area and population over time. 
+*Area must be given in km² without commas or any other spacing. The area in sq. mi. will be automatically calculated.
+*Population must be given without commas or any other spacing. If area is also known for this time, population density will be automatically calculated. 
+*Even if the area does not change over time, it should always be added along with any new population values in order to calculate density. 
+**''Example:'' You have population values for 1800 and 1900. You also have an area value and you know that it is the same for both years. You enter {{para|stat_year1|1800}} and {{para|stat_year2|1900}} and the two population values (without commas or spacing) under {{para||stat_pop1}} and {{para||stat_pop2}}. You then enter your area value (in km², without commas or spacing) in both {{para||stat_area1}} and {{para||stat_area2}}. The area will not be displayed twice, but the population density will be calculated for both years.
+|- style="vertical-align:top;"
+|'''stat_area1, stat_area2, ...'''|| optional || variable || numerical 
+|- style="vertical-align:top;"
+|'''stat_pop1, stat_pop2, ...'''|| optional || variable || numerical 
+|-
+| colspan=5 style="color:inherit; background-color: orange;" |
+
+==== Footnotes ====
+|-
+| style="color:inherit; background-color: whitesmoke;" | '''Field Name'''
+| style="color:inherit; background-color: whitesmoke;" | '''Usage'''
+| style="color:inherit; background-color: whitesmoke;" | '''Type'''
+| style="color:inherit; background-color: whitesmoke;" | '''Values'''
+| style="color:inherit; background-color: whitesmoke;" | '''Description'''
+|- style="vertical-align:top;"
+|'''footnotes''' || optional || free || sentence (free text with wikilinks) || A standard field for footnotes. Use footnotes if there is anything in the infobox that requires further explanation. Supports wikilinks
+|}
+
+==== Style parameters ====
+The template allows some optional parameters that control the style of the infobox for size and coloring when displayed on a page:
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+|width =  <!-- sets the width of the infobox (default: 290px) -->
+|boxstyle =  <!-- sets the style properties of the whole infobox -->
+|titlestyle =  <!-- sets the style properties of the top title/name area of the infobox -->
+</syntaxhighlight>
+
+Some specific styles for the whole infobox are as follows:
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+|boxstyle = color:inherit; background:lightgray; <!-- sets the color behind all areas of the infobox -->
+|boxstyle = border-color:blue; <!-- sets the line around the infobox to the color blue -->
+|boxstyle = border-width:5px; <!-- sets line width around box to 5 pixels (default: 1px) -->
+|boxstyle = margin-left:1px; margin-right:7px; <!-- resets the left/right margins of the infobox for similar alignment in both browsers [[Mozilla Firefox]] and [[Internet Explorer]] -->
+</syntaxhighlight>
+
+Some specific styles for the title/name are as follows:
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+|titlestyle = color:inherit; background:lightgray; <!-- sets the color behind the top title/name area of the infobox -->
+|titlestyle = color:gold; <!-- sets the text color in top title/name area -->
+|titlestyle = text-align:left; <!-- shifts title/name text to the left (default: center) -->
+</syntaxhighlight>
+
+For multiple settings, combine all on one line as follows:
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+|titlestyle = color:inherit; background:lightgray; color:darkgreen;
+</syntaxhighlight>
+
+The properties are separated by semicolons (;), and beware that accidentally omitting semicolons will cause the settings to be ignored. Some style properties cannot be changed such as, setting {{para|titlestyle|margin-left:25px}} might be ignored, because <code>margin-left</code> is a property, instead, of the whole box, using {{para||boxstyle}}.
+
+===Establishment dates===
+*First the template tests to see if "Category:States and territories established in the {{{year_start}}}" exists.  If so, it is added.
+*If not, the template tests to see if "Category:States and territories established in {{{year_start}}}" exists.  If so, it is added.
+*If not, the template tests to see if "Category:States and territories established in the DECADEs" where DECADE is the decade containing {{{year_start}}} (e.g. {{cl|States and territories established in the 110s}}).  If so, it is added.
+*If not, the template tests to see if "Category:States and territories established in the Nth century" where N is the century containing {{{year_start}}} (e.g. {{cl|States and territories established in the 1st century BC}}).  If so, it is added.
+
+The reason for the first case is in case an imprecise date is entered, such as "the 820s" or "the 18th century", before trying exact dates like "1820".
+
+=== Disestablishment dates ===
+*First the template tests to see if "Category:States and territories disestablished in the {{{year_end}}}" exists.  If so, it is added.
+*If not, the template tests to see if "Category:States and territories disestablished in {{{year_end}}}" exists.  If so, it is added.
+*If not, the template tests to see if "Category:States and territories disestablished in the DECADEs" where DECADE is the decade containing {{{year_end}}} (e.g. {{cl|States and territories disestablished in the 530s}}).  If so, it is added.
+*If not, the template tests to see if "Category:States and territories disestablished in the Nth century" where N is the century containing {{{year_end}}} (e.g. {{cl|States and territories disestablished in the 1st century BC}}).  If so, it is added.
+
+The reason for the first case is in case an imprecise date is entered, such as "the 820s" or "the 18th century", before trying exact dates like "1820".
+
+=== Banner ===
+To allow [[WP:WikiProject Former countries/Members|project members]] to keep track of articles, any page that uses this infobox '''must''' be labeled with the WPFC banner. To do this, go to the article's talk page, and add <code><nowiki>{{WPFC}}</nowiki></code> to the top of the talk page, if the banner is not there already. See the [[Template:WikiProject Former countries|banner page]] for more information about the extra parameters that the banner supports. At the absolute minimum, the talk page should contain <code><nowiki>{{WPFC}}</nowiki></code>.
+
+== Tracking categories ==
+{{infobox tracking categories}}
+* {{clc|Former country articles requiring maintenance}}
+
+== TemplateData ==
+{{TemplateData header}}
+{{collapse top|title=TemplateData}}
+<templatedata>
+{
+	"description": "An infobox for a former country subdivision",
+	"format": "{{_\n| ______________________ = _\n}}\n",
+	"params": {
+		"native_name": {
+			"label": "Native name",
+			"description": "Name in the native language",
+			"example": "{{lang|zh|上海公共租界}}",
+			"type": "wiki-template-name",
+			"suggested": true
+		},
+		"conventional_long_name": {
+			"label": "Conventional long name",
+			"description": "Convention long form English name of the former subdivision",
+			"example": "Xikang Province",
+			"type": "line"
+		},
+		"common_name": {
+			"label": "Common name",
+			"description": "The name the region is commonly called, in English",
+			"type": "string",
+			"required": true
+		},
+		"demonym": {
+			"label": "Demonym",
+			"description": "The name applied to people who lived there",
+			"suggested": true
+		},
+		"government_type": {
+			"label": "Government type",
+			"example": "Parliamentary democracy",
+			"type": "line",
+			"description": "Type of government the region had"
+		},
+		"era": {
+			"label": "Historical era",
+			"example": "[[20th century]]",
+			"type": "unbalanced-wikitext"
+		},
+		"year_start": {
+			"label": "Year founded",
+			"description": "Year the subdivision was founded",
+			"type": "number"
+		},
+		"year_end": {
+			"label": "Year dissolved",
+			"description": "Year the subdivision was dissolved, abolished or other transition occurred",
+			"type": "number"
+		},
+		"event_start": {},
+		"date_start": {
+			"type": "date"
+		},
+		"event_end": {},
+		"date_end": {
+			"type": "date"
+		},
+		"event1": {},
+		"date_event1": {
+			"type": "date"
+		},
+		"event_pre": {},
+		"date_pre": {
+			"type": "date"
+		},
+		"event_post": {},
+		"date_post": {
+			"type": "date"
+		},
+		"p1": {},
+		"s1": {},
+		"flag_type": {
+			"label": "flag type",
+			"type": "line"
+		},
+		"symbol_type": {},
+		"image_map_caption": {},
+		"capital": {
+			"label": "Capital",
+			"description": "Settlement that served as the region's capital",
+			"example": "Jamestown",
+			"type": "line",
+			"suggested": true
+		},
+		"motto": {
+			"label": "regional motto",
+			"type": "line"
+		},
+		"anthem": {
+			"label": "regional anthem",
+			"type": "content"
+		},
+		"political_subdiv": {},
+		"today": {
+			"label": "Today part of",
+			"description": "Contemporary country/s the former subdivision is part of (with {{Flag}})",
+			"example": "{{Flag|People's Republic of China|name=China}}<br />{{flag|India}}",
+			"type": "line",
+			"suggested": true
+		},
+		"leader1": {
+			"type": "line"
+		},
+		"year_leader1": {
+			"type": "number"
+		},
+		"deputy1": {},
+		"year_deputy1": {
+			"type": "number"
+		},
+		"legislature": {
+			"label": "Legislature",
+			"example": "Name and link to the legislature of the former subdivsion",
+			"type": "string"
+		},
+		"house1": {},
+		"house2": {},
+		"footnotes": {},
+		"width": {},
+		"_noautocat": {},
+		"native_name_lang": {
+			"label": "native name's language",
+			"example": "French",
+			"type": "line"
+		},
+		"status_text": {
+			"type": "line"
+		},
+		"nation": {
+			"type": "line"
+		},
+		"subdivision": {},
+		"p5": {},
+		"flag_p1": {},
+		"border_p1": {},
+		"image_p1": {},
+		"p2": {},
+		"flag_p2": {},
+		"border_p2": {},
+		"image_p2": {},
+		"p3": {},
+		"flag_p3": {},
+		"border_p3": {},
+		"image_p3": {},
+		"p4": {},
+		"flag_p4": {},
+		"border_p4": {},
+		"image_p4": {},
+		"flag_p5": {},
+		"border_p5": {},
+		"image_p5": {},
+		"life_span": {},
+		"s8": {},
+		"flag_s1": {},
+		"border_s1": {},
+		"image_s1": {},
+		"s2": {},
+		"flag_s2": {},
+		"border_s2": {},
+		"image_s2": {},
+		"s3": {},
+		"flag_s3": {},
+		"border_s3": {},
+		"image_s3": {},
+		"s4": {},
+		"flag_s4": {},
+		"border_s4": {},
+		"image_s4": {},
+		"s5": {},
+		"flag_s5": {},
+		"border_s5": {},
+		"image_s5": {},
+		"s6": {},
+		"flag_s6": {},
+		"border_s6": {},
+		"image_s6": {},
+		"s7": {},
+		"flag_s7": {},
+		"border_s7": {},
+		"image_s7": {},
+		"flag_s8": {},
+		"border_s8": {},
+		"image_s8": {},
+		"image_flag": {
+			"type": "wiki-file-name"
+		},
+		"image_coat": {},
+		"flag_caption": {},
+		"flag": {
+			"type": "wiki-file-name"
+		},
+		"symbol": {},
+		"image_border": {},
+		"image_map": {},
+		"image_map_size": {},
+		"image_map2": {},
+		"image_map2_size": {},
+		"image_map2_caption": {},
+		"coordinates": {
+			"type": "content",
+			"description": "coordinates of the region, in {{coord}} format with display=inline,title"
+		},
+		"title_leader": {},
+		"title_deputy": {},
+		"leader2": {},
+		"leader3": {},
+		"year_leader2": {
+			"type": "number"
+		},
+		"leader4": {},
+		"year_leader3": {
+			"type": "number"
+		},
+		"leader5": {},
+		"year_leader4": {
+			"type": "number"
+		},
+		"leader6": {},
+		"year_leader5": {
+			"type": "number"
+		},
+		"year_leader6": {
+			"type": "number"
+		},
+		"deputy2": {},
+		"deputy3": {},
+		"year_deputy2": {
+			"type": "number"
+		},
+		"deputy4": {},
+		"year_deputy3": {
+			"type": "number"
+		},
+		"deputy5": {},
+		"year_deputy4": {
+			"type": "number"
+		},
+		"deputy6": {},
+		"year_deputy5": {
+			"type": "number"
+		},
+		"year_deputy6": {},
+		"type_house1": {},
+		"type_house2": {},
+		"year_pre": {
+			"type": "number"
+		},
+		"year_event1": {
+			"type": "number"
+		},
+		"event2": {},
+		"year_event2": {
+			"type": "number"
+		},
+		"date_event2": {
+			"type": "date"
+		},
+		"event3": {},
+		"year_event3": {
+			"type": "number"
+		},
+		"date_event3": {
+			"type": "date"
+		},
+		"event4": {},
+		"year_event4": {
+			"type": "number"
+		},
+		"date_event4": {
+			"type": "date"
+		},
+		"event5": {},
+		"year_event5": {
+			"type": "number"
+		},
+		"date_event5": {},
+		"year_post": {
+			"type": "number"
+		},
+		"stat_year1": {},
+		"stat_area1": {},
+		"stat_area2": {},
+		"stat_area3": {},
+		"stat_area4": {},
+		"stat_area5": {},
+		"ref_area1": {},
+		"stat_year2": {
+			"type": "number"
+		},
+		"stat_year3": {
+			"type": "number"
+		},
+		"stat_year4": {
+			"type": "number"
+		},
+		"stat_year5": {
+			"type": "number"
+		},
+		"stat_pop1": {},
+		"stat_pop2": {},
+		"stat_pop3": {},
+		"stat_pop4": {},
+		"stat_pop5": {},
+		"ref_pop1": {},
+		"pn1": {},
+		"sn1": {},
+		"p6": {},
+		"p7": {},
+		"p8": {},
+		"p9": {},
+		"p10": {},
+		"p11": {},
+		"p12": {},
+		"s9": {},
+		"s10": {},
+		"s11": {},
+		"s12": {},
+		"area1": {
+			"type": "number"
+		},
+		"population_estimate1": {
+			"type": "number"
+		},
+		"preceding_entity1": {},
+		"succeeding_entity1": {},
+		"child": {},
+		"nocat_wdimage": {}
+	}
+}
+</templatedata>
+{{collapse bottom}}
+
+<includeonly>{{sandbox other||
+<!--Categories below this line, please; interwikis at Wikidata-->
+[[Category:Country subdivision infobox templates|Former subdivision]]
+[[Category:WikiProject Former countries|Infobox Former Subdivision]]
+[[Category:Templates that add a tracking category]]
+
+}}</includeonly>

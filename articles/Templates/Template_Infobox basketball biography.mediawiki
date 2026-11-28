@@ -1,0 +1,230 @@
+{{infobox
+| child = {{Yesno|{{{embed|no}}}}}
+| bodyclass = vcard
+| bodystyle = width:25em
+
+| titleclass = fn summary
+| title    = {{#ifeq:{{Yesno|{{{embed|no}}}}}|yes|'''Basketball career'''|{{{name|<includeonly>{{PAGENAMEBASE}}</includeonly>}}}}}
+| titlestyle = {{#ifeq:{{Yesno|{{{embed|no}}}}}|yes||font-size: 125%}}
+
+| labelstyle  = text-align: left;
+
+| image    = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|sizedefault=frameless|upright={{{upright|1}}}|alt={{{alt|}}}|suppressplaceholder=yes}}
+| caption  = {{{caption|}}}
+
+| headerstyle = {{Infobox basketball biography/style|{{delink|{{{team|}}}}}|border=2.5}}
+| header1  = {{#if:{{{team|}}}
+   |{{#if:{{{number|}}}|No. {{{number}}}&#32;–&#32;}}{{delink|{{{team}}}}}}}
+
+| label2   = {{#if:{{{referee_start|}}}{{{career_position|}}}|Title|Position{{pluralize from text|{{{position|}}}|plural=s|parse_links=1}}}}
+|  data2   = {{#if:{{{team|}}}|{{{position|}}}}}
+| class2   = role
+
+| label3   = League
+|  data3   = {{#if:{{{team|}}}|{{{league|}}}}}
+
+| label4   = Conference
+|  data4   = {{#if:{{{team|}}}|{{#if:{{{league|}}}||{{{conference|}}}}}}}
+
+
+| header5  = {{#if:{{{birth_date|}}}{{{birth_place|}}}{{{death_date|}}}{{{death_place|}}}{{{nationality|}}}{{{height_ft|}}}{{{height_in|}}}{{{height_m|}}}{{{height_cm|}}}{{{height|}}}{{{weight_lbs|}}}{{{weight_lb|}}}{{{weight_kg|}}}{{{weight|}}}{{{college_class|}}}|Personal information}}
+
+| label6   = Born
+| data6    = {{br separated entries
+   |1={{#invoke:person date|birth}}
+   |2={{#if:{{{birth_place|}}}|<div class="birthplace">{{{birth_place|}}}</div>}}
+}}
+
+| label7   = Died
+| data7    = {{br separated entries
+  |1={{#invoke:person date|death}}
+  |2={{#if:{{{death_place|}}}|<div class="deathplace">{{{death_place|}}}</div>}}
+}}
+
+| label8   = Nationality
+|  data8   = {{{nationality|}}}{{#if: {{both|{{{nationality|}}}|{{{nationality_2|}}}}} |&#32;/&#32;}}{{{nationality_2|}}}
+
+| label9   = Listed height
+|  data9   = {{#if:{{{height_ft|}}}
+     |{{convert|{{{height_ft|0|}}}|ft|{{if empty|{{{height_in|}}}|0}}|in|m|2|abbr=on|order={{{height_order|}}}}}{{{height_footnote|}}}
+     |{{#if:{{{height_cm|}}}
+       |{{convert|{{if empty|{{{height_cm|}}}|0}}|cm|ftin|0|abbr=on|order={{{height_order|}}}}}{{{height_footnote|}}}
+       |{{#if:{{{height_m|}}}
+         |{{convert|{{if empty|{{{height_m|}}}|0}}|m|ftin|0|abbr=on|order={{{height_order|}}}}}{{{height_footnote|}}}
+         |{{#if:{{{height|}}}|{{Infobox person/height|{{{height}}}}}}}{{{height_footnote|}}}
+         }}
+       }}
+     }}
+
+| label10  = Listed weight
+|  data10  = {{#if:{{{weight_lbs|}}}{{{weight_lb|}}}
+     |{{convert|{{if empty|{{{weight_lbs|}}}|{{{weight_lb|}}}}}|lb|kg|0|abbr=on|order={{{weight_order|}}}}}{{{weight_footnote|}}}
+     |{{#if:{{{weight_kg|}}}
+       |{{convert|{{if empty|{{{weight_kg|}}}|0}}|kg|lb|0|abbr=on|order={{{weight_order|}}}}}{{{weight_footnote|}}}
+       |{{#if:{{{weight|}}}|{{Infobox person/weight|{{{weight}}}}}}}{{{weight_footnote|}}}
+       }}
+     }}
+
+| header12 = {{#if:{{{highschool|}}}{{{high_school|}}}{{{high school|}}}{{{college|}}}{{{pro_club|}}}{{{draftyear|}}}{{{draft_year|}}}{{{draftteam|}}}{{{draft_team|}}}{{{draftyearpba|}}}{{{draft_year_pba|}}}{{{draftpba|}}}{{{draft_pba|}}}{{{debutyear|}}}{{{career_start|}}}{{{draft_year|}}}|Career information}}
+
+| label13  = High school
+|  data13  = {{if empty|{{{highschool|}}}|{{{high_school|}}}|{{{high school|}}}}}
+| class13= plainlist
+
+| label14  = College
+|  data14  = {{{college|}}}
+| class14= plainlist
+
+| label15  = Pre-draft club
+|  data15  = {{{pro_club|}}}
+
+| label16  = [[{{if empty|{{{draft_league|}}}|NBA}} draft]]
+|  data16  = {{#if:{{{draftyear|}}}{{{draft_year|}}}|[[{{if empty|{{{draftyear|}}}|{{{draft_year}}}}} {{if empty|{{{draft_league|}}}|NBA}} draft|{{if empty|{{{draftyear|}}}|{{{draft_year}}}}}]]<nowiki>:</nowiki> {{#if:{{{draft|}}}|{{{draft}}}| {{#ifexpr:{{str find|{{lc:{{if empty|{{{draftpick|}}}|{{{draft_pick}}}}}}}|territorial}} > 0|{{if empty|{{{draftpick|}}}|{{{draft_pick}}}}}|{{#switch:{{lc:{{if empty|{{{draftround|}}}|{{{draft_round|}}}}}}}||undrafted|[[undrafted]]=[[undrafted]]|{{#iferror:{{#ifexpr:{{if empty|{{{draftround|}}}|{{{draft_round}}}}} > 0}}|{{if empty|{{{draftround|}}}|{{{draft_round}}}}} round|{{Ordinal|{{if empty|{{{draftround|}}}|{{{draft_round}}}<!--end if empty-->}}<!--end ordinal-->}}  round<!--end iferror-->}}<!--end switch-->}}{{#if:{{{draftpick|}}}{{{draft_pick|}}}|{{#iferror:{{#ifexpr:{{if empty|{{{draftpick|}}}|{{{draft_pick}}}}} > 0}}|, {{if empty|{{{draftpick|}}}|{{{draft_pick}}}}}|{{#ifeq:{{if empty|{{{draftpick|}}}|{{{draft_pick}}}}}|1|{{#if:{{{draft_league|}}}|, {{#switch:{{{draft_league}}}|WNBA=[[List of first overall WNBA draft picks|1st overall pick]]|NBA=[[List of first overall NBA draft picks|1st overall pick]]|1st overall pick<!--end switch-->}}|, [[List of first overall NBA draft picks|1st overall pick]]}}<!--end if draft_league-->|, {{Ordinal|{{if empty|{{{draftpick|}}}|{{{draft_pick}}}}}<!--end ordinal-->}} overall pick<!--end ifeq-->}}<!--end iferror-->}}<!--end if draft_pick-->}}<!--end ifexpr-->}}<!--end if draft-->}} }}
+
+| label17  = Drafted by
+|  data17  = {{if empty|{{{draftteam|}}}|{{{draft_team|}}}}}
+
+| label18  = [[PBA draft]]
+|  data18  = {{#if:{{{draftyearpba|}}}{{{draft_year_pba|}}}|{{#ifexpr:{{if empty|{{{draftyearpba|}}}|{{{draft_year_pba}}}}}>=1985|[[{{if empty|{{{draftyearpba|}}}|{{{draft_year_pba}}}}} PBA draft|{{if empty|{{{draftyearpba|}}}|{{{draft_year_pba}}}}}]]<nowiki>:</nowiki> |{{if empty|{{{draftyearpba|}}}|{{{draft_year_pba}}}}}}} {{#if:{{{draftpba|}}}{{{draft_pba|}}}|{{if empty|{{{draftpba|}}}|{{{draft_pba}}}}} | {{#switch:{{lc:{{if empty|{{{draftroundpba|}}}|{{{draft_round_pba|}}}}}}}|=|undrafted|[[undrafted]]=[[undrafted]]|{{#iferror:{{#ifexpr:{{if empty|{{{draftroundpba|}}}|{{{draft_round_pba}}}}} > 0}}|{{if empty|{{{draftroundpba|}}}|{{{draft_round_pba}}}}}|{{Ordinal|{{if empty|{{{draftroundpba|}}}|{{{draft_round_pba}}}<!--end if empty-->}}<!--end ordinal-->}}<!--end switch-->}} round<!--end iferror-->}}{{#if:{{{draftpickpba|}}}{{{draft_pick_pba|}}}|{{#iferror:{{#ifexpr:{{if empty|{{{draftpickpba|}}}|{{{draft_pick_pba}}}}} > 0}}|{{if empty|{{{draftpickpba|}}}|, {{{draft_pick_pba}}}}}|, {{Ordinal|{{if empty|{{{draftpickpba|}}}|{{{draft_pick_pba}}}}}<!--end ordinal-->}} overall pick<!--end iferror-->}}<!--end if draft_pick_pba-->}}<!--end if draft_pba-->}} }}
+
+| label19  = Drafted by
+|  data19  = {{if empty|{{{draftteampba|}}}{{{draft_team_pba|}}}}}
+
+| label21  = Playing career
+|  data21  = {{#if:{{{debutyear|}}}{{{career_start|}}}|{{if empty|{{{debutyear|}}}|{{{career_start|}}}}}–{{if empty|{{{finalyear|}}}|{{{career_end|}}}|present}} }}
+
+| label23  = Position{{pluralize from text|{{{career_position|}}}|plural=s}}
+|  data23  = {{if empty|{{{career_position|}}}|{{#if:{{{team|}}}||{{{position|}}}}}}}
+
+| label24  = Number
+|  data24  = {{if empty|{{{career_number|}}}|{{#if:{{{team|}}}||{{{number|}}}}}}}
+
+| label25  = Coaching career
+|  data25  = {{#if:{{{coach_start|}}}|{{{coach_start}}}–{{if empty|{{{coach_end|}}}|present}} }}
+
+| label26  = Officiating career
+|  data26  = {{#if:{{{referee_start|}}}|{{{referee_start}}}–{{if empty|{{{referee_end|}}}|present}} }}
+
+| header27 = {{#if:{{{years1|}}}{{{cyears1|}}}{{{team1|}}}{{{cteam1|}}}
+ |{{#invoke:sports career|main
+   | title = Career history
+   | pheader = {{#if:{{{cyears1|}}}{{{cteam1|}}}|{{center|Playing}}}}
+   | cheader = {{center|Coaching}}
+   | pmax = 40 | pmaxcat = {{main other|[[Category:Pages using infobox basketball biography with long career|P]]}}
+   | cmax = 30 | cmaxcat = {{main other|[[Category:Pages using infobox basketball biography with long career|C]]}}
+   }}
+ }}
+
+| header28 = {{#if:{{{awards|}}}{{{highlights|}}}
+ |{{Infobox|child = yes
+   | decat   = yes <!-- remove from template:infobox tracking categories -->
+   | datastyle = text-align: left;
+   | title     = Career highlights
+
+   |  data1= {{if empty|{{{awards|}}}|{{{highlights|}}}}}
+
+   }}
+ }}
+
+| header29 = {{#if:{{both|{{{stat1label|}}}|{{{career_end|}}}{{{finalyear|}}}}}
+ |{{Infobox|child = yes
+   | decat   = yes <!-- remove from template:infobox tracking categories -->
+   | labelstyle = text-align: right; line-height: 1.2em
+   | datastyle  = line-height: 1.2em
+   | title      = Career {{{stats_league|}}} {{#if:{{both|{{{cstats_league1|}}}|{{{coach_end|}}}}}|playing}} statistics
+
+   | label1 = {{{stat1label}}}
+   |  data1 = {{#if:{{{stat1label|}}}|{{{stat1value|}}} }}
+   | label2 = {{{stat2label}}}
+   |  data2 = {{#if:{{{stat2label|}}}|{{{stat2value|}}} }}
+   | label3 = {{{stat3label}}}
+   |  data3 = {{#if:{{{stat3label|}}}|{{{stat3value|}}} }}
+   }}
+ }}
+
+|  data30  = {{#if:{{{nbanew|}}}{{#property:P3647}}
+  |{{#if:{{{nbanew|}}}
+       | '''[https://www.nba.com/player/{{{nbanew}}} Stats] at NBA.com'''
+       | '''[https://www.nba.com/player/{{#property:P3647}} Stats] at NBA.com'''{{EditAtWikidata|nbsp=y|pid=P3647}}
+    }}}}
+
+|  data31  = {{#if:{{{wnba_profile|}}}|'''[https://www.wnba.com/player/{{#invoke:String|replace|source={{lc:{{{wnba_profile}}}}}|pattern=_ |replace=-}} Stats] at WNBA.com'''}}
+
+|  data32  = {{#if:{{{bbr|}}}|'''[https://www.basketball-reference.com/players/{{#if:{{{letter|}}}|{{{letter}}}|{{Str left|{{{bbr}}}|1}}}}/{{{bbr}}}.html Stats] at [[Basketball Reference]]'''
+   | {{#if:{{#property:P2685}}|'''[https://www.basketball-reference.com/players/{{#property:P2685}}.html Stats] at [[Basketball Reference]]'''{{EditAtWikidata|nbsp=y|pid=P2685}}
+       }}
+   }}
+
+|  data33  = {{#if:{{{bbr_wnba|}}}|'''[https://www.basketball-reference.com/wnba/players/{{#if:{{{letter|}}}|{{{letter}}}|{{Str left|{{{bbr_wnba}}}|1}}}}/{{{bbr_wnba}}}.html Stats] at [[Basketball Reference]]'''
+   | {{#if:{{#property:P4561}}|'''[https://www.basketball-reference.com/wnba/players/{{#property:P4561}}.html Stats] at [[Basketball Reference]]'''{{EditAtWikidata|nbsp=y|pid=P4561}}
+      }}
+   }}
+
+| header34 = {{#if:{{both|{{{cstats_league1|}}}|{{{coach_end|}}}}}
+ |{{Infobox|child = yes
+   | decat   = yes <!-- remove from template:infobox tracking categories -->
+   | labelstyle = text-align: right; line-height: 1.2em
+   | datastyle  = line-height: 1.2em
+   | title      = Career coaching record
+
+   | label1 = {{{cstats_league1}}}
+   |  data1 = {{#if:{{{cstats_league1|}}}|{{Winning percentage|{{#if:{{{cwin1|}}}|{{{cwin1}}}|0}}|{{#if:{{{closs1|}}}|{{{closs1}}}|0}}|record=y}}}}
+   | label2 = {{{cstats_league2}}}
+   |  data2 = {{#if:{{{cstats_league2|}}}|{{Winning percentage|{{#if:{{{cwin2|}}}|{{{cwin2}}}|0}}|{{#if:{{{closs2|}}}|{{{closs2}}}|0}}|record=y}}}}
+   | label3 = {{{cstats_league3}}}
+   |  data3 = {{#if:{{{cstats_league3|}}}|{{Winning percentage|{{#if:{{{cwin3|}}}|{{{cwin3}}}|0}}|{{#if:{{{closs3|}}}|{{{closs3}}}|0}}|record=y}}}}
+   | label4 = {{{cstats_league4}}}
+   |  data4 = {{#if:{{{cstats_league4|}}}|{{Winning percentage|{{#if:{{{cwin4|}}}|{{{cwin4}}}|0}}|{{#if:{{{closs4|}}}|{{{closs4}}}|0}}|record=y}}}}
+   | label5 = {{{cstats_league5}}}
+   |  data5 = {{#if:{{{cstats_league5|}}}|{{Winning percentage|{{#if:{{{cwin5|}}}|{{{cwin5}}}|0}}|{{#if:{{{closs5|}}}|{{{closs5}}}|0}}|record=y}}}}
+   |  data6 = {{#if:{{{bbr_coach|}}}
+  | '''[https://www.basketball-reference.com/coaches/{{{bbr_coach}}}.html Record] at [[Basketball Reference]]'''
+  | {{#if:{{#property:P4718}} | '''[https://www.basketball-reference.com/coaches/{{#property:P4718}}.html Record] at [[Basketball Reference]]'''{{EditAtWikidata|nbsp=y|pid=P4718}}}}}}
+   }}
+ }}
+
+|  data35  = {{#if:{{{HOF|}}}{{{HOF_player|}}}{{{HOF_coach|}}}{{{WBHOF|}}}{{{womensHOF|}}}{{#property:P4410}}{{{FIBA_HOF_player|}}}{{{FIBA_HOF_coach|}}}{{{FIBA_HOF_official|}}}{{{CBBASKHOF_year|}}}
+ |{{infobox|child=yes
+   | datastyle = font-weight:bold; background-color: #DCDCDC !important; color:inherit;
+   |  data1= {{#if:{{{HOF|}}}|[http://www.hoophall.com/hall-of-famers/{{{HOF}}} Basketball Hall of Fame]}}
+   |  data2= {{#if:{{{HOF_player|}}}|[http://www.hoophall.com/hall-of-famers/{{{HOF_player}}} Basketball Hall of Fame]{{#if:{{{HOF_coach|}}}|{{space}}(playing)|}}}}
+   |  data3= {{#if:{{{HOF_coach|}}}|[http://www.hoophall.com/hall-of-famers/{{{HOF_coach}}} Basketball Hall of Fame]{{#if:{{{HOF_player|}}}|{{space}}(coaching)|}}}}
+   |  data4= {{#if:{{{WBHOF|}}}{{{womensHOF|}}}{{#property:P4410}}|[https://www.wbhof.com/member/{{if empty|{{{WBHOF|}}}|{{{womensHOF|}}}|{{Wikidata|property|raw|P4410}}}}/ Women's Basketball Hall of Fame]}}
+   |  data5= {{#if:{{{FIBA_HOF_player|}}}|[https://www.fiba.basketball/hall-of-fame/{{{FIBA_HOF_player}}} FIBA Hall of Fame]{{#if:{{{FIBA_HOF_coach|}}}{{{FIBA_HOF_official|}}}|{{space}}(playing)|}}}}
+   |  data6= {{#if:{{{FIBA_HOF_coach|}}}|[https://www.fiba.basketball/hall-of-fame/{{{FIBA_HOF_coach}}} FIBA Hall of Fame]{{#if:{{{FIBA_HOF_player|}}}{{{FIBA_HOF_official|}}}|{{space}}(coaching)|}}}}
+   |  data7= {{#if:{{{FIBA_HOF_official|}}}|[https://www.fiba.basketball/hall-of-fame/{{{FIBA_HOF_official}}} FIBA Hall of Fame]{{#if:{{{FIBA_HOF_player|}}}{{{FIBA_HOF_coach|}}}|{{space}}(official)|}}}}
+   |  data8= {{#if:{{{CBBASKHOF_year|}}}|[[Collegiate Basketball Hall of Fame]]}}
+   }}
+ }}
+
+| header60     = {{#if: {{{module|}}} |Other information}}
+| data61       = {{{module|}}}
+
+| below = {{#if:{{{medal_templates|}}}{{{medaltemplates|}}}|{{Infobox medal templates
+   | title      = '''Medals'''
+   | titlestyle = background-color: #DCDCDC !important; color: #000000 !important; 
+   | medals     = {{if empty|{{{medal_templates|}}}|{{{medaltemplates|}}}}}
+   | expand     = {{if empty|{{{medal_templates-expand|}}}|{{{medaltemplates-expand|}}}|{{#ifeq:{{lc:{{{show-medals}}}}}|no||yes}}}}
+   }}
+ }}
+
+}}{{main other|1={{#invoke:Check for unknown parameters|check|unknown={{user other||[[Category:Pages using infobox basketball biography with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview = Page using [[Template:Infobox basketball biography]] with unknown parameter "_VALUE_"|ignoreblank=y
+| regexp1 = years[%d][%d]* | regexp2 = team[%d][%d]* | regexp3 = cyears[%d][%d]* | regexp4 = cteam[%d][%d]*
+| embed| name| image| image_size |upright | width| alt| caption| team| number| position| league| conference| birth_date| birth_place| nationality| death_date| death_place| height_ft| height_in| height_m| height_cm| weight_lbs| weight_lb| weight_kg| college_class| nationality_2| height_order| height_footnote| height| weight_order| weight_footnote| weight| highschool| high_school| high school| college| pro_club| draftyear| draft_year| draftteam| draft_team| draftyearpba| draft_year_pba| draftpba| draft_pba| debutyear| career_start| draft_league| draft| draftpick| draft_pick| draftround| draft_round| draftroundpba| draft_round_pba| draftpickpba| draft_pick_pba| draftteampba| draft_team_pba| finalyear| career_end| career_position| career_number| coach_start| coach_end| referee_start| referee_end| awards| highlights| stat1label| stats_league| stat1value| stat2label| stat2value| stat3label| stat3value| nbanew| wnba_profile| bbr | bbr_coach| letter| bbr_wnba| cstats_league1| cwin1| closs1| cstats_league2| cwin2| closs2| cstats_league3| cwin3| closs3| cstats_league4| cwin4| closs4| cstats_league5| cwin5| closs5| HOF| HOF_player| HOF_coach| WBHOF| womensHOF| FIBA_HOF_coach| FIBA_HOF_player| FIBA_HOF_official| CBBASKHOF_year| medal_templates| medaltemplates| medal_templates-expand| medaltemplates-expand| show-medals |module}}<!--
+
+*** Compatibility with {{infobox basketball player}} as part of a merge ***
+
+*** Tracking linked teams which inhibit auto coloring ***
+
+-->{{#if:{{{team|}}}|{{#ifexpr:{{#ifeq:{{str left|{{{team}}}|2}}|{{str left|[[link]]|2}}|1|0}}+{{#ifeq:{{str left|{{{team}}}|2}}|{{str left|'''[[link]]'''|2}}|1|0}}|{{#if:{{Infobox_basketball_biography/team_parameter_linked}}}} }} }}<!--
+
+*** Tracking if HOF, HOF_player, and HOF_coach are the same
+-->{{#switch:1
+ | {{#if:{{{HOF|}}}|{{#ifeq:{{{HOF}}}|{{{HOF_player|b}}}|1|0}}}}
+ | {{#if:{{{HOF|}}}|{{#ifeq:{{{HOF}}}|{{{HOF_coach|b}}}|1|0}}}}
+ | {{#if:{{{HOF_player|}}}|{{#ifeq:{{{HOF_player}}}|{{{HOF_coach|b}}}|1|0}}}} = [[Category:Pages using infobox basketball biography with duplicate hall of fame parameters]]
+}}
+}}<noinclude>
+<!-- Place category links on the /doc page; language links go to Wikidata, thank you! -->
+{{documentation}}
+</noinclude>

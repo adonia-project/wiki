@@ -1,0 +1,10 @@
+{{Hatnote|{{{altphrase|Further information}}}: {{#if:{{{1|}}} |<!--then:-->{{{1}}} |<!--
+else:--><includeonly>{{Error|The {{tl|Further}} template requires at least one article name}}</includeonly>
+}}{{#if:{{{2|}}}|{{#if:{{{3|}}}|, |&#32;and }} {{{2}}}
+}}{{#if:{{{3|}}}|{{#if:{{{4|}}}|, |, and }} {{{3}}}
+}}{{#if:{{{4|}}}|{{#if:{{{5|}}}|, |, and }} {{{4}}}
+}}{{#if:{{{5|}}}|, and {{{5}}}
+}}{{#if:{{{6|}}}| — '''<br/>{{Error|The {{tl|Further}} template supports only five arguments}}
+}}}}<noinclude>
+{{documentation}}
+</noinclude>

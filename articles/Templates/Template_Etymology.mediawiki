@@ -1,0 +1,7 @@
+<noinclude>{{pp-vandalism|small=yes}}</noinclude><includeonly><!--
+-->{{#if:{{{1|}}}{{{2|}}}|from<!--
+	-->{{#invoke:for batched parameters|main|3|, |<nowiki>{{#if:{{{1|}}}|&#32;{{etymology/lang|1={{{1}}}}}}}{{#if:{{{2|}}}|&#32;'' {{{2}}}''}}{{#if:{{{3|}}}|&nbsp;{{gloss|1={{{3}}}}}}}</nowiki>|conjunction=&#32;and}}<!--
+-->|{{error|{{[[Template:Etymology#Examples|etymology]]}} requires 1st or 2nd parameter in each triplet!}}}}<!--
+--></includeonly><noinclude>
+{{documentation}}
+</noinclude>

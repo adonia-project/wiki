@@ -1,0 +1,144 @@
+{{Documentation subpage}}
+{{High-use}}
+{{tsh|win percentage|winpct|winperc}}
+
+=== Usage ===
+This template calculates and displays the winning percentage for sports teams given three parameters: wins, losses and ties. Those three parameters are unnamed.
+
+<syntaxhighlight lang="wikitext">{{Winning percentage|<wins>|<losses>|<ties>}}</syntaxhighlight>
+
+Wins and losses are required; ties are optional. 
+
+The result is displayed as a decimal point followed by three digits, as is standard in sports standings. Including <code>|leading_zero=y</code> will add a leading 0 before the period (.), while adding <code>|record=y</code> will show the record followed by the winning percentage.
+
+In scenarios where ties are not regarded as half a win, using <code>|ignore_ties=y</code> will omit ties and equate the winning percentage exactly as wins divided by the total number of games/matches played (i.e. wins plus draws plus losses).
+
+{| class="wikitable"
+! Code
+! Result
+! Explanation
+! Calculation
+|-
+| <syntaxhighlight lang="wikitext" inline>{{Winning percentage|30|20}}</syntaxhighlight>
+| {{Winning percentage|30|20}}
+| <win> / <total>
+| .600 = 30 / (30+20)
+|-
+| <syntaxhighlight lang="wikitext" inline>{{Winning percentage|30|20|50}}</syntaxhighlight>
+| {{Winning percentage|30|20|50}}
+| (<win> + (<ties>/2)) / <total> 
+| .550 = (30+(50/2)) / (30+20+50)
+|-
+| <syntaxhighlight lang="wikitext" inline>{{Winning percentage|30|20|50|ignore_ties=y}}</syntaxhighlight>
+| {{Winning percentage|30|20|50|ignore_ties=y}}
+| <win> / <total-without-ties>
+| .300 = 30 / (30 + 20 + 50)
+|-
+| <syntaxhighlight lang="wikitext" inline>{{Winning percentage|100|50|record=y}}</syntaxhighlight>
+| {{Winning percentage|100|50|record=y}}
+| Showing records along with calculated percentage
+|
+|-
+| <syntaxhighlight lang="wikitext" inline>{{Winning percentage|100|50|3|leading_zero=y|record=y}}</syntaxhighlight>
+| {{Winning percentage|100|50|3|leading_zero=y|record=y}}
+| showing records and percentage with leading zero
+|
+|-
+| <syntaxhighlight lang="wikitext" inline>{{Winning percentage|100|50|leading_zero=y}}</syntaxhighlight>
+| {{Winning percentage|100|50|leading_zero=y}}
+| show percentage with leading zero
+|
+|-
+| <syntaxhighlight lang="wikitext" inline>{{Winning percentage|100|0}}</syntaxhighlight>
+| {{Winning percentage|100|0}}
+| 100% winning
+|
+|-
+| <syntaxhighlight lang="wikitext" inline>{{Winning percentage|0|4}}</syntaxhighlight>
+| {{Winning percentage|0|4}}
+| 0% winning
+|
+|-
+| <syntaxhighlight lang="wikitext" inline>{{Winning percentage|0|0}}</syntaxhighlight>
+| {{Winning percentage|0|0}}
+| No match played, so a percentage is [[division by zero|not mathematically possible]]
+|
+|}
+
+=== Aliases ===
+*{{tl|winpct}}
+*{{tl|winperc}}
+
+==TemplateData==
+{{TemplateData header}}
+
+<templatedata>
+{
+	"params": {
+		"1": {
+			"label": "Wins",
+			"description": "The number of wins to show.",
+			"example": "50",
+			"type": "number",
+			"required": true
+		},
+		"2": {
+			"label": "Losses",
+			"description": "The amount of losses to show",
+			"example": "50",
+			"type": "number",
+			"required": true
+		},
+		"3": {
+			"label": "Ties",
+			"description": "The amount of ties to show.",
+			"example": "50",
+			"type": "number"
+		},
+		"record": {
+			"label": "Record",
+			"description": "Shows records along with calculated percentage",
+			"type": "string",
+			"suggestedvalues": [
+				"y"
+			]
+		},
+		"leading_zero": {
+			"label": "Leading Zero",
+			"description": "Whether to show a leading zero in the record.",
+			"type": "string",
+			"suggestedvalues": [
+				"y"
+			]
+		},
+		"ignore_ties": {
+			"label": "Ignore Ties",
+			"description": "In scenarios where ties are not regarded as half a win, enabling this will omit ties and equate the winning percentage exactly as wins divided by the total number of games/matches played (i.e. wins plus draws plus losses).  ",
+			"type": "string",
+			"suggestedvalues": [
+				"y"
+			]
+		}
+	},
+	"description": "This template calculates and displays the winning percentage for sports teams given three parameters: wins, losses and ties. Those three parameters are unnamed.",
+	"paramOrder": [
+		"1",
+		"2",
+		"3",
+		"record",
+		"leading_zero",
+		"ignore_ties"
+	]
+}
+</templatedata>
+
+==See also==
+* {{tl|Win-loss record}}
+* {{tl|Wins-losses-pct in table}}
+* {{tl|Percentage}}
+
+<includeonly>{{Sandbox other||
+[[Category:Mathematical function templates]]
+[[Category:Sports statistics templates]]
+
+}}</includeonly>

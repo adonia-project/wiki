@@ -1,0 +1,172 @@
+{{Documentation subpage}}
+{{Template shortcut|Langnf}}
+{{Lua|Module:Language with name/for}}
+This template, {{tlb|nolink=yes|plaincode=on|Language with name/for}} (or its alias {{tlb|nolink=yes|plaincode=on|Langnf}}), provides a parenthetical translation into English for non-English text, prefixed with the name of the source language (optionally) linked to the article for that language.
+{{TOCright}}
+
+== Usage ==
+=== Parameters ===
+{{Template link expanded with italic|Language with name/for|<language tag>|<non-English text>|<English equivalent>}}
+
+''(Any empty parameters will cause an error, except for the first one when {{Para|lang-name}} is defined.)''
+
+This template requires three unnamed/positional (or numbered as {{Para|1}}, {{Para|2}} and {{Para|3}}) parameters…
+# the ISO 639 or IETF language tag of the <code>{{Var|<non-English text>}}</code> (the second parameter, or {{Para|2}}); see {{Section link|#Absent language tag}} below.
+# <code>{{Var|<non-English text>}}</code> – {{Template link general|Lang}} will apply proper HTML markup for this text using the language tag specified in the first parameter ({{Para|1}}).
+# the English equivalent of <code>{{Var|<non-English text>}}</code>; do not include quotation marks, those are automatically provided by the template.
+
+…and accepts many more named parameters.
+* {{Para|term1}} – an alias for the third parameter (<code>{{Var|<English equivalent>}}</code>).
+* {{Para|term2}}<code style="background: transparent; color: inherit; border: none;">..</code>{{Para|term{{Var|N}}}} – additional 'or'-like translations, each wrapped in single quotes and separated by a spaced [[Slash (punctuation)|solidus]] ({{Code| / }}).
+* {{Para|lang-name|{{Var|<label>}}}} – display <code>{{Var|<label>}}</code> for cases where no ISO 639 language tag exists and the first parameter (<code>{{Var|<language tag>}}</code>) is empty (see {{Section link|#Absent language tag}}).
+* {{Para|italic-term|yes}} – italicize the third parameter (<code>{{Var|<English equivalent>}}</code>) and any {{Para|term{{Var|#}}}} parameters; useful for multi-term translations which all require italics.
+* {{Para|break|yes}} – insert a line break (HTML {{Tag|br|s}} tag) between the language name and the non-English text.
+* {{Para|paren|none/left}}:
+** If {{Code|none}}, omit both parentheses that would enclose <code>{{Var|<language name>}} for {{Var|<English equivalent>}}</code>.
+** If {{Code|left}}, output only the opening parenthesis that precedes <code>{{Var|<language name>}} for {{Var|<English equivalent>}}</code> and omit the closing one that should follow it; allows the translation to be modified by what comes after it, relying on the editor to supply the missing punctuation needed to complete the parenthetical.
+
+This template also accepts all parameters supported by {{Template link general|Lang}}, except for {{Para|code}} and {{Para|text}}.
+
+=== Examples ===
+Basic use:
+: {{Template link expanded|Language with name/for|es|Casa|house}}
+:: {{Language with name/for|es|Casa|house}}
+Using {{Para|lang-name|Massachusett}}:
+: {{Template link expanded|Language with name/for|&NoBreak;|kuncannowet|breast|lang-name=Massachusett}} – note the empty first parameter
+:: {{Language with name/for||kuncannowet|breast|lang-name=Massachusett}}
+Using {{Para|break|yes}}:
+: {{Template link expanded|Language with name/for|es|Casa|house|break{{=}}yes}}
+:: {{Language with name/for|es|Casa|house|break=yes}}
+Using {{Para|paren|none}}:
+: {{Template link expanded|Language with name/for|es|Casa|house|paren{{=}}none}}
+:: {{Language with name/for|es|Casa|house|paren=none}}
+Using {{Para|paren|left}}:
+: <code>&lbrace;{[[Template:Language with name/for|Language with name/for]]|fr|&apos;&apos;'L'Aurore'&apos;&apos;|The Dawn|paren=left}&rbrace;; &lbrace;{[[Template:IPA|IPA]]|fr|loʁɔʁ|IPA}&rbrace;)</code>
+:: {{Language with name/for|fr|'''L'Aurore'''|The Dawn|paren=left}}; {{IPA|fr|loʁɔʁ|IPA}})
+
+Using {{Para|term1|house}}, {{Para|term2|hut}}, {{Para|term3|mansion}} and {{Para|italic-term|yes}}:
+: {{Template link expanded|Language with name/for|es|Casa|term1{{=}}house|term2{{=}}hut|term3{{=}}mansion|italic-term{{=}}yes}}
+:: {{Language with name/for|es|Casa|term1=house|term2=hut|term3=mansion|italic-term=yes}}
+
+=== Absent language tag ===
+When there is an ISO 639 language tag for the non-English text's language, {{em|always}} use that tag; do not use {{Para|lang-name}}. Only in cases where there is no valid ISO 639 language tag for the non-English text should you use {{Para|lang-name}} to supply the displayed language name. This template applies proper HTML markup to the non-English text when given a proper language tag, but when the language name is provided by {{Para|lang-name}}, it resorts to setting the HTML {{Code|1=lang="mis"}} attribute—indicating an uncoded language—which offers no useful information to the reader or Wikipedia's infrastructure (a suboptimal result).
+
+Whenever possible, do this…
+: {{Template link expanded|Language with name/for|es|Casa|house}}
+:: {{Xt|{{Language with name/for|es|Casa|house}}}}
+::: {{Code|{{Language with name/for|es|Casa|house}}}}
+…instead of this
+: {{Template link expanded|Language with name/for|&NoBreak;|Casa|house|lang-name{{=}}Spanish}}
+:: {{!Xt|{{Language with name/for||Casa|house|lang-name=Spanish}}}}
+::: {{Code|{{Language with name/for||Casa|house|lang-name=Spanish}}}}
+
+== TemplateData ==
+{{TemplateData header}}
+<templatedata>{
+	"description": "Provides a parenthetical translation into English for non-English text",
+	"format": "inline",
+	"paramOrder": [
+		"1",
+		"2",
+		"3",
+		"lang-name",
+		"italic-term",
+		"break",
+		"paren",
+		"term2",
+		"term3",
+		"term4",
+		"term5"
+	],
+	"params": {
+		"1": {
+			"label": "Language code",
+			"type": "line",
+			"description": "An ISO 639 or IETF language tag representing the language of the non-English text",
+			"example": "la",
+			"required": true
+		},
+		"2": {
+			"label": "Source text",
+			"type": "string",
+			"description": "The non-English text to be translated; wiki markup is permitted.",
+			"example": "Nolite vos spuriis commolendis.",
+			"required": true
+		},
+		"3": {
+			"label": "English translation",
+			"type": "string",
+			"description": "English text representing the equivalent of the source text; do not wrap with quotation marks.",
+			"aliases": [
+				"term1"
+			],
+			"example": "Don't let the bastards grind you down.",
+			"required": true
+		},
+		"lang-name": {
+			"label": "Source language label",
+			"type": "line",
+			"description": "If there is not an appropriate ISO 639 or IETF language tag for the source text, supply an appropriate language label here, may be wikilinked",
+			"example": "Latin"
+		},
+		"italic-term": {
+			"label": "Italicize translations",
+			"type": "boolean",
+			"description": "Show all supplied English translations (the third parameter and any named term#) in italic text",
+			"example": "yes"
+		},
+		"break": {
+			"label": "Line break after label",
+			"type": "boolean",
+			"description": "Insert a line break after the label identifying the source language, causing the non-English text to be repositioned beneath the language label instead of to the right of it",
+			"example": "yes"
+		},
+		"paren": {
+			"label": "Omit parentheses",
+			"type": "line",
+			"description": "Omit both parentheses (when set to 'none') that wrap the English translation(s) and the 'in English' identifier, or only the right one (when set to 'left')",
+			"suggestedvalues": [
+				"none",
+				"left"
+			]
+		},
+		"term2": {
+			"label": "Alternate translation 1",
+			"type": "string",
+			"description": "Another English equivalent for the source text, shown quoted like the first and separated by a spaced solidus (slash)",
+			"example": "Don't let those of illegitimate birth diminish your resolve."
+		},
+		"term3": {
+			"label": "Alternate translation 2",
+			"type": "string",
+			"description": "Another English equivalent for the source text, shown quoted like the others and separated by a spaced solidus (slash)",
+			"example": "Don't let anyone born to an unknown father break your spirit."
+		},
+		"term4": {
+			"label": "Alternate translation 3",
+			"type": "string",
+			"description": "Another English equivalent for the source text, shown quoted like the others and separated by a spaced solidus (slash)",
+			"example": "Don't let people of no worth affect you as though they had some."
+		},
+		"term5": {
+			"label": "Alternate translation 4",
+			"type": "string",
+			"description": "Another English equivalent for the source text, shown quoted like the others and separated by a spaced solidus (slash)",
+			"example": "Don't let liars determine your truth."
+		}
+	}
+}</templatedata>
+
+== Errors ==
+This template detects errors and adds articles that have them to {{Category link with count|Language with name/for errors}} while emitting one or more of the following messages to editors of those pages:
+* {{Color|#d33|missing language tag or language name}} – this template requires either a valid ISO 630 or IETF language tag as the first unnamed/positional parameter (<code style="background: transparent; color: inherit; border: none;">&lbrace;&lbrace;{1}&rbrace;&rbrace;</code> or {{Para|1}}) or that the {{Para|lang-name}} parameter is defined. To resolve this error, provide an appropriate language tag as the first parameter or verify that the existing one is valid, otherwise define {{Para|lang-name}} with an appropriate language name as its value; see {{Section link|#Parameters}} and {{Section link|#Absent language tag}} for the specific requirements.
+* {{Color|#d33|only one of <code style="background: transparent; border: none;">&lbrace;&lbrace;{1}&rbrace;&rbrace;</code> and {{Para|lang-name}} allowed}} – since {{Para|lang-name}} overrides any value of the first parameter (<code style="background: transparent; color: inherit; border: none;">&lbrace;&lbrace;{1}&rbrace;&rbrace;</code>), only one of these is allowed; keep the most appropriate one and remove the other. See {{Section link|#Absent language tag}} for more guidance.
+* {{Color|#d33|missing English translation}} – an English-language translation of the non-English text is required, either as the value of the third unnamed/positional parameter (<code style="background: transparent; color: inherit; border: none;">&lbrace;&lbrace;{3}&rbrace;&rbrace;</code>), {{Para|3}} or {{Para|term1}}.
+
+== See also ==
+* {{Template link general|Lang}}
+* {{Template link general|Langx}}, the {{Template link general|nolink=on|Lang}} template's complementary inverse
+
+<includeonly>{{Sandbox other||<!-- Please place category links below this line and interwiki links at Wikidata; thank you. -->
+[[Category:Wikipedia multilingual support templates]]
+}}</includeonly>

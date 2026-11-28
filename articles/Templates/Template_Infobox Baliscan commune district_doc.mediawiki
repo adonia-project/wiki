@@ -1,0 +1,85 @@
+{{Documentation subpage}}
+{{Uses TemplateStyles|Template:Infobox Baliscan commune district/styles.css}}
+{{tl|Infobox Baliscan commune district}} renders an infobox for a [[commune district]], one of the electoral districts that elect delegates to the [[Confederal Congress]]. The subheader ("Commune district of the Confederal Congress") and the navigation links at the bottom are fixed and cannot be changed through parameters.
+
+== Usage ==
+<pre>
+{{Infobox Baliscan commune district
+| name         =
+| image        =
+| image_size   =
+| image_alt    =
+| caption      =
+| map          =
+| map_size     =
+| map_alt      =
+| caption2     =
+| member-type  =
+| member       =
+| member-party =
+| member-colour =
+| region       =
+| canton       =
+| voters       =
+}}
+</pre>
+
+== Parameters ==
+{| class="wikitable"
+! Parameter !! Description
+|-
+| <code>name</code> or <code>title</code> || District name shown in the infobox title bar. <code>name</code> is preferred.
+|-
+| <code>image</code> || Main image, usually the district's locator map, without the <code>File:</code> prefix.
+|-
+| <code>image_size</code>, <code>image_alt</code> || Display size and alt text for the main image.
+|-
+| <code>caption</code> || Caption beneath the main image.
+|-
+| <code>map</code> || Second image, typically a locator map or photograph, without the <code>File:</code> prefix.
+|-
+| <code>map_size</code>, <code>map_alt</code> || Display size and alt text for the second image.
+|-
+| <code>caption2</code> || Caption beneath the second image.
+|-
+| <code>member-type</code> || Label for the delegate row. Defaults to "Delegate" if omitted or left blank.
+|-
+| <code>member</code> || The district's sitting delegate, wikilinked.
+|-
+| <code>member-party</code> || The delegate's political platform, wikilinked. Displayed beneath the delegate's name, and used to derive the member box's border color when <code>member-colour</code> is not supplied.
+|-
+| <code>member-colour</code> or <code>member-color</code> || Hex color for the left border of the member box. If neither is given, the color is looked up automatically with {{tl|party color}} from <code>member-party</code>. <code>member-colour</code> takes precedence over <code>member-color</code>.
+|-
+| <code>region</code> or <code>Region</code> || The district's [[Regions of Balisca|region]], wikilinked. See [[#Tracking categories|tracking categories]] below.
+|-
+| <code>canton</code>, <code>Canton</code>, <code>cantons</code> or <code>Cantons</code> || The canton or cantons the district lies in, wikilinked.
+|-
+| <code>voters</code> or <code>Voters</code> || Number of registered voters in the district.
+|}
+
+== Example ==
+As used on [[Jaçurumi (commune district)]]:
+<pre>
+{{Infobox Baliscan commune district
+| name = Jaçurumi
+| image = Jacurumi commune district.svg
+| caption = The commune district in [[Carpinchera]]
+| member-type = Delegate
+| member = [[Sàlàkọ́ Castañares]]
+| member-party = [[Sumar]]
+| region = [[Carpinchera]]
+| voters = 188,429
+}}
+</pre>
+
+== Tracking categories ==
+The template tracks its own transclusions in the following [[Special:Categories|maintenance categories]]:
+* [[:Category:Pages using infobox Baliscan commune district with unknown parameters]] — any parameter not listed above.
+* [[:Category:Pages using infobox Baliscan commune district with pop or census-date]] — <code>pop</code> and <code>census-date</code> are accepted for compatibility but are '''not displayed'''; population figures belong in the article body.
+* [[:Category:Pages using infobox Baliscan commune district with party-colour]] — <code>party-colour</code> is not used by the template; use <code>member-colour</code> instead.
+* [[:Category:Pages using infobox Baliscan commune district with region]] — transclusions supplying <code>region</code>/<code>Region</code>. The parameter is displayed, but its use is being tracked.
+
+== See also ==
+* [[Commune district]]
+* [[Confederal Congress]]
+* [[Confederal elections in Balisca]]

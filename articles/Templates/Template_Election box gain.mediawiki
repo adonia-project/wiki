@@ -1,0 +1,10 @@
+<noinclude><!-- Election box gain (adapted for TALOD)
+     -->{{Election box begin}}
+</noinclude>|-
+| colspan="6" | {{#if:{{{swing|}}}|{{#if:{{{winner|}}}|'''Gain {{{winner}}} from {{{loser|}}}''': |'''Gain'''}} Swing: {{{swing}}}|{{#if:{{{winner|}}}|'''Gain {{{winner}}} from {{{loser|}}}'''|'''Gain'''}}}}
+|-
+<noinclude>
+{{Election box end}}
+{{documentation}}
+[[Category:Election templates|Election box gain]]
+</noinclude>

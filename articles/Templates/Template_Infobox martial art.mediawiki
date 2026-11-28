@@ -1,0 +1,44 @@
+{{Infobox
+| title    = {{if empty|{{{name|}}}|{{PAGENAMEBASE}}}}
+| subheader = {{#if:{{{native_name|}}}{{{native name|}}}|{{#if:{{{native_name_lang|}}}|<div class="nickname" lang="{{{native_name_lang}}}">}}{{if empty|{{{native_name|}}}|{{{native name|}}}}}{{#if:{{{native_name_lang|}}}|</div>}}}}
+
+| image1   = {{#invoke:InfoboxImage|InfoboxImage|image={{{logo|}}}|size={{{logosize|}}}|alt={{{logoalt|}}}|sizedefault=220px}}
+| caption1 = {{{logocaption|}}}
+
+| image2   = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{imagesize|}}}|alt={{{imagealt|}}}|sizedefault=220px}}
+| caption2 = {{{imagecaption|}}}
+
+| label1 = Also known as
+| data1 = {{if empty|{{{othername|}}}|{{{aka|}}}}}
+| label2 = Focus
+| data2 = {{{focus|}}}
+| label3 = Hardness
+| data3 = {{{hardness|}}}
+| label4 = Country of origin
+| data4 = {{if empty|{{{country|}}}|{{{origin|}}}}}
+| label5 = Date of formation
+| data5 = {{{formation|}}}
+| label6 = Creator
+| data6 = {{{creator|}}}
+| label7 = Famous practitioners
+| data7 = {{if empty|{{{famous pract|}}}|{{{famous_pract|}}}}}
+| label8 = Parenthood
+| data8 = {{{parenthood|}}}
+| label9 = Ancestor arts
+| data9 = {{if empty|{{{ancestor arts|}}}|{{{ancestor_arts|}}}}}
+| label10 = Descendant arts
+| data10 = {{if empty|{{{descendant arts|}}}|{{{descendant_arts|}}}}}
+| label11 = Related arts
+| data11 = {{if empty|{{{related arts|}}}|{{{related_arts|}}}}}
+| label12 = Olympic sport
+| data12 = {{{olympic|}}}
+| label13 = Official website
+| data13 = {{if empty|{{{website|}}}|{{{homepage|}}}}}
+| label14 = Meaning
+| data14 = {{{meaning|}}}
+| label15 = Martial art
+| data15 = {{{martialart|}}}
+| data16 = {{if empty|{{{misc|}}}|{{{module|}}}}}
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox martial art with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox martial art]] with unknown parameter "_VALUE_"|ignoreblank=y| aka | ancestor arts | ancestor_arts | country | creator | descendant arts | descendant_arts | famous pract | famous_pract | focus | formation | hardness | homepage | image | imagealt | imagecaption | imagesize | logo | logoalt | logocaption | logosize | martialart | meaning | misc | module | name | native name | native_name | native_name_lang | olympic | origin | othername | parenthood | related arts | related_arts | website }}<noinclude>
+{{documentation}}
+</noinclude>

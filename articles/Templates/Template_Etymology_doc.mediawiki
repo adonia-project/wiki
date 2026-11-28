@@ -1,0 +1,227 @@
+{{Documentation subpage}}
+{{Lua|Module:ISO 639 name|Module:For batched parameters}}
+{{tsh|ety}}
+<!-- PLEASE ADD CATEGORIES AT THE BOTTOM OF THIS PAGE -->
+
+Takes groups of three parameters (triplets) that indicate a part of an [[etymology]] and produces formatted output.
+
+It is highly recommended that in-line etymologies be placed within [[Brackets|parentheses]], i.e. <code><nowiki>({{etymology}})</nowiki></code>.{{clarify|reason=Where in the Manual of Style is this covered?|date=March 2025}}
+
+== Usage ==
+
+{{pre|
+{{tlp|etymology|''language1''|''orthography1''|''meaning1''<br/>
+{{ns|11}}|''language2''|''orthography2''|''meaning2''<br/>
+{{ns|11}}|''language3''|''orthography3''|''meaning3'' ... }}
+}}
+
+Between one and six triplets can be specified, each of which can have the following parameters (which can be left blank or, at the end of the list, omitted entirely):
+
+* '''''language''''': The [[Template:ISO_639_name|ISO 639]] code or name for the language. This might be omitted if the language is obvious (e.g. the same as the language of the previous part, or English).
+* '''''orthography''''': How the word or words are written in the original language.
+** If the original language is not written using the [[Latin script]], the [[orthography]] should be surrounded by two straight single quotation marks (vertical apostrophes) <code>{{'}}{{'}}</code> before and after to avoid automatic italicizing (see [[MOS:BADITALICS]]), followed by a [[transliteration]] within parentheses. If a transliteration is not needed, the final set of single quotation marks must be followed by a character, such as a hair space (<code>&amp;hairsp;</code>) or thin space (<code>&amp;thinsp;</code>), to avoid text formatting problems.
+** If the original language has no writing system, a [[Transcription (linguistics)|transcription]] can be provided within parentheses.
+* '''''meaning''''': Concise English meaning ([[Gloss (linguistics)|gloss]]) of the word. This could be a link if appropriate.
+
+=== Notes ===
+* For each triplet, at least one of ''language'' and ''orthography'' must be specified (non-blank).
+* This template may also be coded using the shortened form, {{tlx|ety}}.
+* If this template is used in a footnote and [[sentence case]] is preferable, the initial letter can be uppercased by using the magic word {{tlc|ucfirst:}}.
+
+== Examples ==
+
+Here is a wide selection of examples showing how one might use the {{tlc|etymology}} template, with various alternatives for some words. ''Invalid examples'' are also shown below.
+
+{| class="wikitable"
+|-
+!Valid examples
+|-
+|{{demo|reverse=1|<nowiki>'''Anniversary''' ({{etymology|la|anniversarius|returning annually}}; {{etymology||annus|year||versus|to turn}})</nowiki>}}
+|-
+|{{demo|reverse=1|<nowiki>'''Biology''' ({{etymology|grc|''βίος'' (bios)|life||''λογία'' (logia)|study of}})</nowiki>}}
+|-
+|{{demo|reverse=1|<nowiki>'''Café''' ({{ety|fr}})</nowiki>}}
+|-
+|{{demo|reverse=1|<nowiki>'''Dinosaur''' ({{etymology|grc|''δεινός'' (deinos)|terrible, powerful, wondrous||''σαῦρος'' (sauros)|lizard}})</nowiki>}}
+|-
+|{{demo|reverse=1|<nowiki>'''Eukaryote''' ({{IPAc-en|j|uː|ˈ|k|ær|i|oʊ|t|,_|-|ə|t}} {{respell|yoo|KARR|ee|oht|,_|-|ət}}; {{etymology|grc|''ευ'' (eu)|good||''κάρυον'' (karyon)|nut, kernel}})</nowiki>}}
+|-
+|{{demo|reverse=1|<nowiki>'''Ngoja kidogo bush''' ({{etymology|sw|ngoja|wait||kidogo|a little||[[Shrub|bush]]}})</nowiki>}}
+|-
+|{{demo|reverse=1|<nowiki>'''Sesquipedalophobia''' ({{etymology|la|sesquipedalia verba|words a foot-and-a-half long}}; {{etymology||sēsqui|one and a half||pedālis|foot|grc|''φόβος'' (phobos)|fear}})</nowiki>}}
+|-
+!Invalid examples
+|-
+|{{demo|reverse=1|<nowiki>'''Etymology''' ({{ety|gre|''ἔτυμον''|true sense||''λογία''|study of}})</nowiki>}}
+''If the original language uses a non-Latin alphabet, the orthography should be followed by a transliteration within parentheses.''
+|-
+|{{demo|reverse=1|<nowiki>'''Xylophone''' ({{etymology|grc|''ξύλον'' (xylon)|wood|''φωνή'' (phone)|sound}})</nowiki>}}
+''Parameters must be grouped into triplets.''
+|-
+|{{demo|reverse=1|<nowiki>'''Zeitgeist''' ({{etymology|||spirit of the time}})</nowiki>}}
+''The language or orthography may be omitted, but not both.''
+|}
+
+== TemplateData ==
+{{TemplateDataHeader}}
+<templatedata>
+{
+	"description": "Takes groups of three parameters (triplets) that indicate a part of an etymology and produces formatted output",
+	"params": {
+		"1": {
+			"label": "Language 1",
+			"type": "string",
+			"required": false,
+			"suggested": true,
+			"deprecated": false,
+			"description": "ISO 639 code or name for the language of the word or first root",
+			"example": "gre"
+		},
+		"2": {
+			"label": "Orthography 1",
+			"type": "string",
+			"required": false,
+			"suggested": true,
+			"deprecated": false,
+			"description": "How the word or first root is written in the original language",
+			"example": "''βίος'' (bios)"
+		},
+		"3": {
+			"label": "Meaning 1",
+			"type": "string",
+			"required": false,
+			"suggested": true,
+			"deprecated": false,
+			"description": "Concise English meaning of the word or first root",
+			"example": "life"
+		},
+		"4": {
+			"label": "Language 2",
+			"type": "string",
+			"required": false,
+			"deprecated": false,
+			"description": "ISO 639 code or name for the language of the second root"
+		},
+		"5": {
+			"label": "Orthography 2",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "How the second root is written in the original language"
+		},
+		"6": {
+			"label": "Meaning 2",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Concise English meaning of the second root"
+		},
+		"7": {
+			"label": "Language 3",
+			"type": "string",
+			"required": false,
+			"deprecated": false,
+			"description": "ISO 639 code or name for the language of the third root"
+		},
+		"8": {
+			"label": "Orthography 3",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "How the third root is written in the original language"
+		},
+		"9": {
+			"label": "Meaning 3",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Concise English meaning of the third root"
+		},
+		"10": {
+			"label": "Language 4",
+			"type": "string",
+			"required": false,
+			"deprecated": false,
+			"description": "ISO 639 code or name for the language of the fourth root"
+		},
+		"11": {
+			"label": "Orthography 4",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "How the fourth root is written in the original language"
+		},
+		"12": {
+			"label": "Meaning 4",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Concise English meaning of the fourth root"
+		},
+		"13": {
+			"label": "Language 5",
+			"type": "string",
+			"required": false,
+			"deprecated": false,
+			"description": "ISO 639 code or name for the language of the fifth root"
+		},
+		"14": {
+			"label": "Orthography 5",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "How the fifth root is written in the original language"
+		},
+		"15": {
+			"label": "Meaning 5",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Concise English meaning of the fifth root"
+		},
+		"16": {
+			"label": "Language 6",
+			"type": "string",
+			"required": false,
+			"deprecated": false,
+			"description": "ISO 639 code or name for the language of the sixth root"
+		},
+		"17": {
+			"label": "Orthography 6",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "How the sixth root is written in the original language"
+		},
+		"18": {
+			"label": "Meaning 6",
+			"type": "string",
+			"required": false,
+			"suggested": false,
+			"deprecated": false,
+			"description": "Concise English meaning of the sixth root"
+		}
+	}
+}
+</templatedata>
+
+== Subtemplates ==
+*{{tl|Etymology/lang}}
+
+==See also==
+*{{tl|Etymology section}}
+*{{tl|Place name etymologies}}
+*{{[[Template:Missing|<nowiki>Missing|etymology</nowiki>]]}}
+
+<includeonly>{{Sandbox other||
+[[Category:Language templates]]
+}}</includeonly>

@@ -1,0 +1,69 @@
+{{Infobox professional wrestler}} may be used to summarize the main statistics and information about a [[professional wrestler]].
+
+==Usage==
+<pre>
+{{Infobox professional wrestler
+| name        = 
+| image       = 
+| image_size  = 
+| alt         = 
+| caption     = 
+| birth_name  = 
+| birth_date  = 
+| birth_place = 
+| death_date  = 
+| death_place = 
+| death_cause = 
+| alma_mater  = 
+| spouse      = 
+| partner     = 
+| children    = 
+| parents     = 
+| relatives   = 
+| family      = 
+| website     = 
+| ring_names  = 
+| height      = 
+| weight      = 
+| billed      = 
+| trainer     = 
+| debut       = 
+| retired     = 
+| signature   = 
+| signature_size = 
+| signature_alt  = 
+}}
+</pre>
+
+==Parameters==
+; name : The article name, without qualifiers
+; image : Filename without brackets
+; image_size : Size to display image (e.g. 250px)
+; alt : Alternative text for image
+; caption : Image caption
+; birth_name : Birth name, if different from name
+; birth_date : Date of birth
+; birth_place : Place of birth
+; death_date : Date of death
+; death_place : Place of death
+; death_cause : Cause of death
+; alma_mater : Universities/colleges
+; spouse : Name(s) of spouse(s)
+; partner : Unmarried long-term partner
+; children : Number or names of children
+; parents : Names of parents
+; relatives : Names of notable relatives
+; family : Link to family article
+; website : Official website
+; ring_names : Known ring names. Use bold on active names.
+; height : Billed height
+; weight : Billed weight
+; billed : Location billed by promoter
+; trainer : Name(s) of trainer(s)
+; debut : Date of professional debut
+; retired : Date of retirement
+; signature : Signature image filename
+; signature_size : Signature image size (default 150px)
+; signature_alt : Alt text for signature
+
+<includeonly>[[Category:Infobox templates|Professional wrestler]]</includeonly>

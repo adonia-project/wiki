@@ -1,0 +1,39 @@
+{{Infobox
+| bodyclass = ib-award
+| title = {{#if:{{{name|}}} | {{{name}}} | <includeonly>{{PAGENAMEBASE}}</includeonly> }}
+| image = {{#invoke:InfoboxImage | InfoboxImage | image={{{image|}}} | size={{{image_size|}}} | sizedefault=frameless | alt={{{image_alt|}}} }}
+| caption = {{{caption|}}}
+
+| label1  = Awarded for
+|  data1  = {{{awarded_for|}}}
+
+| label2  = Presented by
+|  data2  = {{{presenter|}}}
+
+| label3  = Sponsor
+|  data3  = {{{sponsor|}}}
+
+| label4  = Country
+|  data4  = {{{country|}}}
+
+| label5  = Location
+|  data5  = {{{location|}}}
+
+| label6  = Editions
+|  data6  = {{{year|}}}
+
+| label7  = First awarded
+|  data7  = {{{first_awarded|}}}
+
+| label8  = Last awarded
+|  data8  = {{{last_awarded|}}}
+
+| label9  = Currently held by
+|  data9  = {{{current_holder|}}}
+
+| label10 = Most wins
+|  data10 = {{{most_wins|}}}
+
+| label11 = Website
+|  data11 = {{{website|}}}
+}}<noinclude>{{Documentation}}</noinclude>

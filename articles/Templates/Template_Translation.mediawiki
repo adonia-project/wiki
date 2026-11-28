@@ -1,0 +1,18 @@
+{{#if:{{{sortable|}}}
+ |<span style="display:none;">{{{1|}}}</span>
+}}{{#if:{{{i|}}}
+ |<nowiki/>''
+}}{{#switch:{{{literal|}}}
+ |no|off   = transl.
+ |yes|on   = {{Abbr|lit.&nbsp;transl.|literal translation}}
+ |abbr
+ |#default = {{Abbr|transl.|translation}}
+}}{{#if:{{{i|}}}
+ |''<nowiki/>
+}}{{#if:{{{1|}}}
+ |<span>&thinsp;{{{1}}}</span>
+}}{{#if:{{{2|}}}
+ |&nbsp;– transl.<span>&thinsp;{{{2}}}</span>
+}}<noinclude>
+{{Documentation}}
+</noinclude>

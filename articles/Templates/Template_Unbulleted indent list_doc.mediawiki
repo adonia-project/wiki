@@ -1,0 +1,109 @@
+{{Documentation subpage}}
+{{Template shortcut|ubil|ubli|UBLI}}
+{{Stack|{{Lua|Module:List}}}}
+
+This template is very similar to {{tlx|unbulleted list}}, except that it automatically indents parts of long items that are wrapped onto a new line. This makes it easier to tell apart multiple such items when width is limited—e.g. in an {{tlx|infobox}}—and eliminates the need for a bulleted list.
+
+{{tld|Unbulleted indent list}} provides a [[WCAG]]-compliant and accessible alternative to <code><nowiki><br /></nowiki></code>-separated lists, per [[MOS:UBLIST]] and [[MOS:PLIST]].
+
+=== Usage ===
+{{Infobox
+ |bodystyle = width:21em
+ |title     = Example
+ |label1    = First label
+ | data1    = Some data
+ |label2    = Awards
+ | data2    = {{unbulleted indent list
+   |[[Royal Geographical Society's Founder's Medal]] (1888)
+   |[[Knight Commander of the Order of the Bath]] (1896)
+   |[[Chevalier dans l'Ordre de la Légion d'Honneur]] (1899)
+  }}
+ |label3    = Second&nbsp;label
+ | data3    = Some more data
+}}
+
+<syntaxhighlight lang="wikitext">{{Infobox
+ |label1    = Some data
+ |awards    = {{unbulleted indent list
+   |[[Royal Geographical Society's Founder's Medal]] (1888)
+   |[[Knight Commander of the Order of the Bath]] (1896)
+   |[[Chevalier dans l'Ordre de la Légion d'Honneur]] (1899)
+  }}
+ |label2    = Some more data
+}}</syntaxhighlight>
+
+==== Custom indentation ====
+{{Infobox
+ |bodystyle = width:21em
+ |title     = Example
+ |label1    = First label
+ | data1    = Some data
+ |label2    = Awards
+ | data2    = {{unbulleted indent list|indent=2em
+   |[[Royal Geographical Society's Founder's Medal]] (1888)
+   |[[Knight Commander of the Order of the Bath]] (1896)
+   |[[Chevalier dans l'Ordre de la Légion d'Honneur]] (1899)
+  }}
+ |label3    = Second&nbsp;label
+ | data3    = Some more data
+}}
+
+{{pre|<nowiki>{{Infobox
+ |label1    = Some data
+ |awards    = {{unbulleted indent list|</nowiki>{{bg|lightgreen|indent&#61;2em}}<nowiki>
+   |[[Royal Geographical Society's Founder's Medal]] (1888)
+   |[[Knight Commander of the Order of the Bath]] (1896)
+   |[[Chevalier dans l'Ordre de la Légion d'Honneur]] (1899)
+  }}
+ |label2    = Some more data
+}}</nowiki>
+}}
+
+=== TemplateData ===
+{{collapse top|title=[[Wikipedia:TemplateData|TemplateData]] documentation used by [[Wikipedia:VisualEditor|VisualEditor]] and other tools}}
+{{TemplateData header|noheader=1}}
+<templatedata>
+{
+	"description": "An automatically indented unbulleted list variant.",
+	"params": {
+		"1": {
+			"label": "Content",
+			"description": "Every line should start with a pipe character.",
+			"type": "content",
+			"required": true
+		},
+		"class": {
+			"label": "Class",
+			"description": "Adds a CSS class to the containing div.",
+			"type": "string",
+			"default": "The class \"plainlist\" is always applied.",
+			"example": "nowrap"
+		},
+		"style": {
+			"label": "Style",
+			"description": "Adds CSS style options. Complex styles should not be used in articles—per [[WP:Deviations]]—but may be acceptable on user, project, and talk pages.",
+			"type": "string",
+			"example": "border:solid 1px silver; background:lightyellow;"
+		},
+		"in": {
+			"label": "Indentation",
+			"description": "Sets a custom indentation width for the lists' items.",
+			"type": "string",
+			"default": "1em",
+			"aliases": [ "indent" ]
+		}
+	}
+}
+</templatedata>
+{{collapse bottom}}
+
+=== See also ===
+* {{tl|unbulleted list}}
+* {{tl|indented plainlist}}
+
+<includeonly>{{Sandbox other||
+{{DEFAULTSORT:Unbulleted indent list}}
+[[Category:List formatting and function templates]]
+[[Category:Semantic markup templates]]
+[[Category:Typing-aid templates]]
+}}</includeonly>

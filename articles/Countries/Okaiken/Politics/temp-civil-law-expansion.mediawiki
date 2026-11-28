@@ -1,0 +1,370 @@
+===Civil law===
+
+{{Main|Civil Code of Okaiken (1949)}}
+
+The '''Civil Code of Okaiken''' ({{nihongo|民法|Minpō}}, Law No. 89 of 1949) is the primary [[civil law (common law)|private law]] statute of the [[Imperial Kingdom of Okaiken]], governing property, contracts, torts, family relations, and succession. As the foundational text of the Sanese civil law system, the Code regulates the legal relationships between private persons and serves as the backbone of the nation's economic and social order. It was enacted on 15 April 1949 under the [[Saito Constitution]], replacing the [[Civil Code of the Empire of Mitoyagi|Imperial Civil Code]] of 1898, and has been amended seven times — most significantly in 1971 (abolition of the household headship system), 2014 (establishment of the [[Hanryo tōroku|Companion Registration]] framework), and 2022 (gender-neutral marriage provisions). The Code remains in force as amended, and its interplay with the [[Constitution of Okaiken|1970 Constitution]] — particularly the prohibition on identity classification (Article 14), the property rights guarantee (Article 29), the environmental stewardship guarantee (Article 26A), and the marriage equality provision (Article 24) — produces a civil law system that is distinctive among continental Fosian jurisdictions.
+
+====Structure and constitutional relationship====
+
+The Civil Code is organized into five books, following the continental civil law model inherited from [[Breisland]]:
+
+{| class="wikitable"
+|-
+! Book !! Title !! Subject matter
+|-
+| I || {{nihongo|General Provisions|総則|Sōsoku}} || Legal persons, juristic acts, agency, limitation periods, conditions
+|-
+| II || {{nihongo|Real Rights|物権|Bukken}} || Possession, ownership, servitudes, security interests
+|-
+| III || {{nihongo|Claims|債権|Saiken}} || Contracts, torts, unjust enrichment, quasi-contracts
+|-
+| IV || {{nihongo|Relatives|親族|Shinzoku}} || Marriage, divorce, parent-child relations, adoption, guardianship
+|-
+| V || {{nihongo|Succession|相続|Sōzoku}} || Intestate succession, wills, estate administration
+|}
+
+The Code's relationship to the 1970 Constitution is layered and complex. Enacted under the Saito Constitution, the Code's original family law provisions were built on the {{nihongo|''ie''|家|household}} system and the principle of male household headship ({{nihongo|''koshu''|戸主}}). The 1970 Constitution's [[Constitution of Okaiken|Article 14]] — the prohibition on identity classification — and [[Constitution of Okaiken|Article 24]] — requiring marriage based on mutual consent and equal rights — rendered the household headship system fundamentally incompatible with the new constitutional order. The 1971 amendment abolished the household headship and established individual legal personality, bringing the Code into compliance with the Constitution. Subsequent amendments integrated the [[Constitution of Okaiken|Article 26A]] environmental stewardship guarantee into the tort and property provisions, the [[Constitution of Okaiken|Article 29(5)]] corporate obligations framework into the contract and commercial interface, and the [[Constitution of Okaiken|Article 24]] marriage equality principle into the family law provisions.
+
+The Code's constitutional interplay operates in three directions. First, the Constitution sets the outer boundaries: no provision of the Civil Code may contravene the constitutional guarantees of equality, property, environmental stewardship, or family autonomy. Second, the Constitution provides affirmative mandates that the Code must implement — the equal rights principle in marriage (Article 24), the public welfare limitation on property (Article 29(2)), and the environmental trust obligation (Article 26A). Third, the Code's practical operation is shaped by constitutional jurisprudence: the [[Supreme Court of Okaiken|Supreme Court]]'s [[Marriage Equality Decision (Okaiken)|Marriage Equality Decision]] (2021) compelled the 2022 amendment, and the Court's property rights jurisprudence has defined the scope of the public welfare limitation.
+
+====Property law====
+
+Book II (Real Rights) establishes the framework for property ownership, possession, servitudes, and security interests. Sanese property law follows the continental civil law tradition, in which property rights are defined and delimited by statute rather than by accumulated common law doctrine. The constitutional foundation is [[Constitution of Okaiken|Article 29]]: "The right to own or to hold property is inviolable. Property rights shall be defined by law, in conformity with the public welfare." This formulation — inviolable in principle, but defined by law in conformity with public welfare — produces a property regime that is robust but socially conditioned, reflecting the Constitution's broader philosophy that rights and duties are reciprocal.
+
+=====Ownership and possession=====
+
+The Code establishes the right of ownership ({{nihongo|所有権|Shoyūken}}) as the most comprehensive real right, encompassing the right to use, profit from, and dispose of property, and to exclude others from interference. Ownership is acquired by occupation, transfer, succession, prescription, and other means specified by law. The Code distinguishes between direct ownership and beneficial ownership, and between movable and immovable property — a distinction that determines the formal requirements for transfer (immovable property requires registration; movable property requires delivery).
+
+Possession ({{nihongo|占有|Sen'yū}}) is protected as a distinct legal interest, independent of ownership. A possessor in good faith is entitled to the fruits of the property during the period of possession and may claim reimbursement for necessary expenses. The Code provides remedies for unlawful interference with possession, including actions for recovery of possession and for injunction against interference.
+
+=====Land use and real estate registration=====
+
+Land in Okaiken is subject to a registration system ({{nihongo|不動産登記|Fudōsan Tōki}}) administered by the Legal Affairs Bureau under the [[Ministry of Justice (Okaiken)|Ministry of Justice]]. Registration of land and buildings is the primary means of establishing ownership rights against third parties: while the transfer of ownership is effective between the parties upon delivery, it is not effective against third parties until registered. The registration system records ownership, servitudes, mortgages, and other real rights, and serves as the official record of land tenure.
+
+The Code's land use provisions are supplemented by the '''Land Lease Act''' and the '''House Leases Act''', which provide statutory protections for tenants that override the freedom of contract in certain respects. Long-term leaseholds are a common form of land use, particularly in urban areas where land prices are high. The '''Urban Planning Act''' and prefectural zoning ordinances regulate land use through zoning classifications, building standards, and development permits.
+
+Land ownership in Okaiken is further shaped by the constitutional framework. [[Constitution of Okaiken|Article 29(3)]] provides that private property may be taken for public use upon just compensation — the power of [[eminent domain]]. The '''Land Expropriation Act''' establishes the procedures for expropriation, which requires a public purpose, due process, and compensation at market value. The Supreme Court has held that "public use" includes not only government infrastructure but also urban redevelopment projects that serve a demonstrated public interest, though the Court has struck down expropriations where the public purpose was pretextual.
+
+=====Servitudes=====
+
+The Code recognizes various servitudes ({{nihongo|地役権|Chiekiken}}), including rights of way, water rights, light and air easements, and similar encumbrances on land for the benefit of another parcel. Servitudes are created by agreement or by prescription (continuous and apparent servitudes may be acquired by twenty years' uninterrupted use) and are extinguished by merger of the dominant and servient estates, abandonment, or non-use for twenty years. The Code also recognizes {{nihongo|statutory servitudes|法定地役権|hōtei chieiken}} established by law for public purposes, such as utility easements and access rights for landlocked parcels.
+
+=====Security interests=====
+
+The Code establishes two primary security interests in property:
+
+* '''Mortgages''' ({{nihongo|抵当権|Teitōken}}): A mortgage is a security interest in immovable property that allows the creditor to satisfy its claim from the property upon the debtor's default, without transferring possession. Mortgages are the primary security instrument for real estate financing. The mortgage is established by agreement and registered in the real property register. Upon default, the creditor may seek judicial sale of the mortgaged property. The Code also recognizes special mortgages for specific assets, including factory mortgages and enterprise mortgages.
+
+* '''Pledges''' ({{nihongo|質権|Shichiken}}): A pledge is a security interest in movable property or rights, in which the creditor takes possession of the pledged property. Pledges are commonly used for smaller transactions and for securing claims with personal property, including receivables, shares, and intellectual property rights. The pledgee has a duty to preserve the pledged property and may be liable for damage caused by negligence.
+
+The Code also recognizes '''retention rights''' ({{nihongo|留置権|Ryūchiken}}), which allow a creditor who lawfully possesses another's property to retain it until a claim arising from that property is satisfied. The '''Security Interests in Movables Act''' (2004) modernized the framework for security interests in movable property, introducing a registration system for movable collateral that facilitates asset-based lending.
+
+=====Constitutional limitations on property=====
+
+Property rights in Okaiken are subject to three constitutional limitations that distinguish the Sanese property regime from more absolutist conceptions:
+
+* '''Public welfare limitation''' ([[Constitution of Okaiken|Article 29(2)]]): Property rights are defined by law "in conformity with the public welfare." This limitation permits the legislature to regulate property use for social purposes — zoning, environmental standards, rent controls, tenant protections — provided that the regulation does not constitute a de facto taking without compensation. The Supreme Court has developed a proportionality test: a regulation that so severely diminishes the owner's use and enjoyment of property as to be equivalent to expropriation requires compensation, while a regulation that merely restricts the manner of use does not.
+
+* '''Environmental stewardship limitation''' ([[Constitution of Okaiken|Article 26A]]): The right to a healthy and sustainable environment, and the obligation to maintain the archipelago's physical conditions "as a trust for future generations," constrains property use. The Code's property provisions are interpreted in light of this obligation: an owner's use of property may not degrade the natural environment beyond limits established by law. The '''Environmental Stewardship Act''' (1974) implements this limitation through pollution standards, environmental impact assessments, and remediation obligations. The Supreme Court has held that Article 26A creates not only a state obligation but also a private obligation: a property owner who causes environmental harm to neighboring properties may be liable in tort, even if the activity complies with existing regulatory standards, where the harm exceeds what neighbors must reasonably tolerate.
+
+* '''Administrative guidance limitation''' ([[Constitution of Okaiken|Article 29(4)]]): The state may coordinate economic activity through administrative guidance, provided that such guidance does not constitute arbitrary deprivation of property or liberty. This provision gives the government significant latitude to shape property use through informal coordination — a feature that distinguishes Okaiken from common law jurisdictions where regulatory takings are more strictly scrutinized.
+
+=====Comparative elements in property law=====
+
+Okaiken's property law differs from [[common law]] systems in several respects. The civil law tradition does not recognize the [[fee simple]] / [[life estate]] / [[leasehold]] hierarchy in the common law sense; instead, ownership is a unitary concept, and interests in property are created through contractual arrangements (leases, easements) rather than through estates in land. The registration system is more centralized than in most common law jurisdictions, where title insurance and recording systems coexist. The constitutional public welfare limitation is more explicit than the implicit regulatory takings doctrine of common law countries, providing the legislature with broader regulatory authority.
+
+Compared to [[Nakamizu]], Okaiken's property law is less heavily regulated. Nakamizu's welfare-state model imposes more extensive tenant protections, land use restrictions, and state participation in land markets through public housing and land banks. Okaiken's property regime, while subject to the public welfare and environmental stewardship limitations, preserves a more robust private market in land and real estate, consistent with the [[Guided Capitalism]] framework's emphasis on private enterprise coordinated by — rather than subordinated to — the state.
+
+Compared to [[Breisland]], the model jurisdiction, Okaiken's property law is structurally similar but differs in the environmental dimension. The Article 26A environmental trust obligation has no direct equivalent in Breislandic constitutional law, and the Supreme Court's interpretation of this provision as creating private obligations between landowners is a distinctly Sanese development. Breisland's property law also lacks the administrative guidance mechanism, which in Okaiken provides a flexible instrument for coordinating property use outside the formal regulatory framework.
+
+====Contract law====
+
+Book III (Claims) governs the law of obligations, including contracts, torts, and unjust enrichment. Contract law is the most economically consequential area of the Civil Code, as it provides the legal framework for the vast majority of commercial and personal transactions in the Sanese economy.
+
+=====Freedom of contract and its limitations=====
+
+The Code establishes the principle of freedom of contract ({{nihongo|契約自由の原則|Keiyaku Jiyū no Gensoku}}): parties are free to determine the content of their agreements, subject to the limitations of public policy ({{nihongo|公序良俗|Kōjo Ryōzoku}}) and good morals. This principle, drawn from the Breislandic model, was a significant liberalization from the Imperial Civil Code's more restrictive approach. The freedom of contract is not absolute: contracts that violate public policy, that are contrary to good morals, or that are unconscionable may be declared void. The Code also provides that contracts entered into by persons lacking capacity (minors, persons under guardianship) are voidable.
+
+The Consumer Contract Act and the Consumer Protection Act impose additional limitations on freedom of contract in consumer transactions, providing protections against unfair contract terms, including provisions that unreasonably excuse the business from liability, impose excessive penalties, or unilaterally disadvantage the consumer. The [[Digital Sovereignty Act (Okaiken)|Digital Sovereignty Act]]'s platform licensing provisions extend consumer protection to digital platforms, requiring transparent terms of service and accessible dispute resolution mechanisms.
+
+=====Formation of contracts=====
+
+A contract is formed by the meeting of minds ({{nihongo|意思の合致|Ishi no Gatchi}}) — a concurrence of offer and acceptance. The Code does not require consideration in the common law sense; a contract is binding upon mutual assent, supported by the parties' intention to be legally bound. This is a fundamental difference from common law contract doctrine, where consideration is an essential element of enforceability. The Code's approach follows the continental civil law tradition, where the binding force of contract derives from the parties' intention and the legal system's recognition of that intention, not from a bargained-for exchange.
+
+Offer and acceptance may be expressed or implied by conduct. The Code follows the '''receipt rule''': an acceptance is effective when it reaches the offeror, not when it is dispatched (the "mailbox rule" of common law). An offer may be revoked before acceptance reaches the offeror, unless the offer has been designated as irrevocable or the offeror has indicated that it will await a reply.
+
+The Code recognizes the doctrine of {{nihongo|mistake|錯誤|Sakugo}}: a contract entered into under a fundamental mistake as to the essential elements of the transaction is voidable. The doctrine of {{nihongo|fraud and duress|詐欺・強迫|Sagi・Kyōhaku}} renders contracts voidable at the instance of the victimized party.
+
+=====Types of contracts=====
+
+The Code recognizes and regulates numerous contract types, including:
+
+* '''Sale''' ({{nihongo|売買|Baibai}}): Transfer of property in exchange for price. The seller warrants title and freedom from encumbrances, and warrants the quality and fitness of the goods. The '''Product Liability Act''' establishes strict liability for manufacturers for defects in manufactured goods that cause injury or property damage, supplementing the Code's contractual warranty provisions.
+* '''Lease''' ({{nihongo|賃貸借|Chintaishaku}}): Grant of use and profit of property for a period in exchange for rent. Land and house leases are subject to statutory protections under the Land Leases Act and House Leases Act, which restrict the landlord's ability to terminate and which provide renewal rights to tenants.
+* '''Loan''' ({{nihongo|消費貸借|Shōhi Taishaku}}): Transfer of consumable property with obligation to return equivalent property. Loan contracts for money are the primary form of credit transaction.
+* '''Service and employment''' ({{nihongo|雇用|Koyō}}): Provision of labor in exchange for wages. Employment contracts are subject to the mandatory standards of the Labor Standards Act, which overrides contrary contractual provisions.
+* '''Mandate''' ({{nihongo|委任|Inin}}): Entrustment of affairs to another, who undertakes to manage them. The mandate contract is the basis for agency relationships and professional service arrangements.
+* '''Partnership''' ({{nihongo|組合|Kumiai}}): Joint undertaking by two or more persons for a common purpose. The partnership provisions are supplemented by the [[Commercial Code of Okaiken|Commercial Code]]'s corporate forms.
+* '''Construction''' ({{nihongo|請負|Ukeoi}}): Undertaking to complete a specified work in exchange for remuneration.
+
+=====Breach and remedies=====
+
+When a party fails to perform a contractual obligation, the non-breaching party may seek several remedies:
+
+* '''Specific performance''' ({{nihongo|履行の強制|Rikō no Kyōsei}}): The Code favors specific performance as the primary remedy for breach — a feature that distinguishes Sanese contract law from common law systems, where damages are the default remedy and specific performance is an equitable exception. A court may order the breaching party to perform the obligation as agreed, unless performance is impossible, impracticable, or would impose disproportionate burden. The preference for specific performance reflects the civil law principle that the obligation should be fulfilled as agreed, not substituted by a monetary equivalent.
+
+* '''Damages''' ({{nihongo|損害賠償|Songai Baishō}}): Where specific performance is unavailable or inadequate, the non-breaching party may claim damages. The Code follows the '''full compensation principle''': damages should place the non-breaching party in the position it would have occupied had the contract been performed. Damages include actual loss and lost profits, but exclude remote or speculative losses. The Code adopts the '''foreseeability rule''': the breaching party is liable for losses that were foreseeable at the time of contracting as likely to result from breach. Punitive damages are not generally available in contract, except as provided by the [[Harmony Preservation Act (Okaiken)|Harmony Preservation Act]] for coordinated campaigns that disrupt public harmony.
+
+* '''Rescission''' ({{nihongo|解除|Kaijo}}): The non-breaching party may rescind the contract where the breach is fundamental, extinguishing the contractual obligations and restoring the parties to their pre-contractual positions. Rescission is available where the breach defeats the purpose of the contract, as determined by the nature of the obligation and the parties' intentions.
+
+* '''Liquidated damages''' ({{nihongo|違約金|Iyakukin}}): The Code permits parties to stipulate liquidated damages for breach. The court may reduce liquidated damages that are excessive in relation to the actual harm, applying a standard of reasonableness.
+
+=====Good faith and the role of wakai=====
+
+The Code imposes a duty of good faith ({{nihongo|信義誠実の原則|Shingi Seijitsu no Gensoku}}) on all parties to contractual relationships. This principle, rooted in the continental civil law tradition, requires parties to act honestly and fairly in the performance and enforcement of contracts. The good faith principle has been interpreted by the courts to impose duties of disclosure in pre-contractual negotiations, duties of cooperation in performance, and duties of mitigation in the event of breach. The Supreme Court has held that the good faith principle is not merely a rule of interpretation but a substantive obligation that may override express contractual terms where strict enforcement would produce a manifestly unjust result.
+
+The good faith principle interacts with the {{nihongo|''wakai''|和解|settlement}} culture to produce a contract enforcement environment that emphasizes resolution over confrontation. The majority of contract disputes are resolved through mediation or settlement before trial. The {{nihongo|Civil Conciliation Act|民事調停法|Minji Chōtei Hō}} provides a formal mediation process in which a conciliation committee — typically comprising a judge and two lay conciliators — assists the parties in reaching agreement. In 2016, District Courts resolved 52,957 civil claims by wakai settlement, compared to 63,801 judgments and orders; in Summary Courts, the figures were 40,509 settlements against 186,808 judgments. The preference for settlement reflects both cultural norms — the value placed on harmony and the avoidance of adversarial confrontation — and institutional incentives, as judges actively encourage settlement at every stage of proceedings.
+
+=====Comparative elements in contract law=====
+
+Okaiken's contract law is structurally similar to the Breislandic model, from which it derives, but differs in several practical respects. The absence of a consideration requirement — following the continental tradition — means that gratuitous promises are binding if made with the intention to be legally bound, a feature that common law systems achieve only through the doctrine of promissory estoppel or under seal. The preference for specific performance over damages as the primary remedy aligns Okaiken with the civil law tradition and distinguishes it from common law jurisdictions, where damages are the default and specific performance is exceptional.
+
+Compared to [[Nakamizu]], Okaiken's contract law is less interventionist. Nakamizu's welfare-state model imposes more extensive mandatory terms in consumer and employment contracts, and its regulatory framework provides broader protections against unfair contract terms. Okaiken's approach, while protective of consumers through the Consumer Contract Act, preserves a wider sphere of contractual freedom, consistent with the Guided Capitalism framework's emphasis on private enterprise within a coordinated — rather than command — economy.
+
+====Tort law====
+
+Tort law ({{nihongo|不法行為|Fuhō Kōi}}) is governed by the tort provisions of Book III (Claims), supplemented by specialized statutes including the '''Product Liability Act''', the '''Environmental Stewardship Act''', and the [[Harmony Preservation Act (Okaiken)|Harmony Preservation Act]]. Sanese tort law follows the continental civil law tradition, in which tort liability is codified rather than developed through common law precedent.
+
+=====Fault liability=====
+
+The general principle of Sanese tort law is fault liability: a person who intentionally or negligently causes harm to another is liable for damages (Civil Code, Article 709). The elements of a tort claim are: (1) an intentional or negligent act, (2) harm to a legally protected interest, and (3) a causal connection between the act and the harm. The burden of proof rests on the claimant, who must establish each element by a preponderance of the evidence.
+
+The negligence standard is objective: the defendant's conduct is measured against the standard of a reasonable person in the defendant's position, considering the foreseeable risks of the activity, the magnitude of the potential harm, and the burden of taking precautions. The Code recognizes {{nihongo|contributory negligence|過失相殺|Kashitsu Sōsai}}: where the claimant's own negligence contributed to the harm, the court may reduce the damages proportionally. Unlike common law systems, which historically applied contributory negligence as a complete defense, the Sanese system has always applied it as a proportional reduction — a feature now shared with most modern legal systems.
+
+=====Strict liability=====
+
+The Code and supplementary statutes recognize strict liability ({{nihongo|無過失責任|Mukashitsu Sekinin}}) for certain activities that create unavoidable risks:
+
+* '''Environmental harm''' ([[Constitution of Okaiken|Article 26A]]): The Environmental Stewardship Act imposes strict liability for environmental pollution that causes harm to persons or property, regardless of fault. A person or corporation that discharges pollutants beyond legal limits is liable for the resulting harm, even if the discharge was not negligent. This provision implements the constitutional environmental trust obligation and reflects the principle that those who benefit from activities that create environmental risks should bear the costs of harm, regardless of fault.
+
+* '''Product liability''': The Product Liability Act (1994) imposes strict liability on manufacturers for defects in manufactured goods that cause injury or property damage. The claimant must establish the defect, the harm, and the causal connection, but need not prove that the manufacturer was negligent. The Act's strict liability framework supplements the Code's fault-based tort provisions, which remain available for claims against non-manufacturers (distributors, retailers) and for harm not covered by the Act.
+
+* '''Motor vehicle accidents''': The '''Automobile Liability Act''' imposes strict liability on vehicle owners for harm caused by the operation of their vehicles, regardless of the driver's fault. The Act is supplemented by compulsory automobile liability insurance, which ensures that victims of traffic accidents receive compensation.
+
+* '''Corporate environmental homicide''': The 2011 amendment to the [[Criminal Code of Okaiken|Criminal Code]] introduced a variant of corporate criminal liability for environmental violations resulting in death, but the civil counterpart — strict liability for corporate environmental harm — has been part of the tort framework since the 1974 Environmental Stewardship Act.
+
+=====Damages calculation=====
+
+The Code follows the '''full compensation principle''': damages should restore the claimant to the position they would have occupied absent the harm. Damages include:
+
+* '''Special damages''': Medical expenses, property repair costs, lost income, and other quantifiable economic losses.
+* '''General damages''': Compensation for pain and suffering ({{nihongo|慰謝料|Isharyō}}), including mental anguish, loss of enjoyment of life, and emotional distress. The Code recognizes compensation for non-economic harm, though the amounts awarded are generally more modest than in common law jurisdictions, particularly in the [[Nakamizu|Nakamian]] and Anglosphere models.
+* '''Future losses''': Where the harm produces continuing or future losses (e.g., loss of earning capacity), the court may award damages for the present value of the anticipated losses.
+
+The '''limitation period''' for tort claims is three years from the date the claimant became aware of the harm and the identity of the tortfeasor, or twenty years from the date of the tortious act, whichever is shorter. Environmental tort claims are subject to a special limitation period under the Environmental Stewardship Act: three years from awareness of the harm, with an outer limit of twenty years from the date of the polluting activity.
+
+=====Environmental torts under Article 26A=====
+
+The constitutional right to a healthy environment (Article 26A) has produced a distinctive body of environmental tort jurisprudence. The Supreme Court has held that Article 26A creates not only a state obligation but also a private obligation: a property owner or business that causes environmental harm to neighboring properties may be liable in tort, even if the activity complies with existing regulatory standards, where the harm exceeds what neighbors must reasonably tolerate. This principle — known as the '''tolerance limit doctrine''' ({{nihongo|受忍限度|Junin Gendo}}) — was first articulated in the '''Yokkaichi Pollution Decision''' (1972), which established that a chemical plant's emissions, even if compliance with existing regulations, constituted tortious harm where they exceeded the tolerance limits of neighboring residents.
+
+The tolerance limit doctrine has been applied to air pollution, water pollution, noise, vibration, and odors. The court considers the nature and intensity of the harm, the character of the surrounding area, the feasibility of preventative measures, and the social utility of the activity. An activity that is socially valuable but causes significant harm may still give rise to liability if the harm is severe and the preventative measures are available.
+
+=====The role of wakai in tort disputes=====
+
+The {{nihongo|''wakai''|和解|settlement}} culture is particularly pronounced in tort disputes, where the emphasis on restoring relationships and compensating harm — rather than assigning blame and punishing fault — produces a strong preference for negotiated resolution. In personal injury cases, the majority of claims are resolved through negotiation between the parties and their insurers, often without formal litigation. Where litigation is initiated, the court actively encourages settlement at every stage, and the Civil Conciliation Act provides a formal mediation framework.
+
+The wakai preference in tort law has been criticized by some legal scholars as a form of pressure on claimants to accept less than they are entitled to, particularly in cases involving powerful corporate defendants. Its defenders argue that it produces faster, more durable outcomes and that the cultural preference for harmony is a legitimate factor in the resolution of disputes. The Supreme Court has held that wakai settlements must be voluntary and that a settlement obtained through coercion or undue pressure may be set aside.
+
+=====Comparative elements in tort law=====
+
+Okaiken's tort law is broadly similar to the Breislandic model, from which it derives, but differs in the environmental dimension. The Article 26A environmental trust obligation and the tolerance limit doctrine have no direct equivalent in Breislandic tort law, producing a more claimant-friendly regime for environmental harm. The strict liability framework for environmental pollution is more extensive than in most Breislandic jurisdictions, reflecting the constitutional mandate.
+
+Compared to common law systems, Sanese tort law is more codified and less reliant on precedent. The absence of a jury in civil cases means that damages are determined by professional judges, producing more predictable and generally more modest awards, particularly for non-economic harm. The contributory negligence rule operates as a proportional reduction rather than a complete defense — a feature now shared with most common law jurisdictions following the adoption of comparative negligence statutes.
+
+Compared to [[Nakamizu]], Okaiken's tort law is less generous to claimants in terms of damages awards, particularly for non-economic harm. Nakamizu's welfare-state model provides more extensive social insurance coverage, which reduces the need for tort claims as a source of compensation, and its courts award higher damages for pain and suffering. Okaiken's approach, consistent with the resilience framework (Article 25), emphasizes social insurance as the primary source of support for injury victims, with tort law serving as a supplement rather than the primary compensation mechanism.
+
+====Family law====
+
+{{Main|Hanryo tōroku|Koseki}}
+
+Book IV (Relatives) governs family law — marriage, divorce, parent-child relations, adoption, and guardianship. Family law is the area of the Civil Code most profoundly transformed by the 1970 Constitution, particularly by the prohibition on identity classification (Article 14), the marriage equality provision (Article 24), and the abolition of the household headship system (1971 amendment). Family law is administered through the {{nihongo|''koseki''|戸籍|family register}} system and adjudicated by the {{nihongo|Family Courts|家庭裁判所|Katei Saibansho}}, which are tied to each District Court and handle divorce, domestic disputes, juvenile matters, and estate disputes.
+
+=====Marriage=====
+
+Marriage in Okaiken is governed by [[Constitution of Okaiken|Article 24]], which provides that "marriage and companion registration shall be based only on the mutual consent of both parties and shall be maintained through mutual cooperation with the equal rights of the partners as a basis." The Code's marriage provisions (as amended in 2022) are gender-neutral, following the [[Marriage Equality Decision (Okaiken)|Marriage Equality Decision]] (2021), in which the [[Supreme Court of Okaiken|Supreme Court]] held that the government's refusal to recognize same-sex marriages violated Articles 14 and 24.
+
+The requirements for marriage are:
+
+* '''Capacity''': Both parties must be at least 18 years of age. A person under 18 may not marry, even with parental consent.
+* '''Mutual consent''': Marriage requires the genuine, informed consent of both parties. A marriage entered into through fraud, duress, or mistake is voidable.
+* '''Registration''': Marriage is effected by registration with the municipal office, which records the marriage in the koseki of both parties. Registration is a formal requirement: a marriage that is not registered has no legal effect, regardless of the parties' cohabitation or ceremony.
+* '''Prohibited degrees''': The Code prohibits marriage between close blood relatives (within the third degree of consanguinity) and between adoptive parent and adopted child. The prohibition on consanguineous marriage applies equally to all marriages, regardless of the gender of the parties, following the 2022 gender-neutral amendment.
+
+The Code provides for a '''statutory marital property regime''' of community of property acquired during marriage, with each spouse retaining separate property acquired before marriage and property acquired by gift or inheritance. Spouses may contract a '''marital property agreement''' ({{nihongo|夫婦財産契約|Fūfu Zaisan Keiyaku}}) to modify the statutory regime, but such an agreement must be registered to be effective against third parties. The 1991 spousal property reform eliminated the remaining presumptions of male headship in marital property management and established full equality between spouses in the management and disposition of marital property.
+
+=====Companion Registration=====
+
+{{Main|Hanryo tōroku}}
+
+The [[Hanryo tōroku|Companion Registration]] system ({{nihongo|伴侶登録|Hanryō Tōroku}}), established by the 2014 amendment and expanded by the 2022 amendment, provides a legally equivalent alternative to civil marriage. A registered companion relationship ({{nihongo|伴侶関係|Hanryō Kankei}}) confers the same legal rights and obligations as marriage — including property rights, inheritance rights, hospital visitation rights, immigration rights, and tax benefits — on any two adults who register a relationship, regardless of gender.
+
+The Companion Registration system was designed as a response to the Marriage Equality Decision and the constitutional requirement that the law protect relationships rather than identities. The system uses the neutral term {{nihongo|''hanryo''|伴侣|companion}} rather than "spouse" ({{nihongo|配偶者|Haigūsha}}), reflecting the behavior-and-relationship framework: the law protects the registered relationship, not the identity of its parties. Following the 2022 amendment, same-sex couples may choose between marriage and companion registration, while opposite-sex couples may also choose companion registration. The two systems are legally equivalent, and a couple may convert between them without loss of rights.
+
+The Companion Registration system has been described as a uniquely Sanese solution to the challenge of relationship recognition: it provides full legal equality while preserving the behavior-and-relationship framework's refusal to classify persons by identity. International advocacy organizations have praised the system's practical effects while noting that the continued existence of two parallel systems — marriage and companion registration — may perpetuate a distinction that the Constitution prohibits.
+
+=====Divorce=====
+
+The Code provides for two forms of divorce:
+
+* '''Divorce by mutual consent''' ({{nihongo|協議離婚|Kyōgi Rikon}}): The parties may divorce by mutual agreement, without judicial proceedings, by registering the divorce with the municipal office. Mutual consent divorce requires the agreement of both parties and the registration of the divorce, which must include provisions for the custody of any minor children and the division of property. Mutual consent divorce accounts for approximately 90% of all divorces in Okaiken, reflecting the cultural preference for wakai and the avoidance of adversarial proceedings. Where the parties cannot agree on the terms, either party may seek mediation through the Family Court.
+
+* '''Divorce by judicial determination''' ({{nihongo|裁判離婚|Saiban Rikon}}): Where mutual consent is not possible, either party may petition the Family Court for a judicial divorce. The Code provides five statutory grounds: (1) adultery, (2) malicious abandonment, (3) cruelty, (4) irreconcilable differences, and (5) disappearance of unknown duration. The irreconcilable differences ground — added by the 1982 amendment — has become the most commonly invoked ground in judicial divorce proceedings, reflecting a shift from fault-based to no-fault divorce. The Family Court is required to attempt mediation before proceeding to a judicial determination, and the majority of judicial divorce petitions are resolved through court-facilitated settlement.
+
+In both forms of divorce, the Code provides for the division of marital property on an equitable basis, considering the contributions of each spouse (financial and non-financial), the needs of any dependent children, and the respective economic circumstances of the parties. The 1991 spousal property reform established that non-financial contributions (homemaking, child-rearing, support for the other spouse's career) are entitled to equal weight with financial contributions in the division of marital property.
+
+=====Parent-child relations=====
+
+The Code establishes the framework for parent-child relations, including:
+
+* '''Presumption of parentage''': A child born to a married person is presumed to be the child of that person and their spouse, regardless of gender following the 2022 amendment. The presumption may be rebutted by evidence that the spouse could not be the parent.
+* '''Acknowledgment of parentage''': A person may acknowledge a child born outside marriage, establishing the legal parent-child relationship. Acknowledgment requires the consent of the child (if over 15) or the child's legal representative.
+* '''Parental authority''' ({{nihongo|親権|Shinken}}): Parents have the right and duty to care for, educate, and protect their minor children, and to manage the children's property. Following the 1971 amendment, parental authority is shared equally by both parents, regardless of gender. Upon divorce, the court may allocate parental authority to one parent or to both parents jointly, considering the best interests of the child.
+* '''Filial obligations''': Adult children have a legal obligation to support their parents who are unable to support themselves, consistent with the constitutional framework of reciprocal rights and duties.
+
+=====Adoption=====
+
+The Code governs adoption ({{nihongo|養子縁組|Yōshi Engumi}}), including the requirements for adoption, the effects of adoption, and the termination of adoption. The Code provides for two forms of adoption:
+
+* '''Ordinary adoption''': An adoption that creates a legal parent-child relationship between the adoptive parent(s) and the adopted child. The adopted child retains the legal relationship with the birth parents, unless the adoption terminates that relationship by court order.
+* '''Special adoption''' ({{nihongo|特別養子縁組|Tokubetsu Yōshi Engumi}}): An adoption that severs the legal relationship between the adopted child and the birth parents, creating a new legal parent-child relationship with the adoptive parents. Special adoption is available only for children under the age of 6 (or under 8 if the child has been in the care of the adoptive parents since before age 6) and requires court approval.
+
+The Code's adoption provisions are gender-neutral. The 2019 amendment legalized joint adoption by registered companions, using the same framework as joint adoption by married spouses. A registered companion couple may adopt a child jointly, and a single person may adopt a child individually, regardless of gender or relationship status. The adoption provisions do not use identity-based categories; the law protects the parent-child relationship created by adoption, not the identity of the adoptive parents.
+
+=====Guardianship=====
+
+The Code establishes the framework for guardianship ({{nihongo|後見|Kōken}}) of minors and adults who are unable to manage their own affairs. The Code provides three forms of adult guardianship:
+
+* '''Guardianship''' ({{nihongo|後見|Kōken}}): For persons who are persistently lacking in capacity to manage their own affairs due to mental disability, cognitive impairment, or other condition.
+* '''Curatorship''' ({{nihongo|保佐|Hosa}}): For persons whose capacity is substantially reduced but not entirely absent, providing assistance with significant legal acts.
+* '''Assistance''' ({{nihongo|補助|Hojō}}): For persons with mild capacity impairment, providing support for specific acts as designated by the court.
+
+The guardianship system was reformed in 2000 to replace the older system of '''incompetence declarations''' ({{nihongo|禁治産宣告|Kinchisan Senkoku}}) with a graduated framework that respects the autonomy of the person under guardianship and preserves their capacity to the extent possible. The reform was influenced by the constitutional principle of individual dignity (Article 13) and the resilience framework (Article 25), which emphasizes the capacity for self-reliance.
+
+=====The koseki system and its limitations=====
+
+{{Main|Koseki}}
+
+The {{nihongo|''koseki''|戸籍|family register}} system, inherited from the Imperial Civil Code and retained in the 1949 Code, is the primary means of establishing legal identity, family relationships, and civil status in Okaiken. The koseki records the family relationships of all Sanese nationals: birth, parentage, marriage, companion registration, divorce, adoption, and death. Each koseki is maintained by the municipal office of the person's registered domicile and is the official record of civil status.
+
+The koseki system has been reformed to accommodate the Companion Registration system (2014) and same-sex marriage (2022). Registered companions and same-sex spouses are recorded in the koseki system on the same basis as opposite-sex married couples. However, the system retains a binary sex marker — each person is registered as either male or female — a feature that has been criticized as a form of structural exclusion of [[Marebito]] individuals and of persons whose gender identity does not conform to the binary. The [[Marriage Equality Decision (Okaiken)|Marriage Equality Decision]] (2021) addressed the marriage dimension of this exclusion but did not address the binary sex marker itself, which remains a subject of ongoing constitutional litigation.
+
+The koseki system also intersects with the [[Immigration and Nationality Act (Okaiken)|Immigration and Nationality Act]]'s ''jus sanguinis'' principle: [[Kwangju]] permanent residents are not registered in the koseki system, creating a parallel system of alien registration that has been criticized as a form of structural discrimination. The koseki system's limitations — its binary sex marker, its exclusion of non-citizens, and its historical association with the abolished household headship system — have made it a focus of reform proposals, but the system's deep integration into the administrative and legal infrastructure has made comprehensive reform difficult.
+
+=====The behavior-and-relationship framework in family law=====
+
+The behavior-and-relationship framework ([[Constitution of Okaiken|Article 14]]) profoundly shapes Sanese family law. The Code does not use identity-based categories — such as "homosexual," "bisexual," or their Sanese equivalents — as legal classifications. Instead, protections attach to the registered relationship, not the identity of its parties. This framework is visible in several provisions:
+
+* '''Marriage and companion registration''': The Code's marriage and companion registration provisions are gender-neutral. The law protects the registered relationship, not the identity of the parties. A same-sex couple who marries under the marriage framework has the same rights and obligations as an opposite-sex couple. A couple who registers under the companion registration framework has the same rights and obligations as a married couple.
+* '''Anti-discrimination in housing and employment''': The Code's provisions on housing and employment discrimination prohibit adverse treatment based on relational status and gender expression, not based on identity categories. A landlord who refuses to rent to a person because of their registered companion relationship is liable for discrimination; a landlord who refuses to rent because of the person's identity is not, because the law does not recognize identity as a legal category.
+* '''Adoption''': The Code's adoption provisions are gender-neutral. The 2019 amendment legalized joint adoption by registered companions, using the same framework as joint adoption by married spouses.
+
+The framework has been praised as culturally authentic — reflecting the {{nihongo|''nenja''|念者|sworn-bond}} tradition and the [[Marebito]] shrine system, which recognize bonds and roles without requiring self-classification — and criticized as structural erasure, particularly by international advocacy organizations. The [[2026 Diversity Act]]'s Article 22, which established the offence of "unlawful civic classification" — using unconstitutional identity categories to coerce private individuals or institutions — represents the most recent legislative effort to enforce the behavior-and-relationship framework in the private sphere.
+
+====Succession====
+
+Book V (Succession) governs the law of succession — the transfer of property and obligations upon death. Succession law has been significantly reformed since the 1971 amendment, which abolished the system of primogeniture and established the principle of equal inheritance among all children, regardless of gender or birth order.
+
+=====Intestate succession=====
+
+Where the deceased has not left a valid will, the estate passes by intestate succession ({{nihongo|法定相続|hōtei sōzoku}}) in the following order of priority:
+
+{| class="wikitable"
+|-
+! Class !! Heirs !! Share
+|-
+| 1 || Spouse and children || Spouse receives one-half; children share the remaining one-half equally
+|-
+| 2 || Spouse and parents || Spouse receives two-thirds; parents share the remaining one-third equally
+|-
+| 3 || Spouse and siblings || Spouse receives three-quarters; siblings share the remaining one-quarter equally
+|-
+| 4 || Spouse alone || Spouse receives the entire estate
+|-
+| 5 || Children alone (no spouse) || Children share the estate equally
+|-
+| 6 || Parents alone (no spouse, no children) || Parents share the estate equally
+|-
+| 7 || Siblings alone || Siblings share the estate equally
+|}
+
+The equal inheritance principle, established by the 1971 amendment, applies to all children regardless of gender, birth order, or whether they were born in or out of marriage. A child born out of marriage who has been acknowledged by the deceased has the same inheritance rights as a child born in marriage. An adopted child has the same inheritance rights as a biological child.
+
+=====Wills=====
+
+The Code recognizes several forms of wills ({{nihongo|遺言|Yūigon}}):
+
+* '''Holographic will''' ({{nihongo|自筆証書遺言|Jihitsu Shōsho Yūigon}}): A will entirely handwritten, signed, and dated by the testator. No witnesses are required. This is the most common form of will in Okaiken.
+* '''Notarized will''' ({{nihongo|公正証書遺言|Kōsei Shōsho Yūigon}}): A will dictated by the testator to a notary public in the presence of two or more witnesses, then signed by the testator, the notary, and the witnesses. This form provides the strongest evidentiary guarantee of authenticity.
+* '''Will by public record''' ({{nihongo|秘密証書遺言|Himitsu Shōsho Yūigon}}): A will sealed and submitted to a notary public in the presence of two or more witnesses. The testator signs and dates the sealed document, and the notary records the submission.
+
+The Code imposes a '''forced heirship''' ({{nihongo|遺留分|Iryōbun}}) system: certain heirs — the spouse, children, and parents — are entitled to a statutory minimum share of the estate, which the testator may not defeat by will. The forced heirship share is one-half of the legal share for a spouse or child, and one-third for a parent. A testamentary disposition that infringes the forced heirship share may be reduced by court order upon the petition of the forced heir.
+
+=====Estate administration=====
+
+Estate administration ({{nihongo|相続手続|Sōzoku Tetsuzuki}}) is governed by the Code and the '''Estate Administration Act'''. Upon death, the estate passes automatically to the heirs, who are jointly responsible for the debts and obligations of the deceased to the extent of the estate's assets. The heirs may:
+
+* '''Accept the estate unconditionally''' ({{nihongo|単純承認|Tanjun Shōnin}}): The heirs inherit both the assets and the liabilities, and are personally liable for any excess of liabilities over assets.
+* '''Accept the estate with limited liability''' ({{nihongo|限定承認|Gentei Shōnin}}): The heirs inherit the assets and liabilities, but their personal liability is limited to the extent of the estate's assets. This form requires a formal inventory and declaration to the Family Court within three months of the death.
+* '''Renounce the estate''' ({{nihongo|相続放棄|Sōzoku Hōki}}): The heirs renounce all rights to the estate, both assets and liabilities. Renunciation must be declared to the Family Court within three months of the death.
+
+An executor ({{nihongo|遺言執行者|Yūgon Shikkōsha}}) may be appointed by the will or by the Family Court to administer the estate, collect the assets, pay the debts, and distribute the estate to the heirs. The executor has a fiduciary duty to the heirs and must act in their best interests.
+
+=====The inheritance tax intersection=====
+
+Succession law intersects with the tax system through the '''inheritance tax''' ({{nihongo|相続税|Sōzokuzei}}), which is imposed on the transfer of property by death. The inheritance tax is progressive, ranging from 10% to 55%, with a basic exemption of 円30 million plus 円6 million per statutory heir. The tax is calculated on the statutory share of each heir, not on the actual distribution, though the actual distribution may be used for certain calculations. The inheritance tax is administered by the [[Ministry of Finance (Okaiken)|Ministry of Finance]] through the National Tax Agency.
+
+The inheritance tax serves as a mechanism for wealth redistribution and is one of the most significant wealth taxes in the Sanese fiscal system. The 55% top marginal rate applies to estates exceeding 円600 million per heir, making Okaiken's inheritance tax one of the most progressive among developed nations. The tax has been criticized for forcing the sale of family businesses and agricultural land, and various exemptions and deferral mechanisms have been introduced to mitigate these effects, including a special exemption for family business succession (up to 80% reduction where the business is continued by a designated successor for ten years).
+
+====Comparative analysis====
+
+Okaiken's civil law occupies a distinctive position among continental Fosian legal systems. While it shares the codification tradition with [[Breisland]] and other civil law jurisdictions, several features set it apart.
+
+=====Comparison with Breisland=====
+
+Breisland is the model jurisdiction for the Sanese civil law system, and the structural similarities are extensive: the five-book structure, the fault-based tort system, the unitary concept of ownership, the absence of a consideration requirement in contract law, and the preference for specific performance over damages all derive from the Breislandic model. However, the two systems diverge in several significant respects:
+
+* '''Environmental dimension''': The Article 26A environmental trust obligation and the tolerance limit doctrine have no direct equivalent in Breislandic civil law. The Sanese tort system's strict liability for environmental harm is more extensive than the Breislandic framework, and the Supreme Court's interpretation of Article 26A as creating private obligations between landowners is a distinctly Sanese development.
+* '''Corporate obligations''': The Article 29(5) corporate obligations framework — requiring corporations to bear obligations to their workers and to the nation proportional to the privileges of incorporation — has no direct equivalent in Breislandic constitutional or civil law. This provision shapes the interface between civil law and commercial law in Okaiken, producing a corporate law framework that is more stakeholder-oriented than the Breislandic shareholder-primacy model.
+* '''Administrative guidance''': The administrative guidance mechanism (Article 29(4)) provides a flexible instrument for coordinating economic activity that has no Breislandic equivalent. This mechanism shapes the practical operation of contract and property law by providing a non-regulatory channel through which ministries influence private conduct.
+* '''Family law''': The behavior-and-relationship framework (Article 14) and the Companion Registration system have no Breislandic equivalent. Breisland's family law uses identity-based categories (including sexual orientation) for anti-discrimination purposes, while Okaiken's framework avoids identity categories entirely.
+
+=====Comparison with Nakamizu=====
+
+[[Nakamizu]] shares with Okaiken the experience of postwar constitutional reform and the influence of continental legal models, but the two systems diverge on several dimensions:
+
+* '''Identity law''': Nakamizu's [[Diversity Act]] explicitly uses identity-based categories — including sexual orientation and gender identity — as legal classifications. Okaiken's behavior-and-relationship framework avoids these categories entirely. The two approaches reflect different cultural responses to the same challenge: how to protect minority rights in a society that values social harmony.
+* '''Regulatory intensity''': Nakamizu's welfare-state model imposes more extensive regulatory requirements on private law relationships. Tenant protections, consumer protections, and employment standards are more comprehensive in Nakamizu, and the state plays a more active role in land markets through public housing and land banks. Okaiken's approach, while protective of vulnerable parties, preserves a wider sphere of private autonomy, consistent with the Guided Capitalism framework.
+* '''Damages awards''': Nakamian courts award higher damages for non-economic harm in tort cases, and the social insurance system provides more extensive coverage for injury victims. Okaiken's approach emphasizes social insurance as the primary source of support, with tort law serving as a supplement.
+* '''Wakai culture''': While both societies value harmony, Okaiken's wakai culture is more deeply institutionalized in the civil justice system, with formal mediation frameworks and judicial encouragement of settlement at every stage. Nakamizu's civil justice system is more formal and adversarial, with less judicial intervention in the settlement process.
+
+=====Comparison with common law systems=====
+
+Okaiken's civil law system differs from common law systems in several structural respects that are visible across all areas of civil law:
+
+* '''Consideration''': The Code does not require consideration for contract formation, following the continental tradition. A contract is binding upon mutual assent, supported by the parties' intention to be legally bound. Common law systems require consideration (or a substitute such as promissory estoppel or under seal) for enforceability.
+* '''Specific performance''': The Code favors specific performance as the primary remedy for breach, while common law systems treat damages as the default and specific performance as an equitable exception.
+* '''Property''': The civil law tradition does not recognize the common law hierarchy of estates in land; ownership is a unitary concept, and interests in property are created through contractual arrangements rather than through estates.
+* '''Precedent''': Supreme Court rulings are binding on constitutional questions but do not create new law in the common-law sense. Lower courts are not formally bound by higher court decisions on non-constitutional matters, though in practice they follow them.
+* '''Jury''': Civil cases are tried by professional judges without a jury, producing more predictable and generally more modest damages awards, particularly for non-economic harm.
+* '''Registration''': The real estate registration system is centralized and serves as the official record of land tenure, unlike the recording and title insurance systems of most common law jurisdictions.
+
+=====Distinctive features of Sanese civil law=====
+
+Several features of Okaiken's civil law have no parallel in any other developed democracy:
+
+* The '''behavior-and-relationship framework''' (Article 14), which prohibits identity classification in all legislation, including the Civil Code, and requires all protections to attach to conduct and relationships rather than to identity categories.
+* The '''environmental trust obligation''' (Article 26A), which constrains property use and creates a strict liability regime for environmental harm that goes beyond the regulatory compliance standard of most civil law jurisdictions.
+* The '''Companion Registration system''', which provides a legally equivalent alternative to marriage for any two adults regardless of gender, within a framework that avoids identity-based classifications.
+* The '''corporate obligations framework''' (Article 29(5)), which shapes the interface between civil law and commercial law by requiring corporations to bear obligations to their workers and to the nation proportional to the privileges of incorporation.
+* The '''wakai culture''', which produces a civil justice system that resolves the majority of disputes through settlement rather than adversarial adjudication, with formal mediation frameworks and judicial encouragement of settlement at every stage.
+* The '''tolerance limit doctrine''', which imposes tort liability for environmental harm that exceeds what neighbors must reasonably tolerate, even where the activity complies with regulatory standards — a uniquely Sanese development rooted in the constitutional environmental trust obligation.

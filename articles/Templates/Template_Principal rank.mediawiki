@@ -1,0 +1,4 @@
+<!--
+Remove "ichno" and "oo" and then check for a major taxon ("oordo" becomes "rdo"):
+-->{{#switch:{{#invoke:String|replace|{{#invoke:String|replace|{{{1|}}}|ichno|}}|oo|}}
+|realm|regnum|phylum|divisio|classis|ordo|rdo|familia|genus|species=yes|#default=no}}<noinclude>{{documentation}}</noinclude>

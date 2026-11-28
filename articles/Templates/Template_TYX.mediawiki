@@ -1,0 +1,10 @@
+<includeonly>[[Toyozawa Stock Exchange|TYX]]: {{#if:{{{2|}}}|[[{{{2}}}|{{{1}}}]]|{{{1}}}}}</includeonly><noinclude>
+{{[[Template:TYX|TYX]]}} renders a stock ticker for a company listed on the [[Toyozawa Stock Exchange]].
+
+== Usage ==
+* <code><nowiki>{{TYX|9005}}</nowiki></code> → {{TYX|9005}}
+* <code><nowiki>{{TYX|9005|Toyokyu}}</nowiki></code> → {{TYX|9005|Toyokyu}} (the code links to the company's article)
+
+The "TYX" label always links to [[Toyozawa Stock Exchange]].
+
+</noinclude>

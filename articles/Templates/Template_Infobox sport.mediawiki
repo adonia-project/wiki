@@ -1,0 +1,59 @@
+{{Infobox
+| bodyclass = vcard
+
+| titleclass = fn
+| titlestyle = padding-bottom:0.2em;{{{titlestyle|}}}
+| title = {{{name|<includeonly>{{PAGENAMEBASE}}</includeonly>}}}
+
+| image = {{#invoke:InfoboxImage|InfoboxImage |image={{{image|}}} |size={{{image_size|{{{imagesize|}}}}}} |sizedefault=frameless |alt={{{alt|}}} }}
+| caption = {{{caption|}}}
+
+| headerstyle = {{{headerstyle|background:#eee; color:inherit;}}}
+| labelstyle = line-height:1.3em; padding-right:1.0em<!--(to ensure some gap between (long/unwrapped) labels and subsequent data on same line)-->;
+| datastyle = line-height:1.3em;
+
+| label1   = Highest [[Sports governing body|governing&nbsp;body]]
+|  data1   = {{{union|}}}
+| label2   = Nicknames
+|  data2   = {{{nicknames|{{{nickname|}}}}}}
+| label3   = {{#if:{{{firstlabel|}}} |{{{firstlabel}}} |First played}}
+|  data3   = {{{first|}}}
+| label4   = Registered players
+|  data4   = {{{registered|}}}
+| label5   = Clubs
+|  data5   = {{{clubs|}}}
+| label6   = [[Olympic sports|IOC code]]
+|  data6   = {{{ioccode|}}}
+
+| header7  = {{#if:{{{contact|}}}{{{team|}}}{{{mgender|}}}{{{type|{{{category|}}}}}}{{{equipment|}}}{{{ball|}}}{{{venue|}}}{{{glossary|}}} |Characteristics}}
+| label8   = Contact
+|  data8   = {{{contact|}}}
+| label9   = Team members
+|  data9   = {{{team|}}}
+| label10  = [[Mixed-sex sports|Mixed-sex]]
+|  data10  = {{{mgender|}}}
+| label11  = Type
+|  data11  = {{{type|{{{category|}}}}}}
+| label12  = Equipment
+|  data12  = {{#if:{{{equipment|}}} |{{{equipment|}}} |{{{ball|}}} }}
+| label13  = Venue
+|  data13  = {{{venue|}}}
+| label14  = Glossary
+|  data14  = {{{glossary|}}}
+
+| header15 = {{#if:{{{olympic|}}}{{{obsolete|}}}{{{region|{{{country/region|}}}}}}{{{world|}}}{{{paralympic|}}}{{{IWGA|}}} |Presence}}
+| label16  = Country or&nbsp;region 
+|  data16  = {{{region|{{{country/region|}}}}}} 
+| label17  = [[Olympic Games|Olympic]]
+|  data17  = {{{olympic|}}}
+| label18  = [[World championship|World Championships]]
+|  data18  = {{{world|}}}
+| label19  = [[Paralympic Games|Paralympic]]
+|  data19  = {{{paralympic|}}}
+| label20  = Obsolete
+|  data20  = {{#if:{{{obsolete|}}} |Yes}}
+| label21  = [[World Games]]
+|  data21  = {{{IWGA|}}}
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox sport with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox sport]] with unknown parameter "_VALUE_" |ignoreblank=y| name | alt | ball | caption | category | clubs | contact | country/region | equipment | first | firstlabel | glossary | headerstyle | image | image_size | imagesize | ioccode | IWGA | mgender | nickname | nicknames | obsolete | olympic | paralympic | region | registered | team | titlestyle | type | union | venue | world }}<noinclude>
+{{documentation}}<!-- PLEASE ADD THIS TEMPLATE'S CATEGORIES AND INTERWIKIS TO THE /doc SUBPAGE, THANKS -->
+</noinclude>

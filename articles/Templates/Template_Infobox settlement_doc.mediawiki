@@ -1,0 +1,365 @@
+{{Documentation subpage}}
+{{Template reference code}}
+{{High-use}}
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Check for unknown parameters|Module:Check for conflicting parameters}}
+
+This template produces an [[Wikipedia:Infobox|infobox]] for human settlements (cities, towns, villages, communities) as well as other administrative districts, counties, prefectures, et cetera—in fact, any subdivision below the level of a country, for which {{tl|Infobox country}} should be used.
+
+== Usage ==
+
+'''Important:''' Please enter all numeric values in a raw, unformatted fashion. References and {{tl|citation needed}} tags are to be included in their respective section footnotes field. Numeric values that are not "raw" may create an "Expression error". Raw values will be automatically formatted by the template. If you find a raw value is not formatted in your usage of the template, please post a notice on the discussion page for this template.
+
+=== Basic blank template (metric) ===
+
+<pre>
+{{Infobox settlement
+|name                    = 
+|official_name           = 
+|native_name             = 
+|native_name_lang        = <!-- ISO 639-1 code e.g. "ja" for Japanese -->
+|settlement_type         = 
+|image_skyline           = 
+|imagesize               = 
+|image_alt               = 
+|image_caption           = 
+|image_flag              = 
+|flag_alt                = 
+|image_seal              = 
+|seal_alt                = 
+|image_shield            = 
+|shield_alt              = 
+|etymology               = 
+|nickname                = 
+|motto                   = 
+|image_map               = 
+|map_alt                 = 
+|map_caption             = 
+|pushpin_map             = 
+|pushpin_mapsize         = 
+|pushpin_map_caption     = 
+|coordinates             = <!-- {{coord|latitude|longitude|type:city|display=inline,title}} -->
+|subdivision_type        = Country
+|subdivision_name        = 
+|subdivision_type1       = 
+|subdivision_name1       = 
+|subdivision_type2       = 
+|subdivision_name2       = 
+|established_title       = 
+|established_date        = 
+|seat_type               = 
+|seat                    = 
+|government_type         = 
+|leader_title            = 
+|leader_name             = 
+|unit_pref               = Metric
+|area_total_km2          = 
+|area_land_km2           = 
+|area_water_km2          = 
+|area_water_percent      = 
+|area_urban_km2          = 
+|area_metro_km2          = 
+|elevation_m             = 
+|population_as_of        = 
+|population_total        = 
+|population_density_km2  = auto
+|population_urban        = 
+|population_metro        = 
+|population_demonym      = 
+|timezone1               = 
+|utc_offset1             = 
+|postal_code             = 
+|area_code               = 
+|iso_code                = 
+|website                 = 
+|footnotes               = 
+}}
+</pre>
+
+=== Short version ===
+
+<pre>
+{{Infobox settlement
+|name                    = 
+|native_name             = 
+|settlement_type         = 
+|image_skyline           = 
+|coordinates             = 
+|population_total        = 
+|subdivision_type        = Country
+|subdivision_name        = 
+|subdivision_type1       = 
+|subdivision_name1       = 
+|website                 = 
+}}
+</pre>
+
+== Parameters ==
+
+=== Name and transliteration ===
+
+{| class="wikitable"
+|-
+! Parameter !! Description
+|-
+| <code>name</code> || The usual name in English. If not specified, the infobox uses <code>official_name</code>, then the page name.
+|-
+| <code>official_name</code> || The official name in English. Avoid if redundant with <code>name</code> and <code>settlement_type</code>.
+|-
+| <code>native_name</code> || Name in the local language(s), if different from English name. Use for Japanese/Sanese names on TALOD.
+|-
+| <code>native_name_lang</code> || ISO 639-1 code, e.g. "ja" for Japanese. If more than one, use {{tl|lang}} instead.
+|-
+| <code>other_name</code> || For places with other commonly used names.
+|-
+| <code>settlement_type</code> || Type of settlement: City, Town, Village, Prefecture, Borough, etc. Displayed under the name.
+|-
+| <code>translit_lang1</code> || Language for transliteration section.
+|-
+| <code>translit_lang1_type</code> / <code>translit_lang1_info</code> || Transliteration type and value (up to 6 pairs).
+|-
+|}
+
+=== Images, nickname, motto ===
+
+{| class="wikitable"
+|-
+! Parameter !! Description
+|-
+| <code>image_skyline</code> || Primary image. For large urban areas, {{tl|multiple image}} may be used.
+|-
+| <code>imagesize</code> || Size of skyline image. Default 250px.
+|-
+| <code>image_alt</code> || Alt text for skyline image.
+|-
+| <code>image_caption</code> || Caption under skyline image.
+|-
+| <code>image_flag</code> || Flag image filename.
+|-
+| <code>flag_size</code> / <code>flag_alt</code> / <code>flag_border</code> / <code>flag_link</code> || Flag display options.
+|-
+| <code>image_seal</code> || Official seal image filename.
+|-
+| <code>seal_size</code> / <code>seal_alt</code> / <code>seal_link</code> / <code>seal_type</code> || Seal display options.
+|-
+| <code>image_shield</code> || Coat of arms image filename.
+|-
+| <code>shield_size</code> / <code>shield_alt</code> / <code>shield_link</code> || Shield display options.
+|-
+| <code>image_blank_emblem</code> || Logo or emblem image.
+|-
+| <code>blank_emblem_type</code> || Caption for the emblem.
+|-
+| <code>etymology</code> || Origin of the name.
+|-
+| <code>nickname</code> / <code>nicknames</code> || Well-known nickname(s).
+|-
+| <code>motto</code> / <code>mottoes</code> || Settlement motto.
+|-
+| <code>anthem</code> || Settlement anthem.
+|-
+|}
+
+=== Maps and coordinates ===
+
+{| class="wikitable"
+|-
+! Parameter !! Description
+|-
+| <code>image_map</code> || Map image filename.
+|-
+| <code>mapsize</code> / <code>map_alt</code> / <code>map_caption</code> || Map display options.
+|-
+| <code>image_map1</code> || Secondary map image.
+|-
+| <code>pushpin_map</code> || Name of a location map per {{tl|Location map}}.
+|-
+| <code>pushpin_mapsize</code> || Pushpin map size (number only, no px).
+|-
+| <code>pushpin_map_alt</code> / <code>pushpin_map_caption</code> || Pushpin map display options.
+|-
+| <code>pushpin_label</code> / <code>pushpin_label_position</code> || Pushpin label text and position.
+|-
+| <code>coordinates</code> || Use {{tl|coord}} template.
+|-
+| <code>coor_pinpoint</code> || Specify exact location of coordinates.
+|-
+| <code>coordinates_footnotes</code> || References for coordinates.
+|-
+|}
+
+=== Location and subdivisions ===
+
+{| class="wikitable"
+|-
+! Parameter !! Description
+|-
+| <code>subdivision_type</code> || Almost always "Country".
+|-
+| <code>subdivision_name</code> || Name of the country (text form).
+|-
+| <code>subdivision_type1</code> – <code>subdivision_type6</code> || Subdivision labels (State, Region, Prefecture, etc.).
+|-
+| <code>subdivision_name1</code> – <code>subdivision_name6</code> || Subdivision names.
+|-
+|}
+
+=== Established dates ===
+
+{| class="wikitable"
+|-
+! Parameter !! Description
+|-
+| <code>established_title</code> || Label for founding date (e.g. "Founded").
+|-
+| <code>established_date</code> || Date value. Requires <code>established_title</code>.
+|-
+| <code>established_title1</code> – <code>established_title7</code> || Additional date labels.
+|-
+| <code>established_date1</code> – <code>established_date7</code> || Additional date values.
+|-
+| <code>extinct_title</code> / <code>extinct_date</code> || For settlements that no longer exist.
+|-
+| <code>founder</code> || Who founded the settlement.
+|-
+| <code>named_for</code> || Source of the settlement name.
+|-
+|}
+
+=== Government and leaders ===
+
+{| class="wikitable"
+|-
+! Parameter !! Description
+|-
+| <code>seat_type</code> || Label for seat (defaults to "Seat").
+|-
+| <code>seat</code> || Seat of government.
+|-
+| <code>government_type</code> || Type of government.
+|-
+| <code>governing_body</code> || Governing body name.
+|-
+| <code>leader_party</code> || Political party of leader.
+|-
+| <code>leader_title</code> / <code>leader_name</code> || Leader title and name (up to 4 pairs).
+|-
+|}
+
+=== Area ===
+
+{| class="wikitable"
+|-
+! Parameter !! Description
+|-
+| <code>unit_pref</code> || Enter <code>Metric</code> or <code>Imperial</code> to set display order.
+|-
+| <code>area_total_km2</code> || Total area in km². Auto-converts to sq mi.
+|-
+| <code>area_land_km2</code> || Land area in km².
+|-
+| <code>area_water_km2</code> || Water area in km².
+|-
+| <code>area_water_percent</code> || Percentage of water area.
+|-
+| <code>area_urban_km2</code> || Urban area in km².
+|-
+| <code>area_rural_km2</code> || Rural area in km².
+|-
+| <code>area_metro_km2</code> || Metro area in km².
+|-
+| <code>area_rank</code> || Area rank.
+|-
+| <code>area_blank1_title</code> / <code>area_blank1_km2</code> || Custom area field.
+|-
+| <code>elevation_m</code> || Elevation in metres. Auto-converts to ft.
+|-
+| <code>elevation_max_m</code> / <code>elevation_min_m</code> || Maximum/minimum elevation.
+|-
+|}
+
+=== Population ===
+
+{| class="wikitable"
+|-
+! Parameter !! Description
+|-
+| <code>population_as_of</code> || Year of population data.
+|-
+| <code>population_total</code> || Total population.
+|-
+| <code>population_density_km2</code> || Use <code>auto</code> for automatic calculation.
+|-
+| <code>population_urban</code> || Urban population.
+|-
+| <code>population_rural</code> || Rural population.
+|-
+| <code>population_metro</code> || Metro population.
+|-
+| <code>population_rank</code> || Population rank.
+|-
+| <code>population_demonym</code> || Demonym (e.g. "Sanese" for Okaiken).
+|-
+| <code>population_note</code> || Additional population notes.
+|-
+|}
+
+=== Time zone ===
+
+{| class="wikitable"
+|-
+! Parameter !! Description
+|-
+| <code>timezone1</code> || Primary time zone name.
+|-
+| <code>utc_offset1</code> || UTC offset (e.g. <code>+9</code> for OST).
+|-
+| <code>timezone1_DST</code> / <code>utc_offset1_DST</code> || Daylight saving time (if applicable).
+|-
+|}
+
+=== Codes and website ===
+
+{| class="wikitable"
+|-
+! Parameter !! Description
+|-
+| <code>postal_code_type</code> / <code>postal_code</code> || Postal code.
+|-
+| <code>area_code_type</code> / <code>area_code</code> / <code>area_codes</code> || Telephone area code(s).
+|-
+| <code>iso_code</code> || ISO code (e.g. OK-17 for Ishijima Prefecture).
+|-
+| <code>geocode</code> || Geocode.
+|-
+| <code>website</code> || Official website URL.
+|-
+|}
+
+=== Custom sections ===
+
+{| class="wikitable"
+|-
+! Parameter !! Description
+|-
+| <code>blank_name_sec1</code> / <code>blank_info_sec1</code> || Custom field (up to 7 pairs per section, 2 sections).
+|-
+| <code>module</code> || Embed another infobox or template.
+|-
+| <code>footnotes</code> || Footnotes for the infobox.
+|-
+|}
+
+== TALOD-specific notes ==
+
+* For '''Okaiken prefectures''', use <code>settlement_type = [[Prefectures of Okaiken|Prefecture]]</code>
+* For '''native_name''', use the Japanese/Sanese name (e.g. 石島県) with <code>native_name_lang = ja</code>
+* For '''subdivision_type1''', use "Region" and link to the Okaiken region article
+* For '''iso_code''', use the OK-XX format from the Prefectures of Okaiken table
+* For '''timezone1''', use <code>[[Okaiken Standard Time|OST]]</code> with <code>utc_offset1 = +9</code>
+* '''Do not''' use Wikidata-dependent features (mapframe, etc.) as TALOD does not have Wikidata integration
+* '''Do not''' reference real-world countries or locations in infoboxes
+
+<includeonly>{{sandbox other||
+[[Category:Infobox templates|Settlement]]
+[[Category:Geography infobox templates]]
+}}</includeonly>

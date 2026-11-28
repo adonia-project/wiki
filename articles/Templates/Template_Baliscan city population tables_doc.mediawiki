@@ -1,0 +1,119 @@
+{{Documentation subpage}}
+
+This is a navigation sidebar for the population tables of [[Balisca|Baliscan]] cities. It is adapted from the corresponding [[W:Template:U.S. city population tables|U.S. city population tables]] sidebar, with the statistical-area block replaced by Balisca's own administrative tiers, since Balisca has no equivalent of combined statistical areas, core-based statistical areas, or metropolitan and micropolitan statistical areas.
+
+== Usage ==
+Place the sidebar at the top of a city population list article, below the short description and above the lead:
+
+<syntaxhighlight lang="wikitext" style="overflow: auto;">
+{{Baliscan city population tables}}
+</syntaxhighlight>
+
+The sidebar takes no parameters. It is fixed, and the links it carries are maintained on this template rather than on the articles that transclude it.
+
+== Entries ==
+Several of the linked lists do not exist yet. They are carried here as a build map, so that the redlinks remain visible and consistent across the articles that transclude the sidebar.
+
+{| class="wikitable"
+! scope="col" | Heading
+! scope="col" | Entry
+! scope="col" | Target
+! scope="col" | Status
+|-
+! scope="row" rowspan="11" | Cities
+| Population
+| [[List of cities in Balisca by population]]
+| {{yes}}
+|-
+| Area
+| [[List of cities in Balisca by area]]
+| {{no}}
+|-
+| Density
+| [[List of cities in Balisca by population density]]
+| {{no}}
+|-
+| Ethnic identity
+| [[List of cities in Balisca by ethnic composition]]
+| {{no}}
+|-
+| Foreign-born
+| [[List of cities in Balisca by foreign-born population]]
+| {{no}}
+|-
+| Income
+| [[List of Baliscan regions by median income]]
+| {{no}}
+|-
+| Languages spoken
+| [[List of cities in Balisca by language spoken]]
+| {{no}}
+|-
+| Capitals
+| [[List of capitals in Balisca]]
+| {{no}}
+|-
+| By decade
+| [[List of most populous cities in Balisca by decade]]
+| {{no}}
+|-
+| By region
+| [[List of largest cities of Baliscan regions by population]]
+| {{no}}
+|-
+| By decade/region
+| [[List of largest cities of Baliscan regions by historical population]]
+| {{no}}
+|-
+! scope="row" | Urban areas
+| Urban areas
+| [[List of urban areas in Balisca]]
+| {{no}}
+|-
+! scope="row" rowspan="4" | Administrative divisions
+| Communities
+| [[Communities of Balisca]]
+| {{yes}}
+|-
+| Regions
+| [[Regions of Balisca]]
+| {{yes}}
+|-
+| Cantons
+| [[Cantons of Balisca]]
+| {{yes}}
+|-
+| Communes
+| [[Communes of Balisca]]
+| {{yes}}
+|-
+! scope="row" | Megaregions
+| Megaregions
+| [[Megaregions of Balisca]]
+| {{yes}}
+|-
+! scope="row" rowspan="3" | Related population lists
+| Demographics
+| [[Demographics of Balisca]]
+| {{yes}}
+|-
+| World cities
+| [[List of cities proper by population]]
+| {{yes}}
+|-
+| Regions and communities
+| [[List of Baliscan regions by area]]
+| {{yes}}
+|}
+
+== Notes ==
+* The header image is a locator map rather than a skyline photograph, because no skyline image of [[Castejón]] exists on the wiki. Replace it if a skyline photograph is uploaded.
+* The "Income" entry points to [[List of Baliscan regions by median income]] rather than to a metropolitan-area list, because Baliscan income data is published by region.
+* "Languages spoken" replaces the U.S. template's "Spanish speakers" entry, reflecting Balisca's multilingual profile.
+* The "Administrative divisions" heading is a substitution, not a translation: the U.S. sidebar counts statistical areas, which Balisca does not have, so the block instead carries the four tiers of Baliscan administration. [[Administrative divisions of Balisca]] is currently a redlink, as it is in the [[Template:Balisca articles|Balisca articles]] navbox.
+* New list pages should follow the existing naming convention — ''List of cities in Balisca by X'' and ''List of Baliscan regions by X'' — and should reuse the colour legends already used by [[List of cities in Balisca by population]] and [[List of Baliscan regions by area]] rather than introducing new ones.
+
+<includeonly>
+[[Category:Balisca sidebar templates]]
+[[Category:Population templates]]
+</includeonly>

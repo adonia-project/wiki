@@ -1,0 +1,4 @@
+{{#invoke:Check for unknown parameters|check|unknown=[[Category:Pages using stack with unknown parameters|_VALUE_{{PAGENAME}}]]|preview=Page using [[Template:Stack begin]] with unknown parameter "_VALUE_"|ignoreblank=y| cellspacing | clear | float }}<templatestyles src="Stack/styles.css"/><div class="mw-stack stack-container {{#switch:{{{float|right}}}|left=stack-{{#switch:{{{clear|}}}|left|true=clear-}}left|right=stack-{{#switch:{{{clear|}}}|right|true=clear-}}right}} mobile-float-reset"><div class="stack-object" {{#if:{{{cellspacing|}}}|style="margin: {{{cellspacing}}}px;"}}><noinclude>
+{{stack end}}
+{{documentation}}
+</noinclude>

@@ -1,0 +1,90 @@
+<includeonly>{{#invoke:Template wrapper|wrap|_template=Infobox person
+| template_name = infobox social media personality
+
+| _alias-map = pseudonym:other_names
+
+| _reuse = image, caption, image_caption, image_size, image_alt
+
+| _exclude = module, module2, module3, module4, module5, module6, logo, logo_caption, logo_size, logo_alt, logo_class, stats_update,
+
+videomes_handle, videomes_handle2, videomes_handle3, videomes_handles, videomes_id, videomes_id2, videomes_id3, videomes_display_name, videomes_display_name2, videomes_display_name3, videomes_years_active, videomes_genre, videomes_subscribers, videomes_views,
+
+teutemps_handle, teutemps_handle2, teutemps_handle3, teutemps_handles, teutemps_display_name, teutemps_display_name2, teutemps_display_name3, teutemps_years_active, teutemps_topic, teutemps_followers
+
+| image = {{if both|{{{image|}}}|{{{logo|}}}
+  | {{Multiple image
+    | direction = vertical
+    | border    = infobox
+    | image1    = {{{logo|}}}
+    | caption1  = {{{logo_caption|}}}
+	| alt1      = {{{logo_alt|}}}
+	| class1    = {{{logo_class|}}}
+    | image2    = {{{image|}}}
+    | caption2  = {{if empty|{{{caption|}}}|{{{image_caption|}}}|{{{image caption|}}}}}
+	| alt2      = {{if empty|{{{image_alt|}}}|{{{alt|}}}}}
+  }}|{{if empty|{{{image|}}}|{{{logo|}}}}}
+  }}
+| image_size = {{if both|{{{image|}}}|{{{logo|}}}|<!--Ignore both-->|{{#if:{{{image|}}}|{{if empty|{{{image size|}}}|{{{image_size|}}}|{{{imagesize|}}}}}|{{if empty|{{{logo_size|}}}|225px}}}}}}
+| alt = {{if both|{{{image|}}}|{{{logo|}}}|<!--Ignore both-->|{{#if:{{{image|}}}|{{if empty|{{{image_alt|}}}|{{{alt|}}}}}|{{{logo_alt|}}}}}}}
+| caption = {{if both|{{{image|}}}|{{{logo|}}}|<!--Ignore both-->|{{#if:{{{image|}}}|{{if empty|{{{caption|}}}|{{{image_caption|}}}|{{{image caption|}}}}}|{{{logo_caption|}}}}}}}
+| image_class = {{{logo_class|}}}
+
+| module = {{Infobox
+ | child   = yes
+ | autoheaders = yes
+ | belowstyle = border-top: 1px solid #aaa;
+
+ | header1 = [[VideoMes]] information
+ | label2 = Channel{{#if:{{{videomes_handle2|}}}{{{videomes_handles|}}}|s}}
+ | data2  = {{ubl
+  | {{#if:{{{videomes_handle|}}}|[https://videomes.ab/@{{{videomes_handle}}} {{if empty|{{{videomes_display_name|}}}|@{{{videomes_handle}}}}}]}}
+  | {{#if:{{{videomes_handle2|}}}|[https://videomes.ab/@{{{videomes_handle2}}} {{if empty|{{{videomes_display_name2|}}}|@{{{videomes_handle2}}}}}]}}
+  | {{#if:{{{videomes_handle3|}}}|[https://videomes.ab/@{{{videomes_handle3}}} {{if empty|{{{videomes_display_name3|}}}|@{{{videomes_handle3}}}}}]}}
+  | {{{videomes_handles|}}}
+ }}
+ | label3 = Years&nbsp;active
+ | data3  = {{{videomes_years_active|}}}
+ | label4 = Genre{{pluralize from text|{{{videomes_genre|}}}|plural=s}}
+ | data4  = {{{videomes_genre|}}}
+ | label5 = Subscribers
+ | data5  = {{{videomes_subscribers|}}}
+ | label6 = Views
+ | data6  = {{{videomes_views|}}}
+
+ | header7 = [[Teu Temps]] information
+ | label8  = Handle{{#if:{{{teutemps_handle2|}}}{{{teutemps_handles|}}}|s}}
+ | data8   = {{ubl
+    |{{#if:{{{teutemps_handle|}}}|[https://teutemps.com/@{{{teutemps_handle}}} @{{{teutemps_handle}}}]}}
+    |{{#if:{{{teutemps_handle2|}}}|[https://teutemps.com/@{{{teutemps_handle2}}} @{{{teutemps_handle2}}}]}}
+    |{{#if:{{{teutemps_handle3|}}}|[https://teutemps.com/@{{{teutemps_handle3}}} @{{{teutemps_handle3}}}]}}
+    |{{{teutemps_handles|}}}
+  }}
+ | label9  = Display&nbsp;name
+ | data9   = {{{teutemps_display_name|}}}
+ | label10 = Years&nbsp;active
+ | data10  = {{{teutemps_years_active|}}}
+ | label11 = Topic{{pluralize from text|{{{teutemps_topic|}}}|plural=s}}
+ | data11  = {{{teutemps_topic|}}}
+ | label12 = Followers
+ | data12  = {{{teutemps_followers|}}}
+
+ | header60 = _BLANK_
+ | data61 = {{{module|}}}
+ | data62 = {{{module2|}}}
+ | data63 = {{{module3|}}}
+ | data64 = {{{module4|}}}
+ | data65 = {{{module5|}}}
+ | data66 = {{{module6|}}}
+
+ | below   = {{#if:{{{stats_update|}}}|''Last updated:'' {{{stats_update}}}}}
+ }}
+}}{{#invoke:Check for conflicting parameters|check
+|nested=1
+|template=Infobox social media personality
+|cat={{main other|Category:Pages using infobox social media personality with conflicting parameters}}
+| pseudonym; other_names
+| image_alt; alt
+| image size; image_size; imagesize
+}}{{main other|{{#if:{{#property:P2397}}{{#property:P8687}}|[[Category:Social media pages with Wikidata]] }}}}</includeonly><noinclude>
+{{Documentation}}
+</noinclude>

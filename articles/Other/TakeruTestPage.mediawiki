@@ -1,0 +1,5 @@
+This is a test page.
+
+{{#createpageifnotex:TestAutoCreatePage|<nowiki>{{#invoke:AdoniaMapPushpin|render}}</nowiki>}}
+
+End of test.

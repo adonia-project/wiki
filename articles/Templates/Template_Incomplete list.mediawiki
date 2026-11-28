@@ -1,0 +1,25 @@
+{{ {{{|safesubst:}}}#invoke:Unsubst||date=__DATE__ |$B={{ambox
+|small           = left
+|style           = width: auto;
+|textstyle       = width: auto;
+|text            = {{#switch: {{{type|{{{1|}}}}}}
+ | alumni        = This alumni, faculty and related people list{{#if:{{NAMESPACE}}||[[Category:Incomplete alumni lists]]}}
+ | Film
+ | film          = This film-related list{{#if:{{NAMESPACE}}||[[Category:Incomplete film lists]]}}
+ | literature    = This literature-related list{{#if:{{NAMESPACE}}||[[Category:Incomplete literature lists]]}}
+ | music         = This list of songs or music-related items{{#if:{{NAMESPACE}}||[[Category:Incomplete music lists]]}}
+ | personnel     = This musical group's list of members{{#if:{{NAMESPACE}}||[[Category:Musical group articles with incomplete personnel listings]]}}
+ | sportresults  = This list of sports fixtures or results{{#if:{{NAMESPACE}}||[[Category:Incomplete sports result lists]]}}
+ | science       = This science-related list{{#if:{{NAMESPACE}}||[[Category:Incomplete science lists]]}}
+ | sport         = This sports-related list{{#if:{{NAMESPACE}}||[[Category:Incomplete sports lists]]}}
+ | transport     = This transport-related list{{#if:{{NAMESPACE}}||[[Category:Incomplete transport lists]]}}
+ | television    = This television-related list{{#if:{{NAMESPACE}}||[[Category:Incomplete television lists]]}}
+ | video game
+ | videogames    = This list related to video games{{#if:{{NAMESPACE}}||[[Category:Incomplete video game lists]]}}
+ | video         = This list related to film, television, or video{{#if:{{NAMESPACE}}||[[Category:Incomplete film, television, or video lists]]}}
+ |This list}} is [[Wikipedia:WikiProject Lists#Incomplete lists|incomplete]]; you can help by [{{fullurl:{{FULLPAGENAME}}|action=edit}} adding missing {{{items|items}}}].
+|date            = {{{date|}}}
+}}{{main other|{{TDMCA|Incomplete lists|from|{{{date|}}}}}}}
+}}<noinclude>
+{{documentation}}
+</noinclude>

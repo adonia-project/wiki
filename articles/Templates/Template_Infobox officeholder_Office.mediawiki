@@ -1,310 +1,242 @@
-<includeonly>
-<!----------Speaker of the House---------->
-{{#if:{{{speaker|}}}|
-{{#if:{{{state_legislature|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} {{{speaker}}} [[Speaker of the {{{legislature|}}} Legislature]]
-{{!}}-
-|{{#if:{{{state_assembly|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} {{{speaker}}} [[Speaker of the {{{state_assembly|}}} {{#ifeq:{{{state_assembly|}}}|Nevada||{{#ifeq:{{{state_assembly|}}}|New Jersey|General|State}}}} Assembly]]
-{{!}}-
-|{{#if:{{{speaker|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} {{{speaker}}} {{#if:{{{speaker_office|}}}|{{{speaker_office}}}|[[Speaker of the {{#if:{{{state_delegate|}}} |{{{state_delegate}}}|{{#if:{{{state_house|}}} |{{{state_house}}}|United States}}}} House of {{#if:{{{state_delegate|}}}|Delegates|Representatives}}|Speaker of the {{#if:{{{state_delegate|}}} |{{{state_delegate}}}|{{#if:{{{state_house|}}} |{{{state_house}}}|U.S.}}}} House of {{#if:{{{state_delegate|}}}|Delegates|Representatives}}]]}}
-{{!}}-
+{{#if:{{{speaker|}}}{{{state_legislature|}}}{{{state_assembly|}}}{{{speaker_office|}}}{{{state_delegate|}}}{{{state_house|}}}{{{prior_term|}}}{{{nominee|}}}{{{candidate|}}}{{{termstart|}}}{{{election_date|}}}{{{majority_leader|}}}{{{minority_floor_leader|}}}{{{minority_leader|}}}{{{majority_floor_leader|}}}{{{jr/sr|}}}{{{succeeding|}}}{{{state|}}}{{{jr/sr and state|}}}{{{state_senate|}}}{{{district|}}}{{{ambassador_from|}}}{{{minister_from|}}}{{{order|}}}{{{office|}}}{{{title|}}}{{{country|}}}{{{constituency_AM|}}}{{{constituency_MP|}}}{{{parliament|}}}{{{assembly|}}}{{{constituency_|}}}{{{riding|}}}{{{term|}}}{{{termend|}}}{{{alongside|}}}{{{co-leader|}}}
+|{{infobox|child=yes|decat=yes
+| headerstyle = background:{{{color|lavender}}};line-height:normal;padding:0.2em 0.2em
+| datastyle = border-bottom:none
+
+<!--------Speaker of the House--------->
+| header1 = {{#if:{{{speaker|}}}|
+{{{speaker}}} {{#if:{{{state_legislature|}}}
+  |[[Speaker of the {{{state_legislature}}} Legislature]]
+  |{{#if:{{{state_assembly|}}}
+     |[[Speaker of the {{{state_assembly|}}} {{#ifeq:{{{state_assembly|}}}|Nevada||{{#ifeq:{{{state_assembly|}}}|New Jersey|General|State}}}} Assembly]]
+     |{{#if:{{{speaker_office|}}}|{{{speaker_office}}}|[[Speaker of the {{#if:{{{state_delegate|}}} |{{{state_delegate}}}|{{#if:{{{state_house|}}} |{{{state_house}}}|United States}}}} House of {{#if:{{{state_delegate|}}}|Delegates|Representatives}}|Speaker of the {{#if:{{{state_delegate|}}} |{{{state_delegate}}}|{{#if:{{{state_house|}}} |{{{state_house}}}|U.S.}}}} House of {{#if:{{{state_delegate|}}}|Delegates|Representatives}}]]}}
+   }}
+ }}{{#if:{{{prior_term|}}}|
+<br />{{{prior_term}}}}}
+}}
+
+<!--------Office--------->
+| header2 = {{#if:{{{nominee|}}}{{{candidate|}}}|
+{{#if:{{{party_election|}}}{{{party|}}}
+  |{{#if:{{{party_election|}}}|{{{party_election}}}|{{{party}}}}} {{#if:{{{nominee|}}}|nominee for<br>{{{nominee}}}|candidate for<br>{{{candidate}}}}}
+  |{{#if:{{{nominee|}}}|Nominee for<br>{{{nominee}}}|Candidate for<br>{{{candidate}}}}}
+}} }}
+
+| data3 = {{#if:{{{nominee|}}}{{{candidate|}}}|
+{{#if:{{{termstart|}}}{{{election_date|}}} | {{nowrap|'''Election date'''}}<br />{{#if:{{{election_date|}}}|{{{election_date}}}|{{{termstart}}}}}
+}} }}
+
+| header4 = {{#if:{{{majority_leader|}}}{{{minority_floor_leader|}}}{{{minority_leader|}}}{{{majority_floor_leader|}}}||
+{{#if:{{{jr/sr|}}}|[[United States Senate|<!--Changed code to eliminate "Junior/Senior" distinction for U.S. Senators per [[Template talk:Infobox Officeholder#Senior/Junior U.S. Senators]]{{{jr/sr}}}-->United States Senator{{#if:{{{succeeding|}}} |-elect}}]]<br />from {{{state}}}
+}} }}
+
+| header5 = {{#if:{{{majority_leader|}}}{{{minority_floor_leader|}}}{{{minority_leader|}}}{{{majority_floor_leader|}}}||
+{{{jr/sr and state|}}}
+}}
+
+| header6 = {{#if:{{{majority_leader|}}}{{{minority_floor_leader|}}}{{{minority_leader|}}}{{{majority_floor_leader|}}}||
+{{#if:{{{state_senate|}}}|Member{{#if:{{{succeeding|}}} |-elect}} of the <span style="display: inline-block;">[[{{{state_senate}}} Senate]]</span><br />from the {{{district}}} district{{#if:{{{prior_term|}}}|
+<br />{{{prior_term}}}}}
+}} }}
+
+| header7 = {{#if:{{{majority_leader|}}}{{{minority_floor_leader|}}}{{{minority_leader|}}}{{{majority_floor_leader|}}}||
+{{#if:{{{state_legislature|}}}|Member{{#if:{{{succeeding|}}} |-elect}} of the <span style="display: inline-block;">[[{{{state_legislature}}} Legislature]]</span><br />from the {{{district}}} district
+}} }}
+
+| header8 = {{#if:{{{ambassador_from|}}}{{{minister_from|}}}||
+{{#if:{{{order|}}} 
+|{{{order}}}{{#if:{{{office|}}} |&#32;[[{{{office}}}]]}}{{#if:{{{state|}}} |&#32;[[{{{state}}}]]}}{{#if:{{{title|}}} |&#32;{{{title}}}}}
+|{{{office|}}}
+}} }}
+
+| header9 = {{#if:{{{ambassador_from|}}}{{{minister_from|}}}||
+{{#if:{{{order|}}} 
+||{{{title|}}}
+}} }}
+
+<!--------Ambassador--------->
+| header10 = {{#if:{{both|{{{ambassador_from|}}}{{{minister_from|}}}|{{{country|}}}}}
+  |{{#if:{{{order|}}}|{{{order}}}}} {{#if:{{{minister_from|}}}
+    |[[{{{minister_from}}} Ambassador to {{CountryPrefixThe|{{{country}}}}}|{{{minister_from}}} Minister to {{CountryPrefixThe|{{{country}}}}}]]
+    |[[{{{ambassador_from}}} Ambassador to {{CountryPrefixThe|{{{country}}}}}]]
+    }} [[Category:Pages using infobox officeholder with ambassador from or minister from]]
+}}
+
+<!--------MP--------->
+| header11 = {{#if:{{{constituency_AM|}}}{{{constituency_MP|}}}|
+{{#ifeq:{{{parliament|}}}|Ireland|[[Teachta Dála]]|{{#ifeq:{{{parliament|}}}|Australian|Member of the <span style="display: inline-block;">[[Parliament of Australia|Australian Parliament]]</span>|{{#if:{{{constituency_AM|}}}|{{#if:{{{assembly|}}}|Member of the <span style="display: inline-block;">[[{{{assembly}}} Assembly]]</span>|Assembly Member}}|Member of {{#if:{{{parliament|}}}|the <span style="display: inline-block;">[[{{{parliament}}} Parliament]]</span>|Parliament}}}}}}<br />for {{{constituency_{{#if:{{{constituency_AM|}}}|AM|MP}}}}}}}
+}}
+| header12 = {{#if:{{{riding|}}}|{{#if:{{{constituency_AM|}}}|{{#if:{{{assembly|}}}|Member of the <span style="display: inline-block;">[[{{{assembly}}} Assembly]]</span>|Assembly Member}}|Member of {{#if:{{{parliament|}}}|the <span style="display: inline-block;">[[{{{parliament}}} Parliament]]</span>|Parliament}}}}<br />for {{{riding}}}
+}}
+
+<!--------Majority Leader (State Senate)--------->
+| header13 = {{#if:{{{majority_leader|}}}|{{{majority_leader}}} {{#if:{{{state_senate|}}}|[[Majority Leader of the {{{state_senate}}} Senate]]|[[United States Senate Majority Leader]]}}
+}}
+
+<!--------Majority Floor Leader (State Senate)--------->
+| header14 = {{#if:{{{majority_floor_leader|}}}|{{{majority_floor_leader}}} [[Majority Floor Leader of the {{{state_senate}}} Senate]]
+}}
+
+<!--------Minority Leader (State Senate)--------->
+| header15 = {{#if:{{{minority_leader|}}}|{{{minority_leader}}} [[Minority Leader of the {{{state_senate}}} Senate]]
+}}
+
+<!--------Minority Floor Leader (State Senate)--------->
+| header16 = {{#if:{{{minority_floor_leader|}}}|{{{minority_floor_leader}}} [[Minority Floor Leader of the {{{state_senate}}} Senate]]
+}}
+
+<!--------Congressman--------->
+| header17 = {{#if:{{{state_legislature|}}}{{{state_senate|}}}{{{jr/sr|}}}{{{jr/sr and state|}}}||
+{{#if:{{{district|}}}|{{#if:{{{state_assembly|}}}
+  |Member{{#if:{{{succeeding|}}}|-elect}} of the <span style="display: inline-block;">[[{{{state_assembly|}}} {{#ifeq:{{{state_assembly|}}}|Nevada||{{#ifeq:{{{state_assembly|}}}|New Jersey|General|State}}}} Assembly]]</span><br />from the 
+  |Member{{#if:{{{succeeding|}}}|-elect}} of the <span style="display: inline-block;">[[{{#if:{{{state_house|}}} |{{{state_house}}}|{{#if:{{{state_delegate|}}}|{{{state_delegate}}}|United States }}}} {{#if:{{{state_delegate|}}}|House of Delegates|House of Representatives}}|{{#if:{{{state_house|}}} |{{{state_house}}}|{{#if:{{{state_delegate|}}}|{{{state_delegate}}}|U.S.}}}}&#32;{{#if:{{{state_delegate|}}}|House&#32;of&#32;Delegates|{{#if:{{{state_house|}}}| }}House&#32;of&#32;Representatives}}]]</span><br />from {{#if:{{{state_delegate|}}}|the |{{#if:{{{state_house|}}}|the |{{{state}}}'s}}}} 
+  }} {{{district}}} district{{#if:{{{prior_term|}}}|
+<br />{{{prior_term}}}}}
 }}
 }}
+
+<!--------Convocation--------->
+| header18 = {{#if:{{{convocation|}}}|{{{convocation}}}}}
+
+<!--------Term--------->
+| data19 = {{#if:{{{termend|}}}{{{succeeding|}}}|
+{{#if:{{{status|}}}
+  | <div style="width:100%; margin:0; background-color: {{{color|lavender}}}">'''{{{status}}}'''</div>|}}|
 }}
-}}
-<!----------Office---------->
-{{#if:{{{{{#if:{{{nominee|}}}|nominee|candidate}}|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} {{#if:{{{party{{#if:{{{party_election||}}}|_election||}}|}}}|{{{party{{#if:{{{party_election||}}}|_election||}}|}}}&#32;}}{{#if:{{{nominee|}}}|{{#if:{{{party{{#if:{{{party_election||}}}|_election||}}|}}}|n|N}}ominee|{{#if:{{{party{{#if:{{{party_election||}}}|_election||}}|}}}|c|C}}andidate}} for<br>{{{{{#if:{{{nominee|}}}|nominee|candidate}}|}}}
-{{!}}-
-{{#if:{{{termstart|}}}{{{election_date|}}} |
-{{!}}colspan=2 style="border-bottom:none; text-align:center"{{!}}{{nowrap|'''Election date'''}}<br />{{#if:{{{election_date|}}}|{{{election_date}}}|{{{termstart}}}}}
-{{!}}-
-}}
-}}
-{{#if:{{{majority_leader|}}}{{{minority_floor_leader|}}}{{{minority_leader|}}}{{{majority_floor_leader|}}}||
-{{#if:{{{jr/sr|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} [[United States Senate|<!--Changed code to eliminate "Junior/Senior" distinction for U.S. Senators per [[Template talk:Infobox Officeholder#Senior/Junior U.S. Senators]]{{{jr/sr}}}-->United States Senator{{#if:{{{succeeding|}}} |-elect}}]]<br />from {{{state}}}
-{{!}}-
-}}
-{{#if:{{{jr/sr and state|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} {{{jr/sr and state}}}
-{{!}}-
-}}
-{{#if:{{{state_senate|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} Member of the [[{{{state_senate}}} Senate]]<br />from the {{{district}}} district{{#if:{{{prior_term|}}}|
-<br /><small>{{{prior_term}}}</small>}}
-{{!}}-
-}}
-{{#if:{{{state_legislature|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} Member of the [[{{{state_legislature}}} Legislature]]<br />from the {{{district}}} district
-{{!}}-
-}}
-}}
-{{#if:{{{{{#if:{{{ambassador_from|}}}|ambassador|minister}}_from|}}}||
-{{#if:{{{order|}}} | 
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} <!--
--->{{{order}}}<!--
--->{{#if:{{{office|}}} |&#32;[[{{{office}}}]]}}<!--
--->{{#if:{{{state|}}} |&#32;[[{{{state}}}]]}}<!--
--->{{#if:{{{title|}}} |&#32;{{{title}}}}}<!--
--->
-{{!}}-|
-{{#if:{{{office|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} {{{office}}}
-{{!}}-
-}}
-{{#if:{{{title|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} {{{title}}}
-{{!}}-
-}}
-}}
-}}
-<!----------Ambassador---------->
-{{#if:{{{{{#if:{{{ambassador_from|}}}|ambassador|minister}}_from|}}}|
-{{#if:{{{country|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} {{#if:{{{order|}}}|{{{order}}}}} [[{{{{{#if:{{{ambassador_from|}}}|ambassador|minister}}_from}}} Ambassador to {{{country}}}{{#if:{{{minister_from|}}}|{{!}}{{{minister_from}}} Minister to {{{country}}}}}]]
-{{!}}-
-}}
-}}
-<!----------MP---------->
-{{#if:{{{constituency_AM|}}}{{{constituency_MP|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} {{#ifeq:{{{parliament|}}}|Ireland|[[Teachta Dála]]|{{#if:{{{constituency_AM|}}}|{{#if:{{{assembly|}}}|Member of the [[{{{assembly}}} Assembly]]|Assembly Member}}|Member of {{#if:{{{parliament|}}}|the [[{{{parliament}}} Parliament]]|Parliament}}}}}}<br />for {{{constituency_{{#if:{{{constituency_AM|}}}|AM|MP}}}}}
-{{!}}-
-}}
-{{#if:{{{riding|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} {{#if:{{{constituency_AM|}}}|{{#if:{{{assembly|}}}|Member of the [[{{{assembly}}} Assembly]]|Assembly Member}}|Member of {{#if:{{{parliament|}}}|the [[{{{parliament}}} Parliament]]|Parliament}}}}<br />for {{{riding}}}
-{{!}}-
-}}
-<!----------Majority Leader (State Senate)---------->
-{{#if:{{{majority_leader|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} {{{majority_leader}}} {{#if:{{{state_senate|}}}|[[Majority Leader of the {{{state_senate}}} Senate]]|[[United States Senate Majority Leader]]}}
-{{!}}-
-}}
-<!----------Majority Floor Leader (State Senate)---------->
-{{#if:{{{majority_floor_leader|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} {{{majority_floor_leader}}} [[Majority Floor Leader of the {{{state_senate}}} Senate]]
-{{!}}-
-}}
-<!----------Minority Leader (State Senate)---------->
-{{#if:{{{minority_leader|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} {{{minority_leader}}} [[Minority Leader of the {{{state_senate}}} Senate]]
-{{!}}-
-}}
-<!----------Minority Floor Leader (State Senate)---------->
-{{#if:{{{minority_floor_leader|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} {{{minority_floor_leader}}} [[Minority Floor Leader of the {{{state_senate}}} Senate]]
-{{!}}-
-}}
-<!----------Congressman---------->
-{{#if:{{{state_legislature|}}}{{{state_senate|}}}{{{jr/sr|}}}{{{jr/sr and state|}}}||
-{{#if:{{{district|}}}|
-{{#if:{{{succeeding|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} Member-elect of the [[United States House of Representatives|U.S.&#32;House&#32;of&#32;Representatives]]{{#if:{{{state|}}}|&#32;from<br />{{{state}}}'s {{{district}}}}}&#32;district
-{{!}}-|{{#if:{{{state_assembly|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} Member of the [[{{{state_assembly|}}} {{#ifeq:{{{state_assembly|}}}|Nevada||{{#ifeq:{{{state_assembly|}}}|New Jersey|General|State}}}} Assembly]]<br />from {{#if:{{{state_assembly|}}}|the {{{district}}}}} district
-{{!}}-
-|{{#if:{{{district|}}}|
-! colspan=2 style="background-color: lavender; text-align: center" {{!}} Member of the [[{{#if:{{{state_house|}}} |{{{state_house}}}|{{#if:{{{state_delegate|}}}|{{{state_delegate}}}|United States }}}} {{#if:{{{state_delegate|}}}|House of Delegates|House of Representatives}}|{{#if:{{{state_house|}}} |{{{state_house}}}|{{#if:{{{state_delegate|}}}|{{{state_delegate}}}|U.S.}}}}&#32;{{#if:{{{state_delegate|}}}|House&#32;of&#32;Delegates|{{#if:{{{state_house|}}}| }}House&#32;of&#32;Representatives}}]]<br />from {{#if:{{{state_delegate|}}}|the |{{#if:{{{state_house|}}}|the |{{{state}}}'s}}}} {{{district}}} district{{#if:{{{prior_term|}}}|
-<br /><small>{{{prior_term}}}</small>}}
-{{!}}-
-}}
-}}
-}}
-}}
-}}
-<!----------Term---------->
-{{#if:{{{{{#if:{{{nominee|}}}|nominee|candidate}}|}}}||
-{{#if:{{{succeeding|}}}|
-{{!}}colspan=2 style="border-bottom:none; text-align:center"{{!}}{{nowrap|'''Taking office'''}}<br />{{{termstart}}}
-{{!}}-
-|{{#if: {{{term|}}}|
-{{!}}colspan=2 style="border-bottom:none; text-align:center"{{!}}{{nowrap|'''In office'''}}<br />{{{term}}}
-{{!}}-
-}}
-{{#if:{{{termstart|}}}|
-{{#if:{{{termend|}}}
-|<!--then term has start and end:-->
-{{!}}colspan=2 style="border-bottom:none; text-align:center"{{!}}{{nowrap|'''In office'''}}<br />{{{termstart}}}{{#iferror:{{#expr:{{{termstart}}}*{{{termend}}}}}|&nbsp;–&#32;|–}}{{{termend}}}{{#if:{{{alongside|}}}{{{co-leader|}}}|<br />{{#if:{{{alongside|}}}|Serving|Co-leading}}&#32;with&#32;{{#if:{{{alongside|}}}|{{{alongside}}}|{{{co-leader}}}}}}}
-{{!}}-
-|<!--else:--> <!--term is ongoing-->
-{{!}}colspan=2 style="text-align:center; background-color: lavender"{{!}} '''[[Incumbent]]'''
-{{!}}-
-}}
-{{#if:{{{termend|}}}
+
+| data20 = {{#if:{{{nominee|}}}{{{candidate|}}}||
+{{#if:{{{succeeding|}}}
+  | {{nowrap|'''Assuming office'''}}<br />{{{termstart}}}{{#if:{{{term|}}}{{{termend|}}}|[[Category:Pages using infobox officeholder with succeeding and term or termend]]}}
+  | {{#if: {{{term|}}} | {{nowrap|'''{{{termlabel|In office}}}'''}}<br />{{{term}}} }}
+}} }}
+
+| data21 = {{#if:{{{nominee|}}}{{{candidate|}}}||
+{{#if:{{{succeeding|}}}
+  | 
+  |{{#if:{{{termstart|}}}
+      | {{#if:{{{termend|}}}
+         |<!--then: term has start and end:-->{{nowrap|'''{{{termlabel|In office}}}'''}}<br />{{{termstart}}}{{#iferror:{{#expr:{{{termstart}}}*{{{termend}}}}}|&nbsp;–&#32;|–}}{{{termend}}}{{#if:{{{alongside|}}}{{{co-leader|}}}|<div style="line-height:normal; padding-top:0.2em; padding-bottom:0.1em">{{#if:{{{alongside|}}}|Serving|Co-leading}}&#32;with&#32;{{#if:{{{alongside|}}}|{{{alongside}}}|{{{co-leader}}}}}</div>}}
+         |{{#if:{{{status|}}}|<div style="width:100%; margin:0; background-color: {{{color|lavender}}}">'''{{{status}}}'''</div>|<!--else: term is ongoing--><div style="width:100%; margin:0; background-color: {{{color|lavender}}}">'''[[Incumbent]]'''</div>}}
+         }}
+    }}
+}} }}
+
+| data22 = {{#if:{{{nominee|}}}{{{candidate|}}}||
+{{#if:{{{succeeding|}}}
+  | 
+  |{{#if:{{{termstart|}}}
+      |{{#if:{{{termend|}}}
 |<!--then nothing else; term has ended-->
-|<!--else term is ongoing:-->
-{{!}}colspan=2 style="text-align:center"{{!}}{{nowrap|'''Assumed office'''}}&#32;<br />{{{termstart}}}{{#if:{{{alongside|}}}{{{co-leader|}}}|<br />{{#if:{{{alongside|}}}|Serving|Co-leader}}&#32;with&#32;{{#if:{{{alongside|}}}|{{{alongside}}}|{{{co-leader}}}}}}}
-{{!}}-
-}}
-}}
-}}
-}}
-<!---------- President, Prime Minister, Governor---------->
-{{#if:{{{monarch|}}}|
-! style="text-align:left;" {{!}} Monarch
-{{!}} {{{monarch}}}
-{{!}}-
-}}
-{{#if:{{{president|}}}|
-! style="text-align:left;" {{!}} President
-{{!}} {{{president}}}
-{{!}}-
-}}
-{{#if:{{{governor_general|}}}|
-! style="text-align:left;" {{!}} {{nowrap|Governor General}}
-{{!}} {{{governor_general}}}
-{{!}}-
-}}
-{{#if:{{{primeminister|}}}|
-! style="text-align:left;" {{!}} {{nowrap|Prime Minister}}
-{{!}} {{{primeminister}}}
-{{!}}-
-}}
-{{#if:{{{chancellor|}}}|
-! style="text-align:left;" {{!}} Chancellor
-{{!}} {{{chancellor}}}
-{{!}}-
-}}
-{{#if:{{{minister|}}}|
-! style="text-align:left;" {{!}} Minister
-{{!}} {{{minister}}}
-{{!}}-
-}}
-{{#if:{{{taoiseach|}}}|
-! style="text-align:left;" {{!}} Taoiseach
-{{!}} {{{taoiseach}}}
-{{!}}-
-}}
-{{#if:{{{firstminister|}}}|
-! style="text-align:left;" {{!}} {{nowrap|First Minister}}
-{{!}} {{{firstminister}}}
-{{!}}-
-}}
-{{#if:{{{chiefminister|}}}|
-! style="text-align:left;" {{!}} {{nowrap|Chief Minister}}
-{{!}} {{{chiefminister}}}
-{{!}}-
-}}
-{{#if:{{{premier|}}}|
-! style="text-align:left;" {{!}} Premier
-{{!}} {{{premier}}}
-{{!}}-
-}}
-{{#if:{{{governor|}}}|
-! Governor
-{{!}} {{{governor}}}
-{{!}}-
-}}
-{{#if:{{{lieutenant_governor|}}}|
-! style="text-align:left;" {{!}} {{nowrap|Lieutenant Governor}}
-{{!}} {{{lieutenant_governor}}}
-{{!}}-
-}}
-<!---------- Vice president/s, Vice Prime Minister/s, Deputy/ies, Lieutenant/s---------->
-{{#if:{{{vicepresident|}}}|
-! style="text-align:left;" {{!}} {{nowrap|{{#if:{{{office|}}}|{{#ifeq:{{isValidPageName|Vice {{{office}}}}}|valid|[[Vice {{{office}}}|Vice President]]|Vice President}}|Vice President}}}}
-{{!}} {{{vicepresident}}}
-{{!}}-
-}}
-{{#if:{{{vicegovernor|}}}|
-! style="text-align:left;" {{!}} {{nowrap|{{#if:{{{office|}}}|{{#ifeq:{{isValidPageName|Vice {{{office}}}}}|valid|[[Vice {{{office}}}|Vice Governor]]|Vice Governor}}|Vice Governor}}}}
-{{!}} {{{vicegovernor}}}
-{{!}}-
-}}
-{{#if:{{{viceprimeminister|}}}|
-! style="text-align:left;" {{!}} {{nowrap|{{#if:{{{office|}}}|[[Vice {{{office}}}|Vice PM]]|Vice [[Prime Minister|PM]]}}}}
-{{!}} {{{viceprimeminister}}}
-{{!}}-
-}}
-{{#if:{{{vicepremier|}}}|
-! style="text-align:left;" {{!}} {{nowrap|{{#if:{{{office|}}}|{{#ifeq:{{isValidPageName|Vice {{{office}}}}}|valid|[[Vice {{{office}}}|Vice Premier]]|Vice Premier}}|Vice Premier}}}}
-{{!}} {{{vicepremier}}}
-{{!}}-
-}}
-{{#if:{{{deputy|}}}|
-! style="text-align:left;" {{!}} {{#if:{{{office|}}}|{{#ifeq:{{isValidPageName|Deputy {{{office}}}}}|valid|[[Deputy {{{office}}}|Deputy]]|Deputy}}|Deputy}}
-{{!}} {{{deputy}}}
-{{!}}-
-}}
-{{#if:{{{leader|}}}|
-! style="text-align:left;" {{!}} Leader
-{{!}} {{{leader}}}
-{{!}}-
-}}
-{{#if:{{{lieutenant|}}}|
-! style="text-align:left;" {{!}} {{#if:{{{office|}}}|[[Lieutenant {{{office}}}|Lieutenant]]|Lieutenant}}
-{{!}} {{{lieutenant}}}
-{{!}}-
-}}
-{{#if:{{{nominator|}}}|
-! style="text-align:left;" {{!}} {{nowrap|Nominated by}}
-{{!}} {{{nominator}}}
-{{!}}-
-}}
-{{#if:{{{appointer|}}}|
-! style="text-align:left;" {{!}} {{nowrap|Appointed by}}
-{{!}} {{{appointer}}}
-{{!}}-
-}}
-<!---------- Blank fields ---------->
-{{#if:{{{1namedata|}}}|
-! style="text-align:left;" {{!}} {{{1blankname|}}}
-{{!}} {{{1namedata}}}
-{{!}}-
-}}
-{{#if:{{{2namedata|}}}|
-! style="text-align:left;" {{!}} {{{2blankname|}}}
-{{!}} {{{2namedata}}}
-{{!}}-
-}}
-{{#if:{{{3namedata|}}}|
-! style="text-align:left;" {{!}} {{{3blankname|}}}
-{{!}} {{{3namedata}}}
-{{!}}-
-}}
-{{#if:{{{4namedata|}}}|
-! style="text-align:left;" {{!}} {{{4blankname|}}}
-{{!}} {{{4namedata}}}
-{{!}}-
-}}
-{{#if:{{{5namedata|}}}|
-! style="text-align:left;" {{!}} {{{5blankname|}}}
-{{!}} {{{5namedata}}}
-{{!}}-
-}}
-<!----------Predecessor/successor---------->
-{{#if:{{{runningmate|}}}|
-! style="text-align:left;" {{!}} {{nowrap|Running mate}}
-{{!}} {{{runningmate}}}
-{{!}}-
-}}
-{{#if:{{{opponent|}}}|
-! style="text-align:left;" {{!}} Opponent(s)
-{{!}} {{{opponent}}}
-{{!}}-
-}}
-{{#if:{{{incumbent|}}}|
-! style="text-align:left;" {{!}} Incumbent
-{{!}} {{{incumbent}}}
-{{!}}-
-}}
-{{#if:{{{succeeding|}}}|
-! style="text-align:left;" {{!}} Succeeding
-{{!}} {{{succeeding}}}
-{{!}}-
-|{{#if:{{{preceding|}}}|
-! style="text-align:left;" {{!}} Preceding
-{{!}} {{{preceding}}}
-{{!}}-
-}}
-{{#if:{{{{{#if:{{{predecessor|}}}|predecessor|preceded}}|}}} |
-! style="text-align:left;" {{!}} {{nowrap|Preceded by}}
-{{!}} {{{{{#if:{{{predecessor|}}}|predecessor|preceded}}|}}}
-{{!}}-
-}}
-{{#switch:{{{{{#if:{{{successor|}}}|successor|succeeded}}|}}}
+|<!--else term is ongoing:-->{{nowrap|'''Assumed office'''}}&#32;<br />{{{termstart}}}{{#if:{{{alongside|}}}{{{co-leader|}}}|<div style="line-height:normal; padding-top:0.2em; padding-bottom:0.1em">{{#if:{{{alongside|}}}|Serving|Co-leader}}&#32;with&#32;{{#if:{{{alongside|}}}|{{{alongside}}}|{{{co-leader}}}}}</div>}}
+       }}
+   }}
+}} }}
+
+}} }}<!-- 
+  end infobox1 / start infobox2
+-->{{#if:{{{monarch|}}}{{{president|}}}{{{governor-general|}}}{{{governor_general|}}}{{{primeminister|}}}{{{chancellor|}}}{{{minister|}}}{{{taoiseach|}}}{{{firstminister|}}}{{{chiefminister|}}}{{{premier|}}}{{{governor|}}}{{{lieutenant_governor|}}}{{{vicepresident|}}}{{{vicegovernor|}}}{{{viceprimeminister|}}}{{{vicepremier|}}}{{{deputy|}}}{{{leader|}}}{{{lieutenant|}}}{{{nominator|}}}{{{appointer|}}}{{{opponent|}}}{{{incumbent|}}}{{{succeeding|}}}{{{preceding|}}}{{{predecessor|}}}{{{preceded|}}}{{{successor|}}}{{{succeeded|}}}{{{parliamentarygroup|}}}{{{constituency|}}}{{{majority|}}}{{{1namedata|}}}{{{2namedata|}}}{{{3namedata|}}}{{{4namedata|}}}{{{5namedata|}}}{{{runningmate|}}}|
+{{infobox|child=yes
+| labelstyle = text-align:left
+
+| label1 = {{nowrap|Nominated by}}
+| data1 = {{{nominator|}}}
+
+| label2 = {{nowrap|Appointed by}}
+| data2 = {{{appointer|}}}
+
+<!--------President, Prime Minister, Governor--------->
+| label3 = Monarch
+| data3 = {{{monarch|}}}
+
+| label4 = President
+| data4 = {{{president|}}}
+
+| label5 = {{#if:{{{governor_general|}}}|Governor General|Governor-General}}
+| data5 = {{#if:{{{governor_general|}}}|{{{governor_general}}}|{{{governor-general|}}}}}
+
+| label6 = {{nowrap|Prime Minister}}
+| data6 = {{{primeminister|}}}
+
+| label7 = Chancellor
+| data7 = {{{chancellor|}}}
+
+| label8 = Minister
+| data8 = {{{minister|}}}
+
+| label9 = Taoiseach
+| data9 = {{{taoiseach|}}}
+
+| label10 = {{nowrap|First Minister}}
+| data10 = {{{firstminister|}}}
+
+| label11 = {{nowrap|Chief Minister}}
+| data11 = {{{chiefminister|}}}
+
+| label12 = Premier
+| data12 = {{{premier|}}}
+
+| label13 = Governor
+| data13 = {{{governor|}}}
+
+| label14 = Lieutenant Governor
+| data14 = {{{lieutenant_governor|}}}
+
+<!--------Vice president/s, Vice Prime Minister/s, Deputy/ies, Lieutenant/s--------->
+| label15 = {{nowrap|{{#if:{{{office|}}}|{{#ifeq:{{isValidPageName|Vice {{{office}}}}}|valid|[[Vice {{{office}}}|Vice President]]|Vice President}}|Vice President}}}}
+| data15 = {{{vicepresident|}}}
+
+| label16 = {{nowrap|{{#if:{{{office|}}}|{{#ifeq:{{isValidPageName|Vice {{{office}}}}}|valid|[[Vice {{{office}}}|Vice Governor]]|Vice Governor}}|Vice Governor}}}}
+| data16 = {{{vicegovernor|}}}
+
+| label17 = {{nowrap|{{#if:{{{office|}}}|[[Vice {{{office}}}|Vice PM]]|Vice [[Prime Minister|PM]]}}}}
+| data17 = {{{viceprimeminister|}}}
+
+| label18 = {{nowrap|{{#if:{{{office|}}}|{{#ifeq:{{isValidPageName|Vice {{{office}}}}}|valid|[[Vice {{{office}}}|Vice Premier]]|Vice Premier}}|Vice Premier}}}}
+| data18 = {{{vicepremier|}}}
+
+| label19 = {{#if:{{{office|}}}|{{#ifeq:{{isValidPageName|Deputy {{{office}}}}}|valid|[[Deputy {{{office}}}|Deputy]]|Deputy}}|Deputy}}
+| data19 = {{{deputy|}}}
+
+| label20 = Leader
+| data20 = {{{leader|}}}
+
+| label21 = {{#if:{{{office|}}}|[[Lieutenant {{{office}}}|Lieutenant]]|Lieutenant}}
+| data21 = {{{lieutenant|}}}
+
+<!--------Blank fields--------->
+| label22 = {{{1blankname|}}}
+| data22 = {{{1namedata|}}}
+
+| label23 = {{{2blankname|}}}
+| data23 = {{{2namedata|}}}
+
+| label24 = {{{3blankname|}}}
+| data24 = {{{3namedata|}}}
+
+| label25 = {{{4blankname|}}}
+| data25 = {{{4namedata|}}}
+
+| label26 = {{{5blankname|}}}
+| data26 = {{{5namedata|}}}
+
+<!--------Predecessor/successor--------->
+| label27 = {{nowrap|Running mate}}
+| data27 = {{{runningmate|}}}
+
+| label28 = Opponent(s)
+| data28 = {{{opponent|}}}
+
+| label29 = Incumbent
+| data29 = {{{incumbent|}}}
+
+| label30 = {{#if:{{{succeeding|}}}|Succeeding|Preceding}}
+| data30 = {{#if:{{{succeeding|}}}|{{{succeeding|}}}|{{{preceding|}}}}}
+
+| label32 = {{nowrap|Preceded by}}
+| data32 = {{#if:{{{succeeding|}}}||{{#if:{{{predecessor|}}}|{{{predecessor}}}|{{{preceded|}}}}}}}
+
+| label33 = {{nowrap|Succeeded by}}
+| data33 = {{#if:{{{succeeding|}}}||{{#switch:{{#if:{{{successor|}}}|{{{successor}}}|{{{succeeded|}}}}}
 | Incumbent
 | '''Incumbent'''
 | ''Incumbent''
@@ -313,20 +245,15 @@
 | '''incumbent'''
 | ''incumbent''
 | [[incumbent]] =
-|{{#if:{{{{{#if:{{{successor|}}}|successor|succeeded}}|}}} |
-! style="text-align:left;" {{!}} {{nowrap|Succeeded by}}
-{{!}} {{{{{#if:{{{successor|}}}|successor|succeeded}}|}}} }}
-{{!}}-
+| #default = {{#if:{{{successor|}}}|{{{successor}}}|{{{succeeded|}}}}}
 }}}}
-<!-----Constituency----->
-{{#if:{{{constituency|}}}|
-! style="text-align:left;" {{!}} Constituency
-{{!}} {{{constituency}}}
-{{!}}-
-}}
-<!-----Majority----->
-{{#if:{{{majority|}}}|
-! style="text-align:left;" {{!}} Majority
-{{!}} {{{majority}}}
-{{!}}-
-}}</includeonly><noinclude>{{doc}}</noinclude>
+<!--------Constituency/Majority--------->
+| label34 = [[Parliamentary group]]
+| data34 = {{{parliamentarygroup|}}}
+
+| label35 = Constituency
+| data35 = {{{constituency|}}}
+
+| label36 = Majority
+| data36 = {{{majority|}}}
+}} }}<noinclude>{{documentation}}</noinclude>

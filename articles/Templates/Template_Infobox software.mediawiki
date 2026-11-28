@@ -1,0 +1,148 @@
+<includeonly>{{Infobox
+| bodyclass  = vevent
+| bodystyle  = {{{bodystyle|}}}
+| above      = {{if empty|{{{title|}}}|{{{name|}}}|{{PAGENAMEBASE}}}}
+| aboveclass = summary
+| labelstyle = white-space: nowrap;
+
+| imageclass = logo
+| imagestyle =
+| image      = {{#invoke:InfoboxImage |InfoboxImage |image={{{logo|}}} |size={{if empty|{{{logo size|}}}|{{{logo_size|}}}}} |sizedefault=frameless |upright={{{logo upright|{{{logo_upright|{{#if:{{{screenshot|}}}|0.55|1}}}}} }}} |class={{if empty|{{{logo class|}}}|{{{logo_class|}}}}} |alt={{if empty|{{{logo alt|}}}|{{{logo_alt|}}}}} |title={{if empty|{{{logo title|}}}|{{{logo_title|}}}}} }}
+| caption    = {{if empty|{{{logo caption|}}}|{{{logo_caption|}}}}}
+| image2     = {{#if:{{{screenshot|}}}
+  | {{#if:{{{collapsible|}}}
+    | {{Hidden begin|title={{if empty|{{{collapsetext|}}}|Screenshot}}|titlestyle=background:{{if empty|{{{background|}}}|gainsboro}}; color:inherit;text-align:center|contentstyle=text-align:center}}
+  }}
+  {{#invoke:InfoboxImage |InfoboxImage |image={{{screenshot|}}} |size={{if empty|{{{screenshot size|}}}|{{{screenshot_size|}}}}} |sizedefault=frameless |upright={{if empty|{{{screenshot upright|}}}|{{{screenshot_upright|}}}|1}} |class={{if empty|{{{screenshot class|}}}|{{{screenshot_class|}}}}} |alt={{if empty|{{{screenshot alt|}}}|{{{screenshot_alt|}}}}} |title={{if empty|{{{screenshot title|}}}|{{{screenshot title|}}}}} }}
+}}
+| caption2   = {{{caption|}}}{{#if:{{{screenshot|}}}|{{#if:{{{collapsible|}}}|{{hidden end}}}}}}
+
+| label1     = Other names
+| data1      = {{{other_names|}}}
+| label2     = [[Programmer|Original author{{pluralize from text|{{{author|}}}|plural=s}}]]
+| data2      = {{{author|}}}
+| label3     = [[Programmer|Developer{{pluralize from text|{{{developer|}}}|plural=s}}]]
+| data3      = {{{developer|}}}
+| label4     = Initial release
+| data4      = {{{released|}}}
+| rowstyle5  = display: none;<!--
+===============================================================================
+The data5 field displays a sub-infobox. The HTML cleanup module in charge of
+rendering Wikipedia pages converts this sub-infobox into a new set of rows that
+lay below the data4 row. Hence, the data4 row becomes an empty redundant row
+that the reader would rather not see.
+
+I resisted implementing this at first because hacks are generally fragile. But
+I am giving up the resistance as the proper venue has failed to address this.
+
+—User:Codename Lisa
+===============================================================================
+-->
+| data5      = {{#ifeq:{{lc:{{if empty|{{{ver layout|}}}|simple}}}}|stacked
+ |{{Infobox software/stacked
+  |{{if empty|{{{title|}}}|{{{name|}}}|{{PAGENAME}}}}
+  |{{if empty|{{{discontinued|}}}|no}}
+  |{{if empty|{{{latest release version|}}}|{{{latest_release_version|}}}}}
+  |{{if empty|{{{latest release date   |}}}|{{{latest_release_date|}}}}}
+  |{{if empty|{{{latest preview version|}}}|{{{latest_preview_version|}}}}}
+  |{{if empty|{{{latest preview date   |}}}|{{{latest_preview_date|}}}}}
+  }}
+ |{{Infobox software/simple
+  |{{if empty|{{{title|}}}|{{{name|}}}|{{PAGENAME}}}}
+  |{{if empty|{{{discontinued|}}}|no}}
+  |{{if empty|{{{latest release version|}}}|{{{latest_release_version|}}}}}
+  |{{if empty|{{{latest release date   |}}}|{{{latest_release_date|}}}}}
+  |{{if empty|{{{latest preview version|}}}|{{{latest_preview_version|}}}}}
+  |{{if empty|{{{latest preview date   |}}}|{{{latest_preview_date|}}}}}
+  }}
+ }}
+| label8     = Written in
+| data8      = {{if empty|{{{programming language|}}}|{{{programming_language|}}}}}
+| label9     = [[Middleware]]
+| data9      = {{{middleware|}}}
+| label10    = [[Software engine|Engine]]{{#if: {{{engines|}}} |s}}
+| data10     = {{#if: {{{engines|}}}
+                   |{{{engines}}}
+                   |{{#if:{{{engine|}}}{{#ifeq:{{{qid|}}}|none|-}}
+                     |{{{engine|}}}
+                     |{{#if: {{#property:P408|from={{{qid|}}}}}
+                         |{{Plainlist|<ul>{{wikidata|properties|{{{qid|}}}|P408|best|format=<li>%p</li>}}</ul>}}{{EditAtWikidata|pid=P408}}
+                       }}
+                   }}
+               }}
+| label11    = [[Operating system]]
+| data11     = {{if empty|{{{operating system|}}}|{{{operating_system|}}}}}
+| label12    = [[Computing platform|Platform]]
+| data12     = {{{platform|}}}
+| label13    = Included with
+| data13     = {{{included with|}}}
+| label14    = Predecessor
+| data14     = {{{replaces|}}}
+| label15    = Successor
+| data15     = {{{replaced_by|}}}
+| label16    = Service name
+| data16     = {{{service_name|}}}
+| label17    = [[File size|Size]]
+| data17     = {{{size|}}}
+| label18    = [[Technical standard|Standard{{pluralize from text|{{{standard|}}}|plural=s}}]]
+| data18     = {{{standard|}}}
+| label19    = Available in
+| data19     = {{#if:{{{language count|}}}|{{{language count}}} languages|{{{language|}}}}}{{{language footnote|}}}
+| data20     = {{#if:{{{language count|}}}|{{#if:{{{language|}}}|{{Hidden begin|title=List of languages|titlestyle=background-color: transparent; color:inherit;}}{{{language|}}}{{hidden end}}}}}}
+| label21    = [[Software categories#Categorization approaches|Type]]
+| data21     = {{{genre|}}}
+| label22    = [[Software license|License]]
+| data22     = {{{license|}}}
+| label23    = [[Software license|Licence]] <!-- Spelled differently; see [[MOS:ENGVAR]] -->
+| data23     = {{{licence|}}}
+| label25    = Website
+| data25     = {{#if:{{{website|}}}{{#ifeq:{{{qid|}}}|none|-}}
+            | {{#ifeq:{{{website|}}} | hide | | {{{website|}}} }}
+            | {{#if:{{wikidata|property|raw|{{{qid|}}}|P856}}
+              | {{#invoke:WikidataIB |url2 |url={{if empty
+                |{{#invoke:WikidataIB|getValueByLang|P856|qid={{{qid|}}}|fwd=ALL|osd=no|maxvals=1}}
+                |{{Wdib|P856|qid={{{qid|}}}|fwd=ALL|osd=no|maxvals=1}}
+                }} }}
+              }}
+            }}
+| label26     = [[Repository (version control)|Repository]]
+| data26      = {{#if:{{{repo|}}}{{#ifeq:{{{qid|}}}|none|-}}
+                  |{{{repo|}}}
+                  |{{#if: {{#property:P1324|from={{{qid|}}}}}
+                      |{{#ifeq: {{wikidata|property|{{{qid|}}}|P1324|best|format=%p}} | none
+                          |{{wikidata|property|{{{qid|}}}|P1324|best|format=%p}}{{EditAtWikidata|pid=P1324}}
+                          |{{Plainlist|<ul><li>{{URL|{{wikidata|property|{{{qid|}}}|P1324|best|format=%p}}}}{{EditAtWikidata|pid=P1324|qid={{{qid|}}}}}</li></ul>}}
+                       }}
+                   }}
+               }}
+| label27    = As of
+| data27     = {{{AsOf|}}}
+| data99 = {{{module|}}}
+
+}} {{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox software with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox software]] with unknown parameter "_VALUE_"|ignoreblank=y| AsOf | author | background | bodystyle | caption | collapsetext | collapsible | developer | discontinued | engine | engines | genre | included with | language | language count | language footnote | latest preview date | latest preview version | latest release date | latest release version | latest_preview_date | latest_preview_version | latest_release_date | latest_release_version | licence | license | logo | logo alt | logo caption | logo class | logo size | logo title | logo upright | logo_alt | logo_caption | logo_class | logo_size | logo_title | logo_upright | middleware | module | name | operating system | operating_system | other_names | platform | programming language | programming_language | qid | released | replaced_by | replaces | repo | screenshot | screenshot alt | screenshot class | screenshot size | screenshot title | screenshot upright | screenshot_alt | screenshot_class | screenshot_size | screenshot_upright | service_name | size | standard | title | ver layout | website }}<!-- check for version errors, mostly from Wikidata:
+-->{{main other|{{#iferror: {{if empty|{{{latest release version|}}}|{{{latest_release_version|}}}}} {{if empty|{{{latest release date   |}}}|{{{latest_release_date|}}}}} {{if empty|{{{latest preview version|}}}|{{{latest_preview_version|}}}}} {{if empty|{{{latest preview date   |}}}|{{{latest_preview_date|}}}}} |[[Category:Pages using Infobox software with version errors]]|}}}}</includeonly>{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox software]]
+| cat = {{main other|Category:Pages using infobox software with conflicting parameters}}
+| logo size; logo_size 
+| logo class; logo_class 
+| logo alt; logo_alt 
+| logo title; logo_title 
+| logo caption; logo_caption 
+| screenshot size; screenshot_size 
+| screenshot upright; screenshot_upright 
+| screenshot class; screenshot_class 
+| screenshot alt; screenshot_alt 
+| screenshot title; screenshot title 
+| latest release version; latest_release_version 
+| latest release date; latest_release_date 
+| latest preview version; latest_preview_version 
+| latest preview date; latest_preview_date 
+| latest release version; latest_release_version 
+| latest release date; latest_release_date 
+| latest preview version; latest_preview_version 
+| latest preview date; latest_preview_date 
+| programming language; programming_language 
+| operating system; operating_system 
+}}<noinclude>
+{{Documentation}}
+</noinclude>

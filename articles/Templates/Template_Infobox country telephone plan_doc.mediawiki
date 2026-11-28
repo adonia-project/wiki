@@ -1,0 +1,62 @@
+{{Documentation subpage}}
+<!-- Attribution: ported from English Wikipedia "Template:Infobox country telephone plan" (CC BY-SA 3.0, Wikimedia contributors). -->
+
+== Usage ==
+Place at the top of an article about a country's telephone numbering plan.
+
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+{{Infobox country telephone plan
+ | country              = Balisca
+ | continent            = Abyala
+ | map_image            = Balisca telephone area codes.svg
+ | map_caption          = Map of Balisca's geographic telephone prefixes, grouped by community
+ | regulator            = [[Secretariat of Transport and Communications (Balisca)|Secretariat of Transport and Communications]]
+ | plan_type            = [[W:Telephone numbering plan|Closed]]
+ | nsn_length           = 10 digits
+ | number_format        = 8xx xxx xxxx
+ | country_calling_code = +82
+ | international_prefix = 
+ | trunk_prefix         = None
+ | codes_list           = 
+}}
+</syntaxhighlight>
+
+== Parameters ==
+{| class="wikitable"
+! Parameter !! Description
+|-
+| <code>country</code> || Country name; also used for the infobox title ("Telephone numbers in ''country''") and, by default, linked.
+|-
+| <code>country_link</code> || Override the country link target; use <code>none</code> to leave the name unlinked.
+|-
+| <code>continent</code> || Continent name; linked to "Telephone numbers in ''continent''".
+|-
+| <code>map_image</code>, <code>map_size</code>, <code>map_alt</code>, <code>map_caption</code> || Area-code map file, optional size/alt text, and caption.
+|-
+| <code>regulator</code> || The body that administers the numbering plan.
+|-
+| <code>plan_membership</code> || Membership of an international numbering plan, if any.
+|-
+| <code>plan_type</code> || Numbering plan type (<code>open</code> or <code>closed</code>). <code>dial_plan_type</code> is accepted as a legacy alias.
+|-
+| <code>nsn_length</code> || National (significant) number length in digits.
+|-
+| <code>number_format</code> || Typical national number format, e.g. <code>8xx xxx xxxx</code>.
+|-
+| <code>plan_link</code>, <code>plan_date</code> || Link to the numbering plan document and date it was last updated.
+|-
+| <code>country_calling_code</code> || International country calling code, e.g. <code>+82</code>. (<code>country_code</code> is an accepted alias.)
+|-
+| <code>international_prefix</code> || Prefix dialled for international calls from the country.
+|-
+| <code>trunk_prefix</code> || Domestic long-distance trunk prefix, or <code>None</code> for a closed plan.
+|-
+| <code>codes_list</code> || Page title of the country's area-code list, linked in the footer.
+|}
+
+All parameters are optional; leave unestablished values blank rather than inventing them.
+
+== Dependencies ==
+This template requires [[Module:Infobox]], [[Module:InfoboxImage]], [[Module:Check for unknown parameters]], and {{tl|abbr}}.
+
+<includeonly>[[Category:Templates based on the Infobox Lua module]]</includeonly>

@@ -1,0 +1,310 @@
+{{#invoke:infobox|infoboxTemplate
+| italic title = {{if empty|{{{italic title|}}}|<noinclude>no</noinclude>}}
+| bodyclass    = scotus ib-court-case
+| templatestyles = Infobox court case/styles.css
+
+| above        = {{if empty| {{{name|}}} | {{{Litigants|}}} | <includeonly>{{PAGENAMEBASE}}</includeonly> }}
+| aboveclass   = fn
+| image        = {{#invoke:InfoboxImage|InfoboxImage|image={{if empty
+ |{{{image|}}} 
+ |{{Infobox court case/images|courtimage={{if empty|{{{Court|}}}|{{{court}}}}}|date={{{date decided|}}} }}
+ |{{{CourtSeal|}}}
+ }}|size={{{imagesize|}}}|upright={{if empty|{{{image_upright|}}}|0.82}}|alt={{{imagealt|}}} }}
+| autoheaders = yes
+| caption      = {{{caption|}}}
+
+| label1       = Court
+| data1        = {{if empty|{{{CourtName|}}}|{{{Court|}}}|{{{court|}}}}}
+
+| label2       = Full case name
+| data2        = {{#if: {{{FullName|}}}{{{full name|}}} | '' {{if empty|{{{FullName|}}}|{{{full name|}}}}} '' }}
+
+| label3       = Argued
+| data3        = {{#if:{{{ArgueDate|}}} | {{{ArgueDate}}}{{#if:{{{ArgueDateB|}}}|,&#32;{{{ArgueDateB}}} }}{{#if:{{{ArgueDateC|}}}|–{{{ArgueDateC}}} }} {{{ArgueYear|}}} }}{{#if:{{{ArgueDateA|}}} | {{#iferror:{{#expr:{{{ArgueDateB}}}+1}} | {{{ArgueDateA}}}&nbsp;–&nbsp;{{{ArgueDateB}}} {{{ArgueYear|}}} | {{{ArgueDateA}}}–{{{ArgueDateB}}} {{{ArgueYear|}}} }} }}
+
+| label4       = Reargued
+| data4        = {{#if:{{{ReargueDate|}}} | {{{ReargueDate}}} {{{ReargueYear|}}} }}{{#if:{{{ReargueDateA|}}} | {{{ReargueDateA}}}–{{{ReargueDateB}}} {{{ReargueYear|}}} }}{{#if:{{{ReargueDate2|}}} | {{{ReargueDate2}}} {{{ReargueYear2|}}} }}{{#if:{{{ReargueDateA2|}}} | {{{ReargueDateA2}}}–{{{ReargueDateB2}}} {{{ReargueYear2|}}} }}
+
+| label5       = Submitted
+| data5        = {{{SubmitDate|}}} {{{SubmitYear|}}}
+
+| label6       = [[Indictment]]
+| data6        = {{{indictment|}}}
+
+| label7       = Started
+| data7        = {{if empty|{{{start_date|}}}|{{{start date|}}}}}
+
+| label8       = Decided
+| data8        = {{if empty|{{{DecideDate|}}}|{{{date_decided|}}}|{{{date decided|}}}}} {{{DecideYear|}}}
+
+| label9       = Docket nos.
+| data9        = {{{docket|}}}
+
+| label10      = Verdict
+| data10       = {{{verdict|}}}
+
+| label11      = Defendant{{Pluralize from text|{{{defendant|}}}|plural=s}}
+| data11       = {{{defendant|}}}
+
+| label12      = Charge
+| data12       = {{{charge|}}}
+
+| label13      = Prosecution
+| data13       = {{if empty|{{{prosecution|}}}|{{{prosecutor|}}}}}
+
+| label14     = Counsel for plaintiff{{Pluralize from text|{{{plaintiff|}}}|plural=s}}
+| data14      = {{{counsel for plaintiff|}}}
+
+| label15      = Plaintiff{{Pluralize from text|{{{plaintiff|}}}|plural=s}}
+| data15       = {{{plaintiff|}}}
+
+| label16      = {{#if:{{{defense|}}}|Defense|Defence}}
+| data16       = {{if empty|{{{defence|}}}|{{{defense|}}}}}
+
+| label17      = Witnesses
+| data17       = {{{witnesses|}}}
+
+| label18      = Citation{{Pluralize from text|{{if empty|{{{Citation|}}}|{{{citations|}}}|{{{Citations|}}}|{{{CitationNew|}}}}}|plural=s}}
+| data18       = {{if empty|{{{Citation|}}}|{{{citations|}}}|{{{Citations|}}}|{{{CitationNew|}}}}}
+
+| label19      = [[European Case Law Identifier|ECLI]]
+| data19       = {{{ECLI|}}}
+
+| label20      = Neutral citation
+| data20       = {{{Neutral Citation|}}}
+
+| label21      = Reported at
+| data21       = {{{Other Citations|}}}
+
+| label22      = Transcript{{Pluralize from text|{{{transcripts|}}}|plural=s}}
+| data22       = {{{transcripts|}}}
+
+| label23      = Claim
+| data23       = {{{Claim|}}}
+
+| label24      = Cases cited
+| data24       = {{{Cases_cited|}}}
+
+| label25      = Legislation cited
+| data25       = {{{Legislation_cited|}}}
+
+| header27     = Case history
+
+| label28      = {{#if: {{{Prior|}}} | Prior history | Prior action{{Pluralize from text|{{if empty|{{{prior_actions|}}}|{{{prior actions|}}}}}|plural=s}} }}
+| data28       = {{#if: {{{Prior|}}} | {{{Prior|}}} | {{if empty|{{{prior_actions|}}}|{{{prior actions|}}}}} }}
+
+| label29      = Appealed from
+| data29       = {{{appealed from|}}}
+
+| label30      = Appealed to
+| data30       = {{{appealed to|}}}
+
+| label31      = {{#if: {{{Subsequent|}}} | Subsequent history | Subsequent action{{Pluralize from text|{{if empty|{{{subsequent_actions|}}}|{{{subsequent actions|}}}}}|plural=s}} }}
+| data31       = {{#if: {{{Subsequent|}}} | {{{Subsequent|}}} | {{if empty|{{{subsequent_actions|}}}|{{{subsequent actions|}}}}} }}
+
+| label32      = Procedural history
+| data32       = {{{Procedural|}}}
+
+| label33      = {{#if: {{{Related|}}} | Related cases | Related action{{Pluralize from text|{{{related actions|}}}|plural=s}} }}
+| data33       = {{#if: {{{Related|}}} | {{{Related|}}} | {{{related actions|}}} }}
+
+| label34      = Argument
+| data34       = {{#if:{{{OralArgument|}}}|[{{{OralArgument}}} Oral argument]|{{#if:{{{OralArguments|}}}|{{{OralArguments}}}}}}}
+
+| label35      = Reargument
+| data35       = {{#if:{{{OralReargument|}}}|[{{{OralReargument}}} Reargument]}}
+
+| label36      = Opinion announcement
+| data36       = {{#if:{{{OpinionAnnouncement|}}}|[{{{OpinionAnnouncement}}} Opinion announcement]}}
+
+| header42     = Outcome
+| data43       = {{{Outcome|}}}
+
+| header44     = Questions presented
+| data45       = {{{QuestionsPresented|}}}
+
+| header46     = Holding
+| data47       = {{if empty|{{{Holding|}}}|{{{holding|}}}}}
+
+| header48     = Ruling
+| data49       = {{{Ruling|}}}
+
+| header52     = Court membership
+| label53      = {{#if:{{{number of judges|}}} | {{#switch: {{{number of judges|}}} | 1 = Judge sitting | Judges sitting }} | Judge{{Pluralize from text|{{if empty|{{{judges|}}}|{{{Judges|}}}|{{{Membership|}}}|{{{judge|}}}}}|plural=s}} sitting}}
+| data53       = {{if empty|{{{judges|}}}|{{{Judges|}}}|{{{Membership|}}}|{{{judge|}}}}}
+
+| label54      = {{#if: {{{ChiefJudgeTitle|}}} | {{{ChiefJudgeTitle}}} | Chief judge }}
+| data54       = {{{ChiefJudge|}}}
+
+| label55      = {{#if: {{{AssociateJudgesTitle|}}} | {{{AssociateJudgesTitle}}} | Associate judges }}
+| data55       = {{{AssociateJudges|}}}
+
+| header56     = Case opinions
+| data57       = {{{opinions|}}}
+
+| data58       = {{#if: {{{QuestionsPresented|}}} | | {{#if:{{{PerCuriam|}}}|''{{lang|la|Per curiam}}''}} }}
+
+| label59      = Decision by
+| data59       = {{{decision by|}}}
+
+| label60      = Majority
+| data60       = {{{Majority|}}}{{#if:{{{JoinMajority|}}}|, joined {{#ifeq:{{{JoinMajority}}}|unanimously||by }} {{{JoinMajority}}} }}
+
+| label61      = Majority
+| data61       = {{{Majority2|}}}{{#if:{{{JoinMajority2|}}}|, joined by {{{JoinMajority2}}} }}
+
+| label62      = Majority
+| data62       = {{{Majority3|}}}{{#if:{{{JoinMajority3|}}}|, joined by {{{JoinMajority3}}} }}
+
+| label63      = Plurality
+| data63       = {{{Plurality|}}}{{#if:{{{JoinPlurality|}}}|, joined by {{{JoinPlurality}}} }}
+
+| label64      = Plurality
+| data64       = {{{Plurality2|}}}{{#if:{{{JoinPlurality2|}}}|, joined by {{{JoinPlurality2}}} }}
+
+| label65      = Plurality
+| data65       = {{{Plurality3|}}}{{#if:{{{JoinPlurality3|}}}|, joined by {{{JoinPlurality3}}} }}
+
+| label66      = Plurality
+| data66       = {{{Plurality4|}}}{{#if:{{{JoinPlurality4|}}}|, joined by {{{JoinPlurality4}}} }}
+
+| label67      = Seriatim opinion
+| data67       = {{{Seriatim|}}}
+
+| label68      = Seriatim opinion
+| data68       = {{{Seriatim2|}}}
+
+| label69      = Seriatim opinion
+| data69       = {{{Seriatim3|}}}
+
+| label70      = Seriatim opinion
+| data70       = {{{Seriatim4|}}}
+
+| label71      = Seriatim opinion
+| data71       = {{{Seriatim5|}}}
+
+| label72      = Concurrence
+| data72       = {{if empty|{{{concurring|}}}|{{{Concurrence|}}}}}{{#if:{{{JoinConcurrence|}}}|, joined by {{{JoinConcurrence}}}}}
+
+| label73      = Concurrence
+| data73       = {{{Concurrence2|}}}{{#if:{{{JoinConcurrence2|}}}|, joined by {{{JoinConcurrence2}}}}}
+
+| label74      = Concurrence
+| data74       = {{{Concurrence3|}}}{{#if:{{{JoinConcurrence3|}}}|, joined by {{{JoinConcurrence3}}}}}
+
+| label75      = Concurrence
+| data75       = {{{Concurrence4|}}}{{#if:{{{JoinConcurrence4|}}}|, joined by {{{JoinConcurrence4}}}}}
+
+| label76      = Concurrence
+| data76       = {{{Concurrence5|}}}{{#if:{{{JoinConcurrence5|}}}|, joined by {{{JoinConcurrence5}}}}}
+
+| label77      = Concurrence
+| data77       = {{{Concurrence6|}}}{{#if:{{{JoinConcurrence6|}}}|, joined by {{{JoinConcurrence6}}}}}
+
+| label78      = Concurrence
+| data78       = {{{Concurrence7|}}}{{#if:{{{JoinConcurrence7|}}}|, joined by {{{JoinConcurrence7}}}}}
+
+| label79      = Concurrence
+| data79       = {{{Concurrence8|}}}{{#if:{{{JoinConcurrence8|}}}|, joined by {{{JoinConcurrence8}}}}}
+
+| label80      = Concur/dissent
+| data80       = {{if empty|{{{Concur/dissent|}}}|{{{Concurrence/Dissent|}}}|{{{concur/dissent|}}}}}{{#if:{{{JoinConcurrence/Dissent|}}}|, joined by {{{JoinConcurrence/Dissent}}}}}
+
+| label81      = Concur/dissent
+| data81       = {{{Concurrence/Dissent2|}}}{{#if:{{{JoinConcurrence/Dissent2|}}}|, joined by {{{JoinConcurrence/Dissent2}}}}}
+
+| label82      = Concur/dissent
+| data82       = {{{Concurrence/Dissent3|}}}{{#if:{{{JoinConcurrence/Dissent3|}}}|, joined by {{{JoinConcurrence/Dissent3}}}}}
+
+| label83      = Concur/dissent
+| data83       = {{{Concurrence/Dissent4|}}}{{#if:{{{JoinConcurrence/Dissent4|}}}|, joined by {{{JoinConcurrence/Dissent4}}}}}
+
+| label84      = Concur/dissent
+| data84       = {{{Concurrence/Dissent5|}}}{{#if:{{{JoinConcurrence/Dissent5|}}}|, joined by {{{JoinConcurrence/Dissent5}}}}}
+
+| label85      = Concur/dissent
+| data85       = {{{Concurrence/Dissent6|}}}{{#if:{{{JoinConcurrence/Dissent6|}}}|, joined by {{{JoinConcurrence/Dissent6}}}}}
+
+| label86      = Concur/dissent
+| data86       = {{{Concurrence/Dissent7|}}}{{#if:{{{JoinConcurrence/Dissent7|}}}|, joined by {{{JoinConcurrence/Dissent7}}}}}
+
+| label87      = Concur/dissent
+| data87       = {{{Concurrence/Dissent8|}}}{{#if:{{{JoinConcurrence/Dissent8|}}}|, joined by {{{JoinConcurrence/Dissent8}}}}}
+
+| label88      = Dissent
+| data88       = {{if empty|{{{dissenting|}}}|{{{Dissent|}}}}}{{#if:{{{JoinDissent|}}}|, joined by {{{JoinDissent}}}}}
+
+| label89      = Concurrence
+| data89       = {{{ConcurrenceDissent|}}}
+
+| label90      = Dissent
+| data90       = {{{Dissent2|}}}{{#if:{{{JoinDissent2|}}}|, joined by {{{JoinDissent2}}}}}
+
+| label91      = Concurrence
+| data91       = {{{ConcurrenceDissent2|}}}
+
+| label92      = Dissent
+| data92       = {{{Dissent3|}}}{{#if:{{{JoinDissent3|}}}|, joined by {{{JoinDissent3}}}}}
+
+| label93      = Concurrence
+| data93       = {{{ConcurrenceDissent3|}}}
+
+| label94      = Dissent
+| data94       = {{{Dissent4|}}}{{#if:{{{JoinDissent4|}}}|, joined by {{{JoinDissent4}}}}}
+
+| label95      = Concurrence
+| data95       = {{{ConcurrenceDissent4|}}}
+
+| label96      = Dissent
+| data96       = {{{Dissent5|}}}{{#if:{{{JoinDissent5|}}}|, joined by {{{JoinDissent5}}}}}
+
+| data97       = {{#if:{{{NotParticipating|}}}|<small>{{{NotParticipating}}} took no part in the consideration or decision of the case.</small>}}
+
+| header98     = Laws applied
+
+| data99       = {{if empty|{{{LawsApplied|}}}|{{{laws_applied|}}}}}
+
+| data100       = {{#if:{{{Superseded|}}}|<div class="ib-court-case-red-header notheme">Superseded by</div>}}
+
+| data101      = {{{Superseded|}}}
+
+| data102      = {{#if:{{{Overruled|}}}|<div class="ib-court-case-red-header notheme">Overruled by</div>}}
+
+| data103      = {{{Overruled|}}}
+
+| data104      = {{#if:{{{Overturned previous case|}}}|<div class="ib-court-case-green-header notheme">This case overturned a previous ruling</div>}}
+
+| data105      = {{{Overturned previous case|}}}
+
+| data106      = {{#if:{{{Abrogated|}}}|<div class="ib-court-case-red-header notheme">Abrogated by</div>}}
+
+| data107      = {{{Abrogated|}}}
+
+| header108    = Keywords
+| data109      = {{if empty|{{{Keywords|}}}|{{{keywords|}}}}}
+
+| header110    = Area of law
+| data111      = {{if empty|{{{Area of Law|}}}|{{{area of law|}}}}}
+
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox court case with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox court case]] with unknown parameter "_VALUE_"|ignoreblank=y| Abrogated | appealed from | appealed to | Area of Law | ArgueDate | ArgueDateA | ArgueDateB | ArgueDateC | ArgueYear | AssociateJudges | AssociateJudgesTitle | caption | Cases_cited | charge | ChiefJudge | ChiefJudgeTitle | Citation | CitationNew | citations | Citations | Claim | concur/dissent | Concur/dissent | Concurrence | Concurrence/Dissent | Concurrence/Dissent2 | Concurrence/Dissent3 | Concurrence/Dissent4 | Concurrence/Dissent5 | Concurrence/Dissent6 | Concurrence/Dissent7 | Concurrence/Dissent8 | Concurrence2 | Concurrence3 | Concurrence4 | Concurrence5 | Concurrence6 | Concurrence7 | Concurrence8 | ConcurrenceDissent | ConcurrenceDissent2 | ConcurrenceDissent3 | ConcurrenceDissent4 | concurring | counsel for plaintiff | court | Court | CourtName | CourtSeal | date decided | date_decided | DecideDate | DecideYear | decision by | defence | defense | defendant | Dissent | Dissent2 | Dissent3 | Dissent4 | Dissent5 | dissenting | docket | ECLI | full name | FullName | Holding | holding | image | image_upright | imagealt | imagesize | indictment | italic title | JoinConcurrence | JoinConcurrence/Dissent | JoinConcurrence/Dissent2 | JoinConcurrence/Dissent3 | JoinConcurrence/Dissent4 | JoinConcurrence/Dissent5 | JoinConcurrence/Dissent6 | JoinConcurrence/Dissent7 | JoinConcurrence/Dissent8 | JoinConcurrence2 | JoinConcurrence3 | JoinConcurrence4 | JoinConcurrence5 | JoinConcurrence6 | JoinConcurrence7 | JoinConcurrence8 | JoinDissent | JoinDissent2 | JoinDissent3 | JoinDissent4 | JoinDissent5 | JoinMajority | JoinMajority2 | JoinMajority3 | JoinPlurality | JoinPlurality2 | JoinPlurality3 | JoinPlurality4 | judge | judges | Judges | Keywords | keywords | laws_applied | LawsApplied | Legislation_cited | Litigants | Majority | Majority2 | Majority3 | Membership | name | Neutral Citation | NotParticipating | number of judges | OpinionAnnouncement | opinions | OralArgument | OralArguments | OralReargument | Other Citations | Outcome | Overruled | Overturned previous case | PerCuriam | plaintiff | Plurality | Plurality2 | Plurality3 | Plurality4 | Prior | prior actions | prior_actions | Procedural | prosecution | prosecutor | QuestionsPresented | ReargueDate | ReargueDate2 | ReargueDateA | ReargueDateA2 | ReargueDateB | ReargueDateB2 | ReargueYear | ReargueYear2 | Related | related actions | Ruling | Seriatim | Seriatim2 | Seriatim3 | Seriatim4 | Seriatim5 | start date | start_date | SubmitDate | SubmitYear | Subsequent | subsequent actions | subsequent_actions | Superseded | transcripts | verdict | witnesses}}{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox court case]]
+| cat = {{main other|Category:Pages using infobox court case with conflicting parameters}}
+| Court; court 
+| CourtName; Court; court 
+| FullName; full name 
+| start_date; start date 
+| DecideDate; date_decided; date decided 
+| prosecution; prosecutor 
+| defence; defense 
+| Citation; citations; Citations; CitationNew 
+| prior_actions; prior actions 
+| subsequent_actions; subsequent actions 
+| Holding; holding 
+| judges; Judges; Membership; judge 
+| concurring; Concurrence 
+| dissenting; Dissent 
+| LawsApplied; laws_applied 
+| Keywords; keywords 
+| Area of Law; area of law 
+}}<noinclude>{{Documentation}}<!-- Please place category links in [[Template:Infobox court case/doc]], and interwikis on Wikidata.-->
+</noinclude>

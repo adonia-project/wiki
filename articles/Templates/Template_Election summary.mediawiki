@@ -1,0 +1,19 @@
+<noinclude>{| class="wikitable"</noinclude>
+|-
+| style="background-color: {{{color|#E9E9E9}}};width: 3px" | &nbsp;
+!scope=row style="font-weight:normal; color:inherit; background:inherit;" style="width: 130px" | {{{party}}}
+| style="text-align:right;" | {{{seats}}}
+| style="text-align:right;" | {{{gain}}}
+| style="text-align:right;" | {{{loss}}}
+| style="text-align:right;" | {{{net}}}
+| style="text-align:right;" | {{{seats %}}}
+| style="text-align:right;" | {{{votes %}}}
+| style="text-align:right;" | {{{votes}}}
+| style="text-align:right;" | {{{plus/minus}}}
+|-
+<noinclude>
+|}
+
+{{documentation}}
+[[Category:Election and referendum infobox templates]]
+</noinclude>

@@ -1,0 +1,20 @@
+{{Documentation subpage}}
+<!-- Please place categories where indicated below -->
+{{Lua|?}}
+{{Template shortcut|nee}}
+
+== Usage ==
+{{tlx|nee|''Surname''}} produces the birth (maiden) name marker: {{nee|Samatar}}.
+
+Typical use in a biography lead:
+: <nowiki>'''Jane Doe''' ({{nee|Smith}}; born 1 January 1970) is ...</nowiki>
+
+== Parameters ==
+; <code>1</code> : The subject's surname at birth.
+
+== Adding or updating entries ==
+This template takes no data entries. To change its rendering, edit the template code on the main page.
+
+<includeonly>
+[[Category:Biography templates{{!}}Nee]]
+</includeonly>

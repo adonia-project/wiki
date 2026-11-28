@@ -1,0 +1,189 @@
+{{Infobox
+| bodyclass = vevent
+| bodystyle = width: 22em; line-height: 1.4em; text-align: left;
+
+| abovestyle = font-size: 125%; font-weight: bold; {{#switch:{{lc:{{if empty|{{{italic_title|}}}|¬}}}}
+ |no       = <!-- no italic title -->
+ ||¬|all|yes = font-style: italic
+ }}
+| aboveclass = summary
+| above = {{if empty|{{{title|}}}|{{PAGENAMEBASE}}}}
+
+| subheader =  {{comma separated entries
+ | 1 = {{#if:{{{other_title_1|}}}|{{#if:{{{other_language_1|}}}|{{native name|{{{other_language_1|}}}|{{{other_title_1|}}}}}|''{{{other_title_1|}}}''}}}}
+ | 2 = {{#if:{{{other_title_2|}}}|{{#if:{{{other_language_2|}}}|{{native name|{{{other_language_2|}}}|{{{other_title_2|}}}}}|''{{{other_title_2|}}}''}}}}
+ }}
+
+| image = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|sizedefault=frameless|upright={{if empty|{{{image_upright|}}}|1.22}}|alt={{{alt|}}}}}
+| caption = {{{caption|}}}
+
+| image2  = {{#if:{{{pushpin_map|}}}|{{#invoke:Location map|infobox_pushpin_map
+   | pushpin_map = {{{pushpin_map|}}}
+   | pushpin_label = {{if empty|{{{pushpin_label|}}}|{{{title|}}}|{{PAGENAMEBASE}}}}
+}}}}
+
+| image3    = {{#invoke:Infobox mapframe
+ | autoWithCaption
+ | onByDefault = {{#if:{{{pushpin_map|}}}|no|yes}}
+ | mapframe-type = landmark
+ | mapframe-marker = monument
+}}
+
+| labelstyle = padding-right:0.65em;<!--(to ensure sufficient gap between (long/unwrapped) label and subsequent data on same line)-->
+
+| label1   = Artist
+| data1    = {{#switch:{{lc:{{{artist|}}}}}
+   |unknown = Unknown
+   |#default = {{autolink|{{{artist|}}}}}
+  }}
+
+| label2   = Designer
+| data2    = {{#switch:{{lc:{{{designer|}}}}}
+   |unknown = Unknown
+   |#default = {{autolink|{{{designer|}}}}}
+  }}
+
+| label3   = Year
+| data3    = {{{year|}}}
+
+| label4   = {{longitem|Completion date}}
+| data4    = {{{completion_date|}}}
+
+| label5   = {{#if:{{{catalog|}}}|Catalog|Catalogue}}
+| data5    = {{if empty|{{{catalog|}}}|{{{catalogue|}}}}}
+
+| label6   = Type
+| class6   = category
+| data6    = {{{type|}}}
+
+| label7   = Medium 
+| class7   = category
+| data7    = {{{medium|}}}
+
+| label8   = [[Art movement|Movement]]
+| class8   = category
+| data8    = {{{movement|}}}
+
+| label9   = Subject
+| data9    = {{{subject|}}}
+
+| label10  = Dimensions
+<!--BEGIN  DIMENSIONAL DATA SECTION; INCLUDES SCARY CODE ;)-->
+| data10   = {{#if:{{{height_metric|}}}{{{height_imperial|}}}{{{width_metric|}}}{{{width_imperial|}}}{{{length_metric|}}}{{{length_imperial|}}}{{{diameter_metric|}}}{{{diameter_imperial|}}}{{{dimensions|}}}|<!--
+
+  -->{{#if:{{{height_metric|}}}{{{height_imperial|}}}{{{width_metric|}}}{{{width_imperial|}}}{{{length_metric|}}}{{{length_imperial|}}}|<!--Begin H×W×L metric data
+
+  -->{{#if:{{{height_inch|}}}{{{height_metric|}}}{{{height_imperial|}}}<!--begin height, metric section
+    -->|{{#if:{{{height_metric|}}}|{{{height_metric|}}}&nbsp;{{if empty|{{{metric_unit|}}}|cm}}<!--if metric height is available, use it, otherwise:
+      -->|{{#if:{{isnumeric|{{{height_imperial|}}}}}<!--if imperial height is numeric, convert it:
+        -->|{{#ifeq:{{#if:{{isnumeric|{{{height_imperial|}}}}}|{{#if:{{isnumeric|{{{height_inch|}}}}}| {{#ifeq:{{if empty|{{{imperial_unit|}}}|in}}|ft|SPECIAL|NORMAL}}|NORMAL}}|NORMAL}}|SPECIAL<!--if there's the special ft&in case, then use it:
+          -->|{{convert|{{{height_imperial}}}|ft|{{{height_inch}}}|in|{{if empty|{{{metric_unit|}}}|cm}}|abbr=on|disp=output only}}<!--otherwise, use the normal conversion scheme:
+          -->|{{convert|{{formatnum:{{{height_imperial}}}|R}}|{{if empty|{{{imperial_unit|}}}|in}}|{{if empty|{{{metric_unit|}}}|cm}}||disp=output only}}|<span class="error" style="white-space:nowrap; font-size:inherit;">??</span><!--close functions-->}}}}}}}}<!--end height, metric section
+
+  -->{{#if:{{{height_metric|}}}{{isnumeric|{{{height_imperial|}}}}}|<!-- begin ×1; if height is present, then:
+  -->{{#if:{{{width_metric|}}}{{isnumeric|{{{width_imperial|}}}}}{{{length_metric|}}}{{isnumeric|{{{length_imperial|}}}}}|&#32;×&nbsp;}}}}<!-- if width or later is present, add spacing and ×
+
+  -->{{#if:{{{width_metric|}}}{{{width_imperial|}}}<!--begin width, metric section
+    -->|{{#if:{{{width_metric|}}}|{{{width_metric|}}}&nbsp;{{if empty|{{{metric_unit|}}}|cm}}<!--if metric width is available, use it, otherwise:
+      -->|{{#if:{{isnumeric|{{{width_imperial|}}}}}<!--if imperial width is numeric, convert it:
+        -->|{{#ifeq:{{#if:{{isnumeric|{{{width_imperial|}}}}}|{{#if:{{isnumeric|{{{width_inch|}}}}}| {{#ifeq:{{if empty|{{{imperial_unit|}}}|in}}|ft|SPECIAL|NORMAL}}|NORMAL}}|NORMAL}}|SPECIAL<!--if there's the special ft&in case, then use it:
+          -->|{{convert|{{{width_imperial}}}|ft|{{{width_inch}}}|in|{{if empty|{{{metric_unit|}}}|cm}}|abbr=on|disp=output only}}<!--otherwise, use the normal conversion scheme:
+          -->|{{convert|{{formatnum:{{{width_imperial}}}|R}}|{{if empty|{{{imperial_unit|}}}|in}}|{{if empty|{{{metric_unit|}}}|cm}}||disp=output only}}|<span class="error" style="white-space:nowrap; font-size:inherit;">??</span><!--close functions-->}}}}}}}}<!--end width, metric section
+
+  -->{{#if:{{{width_metric|}}}{{isnumeric|{{{width_imperial|}}}}}|<!-- begin ×2; if width is present, then:
+  -->{{#if:{{{length_metric|}}}{{isnumeric|{{{length_imperial|}}}}}|&#32;×&nbsp;}}}}<!-- if length is present, add spacing and ×
+
+  -->{{#if:{{{length_metric|}}}{{{length_imperial|}}}<!--begin length, metric section
+    -->|{{#if:{{{length_metric|}}}|{{{length_metric|}}}&nbsp;{{if empty|{{{metric_unit|}}}|cm}}<!--if metric length is available, use it, otherwise:
+      -->|{{#if:{{isnumeric|{{{length_imperial|}}}}}<!--if imperial length is numeric, convert it:
+        -->|{{#ifeq:{{#if:{{isnumeric|{{{length_imperial|}}}}}|{{#if:{{isnumeric|{{{length_inch|}}}}}| {{#ifeq:{{if empty|{{{imperial_unit|}}}|in}}|ft|SPECIAL|NORMAL}}|NORMAL}}|NORMAL}}|SPECIAL<!--if there's the special ft&in case, then use it:
+          -->|{{convert|{{{length_imperial}}}|ft|{{{length_inch}}}|in|{{if empty|{{{metric_unit|}}}|cm}}|abbr=on|disp=output only}}<!--otherwise, use the normal conversion scheme:
+          -->|{{convert|{{formatnum:{{{length_imperial}}}|R}}|{{if empty|{{{imperial_unit|}}}|in}}|{{if empty|{{{metric_unit|}}}|cm}}||disp=output only}}|<span class="error" style="white-space:nowrap; font-size:inherit;">??</span><!--close functions-->}}}}}}}}<!--end length, metric section
+
+  -->&#32;(<!--end H×W×L metric data, begin H×W×L imperial data
+
+  -->{{#if:{{{height_metric|}}}{{{height_imperial|}}}<!--begin height, imperial section
+    -->|{{#if:{{{height_imperial|}}}|<!--if imperial height is available, then…
+      -->{{#ifeq:{{#if:{{{height_imperial|}}}|{{#if:{{{height_inch|}}}| {{#ifeq:{{if empty|{{{imperial_unit|}}}|in}}|ft|SPECIAL|NORMAL}}|NORMAL}}|NORMAL}}|SPECIAL|{{{height_imperial}}}&nbsp;ft {{{height_inch}}}&nbsp;in|{{{height_imperial|}}}&nbsp;{{if empty|{{{imperial_unit|}}}|in}}}}<!--use appropriate formatting, including a check if ft&in format is appropriate. If it's not available, then:
+      -->|{{#if:{{isnumeric|{{{height_metric|}}}}}<!--if metric height is numeric, convert it:
+        -->|{{convert|{{formatnum:{{{height_metric|}}}|R}}|{{if empty|{{{metric_unit|}}}|cm}}|{{if empty|{{{imperial_unit|}}}|in}}<!--really ought to include a switch for ftin mode here in a later version; if other imperial ones have the special case, then apply the special case in conversion-->|disp=output only}}|<span class="error" style="white-space:nowrap; font-size:inherit;">??</span><!--close functions-->}}}}}}<!--end height, imperial section
+
+  -->{{#if:{{{height_imperial|}}}{{{height_metric|}}}|<!-- begin ×1; if height is present, then:
+  -->{{#if:{{{width_imperial|}}}{{{width_metric|}}}{{{length_imperial|}}}{{{length_metric|}}}|&#32;×&nbsp;}}}}<!-- if width or later is present, add spacing and ×
+
+  -->{{#if:{{{width_metric|}}}{{{width_imperial|}}}<!--begin width, imperial section
+    -->|{{#if:{{{width_imperial|}}}|<!--if imperial width is available, then…
+      -->{{#ifeq:{{#if:{{{width_imperial|}}}|{{#if:{{{width_inch|}}}| {{#ifeq:{{if empty|{{{imperial_unit|}}}|in}}|ft|SPECIAL|NORMAL}}|NORMAL}}|NORMAL}}|SPECIAL|{{{width_imperial}}}&nbsp;ft {{{width_inch}}}&nbsp;in|{{{width_imperial|}}}&nbsp;{{if empty|{{{imperial_unit|}}}|in}}}}<!--use appropriate formatting, including a check if ft&in format is appropriate. If it's not available, then:
+      -->|{{#if:{{isnumeric|{{{width_metric|}}}}}<!--if metric width is numeric, convert it:
+        -->|{{convert|{{formatnum:{{{width_metric|}}}|R}}|{{if empty|{{{metric_unit|}}}|cm}}|{{if empty|{{{imperial_unit|}}}|in}}<!--really ought to include a switch for ftin mode here in a later version; if other imperial ones have the special case, then apply the special case in conversion-->|disp=output only}}|<span class="error" style="white-space:nowrap; font-size:inherit;">??</span><!--close functions-->}}}}}}<!--end width, imperial section
+
+  -->{{#if:{{{width_imperial|}}}{{{width_metric|}}}|<!-- begin ×2; if width is present, then:
+  -->{{#if:{{{length_imperial|}}}{{{length_metric|}}}|&#32;×&nbsp;}}}}<!-- if length is present, add spacing and ×
+
+  -->{{#if:{{{length_metric|}}}{{{length_imperial|}}}<!--begin length, imperial section
+    -->|{{#if:{{{length_imperial|}}}|<!--if imperial length is available, then…
+      -->{{#ifeq:{{#if:{{{length_imperial|}}}|{{#if:{{{length_inch|}}}| {{#ifeq:{{if empty|{{{imperial_unit|}}}|in}}|ft|SPECIAL|NORMAL}}|NORMAL}}|NORMAL}}|SPECIAL|{{{length_imperial}}}&nbsp;ft {{{length_inch}}}&nbsp;in|{{{length_imperial}}}&nbsp;{{if empty|{{{imperial_unit|}}}|in}}}}<!--use appropriate formatting, including a check if ft&in format is appropriate. If it's not available, then:
+      -->|{{#if:{{isnumeric|{{{length_metric|}}}}}<!--if metric length is numeric, convert it:
+        -->|{{convert|{{formatnum:{{{length_metric|}}}|R}}|{{if empty|{{{metric_unit|}}}|cm}}|{{if empty|{{{imperial_unit|}}}|in}}<!--really ought to include a switch for ftin mode here in a later version; if other imperial ones have the special case, then apply the special case in conversion-->|disp=output only}}|<span class="error" style="white-space:nowrap; font-size:inherit;">??</span><!--close functions-->}}}}}}<!--end length, imperial section
+
+  -->)<!--end all H×W×L data
+  -->{{#if:{{{diameter_metric|}}}{{{diameter_imperial|}}}{{{dimensions|}}}|<nowiki>;</nowiki>&#32;}}<!-- if there's diameter or dimensions, add a semicolon divider and a space
+  -->|}}<!-- if no H×W×L data, then blank; end H×W×L section
+
+  -->{{#switch:0{{#if:{{{diameter_metric|}}}|c}}{{#if:{{{diameter_imperial|}}}|i}}<!--switch controlling diameter section
+  -->|0c={{#if:{{isnumeric|{{{diameter_metric}}}}}|{{{diameter_metric}}}&nbsp;{{if empty|{{{metric_unit|}}}|cm}} diameter ({{convert|{{formatnum:{{{diameter_metric}}}|R}}|{{if empty|{{{metric_unit|}}}|cm}}|{{if empty|{{{imperial_unit|}}}|in}}|disp=output only}})|{{{diameter_metric}}}&nbsp;{{if empty|{{{metric_unit|}}}|cm}} diameter}}{{#if:{{{dimensions|}}}|<nowiki>;</nowiki>&#32;}}<!--if only cm available
+  -->|0i={{#if:{{isnumeric|{{{diameter_imperial}}}}}|{{convert|{{formatnum:{{{diameter_imperial}}}|R}}|{{if empty|{{{imperial_unit|}}}|in}}|{{if empty|{{{metric_unit|}}}|cm}}|disp=output only}} diameter ({{{diameter_imperial}}}&nbsp;{{if empty|{{{imperial_unit|}}}|in}})|{{{diameter_imperial}}}&nbsp;{{if empty|{{{imperial_unit|}}}|in}} diameter}}{{#if:{{{dimensions|}}}|<nowiki>;</nowiki>&#32;}}<!--if only in available
+-->|0ci={{{diameter_metric}}}&nbsp;{{if empty|{{{metric_unit|}}}|cm}} diameter ({{{diameter_imperial}}}&nbsp;{{if empty|{{{imperial_unit|}}}|in}}){{#if:{{{dimensions|}}}|<nowiki>;</nowiki>&#32;}}<!--if both available
+-->|0|#default=<!--nothing's available! no output then…-->}}<!--end diameter switch
+  
+-->{{{dimensions|}}}{{{dimensions_ref|}}}<!--additional or alternate dimensions, if applicable
+
+  -->}}<!--end if any dimensional data--><!--END DIMENSIONAL SECTION-->
+
+| label11  = Weight
+| data11   = {{{weight|}}}
+
+| label12  = Designation
+| data12   = {{{designation|}}}
+
+| label13  = Condition
+| data13   = {{{condition|}}}
+
+| label14  = Location
+| data14   = {{ubl
+  |{{csv
+     |{{{museum|}}}
+     |{{{location|}}}
+     |{{{city|}}}
+   }}
+  |{{#if:{{{coordinates|}}}|{{#invoke:Coordinates|coordinsert|{{{coordinates|}}}|type:landmark}}}}
+}}
+
+| label15  = Owner
+| data15   = {{{owner|}}}
+
+| label16  = Accession
+| data16   = {{{accession|}}}
+
+| label17  = Preceded&nbsp;by
+| data17   = {{{preceded_by|}}}
+
+| label18  = Followed&nbsp;by
+| data18   = {{{followed_by|}}}
+
+| header19 = {{{module|}}}
+
+| label20  = Website
+| data20   = {{{website|}}}
+
+}}<!--
+-->{{#switch:{{lc:{{if empty|{{{italic_title|}}}|¬}}}}
+|no       = <!-- no italic title -->
+||¬|all|yes = {{italic title|all={{#ifeq:{{lc:{{{italic_title|}}}}}|all|true}}}}
+}}{{#if:{{{image|}}}||[[Category:Pages using infobox artwork without image]]}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox artwork with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox artwork]] with unknown parameter "_VALUE_"|ignoreblank=y|mapframe_args=y|pushpin_map_args=y| accession | alt | artist | caption | catalog | catalogue | city | completion_date | condition | coordinates | designation | designer | diameter_imperial | diameter_metric | dimensions | dimensions_ref | followed_by | height_imperial | height_inch | height_metric | image | image_size | image_upright | imperial_unit | italic_title | length_imperial | length_inch | length_metric | location | medium | metric_unit | module | movement | museum | other_language_1 | other_language_2 | other_title_1 | other_title_2 | owner | preceded_by | subject | title | type | website | weight | width_imperial | width_inch | width_metric | year }}{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox artwork]]
+| cat = {{main other|Category:Pages using infobox artwork with conflicting parameters}}
+| catalog; catalogue 
+}}<noinclude>
+{{documentation}}
+</noinclude>

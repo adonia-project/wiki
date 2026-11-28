@@ -1,0 +1,370 @@
+{{Documentation subpage}}
+<!-- Add categories where indicated at the bottom of this page and interwikis at Wikidata -->
+
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Check for unknown parameters}}
+
+== Usage ==
+{{Parameter names example
+|_template=Infobox government budget |year |title |bill |bill_link |image |imagesize |alt |caption |date_submitted |submitter |submitted_to |presented |passed |parliament |government |party |minister |treasurer |chancellor |total_revenue |total_expenditures |spending |tax_cut |debt_payment |surplus |deficit |debt |gdp |legislation |url |previous_budget |previous_year |next_budget |next_year |below |country
+}}
+
+<syntaxhighlight lang="wikitext" style="overflow: auto">
+{{Infobox government budget
+| title              =
+| year               = 
+| bill               = 
+| bill_link          = 
+| image              = 
+| imagesize          = 
+| alt                =
+| caption            = 
+| date_submitted     =
+| submitter          =
+| submitted_to       =
+| presented          = 
+| passed             = 
+| parliament         = 
+| country            = 
+| government         = 
+| party              = 
+| minister           = 
+| treasurer          =
+| chancellor         =
+| total_revenue      =
+| total_expenditures =
+| spending           = 
+| tax_cut            = 
+| debt_payment       = 
+| surplus            = 
+| deficit            = 
+| debt               =
+| gdp                =
+| legislation        =
+| url                =
+| previous_budget    = 
+| previous_year      = 
+| next_budget        = 
+| next_year          =
+}}
+</syntaxhighlight>
+{{clear}}
+
+== Examples ==
+{{Infobox government budget
+|title=Union Budget of India<br />{{small|{{IAST|2018 Ke Lie Bhārata Kā Keṃdrīya Bajaṭa}}}}
+|year=2018
+|country={{flag|India}}
+|previous_budget=2017 Union budget of India
+|previous_year=2017
+|next_budget=2019 Union budget of India
+|next_year=2019
+|image=Emblem_of_India.svg
+|imagesize=100px
+|caption=[[Emblem of India]]
+|alt=see caption.
+|submitter=[[Arun Jaitley]]
+|submitted_to=[[Parliament of India]]
+|presented=1 February 2018
+|passed=1 February 2018
+|parliament=[[16th Lok Sabha|16th]] {{small|([[Lok Sabha]])}}
+|party=[[Bharatiya Janata Party]] (BJP)
+|minister=[[Arun Jaitley]]
+|total_revenue={{INRConvert|2399147|c|year=2017|lk=on}}<ref>{{Cite web|url=http://www.indiabudget.gov.in/ub2018-19/bag/bag5.pdf|title=Receipts|last=|first=|date=|website=[[Ministry of Finance (India)|Ministry of Finance]], [[Government of India]]|access-date=January 29, 2018}}</ref>
+|total_expenditures={{INRConvert|2920484|c|year=2017|lk=on}} {{small|(grand total)}}<ref>{{Cite web|url=http://www.indiabudget.gov.in/ub2018-19/eb/stat1.pdf|title=SUMMARY OF EXPENDITURE|last=|first=|date=|website=[[Ministry of Finance (India)|Ministry of Finance]], [[Government of India]]|access-date=January 29, 2018}}</ref>
+|spending={{INRConvert|2442213|c|year=2017|lk=on}} {{small|(through budget)}}<ref name="Expenditure">{{Cite web|url=http://www.indiabudget.gov.in/ub2018-19/bag/bag6.pdf|title=Expenditure of Government of India|last=|first=|date=|website=[[Ministry of Finance (India)|Ministry of Finance]], [[Government of India]]|access-date=January 29, 2018}}</ref>
+|tax_cut= 5% {{small|(in [[corporate tax]] for companies with turnover upto {{INRConvert|250|c|lk=on|year=2018}})}}
+|debt_payment={{INRConvert|575795|c|year=2017|lk=on}}<ref name="Expenditure" />
+|deficit={{INRConvert|624276|c|year=2017|lk=on}}<ref name="deficit">{{Cite web|url=http://www.indiabudget.gov.in/ub2018-19/bag/bag2.pdf|title=Debt and Deficit Statistics|last=|first=|date=|website=[[Ministry of Finance (India)|Ministry of Finance]], [[Government of India]]|access-date=January 29, 2018}}</ref> (3.3%)<ref name="deficit" /> {{small|(Fiscal deficit)}}
+{{INRConvert|416034|c|year=2017|lk=on}}<ref name="deficit" /> (2.2%)<ref name="deficit" /> {{small|(Revenue deficit)}}
+|bill=[http://www.indiabudget.gov.in/ub2018-19/afs/allafs.pdf Annual Financial Statement of the Central Government for the year 2018-19]<br />[http://164.100.47.4/BillsTexts/LSBillTexts/Asintroduced/3_2018_LS_ENG.pdf The Appropriation Bill, 2018]<br />[http://www.indiabudget.gov.in/ub2018-19/fb/bill.pdf The Finance Bill, 2018]
+|url={{URL|http://www.indiabudget.nic.in|Official website}}
+}}
+
+<syntaxhighlight lang="wikitext" style="overflow: auto">
+{{Infobox government budget
+|title=Union Budget of India<br />{{small|{{IAST|2018 Ke Lie Bhārata Kā Keṃdrīya Bajaṭa}}}}
+|year=2018
+|country={{flag|India}}
+|previous_budget=2017 Union budget of India
+|previous_year=2017
+|next_budget=2019 Union budget of India
+|next_year=2019
+|image=Emblem_of_India.svg
+|imagesize=100px
+|caption=[[Emblem of India]]
+|alt=see caption.
+|submitter=[[Arun Jaitley]]
+|submitted_to=[[Parliament of India]]
+|presented=1 February 2018
+|passed=1 February 2018
+|parliament=[[16th Lok Sabha|16th]] {{small|([[Lok Sabha]])}}
+|party=[[Bharatiya Janata Party]] (BJP)
+|minister=[[Arun Jaitley]]
+|total_revenue={{INRConvert|2399147|c|year=2017|lk=on}}<ref>{{Cite web|url=http://www.indiabudget.gov.in/ub2018-19/bag/bag5.pdf|title=Receipts|last=|first=|date=|website=[[Ministry of Finance (India)|Ministry of Finance]], [[Government of India]]|archive-url=|archive-date=|url-status=live|access-date=January 29, 2018}}</ref>
+|total_expenditures={{INRConvert|2920484|c|year=2017|lk=on}} {{small|(grand total)}}<ref>{{Cite web|url=http://www.indiabudget.gov.in/ub2018-19/eb/stat1.pdf|title=SUMMARY OF EXPENDITURE|last=|first=|date=|website=[[Ministry of Finance (India)|Ministry of Finance]], [[Government of India]]|archive-url=|archive-date=|url-status=live|access-date=January 29, 2018}}</ref>
+|spending={{INRConvert|2442213|c|year=2017|lk=on}} {{small|(through budget)}}<ref name="Expenditure">{{Cite web|url=http://www.indiabudget.gov.in/ub2018-19/bag/bag6.pdf|title=Expenditure of Government of India|last=|first=|date=|website=[[Ministry of Finance (India)|Ministry of Finance]], [[Government of India]]|archive-url=|archive-date=|url-status=live|access-date=January 29, 2018}}</ref>
+|tax_cut= 5% {{small|(in [[corporate tax]] for companies with turnover upto {{INRConvert|250|c|lk=on|year=2018}})}}
+|debt_payment={{INRConvert|575795|c|year=2017|lk=on}}<ref name="Expenditure" />
+|deficit={{INRConvert|624276|c|year=2017|lk=on}}<ref name="deficit">{{Cite web|url=http://www.indiabudget.gov.in/ub2018-19/bag/bag2.pdf|title=Debt and Deficit Statistics|last=|first=|date=|website=[[Ministry of Finance (India)|Ministry of Finance]], [[Government of India]]|archive-url=|archive-date=|url-status=live|access-date=January 29, 2018}}</ref> (3.3%)<ref name="deficit" /> {{small|(Fiscal deficit)}}
+{{INRConvert|416034|c|year=2017|lk=on}}<ref name="deficit" /> (2.2%)<ref name="deficit" /> {{small|(Revenue deficit)}}
+|bill=[http://www.indiabudget.gov.in/ub2018-19/afs/allafs.pdf Annual Financial Statement of the Central Government for the year 2018-19]<br />[http://164.100.47.4/BillsTexts/LSBillTexts/Asintroduced/3_2018_LS_ENG.pdf The Appropriation Bill, 2018]<br />[http://www.indiabudget.gov.in/ub2018-19/fb/bill.pdf The Finance Bill, 2018]
+|url={{URL|http://www.indiabudget.nic.in|Official website}}
+}}
+</syntaxhighlight>
+{{Reflist-talk}}
+{{clear}}
+
+== Categories ==
+* {{clc| Pages using infobox government budget with unknown parameters}}
+
+== Precautions ==
+When using {{tl|INRConvert}} with {{para|year}} as in the example above, be sure to check the calling page's [[Wikipedia:Template limits#Highest expansion depth|Highest expansion depth]].  It will be close to the limit if not over it.  Take particular care if this template is called from within other templates, as this will increase the template expansion depth.
+
+== Microformat ==
+{{UF-hcal}}
+
+==TemplateData==
+{{TemplateData header}}
+<templatedata>
+{
+	"params": {
+		"year": {
+			"label": "Year presented",
+			"description": "Year in which  the budget was presented",
+			"example": "2018",
+			"required": true,
+			"suggested": true
+		},
+		"title": {
+			"label": "Title",
+			"description": "Name of the budget, usually the same as the title of the article, minus the year.",
+			"example": "Union budget of India, United States federal budget",
+			"required": true,
+			"suggested": true
+		},
+		"bill": {
+			"label": "Bill",
+			"description": "The name of the enabling bill for the budget. Should not be used if the legislation field is used.",
+			"required": true,
+			"suggested": true
+		},
+		"bill_link": {
+			"label": "Bill link",
+			"description": "A plain and direct link to the enabling bill",
+			"required": true,
+			"suggested": true
+		},
+		"subheader": {},
+		"image": {},
+		"imagesize": {},
+		"alt": {},
+		"caption": {},
+		"date_submitted": {
+			"label": "Date submitted",
+			"description": "Date on which the budget was submitted (to be used for the US)",
+			"example": "1 February 2518",
+			"type": "date",
+			"required": true,
+			"suggested": true
+		},
+		"submitter": {
+			"label": "Submitter/presenter",
+			"description": "The budget director (for US), or the finance minister, or the chancellor who presented the budget.",
+			"example": "Mick Mulvaney, Arun Jaitley, George Osborne",
+			"required": true,
+			"suggested": true
+		},
+		"presented": {
+			"label": "Presented",
+			"description": "Date on which the budget was presented to the parliament.",
+			"example": "1 February 2518",
+			"type": "date",
+			"suggested": true
+		},
+		"passed": {
+			"label": "Date passed",
+			"description": "Date on which the budget was passed.",
+			"example": "1 February 2518",
+			"type": "date",
+			"required": true,
+			"suggested": true
+		},
+		"parliament": {
+			"label": "Parliament",
+			"description": "Parliament in session when the budget was presented.",
+			"example": "916th (Lok Sabha), 5000th (House of Commons)",
+			"suggested": true
+		},
+		"government": {
+			"label": "Government",
+			"description": "Government which presented the budget",
+			"example": "89th Government",
+			"suggested": true
+		},
+		"party": {
+			"label": "Ruling party",
+			"description": "The ruling party whose government presented the budget.",
+			"example": "Bharatiya Janata Party, Congress, Republican Party, Democratic Party, Conservative Party, Labour Party",
+			"required": true,
+			"suggested": true
+		},
+		"minister": {
+			"label": "Minister of Finance",
+			"description": "Finance Minister who presented the budget.",
+			"suggested": true
+		},
+		"treasurer": {
+			"label": "Treasurer",
+			"description": "Treasurer under whom the budget was presented.",
+			"suggested": true
+		},
+		"chancellor": {
+			"label": "Chancellor of the Exchequer",
+			"description": "Chancellor of the Exchequer who presented the budget.",
+			"example": "George Osborne",
+			"suggested": true,
+			"type": "string"
+		},
+		"Total_Revenue": {
+			"label": "Revenue",
+			"description": "Revenue of the government for the budgetary year.",
+			"example": "$18 trillion",
+			"suggested": true
+		},
+		"Total_Expenditures": {
+			"label": "Expenditure ",
+			"description": "Expenditure to be borne by the government for the budgetary year.",
+			"suggested": true
+		},
+		"spending": {
+			"label": "Spending",
+			"description": "Provision for government spending under the budget, minus any debt payments.",
+			"example": "$10 trillion",
+			"suggested": true
+		},
+		"tax_cut": {
+			"label": "Tax cut",
+			"description": "Provision for a tax cut in the budget, if any.",
+			"example": "5% (income tax)",
+			"suggested": true
+		},
+		"debt_payment": {
+			"label": "Debt payment",
+			"description": "Provision debt payments as per the budget, if any.",
+			"example": "$1 trillion",
+			"suggested": true
+		},
+		"surplus": {
+			"label": "Surplus",
+			"description": "Fiscal and/or revenue surplus as per the budget.",
+			"example": "50% (revenue)<br />99% (fiscal)",
+			"suggested": true
+		},
+		"deficit": {
+			"label": "Deficit",
+			"description": "Fiscal and/or deficit as per the budget.",
+			"example": "25% (revenue)<br />99% (fiscal)",
+			"suggested": true
+		},
+		"debt": {
+			"label": "Public debt",
+			"description": "Debt of the region as a percentage of its GDP.",
+			"example": "10%",
+			"suggested": true
+		},
+		"legislation": {
+			"label": "Enabling legislation",
+			"description": "Act(s) of parliament or other enabling legislation that gives legal effect to the budget. Should not be used if the bill fields are also used.",
+			"example": "Appropriations Act 2022",
+			"suggested": true
+		},
+		"gdp": {
+			"label": "Gross domestic product (nominal)",
+			"description": "Nominal GDP of the region when the budget was presented.",
+			"example": "$19 trillion",
+			"suggested": true
+		},
+		"url": {
+			"label": "URL",
+			"description": "Official website of the budget, enclosed in the {{URL}} template",
+			"example": "{{URL|budget.nic.in}}",
+			"type": "url",
+			"suggested": true
+		},
+		"below": {},
+		"previous_budget": {
+			"label": "Previous",
+			"description": "Article about the previous budget that was presented. This will be used as a wikilink.",
+			"example": "2017 Union budget of India",
+			"required": true,
+			"suggested": true
+		},
+		"previous_year": {
+			"label": "Previous budgetary year",
+			"description": "Year in which the previous budget was presented. This will be the visible portion of the wikilink.",
+			"example": "2017",
+			"required": true,
+			"suggested": true
+		},
+		"next_budget": {
+			"label": "Next",
+			"description": "Article about the next budget presented/to be presented. This will be used as a wikilink.",
+			"example": "2019 Union budget of India",
+			"required": true,
+			"suggested": true
+		},
+		"next_year": {
+			"label": "Next budgetary year",
+			"description": "Year in which the next budget was presented/is to be presented. This will be the visible portion of the wikilink.",
+			"example": "2019",
+			"required": true,
+			"suggested": true
+		},
+		"submitted_to": {}
+	},
+	"description": "Infobox for government budgets.",
+	"paramOrder": [
+		"year",
+		"title",
+		"bill",
+		"bill_link",
+		"subheader",
+		"image",
+		"imagesize",
+		"alt",
+		"caption",
+		"date_submitted",
+		"submitter",
+		"submitted_to",
+		"presented",
+		"passed",
+		"parliament",
+		"government",
+		"party",
+		"minister",
+		"treasurer",
+		"chancellor",
+		"Total_Revenue",
+		"Total_Expenditures",
+		"spending",
+		"tax_cut",
+		"debt_payment",
+		"surplus",
+		"deficit",
+		"debt",
+		"gdp",
+        "legislation",
+		"url",
+		"below",
+		"previous_budget",
+		"previous_year",
+		"next_budget",
+		"next_year"
+	]
+}
+</templatedata>
+
+<includeonly>{{sandbox other||
+<!-- Categories below this line; interwikis at Wikidata -->
+[[Category:Politics and government infobox templates|Government Budget]]
+}}</includeonly>

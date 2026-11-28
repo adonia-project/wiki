@@ -1,0 +1,105 @@
+<includeonly>{{Infobox television
+{{ {{{|safesubst:}}}if|eq|{{{italic_title|+}}}|{{{italic_title|-}}}|{{ {{{|safesubst:}}}!}} italic_title         {{ {{{|safesubst:}}}=}} {{{italic_title|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{image|+}}}|{{{image|-}}}|{{ {{{|safesubst:}}}!}} image                {{ {{{|safesubst:}}}=}} {{{image|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{image_size|+}}}|{{{image_size|-}}}|{{ {{{|safesubst:}}}!}} image_size           {{ {{{|safesubst:}}}=}} {{{image_size|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{image_upright|+}}}|{{{image_upright|-}}}|{{ {{{|safesubst:}}}!}} image_upright        {{ {{{|safesubst:}}}=}} {{{image_upright|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{image_alt|+}}}|{{{image_alt|-}}}|{{ {{{|safesubst:}}}!}} image_alt            {{ {{{|safesubst:}}}=}} {{{image_alt|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{alt|+}}}|{{{alt|-}}}|{{ {{{|safesubst:}}}!}} alt                  {{ {{{|safesubst:}}}=}} {{{alt|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{caption|+}}}|{{{caption|-}}}|{{ {{{|safesubst:}}}!}} caption              {{ {{{|safesubst:}}}=}} {{{caption|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{image_class|+}}}|{{{image_class|-}}}|{{ {{{|safesubst:}}}!}} image_class          {{ {{{|safesubst:}}}=}} {{{image_class|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{alt_name|+}}}|{{{alt_name|-}}}|{{ {{{|safesubst:}}}!}} alt_name             {{ {{{|safesubst:}}}=}} {{{alt_name|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{native_name|+}}}|{{{native_name|-}}}|{{ {{{|safesubst:}}}!}} native_name          {{ {{{|safesubst:}}}=}} {{{native_name|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{genre|+}}}|{{{genre|-}}}|{{ {{{|safesubst:}}}!}} genre                {{ {{{|safesubst:}}}=}} {{{genre|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{creator|+}}}|{{{creator|-}}}|{{ {{{|safesubst:}}}!}} creator              {{ {{{|safesubst:}}}=}} {{{creator|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{based_on|+}}}|{{{based_on|-}}}|{{ {{{|safesubst:}}}!}} based_on             {{ {{{|safesubst:}}}=}} {{{based_on|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{inspired_by|+}}}|{{{inspired_by|-}}}|{{ {{{|safesubst:}}}!}} inspired_by          {{ {{{|safesubst:}}}=}} {{{inspired_by|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{developer|+}}}|{{{developer|-}}}|{{ {{{|safesubst:}}}!}} developer            {{ {{{|safesubst:}}}=}} {{{developer|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{showrunner|+}}}|{{{showrunner|-}}}|{{ {{{|safesubst:}}}!}} showrunner           {{ {{{|safesubst:}}}=}} {{{showrunner|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{writer|+}}}|{{{writer|-}}}|{{ {{{|safesubst:}}}!}} writer               {{ {{{|safesubst:}}}=}} {{{writer|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{screenplay|+}}}|{{{screenplay|-}}}|{{ {{{|safesubst:}}}!}} screenplay           {{ {{{|safesubst:}}}=}} {{{screenplay|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{teleplay|+}}}|{{{teleplay|-}}}|{{ {{{|safesubst:}}}!}} teleplay             {{ {{{|safesubst:}}}=}} {{{teleplay|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{story|+}}}|{{{story|-}}}|{{ {{{|safesubst:}}}!}} story                {{ {{{|safesubst:}}}=}} {{{story|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{director|+}}}|{{{director|-}}}|{{ {{{|safesubst:}}}!}} director             {{ {{{|safesubst:}}}=}} {{{director|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{creative_director|+}}}|{{{creative_director|-}}}|{{ {{{|safesubst:}}}!}} creative_director    {{ {{{|safesubst:}}}=}} {{{creative_director|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{presenter|+}}}|{{{presenter|-}}}|{{ {{{|safesubst:}}}!}} presenter            {{ {{{|safesubst:}}}=}} {{{presenter|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{host|+}}}|{{{host|-}}}|{{ {{{|safesubst:}}}!}} presenter            {{ {{{|safesubst:}}}=}} {{{host|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{starring|+}}}|{{{starring|-}}}|{{ {{{|safesubst:}}}!}} starring             {{ {{{|safesubst:}}}=}} {{{starring|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{judges|+}}}|{{{judges|-}}}|{{ {{{|safesubst:}}}!}} judges               {{ {{{|safesubst:}}}=}} {{{judges|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{voices|+}}}|{{{voices|-}}}|{{ {{{|safesubst:}}}!}} voices               {{ {{{|safesubst:}}}=}} {{{voices|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{narrator|+}}}|{{{narrator|-}}}|{{ {{{|safesubst:}}}!}} narrator             {{ {{{|safesubst:}}}=}} {{{narrator|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{announcer|+}}}|{{{announcer|-}}}|{{ {{{|safesubst:}}}!}} announcer            {{ {{{|safesubst:}}}=}} {{{announcer|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{theme_music_composer|+}}}|{{{theme_music_composer|-}}}|{{ {{{|safesubst:}}}!}} theme_music_composer {{ {{{|safesubst:}}}=}} {{{theme_music_composer|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{music|+}}}|{{{music|-}}}|{{ {{{|safesubst:}}}!}} music                {{ {{{|safesubst:}}}=}} {{{music|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{open_theme|+}}}|{{{open_theme|-}}}|{{ {{{|safesubst:}}}!}} open_theme           {{ {{{|safesubst:}}}=}} {{{open_theme|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{end_theme|+}}}|{{{end_theme|-}}}|{{ {{{|safesubst:}}}!}} end_theme            {{ {{{|safesubst:}}}=}} {{{end_theme|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{composer|+}}}|{{{composer|-}}}|{{ {{{|safesubst:}}}!}} composer             {{ {{{|safesubst:}}}=}} {{{composer|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{country|+}}}|{{{country|-}}}|{{ {{{|safesubst:}}}!}} country              {{ {{{|safesubst:}}}=}} {{{country|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{language|+}}}|{{{language|-}}}|{{ {{{|safesubst:}}}!}} language             {{ {{{|safesubst:}}}=}} {{{language|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{num_seasons|+}}}|{{{num_seasons|-}}}|{{ {{{|safesubst:}}}!}} num_seasons          {{ {{{|safesubst:}}}=}} {{{num_seasons|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{num_series|+}}}|{{{num_series|-}}}|{{ {{{|safesubst:}}}!}} num_series           {{ {{{|safesubst:}}}=}} {{{num_series|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{num_episodes|+}}}|{{{num_episodes|-}}}|{{ {{{|safesubst:}}}!}} num_episodes         {{ {{{|safesubst:}}}=}} {{{num_episodes|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{num_specials|+}}}|{{{num_specials|-}}}|{{ {{{|safesubst:}}}!}} num_specials         {{ {{{|safesubst:}}}=}} {{{num_specials|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{list_episodes|+}}}|{{{list_episodes|-}}}|{{ {{{|safesubst:}}}!}} list_episodes        {{ {{{|safesubst:}}}=}} {{{list_episodes|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{executive_producer|+}}}|{{{executive_producer|-}}}|{{ {{{|safesubst:}}}!}} executive_producer   {{ {{{|safesubst:}}}=}} {{{executive_producer|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{producer|+}}}|{{{producer|-}}}|{{ {{{|safesubst:}}}!}} producer             {{ {{{|safesubst:}}}=}} {{{producer|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{news_editor|+}}}|{{{news_editor|-}}}|{{ {{{|safesubst:}}}!}} news_editor          {{ {{{|safesubst:}}}=}} {{{news_editor|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{location|+}}}|{{{location|-}}}|{{ {{{|safesubst:}}}!}} location             {{ {{{|safesubst:}}}=}} {{{location|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{cinematography|+}}}|{{{cinematography|-}}}|{{ {{{|safesubst:}}}!}} cinematography       {{ {{{|safesubst:}}}=}} {{{cinematography|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{animator|+}}}|{{{animator|-}}}|{{ {{{|safesubst:}}}!}} animator             {{ {{{|safesubst:}}}=}} {{{animator|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{editor|+}}}|{{{editor|-}}}|{{ {{{|safesubst:}}}!}} editor               {{ {{{|safesubst:}}}=}} {{{editor|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{editing|+}}}|{{{editing|-}}}|{{ {{{|safesubst:}}}!}} editor               {{ {{{|safesubst:}}}=}} {{{editing|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{camera|+}}}|{{{camera|-}}}|{{ {{{|safesubst:}}}!}} camera               {{ {{{|safesubst:}}}=}} {{{camera|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{runtime|+}}}|{{{runtime|-}}}|{{ {{{|safesubst:}}}!}} runtime              {{ {{{|safesubst:}}}=}} {{{runtime|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{company|+}}}|{{{company|-}}}|{{ {{{|safesubst:}}}!}} company              {{ {{{|safesubst:}}}=}} {{{company|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{studio|+}}}|{{{studio|-}}}|{{ {{{|safesubst:}}}!}} company              {{ {{{|safesubst:}}}=}} {{{studio|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{budget|+}}}|{{{budget|-}}}|{{ {{{|safesubst:}}}!}} budget               {{ {{{|safesubst:}}}=}} {{{budget|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{channel|+}}}|{{{channel|-}}}|{{ {{{|safesubst:}}}!}} channel              {{ {{{|safesubst:}}}=}} {{{channel|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{network|+}}}|{{{network|-}}}|{{ {{{|safesubst:}}}!}} network              {{ {{{|safesubst:}}}=}} {{{network|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{released|+}}}|{{{released|-}}}|{{ {{{|safesubst:}}}!}} released             {{ {{{|safesubst:}}}=}} {{{released|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{first_aired|+}}}|{{{first_aired|-}}}|{{ {{{|safesubst:}}}!}} first_aired          {{ {{{|safesubst:}}}=}} {{{first_aired|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{last_aired|+}}}|{{{last_aired|-}}}|{{ {{{|safesubst:}}}!}} last_aired           {{ {{{|safesubst:}}}=}} {{{last_aired|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{channel2|+}}}|{{{channel2|-}}}|{{ {{{|safesubst:}}}!}} channel2             {{ {{{|safesubst:}}}=}} {{{channel2|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{network2|+}}}|{{{network2|-}}}|{{ {{{|safesubst:}}}!}} network2             {{ {{{|safesubst:}}}=}} {{{network2|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{released2|+}}}|{{{released2|-}}}|{{ {{{|safesubst:}}}!}} released2            {{ {{{|safesubst:}}}=}} {{{released2|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{first_aired2|+}}}|{{{first_aired2|-}}}|{{ {{{|safesubst:}}}!}} first_aired2         {{ {{{|safesubst:}}}=}} {{{first_aired2|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{last_aired2|+}}}|{{{last_aired2|-}}}|{{ {{{|safesubst:}}}!}} last_aired2          {{ {{{|safesubst:}}}=}} {{{last_aired2|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{channel3|+}}}|{{{channel3|-}}}|{{ {{{|safesubst:}}}!}} channel3             {{ {{{|safesubst:}}}=}} {{{channel3|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{network3|+}}}|{{{network3|-}}}|{{ {{{|safesubst:}}}!}} network3             {{ {{{|safesubst:}}}=}} {{{network3|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{released3|+}}}|{{{released3|-}}}|{{ {{{|safesubst:}}}!}} released3            {{ {{{|safesubst:}}}=}} {{{released3|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{first_aired3|+}}}|{{{first_aired3|-}}}|{{ {{{|safesubst:}}}!}} first_aired3         {{ {{{|safesubst:}}}=}} {{{first_aired3|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{last_aired3|+}}}|{{{last_aired3|-}}}|{{ {{{|safesubst:}}}!}} last_aired3          {{ {{{|safesubst:}}}=}} {{{last_aired3|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{channel4|+}}}|{{{channel4|-}}}|{{ {{{|safesubst:}}}!}} channel4             {{ {{{|safesubst:}}}=}} {{{channel4|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{network4|+}}}|{{{network4|-}}}|{{ {{{|safesubst:}}}!}} network4             {{ {{{|safesubst:}}}=}} {{{network4|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{released4|+}}}|{{{released4|-}}}|{{ {{{|safesubst:}}}!}} released4            {{ {{{|safesubst:}}}=}} {{{released4|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{first_aired4|+}}}|{{{first_aired4|-}}}|{{ {{{|safesubst:}}}!}} first_aired4         {{ {{{|safesubst:}}}=}} {{{first_aired4|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{last_aired4|+}}}|{{{last_aired4|-}}}|{{ {{{|safesubst:}}}!}} last_aired4          {{ {{{|safesubst:}}}=}} {{{last_aired4|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{channel5|+}}}|{{{channel5|-}}}|{{ {{{|safesubst:}}}!}} channel5             {{ {{{|safesubst:}}}=}} {{{channel5|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{network5|+}}}|{{{network5|-}}}|{{ {{{|safesubst:}}}!}} network5             {{ {{{|safesubst:}}}=}} {{{network5|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{released5|+}}}|{{{released5|-}}}|{{ {{{|safesubst:}}}!}} released5            {{ {{{|safesubst:}}}=}} {{{released5|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{first_aired5|+}}}|{{{first_aired5|-}}}|{{ {{{|safesubst:}}}!}} first_aired5         {{ {{{|safesubst:}}}=}} {{{first_aired5|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{last_aired5|+}}}|{{{last_aired5|-}}}|{{ {{{|safesubst:}}}!}} last_aired5          {{ {{{|safesubst:}}}=}} {{{last_aired5|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{channel6|+}}}|{{{channel6|-}}}|{{ {{{|safesubst:}}}!}} channel6             {{ {{{|safesubst:}}}=}} {{{channel6|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{network6|+}}}|{{{network6|-}}}|{{ {{{|safesubst:}}}!}} network6             {{ {{{|safesubst:}}}=}} {{{network6|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{released6|+}}}|{{{released6|-}}}|{{ {{{|safesubst:}}}!}} released6            {{ {{{|safesubst:}}}=}} {{{released6|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{first_aired6|+}}}|{{{first_aired6|-}}}|{{ {{{|safesubst:}}}!}} first_aired6         {{ {{{|safesubst:}}}=}} {{{first_aired6|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{last_aired6|+}}}|{{{last_aired6|-}}}|{{ {{{|safesubst:}}}!}} last_aired6          {{ {{{|safesubst:}}}=}} {{{last_aired6|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{channel7|+}}}|{{{channel7|-}}}|{{ {{{|safesubst:}}}!}} channel7             {{ {{{|safesubst:}}}=}} {{{channel7|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{network7|+}}}|{{{network7|-}}}|{{ {{{|safesubst:}}}!}} network7             {{ {{{|safesubst:}}}=}} {{{network7|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{released7|+}}}|{{{released7|-}}}|{{ {{{|safesubst:}}}!}} released7            {{ {{{|safesubst:}}}=}} {{{released7|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{first_aired7|+}}}|{{{first_aired7|-}}}|{{ {{{|safesubst:}}}!}} first_aired7         {{ {{{|safesubst:}}}=}} {{{first_aired7|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{last_aired7|+}}}|{{{last_aired7|-}}}|{{ {{{|safesubst:}}}!}} last_aired7          {{ {{{|safesubst:}}}=}} {{{last_aired7|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{channel8|+}}}|{{{channel8|-}}}|{{ {{{|safesubst:}}}!}} channel8             {{ {{{|safesubst:}}}=}} {{{channel8|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{network8|+}}}|{{{network8|-}}}|{{ {{{|safesubst:}}}!}} network8             {{ {{{|safesubst:}}}=}} {{{network8|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{released8|+}}}|{{{released8|-}}}|{{ {{{|safesubst:}}}!}} released8            {{ {{{|safesubst:}}}=}} {{{released8|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{first_aired8|+}}}|{{{first_aired8|-}}}|{{ {{{|safesubst:}}}!}} first_aired8         {{ {{{|safesubst:}}}=}} {{{first_aired8|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{last_aired8|+}}}|{{{last_aired8|-}}}|{{ {{{|safesubst:}}}!}} last_aired8          {{ {{{|safesubst:}}}=}} {{{last_aired8|}}}
+|}}{{ {{{|safesubst:}}}if|eq|{{{related|+}}}|{{{related|-}}}|{{ {{{|safesubst:}}}!}} related              {{ {{{|safesubst:}}}=}} {{{related|}}}
+|}}}}</includeonly><noinclude>
+{{Documentation|content=
+{{Always substitute}}
+A subst version of [[Template:Infobox television]] used to reformat the infobox to the default standard.
+
+== Usage ==
+Replace <code><nowiki>{{Infobox television</nowiki></code> with <code><nowiki>{{Subst:Infobox television/subst</nowiki></code>.
+
+}}</noinclude>

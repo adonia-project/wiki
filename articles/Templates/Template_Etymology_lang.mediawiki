@@ -1,0 +1,15 @@
+<includeonly>{{#if:{{{1|}}}{{{2|}}}
+	| {{#if:{{{1|}}}
+		| {{#if:{{#invoke:ISO 639 name|iso_639_code_exists|{{{1}}}}}
+			| {{ISO 639 name|{{{1}}}|link=yes}}
+			| [[{{{1}}} language|{{{1}}}]]
+		}}
+	}}{{P{{#if:{{{2|}}}|1|2}}| '' {{{2}}}''|}}{{P{{#if:{{{3|}}}|1|2}}| {{gloss|1={{{3}}}}}|}}
+	| {{Error|{{[[Template:Etymology#Examples|etymology]]}} requires 1st or 2nd parameter in each triplet!}}
+}}</includeonly><noinclude>{{Documentation|content=
+
+{{Lua|Module:ISO 639 name}}
+This subtemplate is used by {{tl|Etymology}}, it should not be used directly.
+[[Category:Language templates]]
+
+}}</noinclude>

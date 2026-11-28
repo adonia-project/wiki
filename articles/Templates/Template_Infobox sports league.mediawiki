@@ -1,0 +1,177 @@
+{{#invoke:Infobox|infoboxTemplate
+| title     = {{if empty|{{{title|}}}|{{{name|}}}|{{BASEPAGENAME}}}}
+| headerstyle    = background: {{if empty|{{{color|}}}|#EDEDED}}; color: {{if empty|{{{font_color|}}}|#000000}};
+| subheader = {{#if: {{{current_season|}}} | '''Current season, competition or edition:'''<br />{{Current sports event icon|sport={{{sport}}}|size=31px}} ''{{#iferror:{{#expr:{{{current_season}}}}}|[[{{{current_season}}}]]|{{{current_season}}}}}'' | {{#if: {{{last_season|}}} | '''Most recent season or competition:'''<br />''{{#iferror:{{#expr:{{{last_season}}}}}|[[{{{last_season}}}]]|{{{last_season}}}}}'' | {{#if: {{{upcoming_season|}}} | '''Upcoming season or competition:'''<br />{{Current sports event icon|sport={{{sport}}}|size=31px}} ''{{#iferror:{{#expr:{{{upcoming_season}}}}}|[[{{{upcoming_season}}}]]|{{{upcoming_season}}}}}''}} }} }}{{#if: {{{current_season2|}}} | <br/>''{{#iferror:{{#expr:{{{current_season2}}}}}|[[{{{current_season2}}}]]|{{{current_season2}}}}}''}}
+| labelstyle = white-space: nowrap
+
+| image     = {{#invoke:InfoboxImage|InfoboxImage|image={{if empty|{{{logo|}}}|{{{image|}}}}}|size={{if empty|{{{logo_size|}}}|{{{pixels|}}}}}|upright={{{logo_upright|}}}|alt={{{alt|}}}}}
+| caption   = {{{caption|}}}
+
+| label2    = Formerly
+| data2     = {{if empty|{{{formerly|}}}|{{{Formerly|}}}}}
+
+| label3    = Association
+| data3     = {{{association|}}}
+
+| label4    = Conference
+| data4     = {{{conference|}}}
+| label5    = League
+| data5     = {{{league|}}}
+| label6    = Classification
+| data6     = {{{classification|}}}
+| label7    = {{#if:{{{game|}}}|Game|Sport}}
+| data7     = {{#if:{{{game|}}}|{{{game}}}|{{#switch: {{lc: {{{sport}}}}} | amfootball | americanfootball = [[American football]] | aussie rules | australian football = [[Australian rules football]] | squash = [[Squash (sport)|Squash]] | soccer = [[Association football]] | {{#ifexist:{{{sport|}}}|[[{{{sport|}}}]]|{{{sport|}}}}} }} }}
+
+| label8    = Founded
+| data8     = {{{founded|}}}
+| label9    = Founder
+| data9     = {{if empty|{{{founder|}}}|{{{Founder|}}}}}
+| label10   = First season
+| data10    = {{if empty|{{{first|}}}|{{{inaugural|}}}}}
+| label11   = {{#if: {{{folded|}}} | Last | Most recent }} season
+| data11    = {{if empty|{{{most_recent|}}}|{{{last|}}}}}
+| label12   = Ceased
+| data12    = {{if empty|{{{folded|}}}|{{{dissolved|}}}}}
+| label13   = Replaced by
+| data13    = {{if empty|{{{replaced|}}}|{{{Replaced|}}}}}
+| label14   = Owner{{pluralize from text|{{{owner|}}}|plural=s}}
+| data14    = {{{owner|}}}
+| label15   = [[Chief executive officer|CEO]]
+| data15    = {{{ceo|}}}
+| label16   = [[Chief operating officer|COO]]
+| data16    = {{{coo|}}}
+| label17   = Director
+| data17    = {{if empty|{{{director|}}}|{{{Director|}}}}}
+| label18   = President
+| data18    = {{if empty|{{{president|}}}|{{{President|}}}}}
+| label19   = General manager
+| data19    = {{{general_manager|}}}
+| label20   = Commissioner
+| data20    = {{if empty|{{{commissioner|}}}|{{{Commissioner|}}}}} {{#if:{{{since|}}}| (since {{{since}}}) }}
+| label21   = Administrator
+| data21    = {{{administrator|}}}
+| label22   = Organi{{#if:{{{organizer|}}}|z}}{{#if:{{{organiser|}}}|s}}ing body
+| data22    = {{if empty|{{{organizer|}}}|{{{organiser|}}}}}
+| label29   = Claim to fame
+| data29    = {{{fame|}}}
+| label30   = Motto
+| data30    = {{{motto|}}}
+| label37  = Sports fielded
+| class37 = {{#if:{{{sports|}}}|hlist|plainlist}}
+| data37   = {{#if:{{{sports|}}}|
+* {{{sports}}} 
+{{#if:{{{mens|}}}|** men's: {{{mens}}} 
+}}{{#if:{{{womens|}}}|** women's: {{{womens}}} 
+}}{{#if:{{{coed|}}}|** coeducational: {{{coed}}} }}
+|{{#if:{{{mens|}}}{{{womens|}}}{{{coed|}}}|
+{{#if:{{{mens|}}}|* men's: {{{mens}}} 
+}}{{#if:{{{womens|}}}|* women's: {{{womens}}} 
+}}{{#if:{{{coed|}}}|* coeducational: {{{coed}}} }}
+}}}}
+
+| label40  = Division
+| data40   = {{{division|}}}
+
+| label50  = {{#if:{{{subdivision|}}}|Subdivision|Subdivisions}}
+| data50   = {{if empty|{{{subdivision|}}}|{{{subdivisions|}}}}}
+
+| label51   = Divisions
+| data51    = {{{divisions|}}}
+| label52   = No. of teams
+| data52    = {{{teams|}}}
+| label53   = Singles entrants
+| data53    = {{{singles|}}}
+| label54   = Competitors
+| data54    = {{{competitors|}}}
+| label55   = {{#if:{{{countries|}}}|Countries|Country}}
+| data55    = {{if empty|{{{countries|}}}|{{{country|}}}}}
+| label56   = Headquarters
+| data56    = {{{headquarters|}}}
+| label57   = Region
+| data57    = {{{region|}}}
+| label58   = Venue{{pluralize from text|{{{venue|}}}|plural=s}}
+| data58    = {{{venue|}}}
+| label59   = {{#if:{{{confed|}}}|Confederation|{{#if:{{{continents|}}}|Continents|Continent}}}}
+| data59    = {{if empty|{{{confed|}}}|{{{continents|}}}|{{{continent|}}}}}
+| label63  = {{if empty|{{{titles_label|}}}|Titles}}
+| data63   = {{{titles|}}}
+| label70   = {{#if: {{{folded|}}} | Last | Most recent }}<br />champion{{pluralize from text|{{if empty|{{{champion|}}}|{{{champions|}}}}}|plural=s}}
+| data70    = {{if empty|{{{champion|}}}|{{{champions|}}}}} {{#if:{{{champ_season|}}}|<br />({{{champ_season}}})}}
+| label71   = Most titles
+| data71    = {{if empty|{{{most_champs|}}}|{{{most successful club|}}}}}
+| label77 = Current premiers
+| data77  = {{#if:{{{premiers|}}}|{{{premiers|}}} {{#if:{{{prem_season|}}}|({{{prem_season}}})}}}}
+| label78 = Most premierships
+| data78  = {{{most_prems|}}}
+| label79 = Current [[MLS Cup]]
+| data79  = {{{mlscupchamps|}}}{{#if:{{{mlscupseason|}}}|<br />({{{mlscupseason|}}})}}
+| label80 = Current [[MLS Supporters' Shield|Supporters' Shield]]
+| data80  = {{{shieldchamps|}}}{{#if:{{{shieldseason|}}}|<br />({{{shieldseason|}}})}}
+| label81 = Current shield
+| data81  = {{#if:{{{current_shield|}}}|{{{current_shield|}}} {{#if:{{{current_shield_season|}}}|({{{current_shield_season}}})}}}}
+| label83 = Most MLS Cups
+| data83  = {{{most_mlscups|}}}
+| label84 = Most Supporters' Shields
+| data84  = {{{most_shields|}}}
+
+| label85   = Qualification
+| data85    = {{{qualification|}}}
+| label86   = Broadcaster{{pluralize from text|{{if empty|{{{TV|}}}|{{{tv|}}}|{{{broadcaster|}}}}}|plural=s}}
+| data86    = {{if empty|{{{TV|}}}|{{{tv|}}}|{{{broadcaster|}}}}}
+| label87   = Streaming partner{{pluralize from text|{{{streaming|}}}|plural=s}}
+| data87    = {{{streaming|}}}
+| label88   = Sponsor{{pluralize from text|{{{sponsor|}}}|plural=s}}
+| data88    = {{{sponsor|}}}
+| label89   = Feeder to
+| data89    = {{{feeds|}}}
+| label90   = {{#if:{{{level|}}}|Level|Level}} on {{#if:{{{pyramid|}}}|[[{{{pyramid}}}|pyramid]]|pyramid}}
+| data90    = {{if empty|{{{level|}}}|{{{levels|}}}}}
+| label91   = [[Promotion and relegation|Promotion]] to
+| data91    = {{{promotion|}}}
+| label92   = [[Promotion and relegation|Relegation]] to
+| data92    = {{{relegation|}}}
+| label93   = Domestic cup{{pluralize from text|{{{domestic_cup|}}}|plural=s}}
+| data93    = {{{domestic_cup|}}}
+| label94   = International cup{{pluralize from text|{{{confed_cup|}}}|plural=s}}
+| data94    = {{{confed_cup|}}}
+| label95   = Related<br />competitions
+| data95    = {{{related_comps|}}}
+| label96   = Tournament format
+| data96    = {{{tournament_format|}}}
+| label97   = Official website
+| data97    = {{{website|}}}
+
+| data98    = {{#if:{{{current|}}}|{{Current sports event icon|sport={{{sport}}}|size=31px}} ''{{{current}}}''}}
+| header99  = {{#if:{{{footnotes|}}}|Notes}}
+| data100   = {{{footnotes|}}}
+
+| header101 = {{#if:{{{map|}}}|Locations}}
+| data102 = {{#if:{{{map|}}}
+|{{#invoke:InfoboxImage|InfoboxImage|image={{{map}}}|size={{{map_size|}}}|sizedefault=250px|upright={{{map_upright|}}}|alt={{{map_alt|}}}|title={{{map_caption|Location of teams in {{{title}}}}}}}}{{#if:{{{map_caption|}}}|{{{map_caption}}} }}
+}}
+
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox sports league with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox sports league]] with unknown parameter "_VALUE_"|ignoreblank=y| administrator | alt | association | broadcaster | caption | ceo | champ_season | champion | champions | classification | coed | color | commissioner | Commissioner | competitors | confed | confed_cup | conference | continent | continents | coo | countries | country | current | current_season | current_season2 | current_shield | current_shield_season | director | Director | dissolved | division | divisions | domestic_cup | fame | feeds |first  | folded | font_color | footnotes | formerly | Formerly | founded | founder | Founder | game | general_manager | headquarters | image | inaugural | last | last_season | league | level | levels | logo | logo_size | logo_upright | map | map_alt | map_caption | map_size | map_upright | mens | mlscupchamps | mlscupseason | most successful club | most_champs | most_mlscups | most_prems | most_recent | most_shields | motto | name | organiser | organizer | owner | pixels | prem_season | premiers | president | President | promotion | pyramid | qualification | region | related_comps | relegation | replaced | Replaced | shieldchamps | shieldseason | since | singles | sponsor | sport | sports | streaming | subdivision | subdivisions | teams | title | titles | titles_label | tournament_format | TV | tv | upcoming_season | venue | website | womens }}{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox sports league]]
+| cat = {{main other|Category:Pages using infobox sports league with conflicting parameters}}
+| logo; image 
+| logo_size; pixels 
+| formerly; Formerly 
+| founder; Founder 
+| first; inaugural 
+| most_recent; last 
+| folded; dissolved 
+| replaced; Replaced 
+| director; Director 
+| president; President 
+| commissioner; Commissioner 
+| organizer; organiser 
+| subdivision; subdivisions 
+| countries; country 
+| confed; continents; continent 
+| champion; champions 
+| most_champs; most successful club 
+| TV; tv; broadcaster 
+| level; levels 
+}}<noinclude>
+{{documentation}}
+</noinclude>

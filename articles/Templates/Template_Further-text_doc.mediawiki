@@ -1,0 +1,18 @@
+{{documentation subpage}}
+<!-- PLEASE ADD CATEGORIES AND INTERWIKIS AT THE BOTTOM OF THIS PAGE -->
+* Use commas and joining words like "and" or "or" as separators.
+* Remember to wikilink the target pages; the template does not do it automatically.
+* For a version which does wikilink automatically, use {{tl|Further}}.
+
+;Examples:
+* {{tlx|further-text|<nowiki>[[OTHER TOPIC]]|[[OTHER TOPIC2]]|[[OTHER TOPIC3]] and other text</nowiki>}} → {{further-text|[[OTHER TOPIC]]|[[OTHER TOPIC2]]|[[OTHER TOPIC3]] and other text}}
+
+{{Hatnote templates}}
+
+
+<includeonly>{{Sandbox other||
+<!-- Categories go here and interwikis go in Wikidata. -->
+[[Category:Wikipedia page-section templates|{{PAGENAME}}]]
+[[Category:Hatnote templates]]
+
+}}</includeonly>

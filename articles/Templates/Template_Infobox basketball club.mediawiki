@@ -1,0 +1,209 @@
+{{main other|{{#if:{{Has short description}} |<!--Do nothing--> |{{#invoke:Type in location|main|Basketball team|{{if empty|{{{location|}}}|{{{city|}}}}}}}}}}}{{infobox
+| bodyclass = vcard
+| templatestyles = Infobox basketball club/styles.css
+
+| abovestyle = {{#if:{{{defunct|}}}| |{{#if:{{{color1|}}}{{{colour1|}}}{{{color2|}}}{{{colour2|}}}{{{color3|}}}{{{colour3|}}}
+ |color:{{if empty|{{{color1|}}}|{{{colour1|}}}|black}}; background-color:{{if empty|{{{color2|}}}|{{{colour2|}}}|transparent}}; border: 3px solid {{if empty|{{{color3|}}}|{{{colour3|}}}|transparent}};
+ |{{Basketball color cell|{{if empty|{{{name|}}}|{{{clubname|}}}|{{PAGENAMEBASE}}}}|border=3|simple=1}}
+ }}}}
+| above = {{if empty|{{{name|}}}|{{{clubname|}}}|<includeonly>{{PAGENAMEBASE}}</includeonly>}}
+| aboveclass = fn org
+
+| headerstyle = background-color:#EEEEEE;color:inherit;
+
+| subheader = {{#if:{{{current|}}}
+ | [[File:Basketball current event.svg|30px|alt=|link=]] ''[[{{{current}}}]]''
+ }}
+
+| image = {{#invoke:InfoboxImage|InfoboxImage|image={{if empty|{{{logo|}}}|{{{image|}}}}}|size={{if empty|{{{logo_size|}}}|{{{image_size|}}}|{{{imagesize|}}}}}|sizedefault=frameless|title={{{name}}} logo}}
+| caption = {{{logo_caption|}}}
+
+| label1 = Nickname
+| data1 = {{{nickname|}}}
+
+| label2 = Conference
+| data2 = {{{conference|}}}
+
+| label3 = Division
+| data3 = {{{division|}}}
+
+| label4 = {{#if:{{{league|}}}|League|Leagues}}
+| data4 = {{if empty|{{{league|}}}|{{{leagues|}}}}}
+
+| label5 = {{#if:{{{established|}}}|Established|Founded}}
+| data5 = {{if empty|{{{established|}}}|{{{founded|}}}}}
+
+| label6 = {{#if:{{{folded|}}}|Folded|{{#if:{{{dissolved|}}}|Dissolved|Withdrew}}}}
+| data6 = {{if empty|{{{folded|}}}|{{{dissolved|}}}|{{{withdrew|}}}}}
+
+| label7 = History
+| data7 = {{{history|}}}
+
+| label8 = {{#if:{{{arena|}}}|Arena|Stadium}}
+| data8 = {{if empty|{{{arena|}}}|{{{stadium|}}}}}
+
+| label9 = Capacity
+| data9 = {{{capacity|}}}
+
+| label10 = Location
+| data10 = {{if empty|{{{location|}}}|{{{city|}}}}}
+
+| label11 = Team {{#if:{{{colours|}}}|colours|colors}}
+| data11 = {{if empty|{{{colours|}}}|{{{colors|}}}}}
+
+| label12 = {{#if:{{{sponsor|}}}|Main sponsor|Company}}
+| data12 = {{if empty|{{{sponsor|}}}|{{{company|}}}}}
+
+| label13 = CEO
+| data13 = {{{ceo|}}}
+
+| label14 = Chairman
+| data14 = {{if empty|{{{chairman|}}}|{{{chairman|}}}}}
+
+| label15 = President
+| data15 = {{if empty|{{{president|}}}|{{{President|}}}}}
+
+| label16 = Vice-president{{pluralize from text|{{{vice-presidents|}}}|plural=s}}
+| data16 = {{{vice-presidents|}}}
+
+| label17 = {{#if:{{{gm|}}}|{{nowrap|General manager}}|Board governor}}
+| data17 = {{if empty|{{{gm|}}}|{{{board_governor|}}}}}
+
+| label18 = Team manager
+| data18 = {{{manager|}}}
+
+| label19 = Head coach{{#if:{{{coaches|}}}|es}}
+| data19 = {{if empty|{{{coaches|}}}|{{{coach|}}}}}
+
+| label20 = Assistant{{pluralize from text|{{{assistants|}}}|plural=s}}
+| data20 = {{{assistants|}}}
+
+| label21 = Team captain
+| data21 = {{{captain|}}}
+
+| label22 = Ownership
+| data22 = {{if empty|{{{ownership|}}}|{{{owner|}}}|{{{owners|}}}}}
+
+| label23 = Affiliation{{pluralize from text|{{if empty|{{{affiliation|}}}|{{{affiliations|}}}}}|plural=s}}
+| data23 = {{if empty|{{{affiliation|}}}|{{{affiliations|}}}}}
+
+| label24 = {{#if:{{{season|}}}|{{{season}}} position|Most recent season position}}
+| data24 = {{{position|}}}
+
+| label25 = Championships
+| data25 = {{if empty|{{{championships|}}}|{{{league_champs|}}}}}
+
+| label26 = Division/conference titles
+| data26 = {{{division_champs|}}}
+
+| label27 = {{nowrap|Conference titles}}
+| data27 = {{{conf_champs|}}}
+
+| label28 = Division titles
+| data28 = {{{div_champs|}}}
+
+| label29 = {{#if:{{{competition1|}}}|{{{competition1}}} titles}}
+| data29 = {{{competition1_champs|}}}
+
+| label30 = {{#if:{{{competition2|}}}|{{{competition2}}} titles}}
+| data30 = {{{competition2_champs|}}}
+
+| label31 = {{#if:{{{competition3|}}}|{{{competition3}}} titles}}
+| data31 = {{{competition3_champs|}}}
+
+| label32 = {{#if:{{{competition4|}}}|{{{competition4}}} titles}}
+| data32 = {{{competition4_champs|}}}
+
+| label33 = Playoff appearances
+| data33 = {{{playoff_appearances|}}}
+
+| label34 = Retired numbers
+| data34 = {{if empty|{{{retired_numbers|}}}|{{{ret_nums|}}}}}
+
+| label35 = Website
+| data35 = {{{website|}}}
+
+| data36 = {{#if:{{{1_title|}}}{{{1_body|}}}{{{1_pattern_b|}}}{{{1_shorts|}}}{{{1_pattern_s|}}} {{{2_title|}}}{{{2_body|}}}{{{2_pattern_b|}}}{{{2_shorts|}}}{{{2_pattern_s|}}} {{{3_title|}}}{{{3_body|}}}{{{3_pattern_b|}}}{{{3_shorts|}}}{{{3_pattern_s|}}} {{{4_title|}}}{{{4_body|}}}{{{4_pattern_b|}}}{{{4_shorts|}}}{{{4_pattern_s|}}} {{{5_title|}}}{{{5_body|}}}{{{5_pattern_b|}}}{{{5_shorts|}}}{{{5_pattern_s|}}} {{{6_title|}}}{{{6_body|}}}{{{6_pattern_b|}}}{{{6_shorts|}}}{{{6_pattern_s|}}}{{{h_body|}}}{{{h_pattern_b|}}}{{{h_shorts|}}}{{{h_pattern_s|}}}{{{a_body|}}}{{{a_pattern_b|}}}{{{a_shorts|}}}{{{a_pattern_s|}}}
+ |<tr><td style="padding: 0; background: #ffffff;color:inherit; text-align: center; border: 1px solid #D3D3D3;" colspan="2">
+<table class="kit">
+<tr>
+{{#if:{{{h_body|}}}{{{h_pattern_b|}}}{{{h_shorts|}}}{{{h_pattern_s|}}}|
+<td>{{Basketball kit
+ | title = {{{h_title|[[Basketball uniform|Home]]}}}
+ | body = {{{h_body|ffffff}}}
+ | pattern_b = {{{h_pattern_b|_unknown}}}
+ | filetype = {{{h_filetype_b|png}}}
+ | shorts = {{{h_shorts|ffffff}}}
+ | pattern_s =  {{{h_pattern_s|}}}
+}}</td>
+}}{{#if:{{{a_body|}}}{{{a_pattern_b|}}}{{{a_shorts|}}}{{{a_pattern_s|}}}|
+<td>{{Basketball kit
+ | title = {{{a_title|[[Basketball uniform|Away]]}}}
+ | body = {{{a_body|ffffff}}}
+ | pattern_b = {{{a_pattern_b|_unknown}}}
+ | filetype = {{{a_filetype_b|png}}}
+ | shorts = {{{a_shorts|ffffff}}}
+ | pattern_s =  {{{a_pattern_s|}}}
+}}</td>
+}}{{#if:{{{1_body|}}}{{{1_pattern_b|}}}{{{1_shorts|}}}{{{1_pattern_s|}}}|
+<td>{{Basketball kit
+ | title = {{{1_title|[[Basketball uniform|Home]]}}}
+ | body = {{{1_body|ffffff}}}
+ | pattern_b = {{{1_pattern_b|_unknown}}}
+ | filetype = {{{1_filetype_b|png}}}
+ | shorts = {{{1_shorts|ffffff}}}
+ | pattern_s =  {{{1_pattern_s|}}}
+}}</td>
+}}{{#if:{{{2_body|}}}{{{2_pattern_b|}}}{{{2_shorts|}}}{{{2_pattern_s|}}}|
+<td>{{Basketball kit
+ | title = {{{2_title|[[Away colours|Away]]}}}
+ | body = {{{2_body|eeeeee}}} 
+ | pattern_b = {{{2_pattern_b|_unknown}}}
+ | filetype = {{{2_filetype_b|png}}}
+ | shorts = {{{2_shorts|eeeeee}}} 
+ | pattern_s = {{{2_pattern_s|}}}
+}}</td>
+}}{{#if:{{{3_title|}}}{{{3_body|}}}{{{3_pattern_b|}}}{{{3_shorts|}}}{{{3_pattern_s|}}}|
+<td>{{Basketball kit
+ | title = {{{3_title|[[Third jersey|Third]]}}}
+ | body = {{{3_body|}}}
+ | pattern_b = {{{3_pattern_b|_unknown}}}
+ | filetype = {{{3_filetype_b|png}}}
+ | shorts = {{{3_shorts|}}}
+ | pattern_s = {{{3_pattern_s|}}}
+}}</td>
+}}{{#if:{{{3_title|}}}{{{3_body|}}}{{{3_pattern_b|}}}{{{3_shorts|}}}{{{3_pattern_s|}}}|
+</tr><tr>
+}}{{#if:{{{4_title|}}}{{{4_body|}}}{{{4_pattern_b|}}}{{{4_shorts|}}}{{{4_pattern_s|}}}|
+<td>{{Basketball kit
+ | title = {{{4_title|[[Third jersey|Fourth]]}}}
+ | body = {{{4_body|}}}
+ | pattern_b = {{{4_pattern_b|_unknown}}}
+ | filetype = {{{4_filetype_b|png}}}
+ | shorts = {{{4_shorts|}}}
+ | pattern_s = {{{4_pattern_s|}}}
+}}</td>
+}}{{#if:{{{5_title|}}}{{{5_body|}}}{{{5_pattern_b|}}}{{{5_shorts|}}}{{{5_pattern_s|}}}|
+<td>{{Basketball kit
+ | title = {{{5_title|[[Third jersey|Fifth]]}}}
+ | body = {{{5_body|}}}
+ | pattern_b = {{{5_pattern_b|_unknown}}}
+ | filetype = {{{5_filetype_b|png}}}
+ | shorts = {{{5_shorts|}}}
+ | pattern_s = {{{5_pattern_s|}}}
+}}</td>
+}}{{#if:{{{6_title|}}}{{{6_body|}}}{{{6_pattern_b|}}}{{{6_shorts|}}}{{{6_pattern_s|}}}|
+<td>{{Basketball kit
+ | title = {{{6_title|[[Third jersey|Sixth]]}}}
+ | body = {{{6_body|}}}
+ | pattern_b = {{{6_pattern_b|_unknown}}}
+ | filetype = {{{6_filetype_b|png}}}
+ | shorts = {{{6_shorts|}}}
+ | pattern_s = {{{6_pattern_s|}}}
+}}</td>
+}}</tr>
+</table></td></tr>}}
+
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox basketball club with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox basketball club]] with unknown parameter "_VALUE_"|ignoreblank=y| 1_body | 1_pattern_b | 1_pattern_s | 1_shorts | 1_title | 2_body | 2_pattern_b | 2_pattern_s | 2_shorts | 2_title | 3_body | 3_pattern_b | 3_pattern_s | 3_shorts | 3_title | 4_body | 4_pattern_b | 4_pattern_s | 4_shorts | 4_title | 5_body | 5_pattern_b | 5_pattern_s | 5_shorts | 5_title | 6_body | 6_pattern_b | 6_pattern_s | 6_shorts | 6_title | a_body | a_pattern_b | a_pattern_s | a_shorts | a_title | affiliation | affiliations | arena | assistants | board_governor | capacity | captain | ceo | chairman | championships | city | clubname | coach | coaches | color1 | color2 | color3 | colors | colour1 | colour2 | colour3 | colours | company | competition1 | competition1_champs | competition2 | competition2_champs | competition3 | competition3_champs | competition4 | competition4_champs | conf_champs | conference | current | defunct | dissolved | div_champs | division | division_champs | established | folded | founded | gm | h_body | h_pattern_b | h_pattern_s | h_shorts | h_title | history | image | image_size | imagesize | league | league_champs | leagues | location | logo | logo_caption | logo_size | manager | media | name | nickname | owner | owners | ownership | playoff_appearances | position | president | President | ret_nums | retired_numbers | season | sponsor | stadium | vice-presidents | website | withdrew }}<noinclude>
+{{documentation}}
+</noinclude>

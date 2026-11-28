@@ -1,0 +1,166 @@
+{{Documentation subpage}}
+{{Uses TemplateStyles|Template:Pre/styles.css}}
+<!-- PLEASE ADD CATEGORIES AND INTERWIKIS AT THE BOTTOM OF THIS PAGE -->
+
+This template implements a version of the functionality provided by the [[HTML]] {{tag|pre|o}} tag.
+==Usage==
+
+This template supports two parameters
+
+{{para|width}} The width of the pre "box" <br>
+{{para|space}} The way white space is handled in the pre "box"
+
+{{markup
+|<nowiki>{{Pre|
+This Pre-format
+
+can look
+
+like this.
+}}</nowiki>
+|{{Pre|
+This Pre-format
+
+can look
+
+like this.
+}}
+}}
+Main differences include:
+* It wraps text that overflows the page.
+* It allows mid-line-breaks (but not always consistently).
+
+Main limitations include:
+* If the text is a single long word, it won't be wrapped and will still break out to the right hand of the page.
+* HTML and wikimarkup aren't disabled as in {{tag|pre}} and are rendered as usual (thus if a parameter contains any wikimarkup, enclose it in {{tag|nowiki}}); however, multiple spaces are preserved.
+
+As with {{tag|pre|o}} and {{tag|code|o}}, {{tl|pre}} displays text in the font specified as the monospace font in the user's browser options, or specified in the user's CSS pages.
+
+==Example==
+'''Markup'''
+
+<syntaxhighlight lang="wikitext">
+{{Pre|
+'''First line, markup working:''' and HTML comment <!--HIDDEN--> hidden.
+
+'''Second line, long text wrapping:''' all work and no play make jack a dull boy all work and no play make jack a dull boy all work and no play make jack a dull boy all work and no play make jack a dull boy all work and no play make jack a dull boy.
+
+Pipes separate parameters, so literal pipes cannot be included.
+                              ^^^^^^^^^^^^^ Escape them as <nowiki>{{!}}</nowiki> and {{!}} it's {{!}} OK.
+Similarly, {{=}} is the parameter/value separator so a literal {{=}} must be escaped as <nowiki>{{=}}</nowiki>.
+<nowiki>Or, between <nowiki>...&lt;/nowiki>, you can include | whatever = you || want.</nowiki>
+
+'''Fourth      line,     multiple spaces preserved''' unlike in HTML and wikitext.
+'''Fifth line, following the previous one'''.
+
+
+'''Last line''' preceded by two blank lines in markup and in display.
+}}
+</syntaxhighlight>
+
+; Result
+
+{{Pre|
+'''First line, markup working:''' and HTML comment <!--HIDDEN--> hidden.
+
+'''Second line, long text wrapping:''' all work and no play make jack a dull boy all work and no play make jack a dull boy all work and no play make jack a dull boy all work and no play make jack a dull boy all work and no play make jack a dull boy.
+
+Pipes separate parameters, so literal pipes cannot be included.
+                              ^^^^^^^^^^^^^ Escape them as <nowiki>{{!}}</nowiki> and {{!}} it's {{!}} OK.
+Similarly, {{=}} is the parameter/value separator so a literal {{=}} must be escaped as <nowiki>{{=}}</nowiki>.
+<nowiki>Or, between <nowiki>...&lt;/nowiki>, you can include | whatever = you || want.</nowiki>
+
+'''Fourth      line,     multiple spaces preserved''' unlike in HTML and wikitext.
+'''Fifth line, following the previous one'''.
+
+
+'''Last line''' preceded by two blank lines in markup and in display.
+}}
+
+==Technical details==
+Since [[Special:Diff/619441399|revision 619441399]], this template uses a hack to output the {{tag|pre|open}} element. See [[phab:T353697#9470436]] for details.
+
+==Maintenance categories==
+* {{clc|Pages using pre with unknown parameters}}
+
+==TemplateData==
+{{TemplateData header}}
+<templatedata>
+{
+	"description": "The {{pre}} template creates a block of preformatted text, suitable for code. It provides a version of the functionality of the HTML <pre>...</pre> tag. The main difference is that wikitext within the tag is not disabled, but processed normally. Thus, this template can be used to provide examples of code with styling, links, and so on.",
+	"params": {
+		"1": {
+			"label": "Text",
+			"type": "content",
+			"description": "The text to wrap in <pre>...</pre> tags. The characters | and = must be escaped in one of several available ways, for instance as {{!}} and {{=}}, respectively.",
+			"required": true
+		},
+		"style": {
+			"label": "Style",
+			"type": "string",
+			"description": {
+				"en": "CSS code to apply to the <pre> tag."
+			}
+		},
+		"width": {
+			"label": "Width",
+			"type": "string",
+			"description": {
+				"en": "The width of the <pre> box in CSS syntax (argument to ‘width:’)."
+			},
+			"example": "80ch"
+		},
+		"space": {
+			"label": "Space",
+			"type": "string",
+			"description": {
+				"en": "Indicates how white space is handled in the <pre> box. Argument to the CSS white-space property."
+			},
+			"suggestedvalues": [
+				"pre",
+				"pre-wrap",
+				"pre-line",
+				"nowrap",
+				"normal",
+				"initial",
+				"inherit"
+			],
+			"default": "pre-wrap"
+		},
+		"border": {
+			"label": "Border",
+			"type": "string",
+			"description": {
+				"en": "Set to ‘no’ if there should be no border around the box."
+			},
+			"suggestedvalues": [
+				"yes",
+				"no"
+			],
+			"default": "yes"
+		}
+	},
+	"paramOrder": [
+		"1",
+		"border",
+		"width",
+		"space",
+		"style"
+	]
+}
+</templatedata>
+
+==See also==
+* {{tl|monodiv}}, a template with similar functionality but without border.
+* {{tl|tag}}
+* {{tl|code}}
+* {{xtag|syntaxhighlight}}
+* [[HTML element#pre|{{tag|pre|o}}]]
+* [[Help:Wikitext#Text_formatting|{{tag|code|o}}]]
+{{semantic markup templates}}
+
+<includeonly>{{Sandbox other|
+| <!-- CATEGORIES BELOW THIS LINE, PLEASE: -->
+[[Category:Programming typing-aid templates]]
+[[Category:Wikipedia HTML tag-replacing templates]]
+}}</includeonly>

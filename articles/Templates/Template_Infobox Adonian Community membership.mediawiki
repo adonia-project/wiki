@@ -1,0 +1,34 @@
+{{Infobox
+| title = {{{title|{{{nation|}}}}}}
+| image = {{nowrap|[[File:Flag of the Adonian Community.svg|border|105x50px]] {{#if:{{{image_flag|}}}|[[File:{{{image_flag}}}|border|105x50px]]}}}}
+| image2 = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|alt={{{image_alt|}}}}}
+| caption2 = {{{caption|}}}
+| headerstyle = background: lavender; color:inherit;
+| header1 = [[Adonian Community]] [[Membership of the Adonian Community|membership]]
+| label2 = Represented by
+| data2 = {{{represented_by|}}}
+| label3 = Membership
+| data3 = {{{membership|}}}
+| label4 = {{#if:{{{end|}}}|Dates|Since}}
+| data4 = {{#if:{{{end|}}}|{{{start|}}} &ndash; {{{end|}}}|{{{since|}}}}}
+| label5 = Former name(s)
+| data5 = {{{former_names|}}}
+| label7 = {{#if:{{{representative_title|}}}|{{{representative_title}}}|Representative to the Adonian Community}}
+| data7 = {{{representative|}}}
+}}<noinclude>
+{{documentation|content=
+== Usage ==
+{{Parameter names example|_template=|title|nation|image_flag|image|image_size|image_alt|caption|represented_by|membership|end|start|since|former_names|representative_title|representative}}
+<syntaxhighlight lang="wikitext" style="overflow: auto;">
+{{Infobox Adonian Community membership
+| nation         = <!-- or | title = -->
+| image_flag     = 
+| membership     = 
+| former_names   = 
+| since          = <!-- {{start date|}} -->
+| representative_title = 
+| representative = 
+}}</syntaxhighlight>
+[[Category:Foreign relations templates]]
+[[Category:Politics and government infobox templates|Adonian Community membership]]
+}}</noinclude>

@@ -1,0 +1,31 @@
+<noinclude>__NOTOC__<!--
+***********************************************************************************************
+***********************************************************************************************
+****  This template is among the most visible to new TALODns and the rest of the web.  ****
+****                                                                                       ****
+****  A great amount of community effort and discussion has been                           ****
+****  spent in arriving at the current version of this template.                           ****
+****                                                                                       ****
+****  Please do not make major changes (like adding new links)                             ****
+****  without first achieving a consensus on the talk page.                                ****
+****                                                                                       ****
+****  Please use {{subst:Welcome}} when using this template.                               ****
+***********************************************************************************************
+***********************************************************************************************
+---></noinclude>{{safesubst:<noinclude />#ifeq:{{safesubst:<noinclude />Yesno|{{{heading|y}}}|yes=true}}|true|== {{{headtext|Welcome!}}} ==|{{{headtext|}}}}}
+{{safesubst:<noinclude />#if:1|
+{{safesubst:<noinclude />#if:{{{border|}}}|<div style="background:white; border:2px {{{border|blue}}} solid; padding:12px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35); border-radius:{{{borderradius|2px}}};">|}}
+{{safesubst:<noinclude />#if:{{{image|}}}|[[{{{image}}}|thumb|{{{imagecaption|}}}]]}}}}
+Hi <noinclude>Example</noinclude><includeonly>{{safesubst:<noinclude />BASEPAGENAME}}</includeonly>! I {{safesubst:<noinclude />#ifeq:{{safesubst:<noinclude />Yesno|{{{newuser|{{safesubst:<noinclude />#ifeq:{{{article|{{{art|}}}}}}|newuser|yes|no}}}}}}}|yes|would like to|noticed [[Special:Contributions/<noinclude>Example</noinclude><includeonly>{{safesubst:<noinclude />BASEPAGENAME}}</includeonly>|your contributions]] {{safesubst:<noinclude />#if:{{{article|{{{art|}}}}}}|to [[:{{{article|{{{art}}}}}}]]&#32;}}and wanted to}} welcome you to the TALOD community. {{{customstart|I hope you like it here and decide to stay.}}}
+
+As you get started, you may find this short tutorial helpful:
+
+{{Clickable button|Help:Introduction|Learn more about editing|class=mw-ui-progressive|style=margin-left: 1.6em;}}
+
+Alternatively, the  [[TALOD:Contributing to TALOD|contributing to TALOD]] page covers the same topics.
+
+If you are not sure where to help out, try the "Suggested edits" module top left on [[Special:Homepage|your homepage]], or you can always find a task here:
+
+{{{customend|Happy editing!}}}{{safesubst:<noinclude />#if:{{{border|}}}|</div>|}} <!-- Template:Welcome--><noinclude>
+{{documentation}}
+</noinclude>

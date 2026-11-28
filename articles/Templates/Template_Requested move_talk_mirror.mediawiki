@@ -1,0 +1,16 @@
+
+{{fake heading|sub=3|Survey}}
+:''Feel free to state your position on the renaming proposal by beginning a new line in this subsection with'' <code><nowiki>*'''Support'''</nowiki></code> ''or'' <code><nowiki>*'''Oppose'''</nowiki></code>'', then sign your comment with'' <code><nowiki>~~~~</nowiki></code>''. Since [[Wikipedia:Polling is not a substitute for discussion|polling is not a substitute for discussion]], please explain your reasons, taking into account [[Wikipedia:Article titles|Wikipedia's policy on article titles]].''
+
+*
+
+{{fake heading|sub=3|Discussion}}
+:''Any additional comments:''
+
+<noinclude>
+{{documentation|content=
+This sub-template is for optional RM talk survey and discussion subsections. The subtemplate is substituted if {{tl|Requested move}} receives {{para|talk|yes}}. See the documentation at {{tl|Requested move}} for more details.
+
+* [[Template:Requested move/talk/mirror]], used by documentation so that the section headers do not create entries in the table of contents
+* [https://en.wikipedia.org/wiki/Special:ComparePages?page1=Template%3ARequested+move%2Ftalk&rev1=&page2=Template%3ARequested+move%2Ftalk%2Fmirror&rev2=&action=&diffonly=&unhide= Compare]}}
+</noinclude>

@@ -1,0 +1,370 @@
+{{Documentation subpage}}
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Check for unknown parameters}}
+
+'''This infobox is to be used for government funded water transit systems.'''
+
+==Usage==
+{{parameter names example |airport1 | airport2 | airport3 | airport4 | alt | alt2 | authority | began_operation | bus1 | bus2 | bus3 | bus4 | caption | carries | closed | closes | connection1 | connection2 | connection3 | connection4 | crosses | daily_ridership | daily_vehicles | duration | ended_operation | ending_operation | ferries | ferrytype | frequency | headway | hub | id | image | image_caption | image_size | image2 | image2_size | imagesize | length | line | lines | locale | logo | logo_alt | logo_size | logosize | map | map_name | map_state | name | nativename | opened | operation_will_start | operator | owner | predecessor | quays | ridership | ridershipday | ridershipyear | road1 | road2 | road3 | road4 | route | ship1 | ship2 | ship3 | ship4 | successor | symbol | system_length | terminals | train1 | train2 | train3 | train4 | tram1 | tram2 | tram3 | tram4 | transit_type | traveltime | vehiclesday | vehiclesyear | vessel_types | vessels | waterway | website | yearly_ridership | yearly_vehicles }}
+<syntaxhighlight lang="wikitext">
+{{Infobox Water transit
+| name            = 
+| logo            = 
+| logo_size       = 
+| image           = 
+| image_size      = 
+| locale          = 
+| waterway        = 
+| transit_type    = 
+| operation_will_start =
+| began_operation = 
+| ended_operation = 
+| system_length   = 
+| draft           =
+| lines           = 
+| hub             =
+| vessels         = 
+| terminals       = 
+| ridership       =
+| operator        = 
+| owner           =
+| website         = 
+}}
+</syntaxhighlight>
+
+== Parameters ==
+{| class="wikitable"
+|-
+! Name || Parameter || Required || Definition
+|-
+| Name || <code>name</code> || style="color: #e60000;" | Yes || Name of transit system
+|-
+| Symbol || <code>symbol</code> || No || Service symbol; use {{tl|Rail-interchange}}
+|-
+| Logo || <code>logo</code> || No || Filename of system's logo for the header
+|-
+| Logo size || <code>logo_size</code> || No || Size of image defined above
+|-
+| Image || <code>image</code> || No || Filename of photograph of the system 
+|-
+| Image size || <code>image_size</code> || No || Size of image defined above
+|-
+| Locale || <code>locale</code> || style="color: #e60000;" | Yes || City or region in which system is located
+|-
+| Waterway(s) || <code>waterway</code> || style="color: #e60000;" | Yes || [[Waterway]]s on which the system travels
+|-
+| Transit type || <code>transit_type</code> || style="color: #e60000;" | Yes || Type of transit system.  Types ''may'' include:
+*Passenger [[ferry]]
+*Passenger and [[automobile]] ferry
+*[[Water taxi]]
+*[[Paddle steamer]]
+|-
+| System length || <code>system_length</code> || No || System length (use <nowiki>{{convert|5|mi|km}}</nowiki> or <nowiki>{{convert|8|km|mi}}</nowiki> to display both [[United States customary units|U.S.]] and [[metric system|metric]] units)
+|-
+| Operation will start || <code>operation_will_start</code> || No || Date operations are expected to start (for future systems)
+|-
+| Began operation || <code>began_operation</code> || No || Date system operations began
+|-
+| Ended operation || <code>ended_operation</code> || No || Date system operations ended (for defunct services)
+|-
+| Lines || <code>lines</code> || No || Number of lines/routes
+|-
+| Hubs || <code>hub</code> || No || Primary hub for the system if operated in a hub and spoke method
+|-
+| Vessels || <code>vessels</code> || No || Number of vessels
+|-
+| Terminals || <code>terminals</code> || No || Number of systems terminals
+|-
+| Daily ridership || <code>ridership</code> || No || Daily system ridership, if known
+|-
+| Operator || <code>operator</code> || style="color: #e60000;" | Yes || Operator of transit system (typically a subsidiary of the system's owner)
+|-
+| Owner || <code>owner</code> || No || Owner of transit system (if different than operator)
+|-
+| Website || <code>website</code> || No || Main official website of transit system
+|-
+|}
+
+== Tracking categories ==
+{{Infobox tracking cats}}
+
+== Template data ==
+{{collapse top|title=[[Wikipedia:TemplateData|TemplateData]] documentation used by [[Wikipedia:VisualEditor|VisualEditor]] and other tools}}
+{{TemplateData header|noheader=1}}
+<templatedata>
+{
+	"description": "This infobox is to be used for water transit systems.",
+	"params": {
+		"name": {
+			"label": "Name",
+			"description": "Name of transit system",
+			"type": "string",
+            "default": "{{PAGENAMEBASE}}"
+		},
+		"nativename": {
+			"label": "Native name",
+			"description": "Name in local language",
+			"type": "string"
+		},
+		"symbol": {
+			"label": "Symbol",
+			"description": "Symbol reference of the primary operator or network",
+			"type": "wiki-template-name"
+		},
+		"logo": {
+			"label": "Logo",
+			"description": "Filename of system's logo for the header",
+			"type": "string"
+		},
+		"logo_size": {
+			"label": "Logo size",
+			"description": "Size of image defined above",
+			"type": "string",
+			"aliases": ["logosize"]
+		},
+		"logo_alt": {},
+		"image": {
+			"label": "Image",
+			"description": "Filename of photograph of the system ",
+			"type": "string"
+		},
+		"image_size": {
+			"label": "Image size",
+			"description": "Uniform size for feature images",
+			"type": "number",
+			"aliases": ["imagesize"]
+		},
+		"alt": {},
+		"image2": {},
+		"image2_size": {},
+		"alt2": {},
+		"caption": {},
+		"image_caption": {},
+		"locale": {
+			"label": "Locale",
+			"description": "City or region in which system is located",
+			"type": "string"
+		},
+		"waterway": {
+			"label": "Waterway",
+			"description": "Waterways on which the system travels",
+			"type": "wiki-page-name"
+		},
+		"crosses": {},
+		"transit_type": {
+			"label": "Transit type",
+			"description": " Type of transit system.  Types ''may'' include: Passenger ferry, Passenger and automobile ferry, Water taxi, Paddle steamer",
+			"type": "string"
+		},
+		"ferrytype": {},
+		"route": {},
+		"line": {},
+		"carries": {},
+		"quays": {},
+		"vessel_types": {},
+		"owner": {},
+		"operator": {},
+		"operation_will_start": {},
+		"began_operation": {},
+		"opened": {},
+		"ended_operation": {},
+		"closed": {},
+		"ending_operation": {},
+		"closes": {},
+		"predecessor": {},
+		"successor": {},
+		"system_length": {
+			"label": "System length"
+		},
+		"length": {},
+		"duration": {
+			"label": "Travel time"
+		},
+		"traveltime": {
+			"deprecated": "duration"
+		},
+		"headway": {},
+		"frequency": {},
+		"lines": {},
+		"vessels": {
+			"label": "Vessels"
+		},
+		"ferries": {
+			"deprecated": "vessels"
+		},
+		"hub": {},
+		"terminals": {},
+		"ridership": {
+			"label": "Daily ridership"
+		},
+		"daily_ridership": {
+			"deprecated": "ridership"
+		},
+		"ridershipday": {
+			"deprecated": "ridership"
+		},
+		"yearly_ridership": {
+			"label": "Yearly ridership"
+		},
+		"ridershipyear": {
+			"deprecated": "yearly_ridership"
+		},
+		"daily_vehicles": {
+			"label": "Daily vehicles"
+		},
+		"vehiclesday": {
+			"deprecated": "daily_vehicles"
+		},
+		"yearly_vehicles": {
+			"label": "Yearly vehicles"
+		},
+		"vehiclesyear": {
+			"deprecated": "yearly_vehicles"
+		},
+		"id": {},
+		"connection1": {},
+		"ship1": {},
+		"train1": {},
+		"tram1": {},
+		"bus1": {},
+		"road1": {},
+		"airport1": {},
+		"connection2": {},
+		"ship2": {},
+		"train2": {},
+		"tram2": {},
+		"bus2": {},
+		"road2": {},
+		"airport2": {},
+		"connection3": {},
+		"ship3": {},
+		"train3": {},
+		"tram3": {},
+		"bus3": {},
+		"road3": {},
+		"airport3": {},
+		"connection4": {},
+		"ship4": {},
+		"train4": {},
+		"tram4": {},
+		"bus4": {},
+		"road4": {},
+		"airport4": {},
+		"website": {
+			"label": "Website",
+			"description": "Main official website of transit system",
+			"type": "url"
+		},
+		"map": {
+			"label": "Map",
+			"description": "Route map",
+			"type": "wiki-template-name"
+		},
+		"map_state": {
+			"label": "Map state",
+			"type": "string"
+		},
+		"map_name": {},
+		"authority": {
+			"label": "Authority",
+			"description": "The transit authority",
+			"type": "string"
+		}
+	},
+	"paramOrder": [
+		"name",
+		"nativename",
+		"symbol",
+		"logo",
+		"logo_size",
+		"logo_alt",
+		"image",
+		"image_size",
+		"alt",
+		"image2",
+		"image2_size",
+		"alt2",
+		"caption",
+		"image_caption",
+		"locale",
+		"waterway",
+		"crosses",
+		"transit_type",
+		"ferrytype",
+		"route",
+		"line",
+		"carries",
+		"quays",
+		"vessel_types",
+		"owner",
+		"operator",
+		"authority",
+		"operation_will_start",
+		"began_operation",
+		"opened",
+		"ended_operation",
+		"closed",
+		"ending_operation",
+		"closes",
+		"predecessor",
+		"successor",
+		"system_length",
+		"length",
+		"duration",
+		"traveltime",
+		"headway",
+		"frequency",
+		"lines",
+		"vessels",
+		"ferries",
+		"hub",
+		"terminals",
+		"ridership",
+		"daily_ridership",
+		"ridershipday",
+		"yearly_ridership",
+		"ridershipyear",
+		"daily_vehicles",
+		"vehiclesday",
+		"yearly_vehicles",
+		"vehiclesyear",
+		"id",
+		"connection1",
+		"ship1",
+		"train1",
+		"tram1",
+		"bus1",
+		"road1",
+		"airport1",
+		"connection2",
+		"ship2",
+		"train2",
+		"tram2",
+		"bus2",
+		"road2",
+		"airport2",
+		"connection3",
+		"ship3",
+		"train3",
+		"tram3",
+		"bus3",
+		"road3",
+		"airport3",
+		"connection4",
+		"ship4",
+		"train4",
+		"tram4",
+		"bus4",
+		"road4",
+		"airport4",
+		"website",
+		"map",
+		"map_state",
+		"map_name"
+	]
+}
+</templatedata>
+{{collapse bottom}}
+
+<includeonly>{{Sandbox other||
+[[Category:Water transport infobox templates|Water transit]]
+}}</includeonly>

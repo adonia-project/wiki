@@ -1,0 +1,22 @@
+{{safesubst:<noinclude />#if:{{{plain|}}}{{{mxt|}}}{{{green|}}}{{{!mxt|}}}{{{red|}}}{{{color|}}}
+	| <code class="tpl-para" style="word-break:break-word;{{safesubst:<noinclude />#if:{{{plain|}}}
+		| border: none; background-color: inherit;
+	}} {{safesubst:<noinclude />#if:{{{color|}}}
+		| color: {{{color}}};
+		| {{safesubst:<noinclude />#if:{{{mxt|}}}{{{green|}}}
+			| color: #006400;
+			| {{safesubst:<noinclude />#if:{{{!mxt|}}}{{{red|}}}
+				| color: #8B0000;
+				| color: inherit;
+			}}
+		}}
+	}} {{safesubst:<noinclude />#if:{{{style|}}}|{{{style}}}}}">&#124;{{safesubst:<noinclude />#if:{{{1|}}}
+		| {{{1}}}&#61;
+	}}{{{2|}}}</code>
+	| <syntaxhighlight lang="wikitext" inline style="display: none;" /><!-- required to fetch syntaxhighlight's css --><code class="mw-highlight"><span class="p">&#124;</span>{{safesubst:<noinclude />#if:{{{1|}}}
+		| <span class="nl">{{{1}}}</span><span class="o">=</span>
+	}}{{{2|}}}</code>
+}}<noinclude>
+{{Documentation}}
+<!-- Categories go near the bottom of the /doc subpage – interwikis go to Wikidata, thank you! -->
+</noinclude>

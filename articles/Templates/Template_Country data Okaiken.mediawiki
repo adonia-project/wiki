@@ -1,9 +1,24 @@
 {{ {{{1<noinclude>|country showdata</noinclude>}}}
 | alias = Okaiken
 | flag alias = Flag of Okaiken.svg
-| flag alias-1968 = Flag of Okaiken (1968).svg
 | flag alias-1870 = Flag of Mitoyagi.svg
+| flag alias-1600 = Flag of the Honda Shogunate.svg
+| flag alias-1968 = Flag of Okaiken (1968).svg
+| flag alias-naval = Naval Ensign of Okaiken.svg
+| flag alias-navy = Naval Ensign of Okaiken.svg
+| flag alias-army = Flag of the Sanese Imperial Army.svg
+| flag alias-air force = Flag of the Sanese Imperial Air Force.svg
+| flag alias-military = Flag of the Sanese Imperial Forces.svg
+| flag alias-coast guard = Ensign of the Sanese Coast Guard.svg
+| flag alias-marines = Flag of the Sanese Imperial Marines.svg
 | link alias-football = Okaiken national football team
+| link alias-naval = Sanese Imperial Navy
+| link alias-navy = Sanese Imperial Navy
+| link alias-army = Sanese Imperial Army
+| link alias-air force = Sanese Imperial Air Force
+| link alias-military = Sanese Imperial Forces
+| link alias-coast guard = Sanese Coast Guard
+| link alias-marines = Sanese Imperial Marine Corps
 | size = {{{size|}}}
 | name = {{{name|}}}
 | altlink = {{{altlink|}}}
@@ -12,7 +27,9 @@
 <noinclude>
 | var1 = 1870
 | related1 = Mitoyagi Empire
-| var2 = 1968
-| related 2 = Federal Republic of Okaiken
+| var2 = 1600
+| related2 = Honda Shogunate
+| var3 = 1968
+| related3 = Federal Republic of Okaiken
 </noinclude>
 }}

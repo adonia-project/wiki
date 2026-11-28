@@ -1,0 +1,65 @@
+<includeonly>{{Infobox
+| title = {{{title|{{{year|}}} Balboan elections}}}
+| subheader = {{#if:{{{previous|}}}|← [[{{{previous}}}|{{{previous_label|Previous}}}]] · }}'''{{{year|}}}'''{{#if:{{{next|}}}| · [[{{{next}}}|{{{next_label|Next}}}]] →}}{{#if:{{{type|}}}|<br />{{{type}}}}}
+| bodystyle = width:26em
+| headerstyle = background:#E7ECEF;color:#222D3C
+
+| label1 = Election day
+| data1 = {{{election_day|}}}
+| label2 = Incumbent president
+| data2 = {{{incumbent_president|}}}
+| label3 = Turnout
+| data3 = {{{turnout|}}}
+
+| header4 = {{#if:{{{assembly_seats|}}}{{{assembly_class|}}}{{{assembly_balance|}}}{{{assembly_map|}}}|[[{{{year|}}} Balboan Assembly election|National Assembly election]]}}
+| label5 = Seats contested
+| data5 = {{{assembly_seats|}}}
+| label6 = Class
+| data6 = {{{assembly_class|}}}
+| label7 = Electoral system
+| data7 = {{{assembly_system|}}}
+| label8 = Post-election balance
+| data8 = {{{assembly_balance|}}}
+| data9 = {{{assembly_map|}}}
+| data10 = {{{assembly_map_caption|}}}
+
+| header11 = {{#if:{{{presidential_date|}}}{{{presidential_winner|}}}{{{presidential_map|}}}|[[{{{year|}}} Balboan presidential election|Presidential election]]}}
+| label12 = Election day
+| data12 = {{{presidential_date|}}}
+| label13 = Elected president
+| data13 = {{{presidential_winner|}}}
+| label14 = Electoral system
+| data14 = {{{presidential_system|}}}
+| data15 = {{{presidential_map|}}}
+| data16 = {{{presidential_map_caption|}}}
+
+| header17 = {{#if:{{{governor_contests|}}}{{{provincial_assembly_seats|}}}{{{provincial_map|}}}|Provincial elections}}
+| label18 = Governorships contested
+| data18 = {{{governor_contests|}}}
+| label19 = Provincial assembly seats
+| data19 = {{{provincial_assembly_seats|}}}
+| data20 = {{{provincial_map|}}}
+| data21 = {{{provincial_map_caption|}}}
+
+| header22 = {{#if:{{{mayoral_contests|}}}{{{municipal_assembly_seats|}}}{{{local_map|}}}|Municipal elections}}
+| label23 = Mayoral contests
+| data23 = {{{mayoral_contests|}}}
+| label24 = Municipal council seats
+| data24 = {{{municipal_assembly_seats|}}}
+| data25 = {{{local_map|}}}
+| data26 = {{{local_map_caption|}}}
+
+| header27 = {{#if:{{{commissioner_contests|}}}{{{comarca_assembly_seats|}}}{{{comarca_commissioner_map|}}}{{{comarca_assembly_map|}}}|Comarca elections}}
+| label28 = Commissioners elected
+| data28 = {{{commissioner_contests|}}}
+| label29 = Assembly seats
+| data29 = {{{comarca_assembly_seats|}}}
+| data30 = {{{comarca_commissioner_map|}}}
+| data31 = {{{comarca_commissioner_map_caption|}}}
+| data32 = {{{comarca_assembly_map|}}}
+| data33 = {{{comarca_assembly_map_caption|}}}
+
+| header34 = {{#if:{{{referenda|}}}|Referendums}}
+| data35 = {{{referenda|}}}
+| data36 = {{{note|}}}
+}}</includeonly><noinclude>{{Documentation}}</noinclude>

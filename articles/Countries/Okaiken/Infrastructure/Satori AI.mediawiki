@@ -16,7 +16,6 @@
 | license                = Proprietary
 | website                = {{URL|satori.kizansystems.ok}}
 }}
-{{current}}
 
 '''Satori AI''' ({{nihongo|悟り|Satori}}, meaning "awakening" or "enlightenment") is a proprietary [[artificial intelligence]] platform developed by [[Kizan Systems]], [[Okaiken]]'s largest semiconductor and technology company. Initially designed for ambient audio management in railway systems under the [[Digital Infrastructure Act]] of 2008, Satori has evolved into a multimodal AI platform that powers critical national infrastructure including [[Okaiken Airways]]' flight path optimization, the [[Okaiken Railways]] network, and logistics systems for the [[Okaiken Self-Defense Forces]].
 
@@ -55,9 +54,6 @@ In October 2022, the ''[[Okami Financial Chronicle]]'' published an investigatio
 The [[Board of Audit (Okaiken)|Board of Audit]] launched a formal investigation in March 2023. In April 2024, [[Kizan Toshiaki]] testified before the [[House of Commoners (Okaiken)|House of Commoners]] Budget Committee for seven hours, the longest testimony by a private sector executive in the Diet's history. Kizan defended the contracts as necessary for national security, arguing that competitive bidding would have exposed sensitive specifications to foreign intelligence services.
 
 As of 2026, the investigation remains ongoing. The [[Competitive Bidding Reform Act of 2024]] requires all AI-related defense contracts exceeding 円1 billion to undergo mandatory public tender with independent oversight.
-
-=== Satori AI Blackout Crisis ===
-{{main|Satori AI Blackout Crisis}}
 
 == Capabilities and applications ==
 
@@ -117,10 +113,16 @@ The platform's core training data consists primarily of Sanese-language document
 |-
 | Satori 4.0 || August 2023 || Supported || Improved reasoning capabilities
 |-
-| Satori 4.5 || September 2025 || Current || Enhanced multilingual support
+| Satori 4.5 || September 2025 || Supported || Enhanced multilingual support
 |-
-| Satori 5.0 || 2026 (planned) || Preview || Next-generation architecture
+| Satori 5.0 || 2026 (cancelled) || Preview || Cancelled following the [[Satori AI Blackout Crisis]]; replaced by the Element Series
+|-
+| [[Satori 5 Hydrogen]] || 10 November 2026 || Current (Commercial) || First release of the Satori 5 Element Series; 1M-token multimodal context, SHAR-5 architecture, Cryptographic Sandbox Isolation
 |}
+
+==== Satori 5 Element Series ====
+{{Main|Satori 5 Hydrogen}}
+Following the [[Satori AI Blackout Crisis]] of May 2026 and the enactment of the [[Digital Sovereignty Act (Okaiken)|Digital Sovereignty Act]] and [[Critical Infrastructure Resilience Act (Okaiken)|Critical Infrastructure Resilience Act]], Kizan Systems cancelled the monolithic Satori 5.0 infrastructure upgrade in July 2026. Instead, the company bifurcated its fifth-generation roadmap into the sandboxed '''Satori 5 Element Series''', launching '''[[Satori 5 Hydrogen]]''' on 10 November 2026 as a high-velocity commercial workhorse model alongside the balanced enterprise tier '''Satori 5 Argon''' and heavy research tier '''Satori 5 Carbon'''.
 
 == Controversies ==
 
@@ -150,6 +152,8 @@ However, international reception has been more muted. [[Volisanian]] AI research
 Public opinion on Satori remains deeply divided. Supporters point to tangible improvements in transportation efficiency and healthcare outcomes. Critics cite privacy concerns and the platform's role in the Data-Gate scandal. A 2025 poll conducted by the ''[[Yomiuri Shimbun (Okaiken)|Yomiuri Shimbun]]'' found that 51% of respondents viewed Satori favorably, while 38% viewed it unfavorably and 11% were undecided.
 
 == See also ==
+* [[Satori 5 Hydrogen]]
+* [[Satori AI Blackout Crisis]]
 * [[Kizan Systems]]
 * [[Kizan Toshiaki]]
 * [[Digital Infrastructure Act]]

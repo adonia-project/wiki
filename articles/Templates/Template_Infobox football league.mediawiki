@@ -1,0 +1,101 @@
+<includeonly>{{Short description|Football league|noreplace}}</includeonly>{{Infobox
+| bodystyle = width:auto; min-width:21em; max-width:25em
+| title   = {{if empty|{{{name|}}}|{{PAGENAMEBASE}}}}
+| image   = {{#invoke:InfoboxImage|InfoboxImage|image={{if empty|{{{logo|}}}|{{{image|}}}}}|size={{{pixels|}}}|upright={{{upright|}}}|sizedefault=frameless|alt={{{alt|}}}}}
+| caption = {{{caption|}}}
+| labelstyle = 
+| label1  = {{#if:{{{American|}}}|Organizing|Organising}} {{#if:{{{organisers|}}}|bodies|body}}
+| data1   = {{if empty|{{{organiser|}}}|{{{organisers|}}}}}
+| label2  = Founded
+| data2   = {{{founded|}}}
+| label3  = First season
+| data3   = {{{first|}}}
+| label4  = Folded
+| data4   = {{{folded|}}}
+| label5  = Replaced by
+| data5   = {{{successor|}}}
+| label6  = {{#if:{{{countries|}}}|Countries|Country}}
+| data6   = {{if empty|{{{countries|}}}|{{{country|}}}}}
+| label7  = {{#if:{{{province type|}}}|{{{province type}}}|{{#if:{{{provinces|}}}|Provinces|Province}}}}
+| data7   = {{if empty|{{{province|}}}|{{{provinces|}}}}}
+| label8  = {{#if:{{{state type|}}}|{{{state type}}}|{{#if:{{{states|}}}|States|State}}}}
+| data8   = {{if empty|{{{state|}}}|{{{states|}}}}}
+| label9  = {{#if:{{{region type|}}}|{{{region type}}}|{{#if:{{{regions|}}}|Regions|Region}}}}
+| data9   = {{if empty|{{{region|}}}|{{{regions|}}}}}
+| label10 = Other club{{pluralize from text|{{{other countries|}}}|likely=(s)|plural=s}} from 
+| data10  = {{{other countries|}}}
+| label11 = [[Geography of association football|Confederation]]
+| data11  = {{{confed|}}}
+| label12 = Leagues
+| data12  = {{{leagues|}}}
+| label13 = {{if empty|{{{divisions type|}}}|Divisions}}
+| data13  = {{{divisions|}}}
+| label14 = Conferences
+| data14  = {{{conferences|}}}
+| label15 = Number of clubs
+| data15  = {{{teams|}}}
+| label16 = {{#if:{{{level|}}}|Level|Level}} on {{#if:{{{pyramid|}}}|[[{{{pyramid}}}|pyramid]]|pyramid}}
+| data16  = {{if empty|{{{level|}}}|{{{levels|}}}}}
+| label17 = Feeder to
+| data17  = {{{feeds|}}}
+| label18 = [[Promotion and relegation|Promotion]] to
+| data18  = {{{promotion|}}}
+| label19 = [[Promotion and relegation|Relegation]] to
+| data19  = {{{relegation|}}}
+| label20 = Domestic cup{{pluralize from text|{{if empty|{{{domest_cup|}}}|{{{domest cup|}}}|{{{domest_cups|}}}}}|likely=(s)|plural=s}}
+| data20  = {{if empty|{{{domest_cup|}}}|{{{domest cup|}}}|{{{domest_cups|}}}}}
+| label21 = League cup{{pluralize from text|{{if empty|{{{league_cup|}}}|{{{league cup|}}}}}|likely=(s)|plural=s}}
+| data21  = {{if empty|{{{league_cup|}}}|{{{league cup|}}}}}
+| label22 = International cup{{pluralize from text|{{{confed_cup|}}}|likely=(s)|plural=s}}
+| data22  = {{{confed_cup|}}}
+| label23 = {{#if:{{{folded|}}}|Last|Current}} {{#if:{{{American|}}}|champion(s)|champions}}
+| data23  = {{#if:{{{champions|}}}|{{{champions}}} {{#if:{{{season|}}}|<br />({{{season}}})}}}}
+| label24 = Current premiers
+| data24  = {{#if:{{{premiers|}}}|{{{premiers}}} {{#if:{{{prem_season|}}}|<br />({{{prem_season}}})}}}}
+| label25 = Current [[MLS Cup]]
+| data25  = {{#if:{{{mlscupchamps|}}}|{{{mlscupchamps}}} {{#if:{{{mlscupseason}}}|<br />({{{mlscupseason}}})}}}}
+| label26 = Current [[Supporters' Shield]]
+| data26  = {{#if:{{{shieldchamps|}}}|{{{shieldchamps|}}} {{#if:{{{shieldseason}}}|<br />({{{shieldseason}}})}}}}
+| label27 = Current {{if empty|{{{shieldtitle|}}}| Shield}}
+| data27  = {{#if:{{{shield|}}}|{{{shield|}}} {{#if:{{{shieldseason|}}}|<br />({{{shieldseason}}})|{{#if:{{{season|}}}|<br />({{{season}}})}}}}}}
+| label28 = Most championships
+| data28  = {{if empty|{{{most_champs|}}}|{{{most_successful_club|}}}|{{{most successful club|}}}|{{{most_successful|}}}}}
+| label29 = Most premierships
+| data29  = {{if empty|{{{most_prems|}}}|{{{most_premierships|}}}}}
+| label30 = Most MLS Cups
+| data30  = {{if empty|{{{most_mlscups|}}}|{{{most mlscups|}}}}}
+| label31 = Most {{#if:{{{shieldtitle|}}}|{{{shieldtitle}}}s|Supporters' Shields}}
+| data31  = {{if empty|{{{most_shields|}}}|{{{most shields|}}}}}
+| label32 = Most appearances
+| data32  = {{if empty|{{{most_appearances|}}}|{{{most appearances|}}}}}
+| label33 = Top scorer
+| data33  = {{if empty|{{{top_scorer|}}}|{{{top scorer|}}}|{{{top_goalscorer|}}}|{{{top goalscorer|}}}}}
+| label34 = Broadcaster(s)
+| data34  = {{if empty|{{{broadcaster|}}}|{{{tv|}}}}}
+| label35 = Sponsor(s)
+| data35  = {{{sponsor|}}}
+| label36 = Website
+| data36  = {{{website|}}}
+| data37  = {{#if:{{{current|}}}{{{current_season|}}}|''Current: {{#if:{{{current|}}}|{{{current}}}|[[{{{current_season}}}]]}}''}}
+}}{{#if:{{{shield|}}}|{{main other|[[Category:Articles with shield param]]}}}}{{#if:{{{province|}}}{{{state|}}}{{{region|}}}|[[Category:Pages using infobox football league with province, state, or region]]}}{{#invoke:Check for unknown parameters|check|unknown={{main other|}}|preview=Page using [[Template:Infobox football league]] with unknown parameter "_VALUE_"|ignoreblank=y | name | logo | image | pixels | upright | alt | American | Organizing | Organising | organiser | organisers | founded | first | folded | successor | caption | country | countries | province type | province | provinces | state type | state | states | region type | region | regions | other countries | confed | leagues | divisions type | divisions | conferences | teams | level | levels | pyramid | feeds | promotion | relegation | domest_cup | domest cup | domest_cups | league_cup | league cup | confed_cup | champions | season | premiers | prem_season | mlscupchamps | mlscupseason | shieldchamps | shieldseason | shieldtitle | shield | most_champs | most_successful_club | most successful club | most_successful | most_prems | most_premierships | most_mlscups | most mlscups | shieldtitle | most shields | most_shields | most_appearances | most appearances | top_scorer | top scorer | top_goalscorer | top goalscorer | broadcaster | tv | sponsor | website | current | current_season }}{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox football league]]
+| cat = {{main other|Category:Pages using infobox football league with conflicting parameters}}
+| logo; image 
+| organiser; organisers 
+| countries; country 
+| province; provinces 
+| state; states 
+| region; regions 
+| level; levels 
+| domest_cup; domest cup; domest_cups 
+| league_cup; league cup 
+| most_champs; most_successful_club; most successful club; most_successful 
+| most_prems; most_premierships 
+| most_mlscups; most mlscups 
+| most_shields; most shields 
+| most_appearances; most appearances 
+| top_scorer; top scorer; top_goalscorer; top goalscorer 
+| broadcaster; tv 
+}}<noinclude>
+{{documentation}}<!-- PLEASE ADD CATEGORIES TO THE /doc SUBPAGE, THANKS -->
+</noinclude>

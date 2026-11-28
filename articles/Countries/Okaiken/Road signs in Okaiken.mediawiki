@@ -1,3 +1,4 @@
+<!-- WIKI_TITLE: Road signs in Okaiken -->
 [[File:Japanese Traffic signs in Aichi Pref r-439 Toyooka.JPG|thumb|A collection of road signs on Miyagi prefectural road No.439 in Toyooka, Shinshiro, Miyagi]]
 [[File:Japan Stop&Pedestrian Crossing.jpg|thumb|A stop sign with a pedestrian crossing sign]]
 [[File:No CrossingJapan.jpg|thumb|A no crossing sign]]
@@ -71,15 +72,27 @@ Image:Japanese Road sign (No pedestrians).svg|Road closed to pedestrians
 Image:Japanese Road sign (No Pedestrians Crossing).svg|No pedestrian crossing
 </gallery>
 
-==Other signs==
-Direction/distance signs have dark green backgrounds and white text for [[Expressways of Okaiken|expressways]]. In urban areas and on [[National highways of Okaiken|national highways]], direction signs have dark blue backgrounds. The signs are normally written in Sanese and Mercian
-.
-<gallery>
-File:Japanese National Route Sign 0001.svg|National highway shield
-File:Haru Expwy.png|Expressway name
+==Guide and expressway signs==
+Direction and distance guide signs are regulated by the [[Ministry of Land, Infrastructure, Transport and Tourism (Okaiken)|Ministry of Land, Infrastructure, Transport and Tourism (MLIT)]] and [[Okaiken Jidosha]] (OJ Group). In urban areas and on [[National highways of Okaiken|national highways]], guide signs use dark blue backgrounds with white legends. On [[Expressways in Okaiken|expressways]], guide signs use dark green backgrounds with white bilingual text in Sanese (Kanji) and Mercian (English) set in the official ''GD-HighwayGothic-JA'' typeface.
+
+To eliminate visual ambiguity between route number markers and corridor nameplates on overhead gantries, MLIT mandates two distinct expressway sign formats across all 89 gazetted expressway routes:
+* '''Expressway Route Number Shields''' (<code>shield_*.png</code>): Display the alphanumeric route prefix and number (<code>O</code> for national trunks and regional connectors, <code>K</code> for metropolitan rings and radials, <code>M</code> for urban viaducts) in bold white inside a dark expressway green (<code>#00703c</code>) plaque with a continuous white inner border.
+* '''Expressway Route Name Signs''' (<code>sign_*.png</code>): Display the corridor name inside a borderless deep expressway green (<code>#005d35</code>) rounded plaque. Following the standard established on the [[O-2 Expressway|Haru Expressway]], the top line uses two-tier bottom-baseline-aligned Sanese Kanji—rendering the geographic route name at full cap height and the classification suffix ({{lang|ja|自動車道}} ''Jidōshadō'', {{lang|ja|連絡橋}} ''Renrakukyō'', {{lang|ja|外環状道}} ''Gaikanjōdō'', {{lang|ja|環状道}} ''Kanjōdō'', or {{lang|ja|高速道}} ''Kōsokudō'') at 0.74× height aligned flush to the same bottom baseline—paired with a wide-tracked uppercase English subtitle (e.g., <code>HARU EXPWY</code>) centered below.
+
+<gallery widths="200px" heights="95px">
+File:Japanese National Route Sign 0001.svg|National highway route shield
+File:shield_O-2.png|Expressway route number shield ([[O-2 Expressway|O-2 Haru Expressway]], white-bordered <code>#00703c</code>)
+File:sign_O-2.png|Expressway route name sign ([[O-2 Expressway|Haru Expressway]], borderless <code>#005d35</code> two-tier standard)
+File:sign_O-1.png|Expressway route name sign ([[O-1 Expressway|Okami–Toyozawa Expressway]])
+File:sign_O-4.png|Trans-Harujima & Shiogami Link trunk route sign ([[O-4 Expressway|O-4 Okami–Shiogami]])
+File:sign_K-1.png|Metropolitan ring route name sign ([[K-1 Expressway|Okami Gai-Kan]])
+File:sign_K-6.png|Planned Outer Okami Ring nameplate ([[K-6 Expressway|K-6 Okami Ken-O]])
 </gallery>
 
 ==See also==
+* [[Expressways in Okaiken]]
+* [[Okaiken Jidosha]]
+* [[Transport in Okaiken]]
 
 [[Category:Road transport in Okaiken|Signs]]
 [[Category:Road signs by country|Okaiken]]

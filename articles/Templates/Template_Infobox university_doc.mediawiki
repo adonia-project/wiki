@@ -1,0 +1,1112 @@
+{{Documentation subpage}}
+<!-- Add categories where indicated at the bottom of this page and interwikis at Wikidata. EDIT TEMPLATE DOCUMENTATION BELOW THIS LINE. -->
+{{High-use}}
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Location map|Module:Check for unknown parameters}}
+
+{{Parameter names example | academic_affiliations | academic_staff | accreditation | address | administrative_staff | affiliations | budget | campus | campus_size | campus_type | canton | caption | chair | chairman | chairperson | chancellor | city | closed | colors = {{{colors}}} ''or''&nbsp;{{{colours}}} | coordinates = {{coordinates|41|-74}} | country | dean | director | doctoral | embedded | endowment | established | faculty | footnotes | former_names | founders | free | free_label | free_label1 | free_label2 | free1 | free2 | head | head_label | image | image_alt | image_size | image_upright | language | latin_name | location | logo | logo_alt | logo_class | logo_size | logo_upright | pushpin_map_size | mascot | module | motto | motto_eng | motto_lang | name | native_name | native_name_lang | nickname | nrhp | officer_in_charge | other_names | other_students | parent | postal_code | postgrad | prefecture | president | principal | province | provost | pushpin_label_position | pushpin_map = USA | pushpin_caption | rector | region | religious_affiliation | sporting_affiliations | sports_free | sports_free_label | sports_free_label1 | sports_free_label2 | sports_free_label3 | sports_free1 | sports_free2 | sports_free3 | sports_nickname | state | students | superintendent | top_free | top_free_label | top_free_label1 | top_free_label2 | top_free1 | top_free2 | total_staff | type | undergrad | vice_chancellor | vice_president | visitor | website
+}}
+
+{{Template link general|Infobox university}} is an [[Help:Infobox|infobox]] for articles about universities and colleges; see [[Wikipedia:College and university article guideline]].
+
+== Parameters ==
+All fields are optional. Remove hidden notes (including both the <code><nowiki><!--</nowiki></code> and <code><nowiki>--></nowiki></code> characters) that surround certain entries, in order for the data you enter to appear in the published article. All parameter names '''''must''''' be [[lowercase]].
+
+=== Full syntax ===
+<syntaxhighlight lang="wikitext" style="overflow: auto;">
+{{Infobox university
+| name                  = 
+| native_name           = 
+| native_name_lang      = 
+| image                 = 
+| image_upright         = 
+| image_alt             = 
+| caption               = 
+| latin_name            = 
+| other_names           = 
+| former_names          = 
+| motto                 = 
+| motto_lang            = 
+| motto_eng             = 
+| top_free_label        = <!-- up to |top_free_label2= -->
+| top_free              = <!-- up to |top_free2= -->
+| type                  = 
+| established           = <!-- {{Start date|YYYY|MM|DD}} -->
+| closed                = <!-- {{End date|YYYY|MM|DD}} -->
+| founders              = 
+| parent                = 
+| accreditation         = 
+| affiliations          = 
+| religious_affiliation = 
+| academic_affiliations = 
+| endowment             = 
+| budget                = 
+| officer_in_charge     = 
+| chair                 = 
+| chairman              = 
+| chairperson           = 
+| visitor               = 
+| chancellor            = 
+| president             = 
+| vice_president        = 
+| superintendent        = 
+| vice_chancellor       = 
+| provost               = 
+| rector                = 
+| principal             = 
+| director              = 
+| dean                  = 
+| head_label            = 
+| head                  = 
+| academic_staff        = 
+| total_staff           = 
+| students              = 
+| undergrad             = 
+| postgrad              = 
+| doctoral              = 
+| other_students        = 
+| address               = <!-- Please discuss before using -->
+| city                  = 
+| state                 = 
+| province              = 
+| country               = 
+| postal_code           = 
+| coordinates           = <!-- {{Coord|LAT|LON|type:edu|display=inline,title}} -->
+| campus_type            = 
+| campus_size            = <!-- use {{Convert}} -->
+| language              = <!-- Principal language(s) of instruction used in the institution -->
+| free_label            = <!-- up to |free_label2= -->
+| free                  = <!-- up to |free2= -->
+| colors                = <!--or |colours= -->
+| sports_nickname       = 
+| sporting_affiliations = 
+| mascots               = 
+| sports_free_label     = <!-- up to |sports_free_label3= -->
+| sports_free           = <!-- up to |sports_free3= -->
+| website               = <!-- {{URL|example.com}} -->
+| logo                  = 
+| logo_size             = 
+| logo_upright          = 
+| logo_alt              = 
+| embedded              = 
+| nrhp                  = 
+| module                = 
+| pushpin_map           = 
+| pushpin_caption       = 
+| mapframe              = yes<!-- see below for more options -->
+| footnotes             = 
+}}
+</syntaxhighlight>
+
+===Mapframe maps===
+{{Infobox mapframe/doc/parameters
+| onByDefault = yes, unless any of these are set: {{para|pushpin_map}}, and unless {{para|embedded}} or {{para|module}} contain a mapframe
+| mapframe-type = landmark
+| mapframe-marker = college
+| mapframe-wikidata = yes, unless any of these are set: {{para|mapframe-coordinates}}, {{para|mapframe-coord}}, {{para|coordinates}}, {{para|coor}}
+}}
+
+=== Pushpin map ===
+{{Location map/doc/infobox parameters}}
+
+=== Custom blank/free parameters ===
+Note how the 10 customized free-data parameters (or blank label/data pairs) are shown in 3 parts of the infobox as upper/middle/bottom: upper (as "top_free_label=" with "top_free=" to "top_free2"), or middle (as "free_label=" with "free=" to "free2") or bottom (as "sports_free_label=" with "sports_free=" to "sports_free3"). Those 10 custom parameters allow speciality field labels and data values for 10 extra parameter label/data pairs. Also any of those 10 custom fields could be mere note labels, with text, to briefly explain nearby parameters, or link footnotes, without cluttering the other label/data pairs. A custom label can be set blank to hide as with "free_label=&amp;nbsp;" to show only the data portion, with hidden label.
+
+=== Microformat ===
+{{UF-hcard-org|age=no}}
+
+== Example ==
+{{Infobox university
+| name = University of Illyria
+| native_name = Universiti von Illyria
+| native_name_lang = de
+| other_names = UI
+| image = Dabney-minimalist-vector.svg
+| image_upright = 0.7
+| image_alt = scroll atop shield outline
+| caption = Seal of University of Illyria
+| latin_name = Universitas Illyriensis
+| former_names = Utopian University
+| motto = ''Melior a lepidus fossor quam a stultus lepor lepos''
+| motto_lang = la
+| motto_eng = "Better a witty fool than a foolish wit"
+| established = {{Start date|1666}}
+| closed = {{End date|1850}}
+| type = [[Public university|Public]]
+| accreditation = Southwest Illyrian Accreditation Commission
+| religious_affiliation = Church of Illyria
+| endowment = US$&nbsp;123,456,789
+| visitor= [[John Doe]]
+| chancellor = [[Jane Doe]]
+| vice_chancellor = John Doe
+| rector = John Doe
+| head_label = [[Rector (academia)|Rectrix Magnifica]]
+| head = Jane Doe
+| academic_staff = 300
+| total_staff = 900
+| students = 10,000
+| undergrad = 5,000
+| postgrad = 1,000
+| doctoral = 100
+| other_students = 1,200
+| city = [[Illyria]]
+| state = Illyria
+| country = Utopia
+| coordinates = {{Coord|12.34|-98.76|type:edu|display=inline}}
+| campus_type = Rural
+| campus_size = {{Convert|47|acre}}
+| colors = {{Color box|red}}{{Color box|blue}} Red and blue
+| sports_nickname = The Nematodes
+| mascot = Nobby the Nematode
+| sporting_affiliations = [[Utopian Athletic League]]
+| website = {{URL|www.illyria.edu}}
+| logo = EUSP logo lowres.jpg
+| logo_size = 50px
+| logo_alt = Spiral on stripes
+}}
+<syntaxhighlight lang="wikitext" style="overflow: auto;">
+{{Infobox university
+| name = University of Illyria
+| native_name = Universiti von Illyria
+| native_name_lang = de
+| other_name = UI
+| image = Dabney-minimalist-vector.svg
+| image_upright = 0.7
+| image_alt = scroll atop shield outline
+| caption = Seal of University of Illyria
+| latin_name = Universitas Illyriensis
+| former_names = Utopian University
+| motto = ''Melior a lepidus fossor quam a stultus lepor lepos''
+| motto_lang = la
+| motto_eng = "Better a witty fool than a foolish wit"
+| established = {{Start date|1666}}
+| closed = {{End date|1850}}
+| type = [[Public university|Public]]
+| religious_affiliation = Church of Illyria
+| endowment = US$&nbsp;123,456,789
+| chancellor = [[Jane Doe]]
+| vice_chancellor = John Doe
+| rector = Doe
+| head_label = [[Visitor]]
+| head = [[John Doe|Archbishop Doe]]
+| academic_staff = 300
+| total_staff = 900
+| students = 10,000
+| undergrad = 5,000
+| postgrad = 1,000
+| doctoral = 100
+| other_students = 1,200
+| city = [[Illyria]]
+| state = Illyria
+| country = Utopia
+| coordinates = {{Coord|12.34|-98.76|type:edu|display=inline}}
+| campus_type = Rural
+| campus_size = {{Convert|47|acre}}
+| colors = {{Color box|red}}{{Color box|blue}} Red and blue
+| sports_nickname = The Nematodes
+| mascot = Nobby the Nematode
+| sporting_affiliations = [[Utopian Athletic League]]
+| website = {{URL|www.illyria.edu}}
+| logo = EUSP logo lowres.jpg
+| logo_size = 50px
+| logo_alt = Spiral on stripes
+}}
+</syntaxhighlight>
+
+== Template data ==
+{{collapse top|title=[[Wikipedia:TemplateData|TemplateData]] documentation used by [[Wikipedia:VisualEditor|VisualEditor]] and other tools}}
+{{TemplateData header|noheader=1}}
+<templatedata>
+{
+	"description": "An infobox for articles about universities and colleges.",
+	"format": "{{_\n | ______________________ = _\n}}",
+	"paramOrder": [
+		"name",
+		"native_name",
+		"native_name_lang",
+		"image",
+		"image_size",
+		"image_upright",
+		"image_alt",
+		"caption",
+		"latin_name",
+		"other_names",
+		"former_names",
+		"motto",
+		"motto_lang",
+		"motto_eng",
+		"top_free_label",
+		"top_free",
+		"top_free_label1",
+		"top_free1",
+		"top_free_label2",
+		"top_free2",
+		"type",
+		"established",
+		"closed",
+		"founders",
+		"parent",
+		"accreditation",
+		"affiliations",
+		"religious_affiliation",
+		"academic_affiliation",
+		"endowment",
+		"budget",
+		"officer_in_charge",
+		"chair",
+		"chairman",
+		"chairperson",
+		"visitor",
+		"chancellor",
+		"president",
+		"vice_president",
+		"superintendent",
+		"vice_chancellor",
+		"provost",
+		"rector",
+		"principal",
+		"director",
+		"dean",
+		"head_label",
+		"head",
+		"academic_staff",
+		"administrative_staff",
+		"total_staff",
+		"students",
+		"undergrad",
+		"postgrad",
+		"doctoral",
+		"alumni",
+		"other_students",
+		"address",
+		"city",
+		"state",
+		"province",
+		"postal_code",
+		"country",
+		"location",
+		"coordinates",
+		"campus_type",
+		"campus_size",
+		"language",
+		"free_label",
+		"free",
+		"free_label1",
+		"free1",
+		"free_label2",
+		"free2",
+		"colors",
+		"sporting_affiliations",
+		"sports_nickname",
+		"mascot",
+		"sports_free_label",
+		"sports_free",
+		"sports_free_label1",
+		"sports_free1",
+		"sports_free_label2",
+		"sports_free2",
+		"sports_free_label3",
+		"sports_free3",
+		"logo",
+		"logo_upright",
+		"logo_alt",
+		"logo_size",
+		"website",
+		"footnotes",
+		"module",
+		"pushpin_map",
+		"pushpin_caption",
+		"pushpin_map_size",
+		"pushpin_label_position",
+		"mapframe",
+		"mapframe-caption",
+		"mapframe-custom",
+		"mapframe-id",
+		"mapframe-coordinates",
+		"mapframe-wikidata",
+		"mapframe-point",
+		"mapframe-shape",
+		"mapframe-frame-width",
+		"mapframe-frame-height",
+		"mapframe-shape-fill",
+		"mapframe-shape-fill-opacity",
+		"mapframe-stroke-color",
+		"mapframe-stroke-width",
+		"mapframe-marker",
+		"mapframe-marker-color",
+		"mapframe-geomask",
+		"mapframe-geomask-stroke-color",
+		"mapframe-geomask-stroke-width",
+		"mapframe-geomask-fill",
+		"mapframe-geomask-fill-opacity",
+		"mapframe-zoom",
+		"mapframe-length_km",
+		"mapframe-length_mi",
+		"mapframe-area_km2",
+		"mapframe-area_mi2",
+		"mapframe-frame-coordinates",
+		"mapframe-switcher",
+		"mapframe-line",
+		"mapframe-type",
+		"embedded",
+		"nrhp"
+	],
+	"params": {
+		"name": {
+			"suggested": true,
+			"type": "string",
+			"label": "Name (in English)",
+			"description": "Official name in English."
+		},
+		"native_name": {
+			"type": "string",
+			"label": "Native name",
+			"description": "Name in institution's native language."
+		},
+		"native_name_lang": {
+			"type": "string",
+			"label": "Native name language",
+			"description": "ISO 639-2 code, e.g. \"fr\" for French."
+		},
+		"former_names": {
+			"type": "line",
+			"label": "Former names",
+			"description": "Former name(s) of the institution."
+		},
+		"image": {
+			"type": "wiki-file-name",
+			"label": "Image name",
+			"description": "Institution-related graphic, preferably the official seal or logo. Use the image filename without File: namespace prefix. Sizes the image to the user's preference by default.",
+			"suggested": true
+		},
+		"image_upright": {
+			"type": "line",
+			"label": "Image scaling (\"upright\")",
+			"description": "Scaling factor for the image, such as 0.7. The actual size is the scaling factor multiplied by the user's thumbnail size.",
+			"example": "0.7"
+		},
+		"image_size": {
+			"type": "line",
+			"label": "Image size",
+			"description": "Use in conjunction with Image. Allows editors to specify an image width rather than use the default. Should not be used except for very good reason; see MOS:IMGSIZE.",
+			"example": "120px"
+		},
+		"image_alt": {
+			"type": "string",
+			"label": "Alternative text for image",
+			"description": "Alt text for image, for visually impaired readers. This should not contain wiki syntax, and should not duplicate the caption. See MOS:ALT."
+		},
+		"caption": {
+			"type": "content",
+			"label": "Caption",
+			"description": "Caption text for the infobox image. May include wiki syntax."
+		},
+		"latin_name": {
+			"type": "line",
+			"label": "Latin name",
+			"description": "University name in Latin, if commonly referenced. This should not simply be a translation of the English name but should have a reliable, independent source showing use (possibly in abbreviated form) as the Latin name. Use only seen in self-published, primary sources, such as the institution's seal or degrees, is likely to be WP:UNDUE in the infobox. The name should be given in the nominative case."
+		},
+		"motto": {
+			"type": "string",
+			"label": "Motto",
+			"description": "University's motto; usually in Latin."
+		},
+		"motto_lang": {
+			"type": "line",
+			"label": "Motto language",
+			"description": "If the motto is not in English, the ISO 639-2 code for its language (e.g. \"la\" for Latin). If more than one, use Template:Lang instead."
+		},
+		"top_free_label": {
+			"type": "line",
+			"label": "Top free label",
+			"description": "First custom special label of upper infobox. The data for this field goes in parameter top_free."
+		},
+		"top_free": {
+			"type": "string",
+			"label": "Top free",
+			"description": "First custom data field of upper infobox. The name of this field goes in parameter top_free_label."
+		},
+		"top_free_label1": {
+			"type": "line",
+			"label": "Top free label1",
+			"description": "Next custom special label1 of upper infobox. The data for this field goes in parameter top_free1."
+		},
+		"top_free1": {
+			"type": "string",
+			"label": "Top free1 data",
+			"description": "Next custom data1 field of upper infobox. The name of this field goes in parameter top_free_label1."
+		},
+		"top_free_label2": {
+			"type": "line",
+			"label": "Top free label2",
+			"description": "Next custom label2 of upper infobox. The data for this field goes in parameter top_free2."
+		},
+		"top_free2": {
+			"type": "string",
+			"label": "Top free2 data",
+			"description": "Next custom data2 field of upper infobox. The name of this field goes in parameter top_free_label2."
+		},
+		"established": {
+			"suggested": true,
+			"type": "content",
+			"label": "Date established",
+			"description": "Date of establishment/founding formatted as parameters to Template:Start date; give year if no exact date is available.",
+			"example": "{{Start date|1859|02|14}}"
+		},
+		"closed": {
+			"type": "line",
+			"description": "For former institutions, provide the date of closure. Give year if no exact date is available. Use the template {{tl|End date}}.",
+			"label": "Date closed"
+		},
+		"type": {
+			"type": "content",
+			"description": "General type of the institution. Include public vs. private, single-gender, for-profit status (assumed non-profit if omitted), undergraduate vs. graduate, vocational focus (e.g. business school), etc.",
+			"label": "Type",
+			"example": "[[Private university|Private]] [[women's college|women's]] [[liberal arts college]]; [[Public university|Public]] [[research university]]; [[Private university|Private]] [[Proprietary education|for-profit]] [[law school]]",
+			"suggested": true
+		},
+		"parent": {
+			"type": "line",
+			"label": "Parent institution",
+			"description": "Name of any parent institution (e.g. for some colleges, a university)."
+		},
+		"accreditation": {
+			"type": "line",
+			"label": "Accreditation",
+			"description": "Institution-wide accreditor(s). Can alternatively be placed in the external links section, but mandatory for infobox if unaccredited."
+		},
+		"religious_affiliation": {
+			"type": "line",
+			"label": "Religious affiliation",
+			"description": "Use if the institution has an official or strong de facto religious affiliation."
+		},
+		"academic_affiliation": {
+			"type": "line",
+			"label": "Academic affiliation",
+			"description": "Academic organizations of which the institution is a member and provide essential definition of the institution (mission, values, activities, etc.).",
+			"aliases": [
+				"academic_affiliations"
+			]
+		},
+		"endowment": {
+			"type": "line",
+			"label": "Endowment",
+			"description": "Financial endowment value."
+		},
+		"budget": {
+			"type": "line",
+			"label": "Budget",
+			"description": "Total annual budget / expenditures."
+		},
+		"rector": {
+			"type": "line",
+			"label": "Rector",
+			"description": "Rector of the institution."
+		},
+		"officer_in_charge": {
+			"type": "line",
+			"label": "Officer in Charge",
+			"description": "Officer in Charge of the institution."
+		},
+		"chair": {
+			"type": "line",
+			"label": "Chair",
+			"description": "Chair of the institution."
+		},
+		"chairman": {
+			"type": "line",
+			"label": "Chairman",
+			"description": "Chairman of the institution. Per MOS:GNL, use only if the title is official; otherwise use chairperson or chair fields."
+		},
+		"chairperson": {
+			"type": "line",
+			"label": "Chairperson",
+			"description": "Chairperson of the institution."
+		},
+		"visitor": {
+			"type": "line",
+			"label": "Visitor",
+			"description": "Visitor of the institution. This refers to the position of visitor under charities law in common law countries. It should only be used if this is a position with actual authority."
+		},
+		"chancellor": {
+			"type": "line",
+			"label": "Chancellor",
+			"description": "Chancellor of the institution."
+		},
+		"president": {
+			"type": "line",
+			"label": "President",
+			"description": "President of the institution."
+		},
+		"vice_president": {
+			"type": "line",
+			"label": "Vice President",
+			"description": "Vice President of the institution. Should only be used where this is the chief executive officer of the institution (i.e. the president is a ceremonial role), not where the vice president is a deputy."
+		},
+		"superintendent": {
+			"type": "line",
+			"label": "Superintendent",
+			"description": "Superintendent of the institution."
+		},
+		"vice_chancellor": {
+			"type": "line",
+			"label": "Vice Chancellor",
+			"description": "Vice Chancellor of the institution. Should only be used where this is the chief executive officer of the institution (i.e. the chancellor is a ceremonial role), not where the vice chancellor is a deputy."
+		},
+		"provost": {
+			"type": "line",
+			"label": "Provost",
+			"description": "Provost of the institution. Should only be used where this is the chief executive officer of the institution, not where the provost is a deputy."
+		},
+		"principal": {
+			"type": "line",
+			"label": "Principal",
+			"description": "Principal of the institution."
+		},
+		"dean": {
+			"type": "line",
+			"label": "Dean",
+			"description": "Dean of the institution. Should only be used where this is the chief executive officer of the institution, not where the dean is a deputy."
+		},
+		"director": {
+			"type": "line",
+			"label": "Director",
+			"description": "Director of the institution."
+		},
+		"head_label": {
+			"type": "line",
+			"label": "Head label",
+			"description": "Another officer title of someone essential to understanding the institution. Use with the Head Name field. For compound titles (e.g. Vice Chancellor and President), use either this field or the field corresponding to whichever individual title in the compound is most appropriate."
+		},
+		"head": {
+			"type": "line",
+			"label": "Head name",
+			"description": "The name of the officer serving in the role defined by the Head label field."
+		},
+		"academic_staff": {
+			"type": "line",
+			"label": "# of academic staff",
+			"description": "Number of faculty / academic staff members. (include number formatting e.g. 1,234,567) If giving full-time equivalent (FTE), label as such.",
+			"aliases": [
+				"faculty"
+			]
+		},
+		"administrative_staff": {
+			"type": "line",
+			"label": "# of administrative staff",
+			"description": "Number of administrative / support staff. (include number formatting e.g. 1,234,567) Discouraged unless it is precisely defined in the reference; use total_staff instead. If giving full-time equivalent (FTE), label as such."
+		},
+		"total_staff": {
+			"label": "# of total staff",
+			"description": "Total number of employees of the institution, including academic staff (faculty), administrative staff, and others. (include number formatting e.g. 1,234,567) If giving full-time equivalent (FTE), label as such.",
+			"type": "line"
+		},
+		"students": {
+			"type": "line",
+			"label": "# of students",
+			"description": "Total student count. Use undergrad, postgrad, doctoral, and other for additional detail. (format amount, as 1,234,567 instead of 1234567)",
+			"aliases": [
+				"enrollment"
+			]
+		},
+		"undergrad": {
+			"type": "line",
+			"label": "# of undergrads",
+			"description": "Total undergraduate enrollment. (include number formatting e.g. 1,234,567 instead of 1234567)"
+		},
+		"postgrad": {
+			"type": "line",
+			"label": "# of postgrads",
+			"description": "Total postgraduate (masters) enrollment. (include number formatting e.g. 1,234,567 instead of 1234567)"
+		},
+		"doctoral": {
+			"type": "line",
+			"label": "# of doctorals",
+			"description": "Total doctoral student enrollment. (include number formatting e.g. 1,234,567 instead of 1234567)"
+		},
+		"address": {
+			"required": false,
+			"type": "line",
+			"label": "Address",
+			"description": "Street address at which the institution is located, if applicable. Use only for institutions with a single campus which has a discreet address; omit otherwise."
+		},
+		"city": {
+			"suggested": true,
+			"type": "line",
+			"label": "City",
+			"description": "City in which the institution is located. Provide wikilink if possible."
+		},
+		"state": {
+			"type": "line",
+			"label": "State",
+			"description": "US state or similar administrative subdivision in which the institution is located. Use in conjunction with the country field, and do not use with the province field. Do not wikilink if city is linked.",
+			"aliases": [
+				"canton",
+				"prefecture",
+				"region"
+			]
+		},
+		"province": {
+			"type": "line",
+			"label": "Province",
+			"description": "For all other administrative subdivisions; use as an alternative to the state field in conjunction with the country field. Do not wikilink if city is linked"
+		},
+		"country": {
+			"type": "line",
+			"label": "Country",
+			"description": "Country in which the institution is based. Use in conjunction with city and, optionally, state or province. Do not wikilink for major countries.",
+			"suggested": true
+		},
+		"location": {
+			"label": "Location",
+			"type": "string",
+			"description": "Location of the institution. Overrides the more specific fields (address, city, etc.); use only if not possible to give the location through those."
+		},
+		"coordinates": {
+			"type": "content",
+			"label": "Coordinates",
+			"description": "Displays coordinates, in parentheses, after the location fields. Use Template:Coord with |type:edu and |display=inline,title.",
+			"suggested": true
+		},
+		"campus_type": {
+			"label": "Campus type",
+			"description": "Type/nature of the institution's campus (e.g. urban, rural, multiple sites). Move campus size information to the campus_size parameter. The {{para|campus}} alias is deprecated as it is ambiguous.",
+			"type": "line",
+			"suggested": true,
+			"suggestedvalues": [
+				"[[Urban]]",
+				"[[Suburban]]",
+				"[[Rural]]"
+			],
+			"aliases": [
+				"campus"
+			]
+		},
+		"campus_size": {
+			"label": "Campus size",
+			"description": "Area owned by the institution, typically in acres. Use Template:Convert.",
+			"example": "{{convert|47|acre}}",
+			"type": "content",
+			"suggested": true
+		},
+		"language": {
+			"type": "content",
+			"label": "Instruction language",
+			"description": "Language commonly used for instruction; use only if not obvious from location",
+			"example": "[[English language|English]]"
+		},
+		"free_label": {
+			"type": "line",
+			"label": "Free label",
+			"description": "A special field title; use with the free field."
+		},
+		"free": {
+			"type": "string",
+			"label": "Free data",
+			"description": "Related data that goes with the free_label field."
+		},
+		"free_label1": {
+			"type": "line",
+			"label": "Free label1",
+			"description": "Next middle custom specialty field label; labels the free1 field."
+		},
+		"free1": {
+			"type": "string",
+			"label": "Free data1",
+			"description": "Data for free_label1 field."
+		},
+		"free_label2": {
+			"type": "line",
+			"label": "Free label2",
+			"description": "Next middle custom specialty field label; labels the free2 field."
+		},
+		"free2": {
+			"type": "string",
+			"label": "Free data2",
+			"description": "Data for free_label2 field."
+		},
+		"mascot": {
+			"type": "line",
+			"label": "Mascot",
+			"description": "Institution's athletic mascot."
+		},
+		"sporting_affiliations": {
+			"type": "content",
+			"label": "Sporting affiliations",
+			"description": "List of sporting affiliations and memberships. Provide wikilink if possible; (use Template:Plainlist or Template:Ublist).",
+			"example": "[[National Collegiate Athletic Association|NCAA]] [[Division III (NCAA)|Division III]]&nbsp;– [[Southern California Intercollegiate Athletic Conference|SCIAC]]"
+		},
+		"sports_free_label": {
+			"type": "line",
+			"label": "Sports free label",
+			"description": "First custom field label title near bottom of infobox; use with sports_free field."
+		},
+		"sports_free": {
+			"type": "string",
+			"label": "Sports free data",
+			"description": "First bottom custom data field; use with sports_free_label field."
+		},
+		"sports_free_label1": {
+			"type": "line",
+			"label": "Sports free1 label",
+			"description": "Next bottom custom label; use with sports_free1 field."
+		},
+		"sports_free1": {
+			"type": "string",
+			"label": "Sports free1 data",
+			"description": "Next bottom custom data field; use with ports_free_label1."
+		},
+		"sports_free_label2": {
+			"type": "line",
+			"label": "Sports free2 label",
+			"description": "Next bottom custom label; use with sports_free2."
+		},
+		"sports_free2": {
+			"type": "string",
+			"label": "Sports free2 data",
+			"description": "Next custom data field; use with sports_free_label2."
+		},
+		"sports_free_label3": {
+			"type": "line",
+			"label": "Sports free3 label",
+			"description": "Next bottom custom label; use with sports_free3."
+		},
+		"sports_free3": {
+			"type": "string",
+			"label": "Sports free3 data",
+			"description": "Next custom data field; use with sports_free_label3."
+		},
+		"website": {
+			"type": "content",
+			"label": "Website URL",
+			"description": "URL of the official website of the institution, formatted as the sole unnamed parameter to Template:URL.",
+			"suggested": true,
+			"example": "{{URL|https://oregonstate.edu/}}"
+		},
+		"logo": {
+			"type": "wiki-file-name",
+			"label": "Logo",
+			"description": "Use for an athletics logo, corporate emblem, or similar graphic. Omit \"File:\" or \"Image:\""
+		},
+		"footnotes": {
+			"type": "content",
+			"label": "Footnotes",
+			"description": "Footnotes for the infobox. Useful for including references for data."
+		},
+		"pushpin_map": {
+			"description": "See Template:Location map documentation."
+		},
+		"logo_size": {
+			"label": "logo_size",
+			"type": "string"
+		},
+		"logo_upright": {
+			"label": "logo_upright",
+			"type": "line"
+		},
+		"logo_alt": {
+			"label": "logo_alt",
+			"type": "string"
+		},
+		"alumni": {
+			"label": "Alumni",
+			"type": "number",
+			"description": "Number of alumni of the institution.",
+			"deprecated": "Remove from infobox and note the number of alumni in the article body."
+		},
+		"pushpin_caption": {
+			"description": "Contextual information to display beneath the map, defaults to \"Location in <map name>\"",
+			"type": "string",
+			"label": "Map caption"
+		},
+		"pushpin_map_size": {
+			"description": "Map width in pixels; do not include unit suffix (px).",
+			"label": "Map width",
+			"example": "285",
+			"type": "number"
+		},
+		"pushpin_label_position": {
+			"description": "Determines position of displayed name relative to map pushpin, defaults to left or right, whichever is opposite the half the pin is in.",
+			"label": "Map pin label position",
+			"example": "top",
+			"type": "line",
+			"suggestedvalues": [
+				"left",
+				"right",
+				"top",
+				"bottom",
+				"none"
+			]
+		},
+		"module": {
+			"label": "Module",
+			"description": "Module embedded in the infobox, such as Template:Infobox NRHP. Add only information not already covered elsewhere in the infobox, and consider placing NRHP infobox in campus section.",
+			"example": "{{Infobox NRHP   | embed = yes   | nrhp_type = hd   | architect = [[Gordon B. Kaufman]]   | architecture = [[Spanish Colonial Revival]], [[Mediterranean Revival]]   | added = September 20, 1984   | area = {{convert|17.5|acre}}   | refnum = 84000887 }}",
+			"type": "content"
+		},
+		"sports_nickname": {
+			"label": "Sports nickname",
+			"description": "Institution's athletic nickname or moniker. The \"nickname\" alias is deprecated and should be replaced.",
+			"type": "line"
+		},
+		"colors": {
+			"aliases": [
+				"colours"
+			],
+			"label": "Official colo(u)rs",
+			"description": "Official colors of the institution. Your choice of parameter name (color or colour) will appear in the table; use the one appropriate to the institution's location.",
+			"example": "{{Color box|#20438f}}{{Color box|#fff}} Blue and white",
+			"type": "content"
+		},
+		"mapframe": {
+			"label": "Show mapframe map",
+			"description": "Specify yes or no to show or hide the map, overriding the default",
+			"example": "yes",
+			"type": "string",
+			"default": "no",
+			"suggested": true
+		},
+		"mapframe-caption": {
+			"label": "Mapframe caption",
+			"description": "Caption for the map. If mapframe-geomask is set, then the default is \"Location in <<geomask's label>>\"",
+			"type": "string"
+		},
+		"mapframe-custom": {
+			"label": "Custom mapframe",
+			"description": "Use a custom map instead of the automatic mapframe. Specify either a {{maplink}} template, or another template that generates a mapframe map, or an image name. If used, other mapframe parameters will be ignored.",
+			"type": "wiki-template-name"
+		},
+		"mapframe-id": {
+			"aliases": [
+				"id",
+				"qid"
+			],
+			"label": "Mapframe Wikidata item",
+			"description": "Id (Q-number) of Wikidata item to use.",
+			"type": "string",
+			"default": "(item for current page)"
+		},
+		"mapframe-coordinates": {
+			"aliases": [
+				"mapframe-coord",
+				"coordinates",
+				"coord"
+			],
+			"label": "Mapframe coordinates ",
+			"description": "Coordinates to use, instead of any on Wikidata. Use the {{Coord}} template.",
+			"example": "{{Coord|12.34|N|56.78|E}}",
+			"type": "wiki-template-name",
+			"default": "(coordinates from Wikidata)"
+		},
+		"mapframe-wikidata": {
+			"label": "Mapframe shapes from Wikidata",
+			"description": "et to yes to show shape/line features from the wikidata item, if any, when coordinates are specified by parameter",
+			"example": "yes",
+			"type": "string"
+		},
+		"mapframe-shape": {
+			"label": "Mapframe shape feature",
+			"description": "Override display of mapframe shape feature. Turn off by setting to \"none\". Use an inverse shape (geomask) instead of a regular shape by setting to \"inverse\"",
+			"type": "string"
+		},
+		"mapframe-point": {
+			"label": "Mapframe point feature",
+			"description": "Override display of mapframe point feature. Turn off display of point feature by setting to \"none\". Force point marker to be displayed by setting to \"on\"",
+			"type": "string"
+		},
+		"mapframe-geomask": {
+			"label": "Mapframe geomask",
+			"description": "Wikidata item to use as a geomask (everything outside the boundary is shaded darker). Can either be a specific Wikidata item (Q-number), or a property that specifies the item to use (e.g. P17 for country, or P131 for located in the administrative territorial entity)",
+			"example": "Q100",
+			"type": "wiki-page-name"
+		},
+		"mapframe-switcher": {
+			"label": "Mapframe switcher",
+			"description": "Set to \"auto\" or \"geomasks\" or \"zooms\" to enable Template:Switcher-style switching between multiple mapframes. IF SET TO auto – switch geomasks found in location (P276) and located in the administrative territorial entity (P131) statements on the page's Wikidata item, searching recursively. E.g. an item's city, that city's state, and that state's country. IF SET TO geomasks – switch between the geomasks specified as a comma-separated list of Wikidata items (Q-numbers) in the mapframe-geomask parameter. IF SET TO zooms – switch between \"zoomed in\"/\"zoomed midway\"/\"zoomed out\", where \"zoomed in\" is the default zoom (with a minimum of 3), \"zoomed out\" is 1, and \"zoomed midway\" is the average.",
+			"type": "string"
+		},
+		"mapframe-frame-width": {
+			"aliases": [
+				"mapframe-width"
+			],
+			"label": "Mapframe width",
+			"description": "Frame width in pixels",
+			"type": "number",
+			"default": "270"
+		},
+		"mapframe-frame-height": {
+			"aliases": [
+				"mapframe-height"
+			],
+			"label": "Mapframe height",
+			"description": "Frame height in pixels",
+			"type": "number",
+			"default": "200"
+		},
+		"mapframe-shape-fill": {
+			"label": "Mapframe shape fill",
+			"description": "Color used to fill shape features",
+			"type": "string",
+			"default": "#606060"
+		},
+		"mapframe-shape-fill-opacity": {
+			"label": "Mapframe shape fill opacity",
+			"description": "Opacity level of shape fill, a number between 0 and 1",
+			"type": "number",
+			"default": "0.5"
+		},
+		"mapframe-stroke-color": {
+			"aliases": [
+				"mapframe-stroke-colour"
+			],
+			"label": "Mapframe stroke color",
+			"description": "Color of line features, and outlines of shape features",
+			"type": "string",
+			"default": "#ff0000"
+		},
+		"mapframe-stroke-width": {
+			"label": "Mapframe stroke width",
+			"description": "Width of line features, and outlines of shape features",
+			"type": "number",
+			"default": "5"
+		},
+		"mapframe-marker": {
+			"label": "Mapframe marker",
+			"description": "Marker symbol to use for coordinates; see [[mw:Help:Extension:Kartographer/Icons]] for options",
+			"example": "museum",
+			"type": "string"
+		},
+		"mapframe-marker-color": {
+			"aliases": [
+				"mapframe-marker-colour"
+			],
+			"label": "Mapframe marker color",
+			"description": "Background color for the marker",
+			"type": "string",
+			"default": "#5E74F3"
+		},
+		"mapframe-geomask-stroke-color": {
+			"aliases": [
+				"mapframe-geomask-stroke-colour"
+			],
+			"label": "Mapframe geomask stroke color",
+			"description": "Color of outline of geomask shape",
+			"type": "string",
+			"default": "#555555"
+		},
+		"mapframe-geomask-stroke-width": {
+			"label": "Mapframe geomask stroke width",
+			"description": "Width of outline of geomask shape",
+			"type": "number",
+			"default": "2"
+		},
+		"mapframe-geomask-fill": {
+			"label": "Mapframe geomask fill",
+			"description": "Color used to fill outside geomask features",
+			"type": "string",
+			"default": "#606060"
+		},
+		"mapframe-geomask-fill-opacity": {
+			"label": "Mapframe geomask fill opacity",
+			"description": "Opacity level of fill outside geomask features, a number between 0 and 1",
+			"type": "number",
+			"default": "0.5"
+		},
+		"mapframe-zoom": {
+			"label": "Mapframe zoom",
+			"description": "Set the zoom level, from \"1\" to \"18\", to used if the zoom level cannot be determined automatically from object length or area",
+			"example": "12",
+			"type": "number",
+			"default": "10"
+		},
+		"mapframe-length_km": {
+			"label": "Mapframe length (km)",
+			"description": "Object length in kilometres, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-length_mi": {
+			"label": "Mapframe length (mi)",
+			"description": "Object length in miles, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-area_km2": {
+			"label": "Mapframe area (km^2)",
+			"description": "Object arean square kilometres, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-area_mi2": {
+			"label": "Mapframe area (mi^2)",
+			"description": "Object area in square miles, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-frame-coordinates": {
+			"aliases": [
+				"mapframe-frame-coord"
+			],
+			"label": "Mapframe frame coordinates",
+			"description": "Alternate latitude and longitude coordinates for initial placement of map, using {{coord}}",
+			"example": "{{Coord|12.35|N|56.71|E}}",
+			"type": "wiki-template-name"
+		},
+		"mapframe-line": {},
+		"mapframe-type": {
+			"label": "Mapframe type",
+			"description": "Type of the object rendered in the mapframe, like with {{coord}}.",
+			"type": "string"
+		},
+		"postal_code": {
+			"label": "Postal code",
+			"description": "Postal code for the institution. Use is optional. May not be applicable for institutions with multiple campuses.",
+			"type": "line"
+		},
+		"motto_eng": {
+			"label": "Motto (in English)",
+			"description": "University's motto in English if another language is used above.",
+			"type": "string"
+		},
+		"other_names": {
+			"label": "Current alternative names",
+			"description": "For any alternative current names by which the university is known, such as acronyms and abbreviations.",
+			"type": "line"
+		},
+		"founders": {
+			"label": "Founders",
+			"description": "Name of the person(s) who founded the institution, if commonly mentioned.",
+			"type": "line"
+		},
+		"affiliations": {
+			"label": "Affiliations",
+			"description": "Organizations of which the institution is a member and provide essential definition of the institution's core mission and values. Academic and religious affiliations should be placed in those parameters.",
+			"type": "line"
+		},
+		"other_students": {
+			"label": "Other students",
+			"description": "Number of students enrolled in another capacity. Specify a category if possible. (include number formatting e.g. 1,234,567 instead of 1234567)",
+			"type": "string"
+		},
+		"embedded": {
+			"label": "Embedded"
+		},
+		"nrhp": {}
+	}
+}
+</templatedata>
+{{collapse bottom}}
+
+== Tracking categories ==
+{{Infobox tracking cats}}
+* {{Category link with count|Pages using infobox university with the affiliations parameter}}
+* {{Category link with count|Pages using infobox university with the superintendent parameter}}
+* {{Category link with count|Pages using infobox university with the nickname alias}}
+
+{{Organization infoboxes}}<includeonly>
+
+
+{{Sandbox other||
+<!--Eponymous categories:-->
+[[Category:Universities and colleges infobox templates| ]]
+<!--Other categories:-->
+[[Category:Organization infobox templates|University]]
+[[Category:Templates that add a tracking category]]
+[[Category:Templates with coordinates fields]]
+[[Category:WikiProject Higher education templates]]
+}}</includeonly>

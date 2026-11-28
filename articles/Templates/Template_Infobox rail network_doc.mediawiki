@@ -1,0 +1,62 @@
+{{Documentation subpage}}
+<!-- PLEASE ADD CATEGORIES AND INTERWIKIS AT THE BOTTOM OF THIS PAGE -->
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Check for unknown parameters}}
+{{Notice|This [[WP:Infobox|infobox]] is intended to be used in "Rail transport in <country>" articles.}}
+
+{{Parameter names example| _template= | name | color | logo | image = Example image not to be used in article namespace.jpg | caption | nationalrailway | infrastructure | majoroperators | ridership | passkm | freight | length | doublelength | ellength | freightlength | hslength | ogauge | ogaugelength | gauge | hsgauge | gauge1 | gauge1length | gauge2 | gauge2length | gauge3 | gauge3length | gauge4 | gauge4length | el | el1 | el1length | el2 | el2length | el3 | el3length | notunnels | tunnellength | longesttunnel | nobridges | longestbridge | nostations | highelevation | highelat | lowelevation | lowelat | map | mapcaption }}
+
+<syntaxhighlight lang="wikitext">
+{{Infobox rail network
+|name            = 
+|color           = 
+|logo            = 
+|image           = 
+|caption         = 
+|nationalrailway = 
+|infrastructure  = 
+|majoroperators  = 
+|ridership       = 
+|passkm          = 
+|freight         = 
+|length          = 
+|doublelength    = 
+|ellength        = 
+|freightlength   = 
+|hslength        = 
+|ogauge          = 
+|ogaugelength    = 
+|gauge           = 
+|hsgauge         = 
+|gauge1          = 
+|gauge1length    = 
+|gauge2          = 
+|gauge2length    = 
+|gauge3          = 
+|gauge3length    = 
+|gauge4          = 
+|gauge4length    = 
+|el              = 
+|el1             = 
+|el1length       = 
+|el2             = 
+|el2length       = 
+|el3             = 
+|el3length       = 
+|notunnels       = 
+|tunnellength    = 
+|longesttunnel   = 
+|nobridges       = 
+|longestbridge   = 
+|nostations      = 
+|highelevation   = 
+|highelat        = 
+|lowelevation    = 
+|lowelat         = 
+|map             = 
+|mapcaption      = 
+}} 
+</syntaxhighlight>
+<includeonly>{{Sandbox other||<!-- CATEGORIES HERE, THANKS -->
+[[Category:Rail transport infobox templates|{{PAGENAME}}]]
+
+}}</includeonly>

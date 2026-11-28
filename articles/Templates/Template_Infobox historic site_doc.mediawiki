@@ -1,0 +1,1335 @@
+{{Documentation subpage}}
+<!--Categories where indicated at the bottom of this page, please; interwikis at Wikidata (see [[Wikipedia:Wikidata]])-->
+{{High-use}}
+{{auto short description}}
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Coordinates|Module:Location map|Module:Check for unknown parameters}}
+
+
+This infobox is part of [[Wikipedia:WikiProject Historic sites|WikiProject Historic sites]]. The infobox is meant for use on articles about sites which have been deemed worthy of protection by local, state, provincial, national, or other governmental bodies. Supported designations are listed at the WikiProject's home page. If you would like to add a new designation, contact members of the WikiProject by leaving a comment at the [[Wikipedia talk:WikiProject Historic sites|WikiProject talk page]] and/or see [[Template:Designation/doc]]. An explanation of how to use this infobox and what each parameter does is listed below, including examples.
+
+== Usage ==
+{{parameter names example | abandoned | alt | archaeologists | architect | architecture | area | beginning_date | beginning_label | builder | built | built_for | caption | circumference | condition | coord_ref | coordinates = {{coord|0|0}} | cultures | current_use | delisted1_date | delisted6_date | demolished | dependency_of | designation1 | designation1_criteria | designation1_date | designation1_number | designation1_offname | designation1_partof | designation1_type | designation6 | designation6_criteria | designation6_date | designation6_number | designation6_offname | designation6_partof | designation6_type | designation1_free1name | designation1_free1value | designation1_free2name | designation1_free2value | designation1_free3name | designation1_free3value | designation6_free1name | designation6_free1value | designation6_free2name | designation6_free2value | designation6_free3name | designation6_free3value | diameter | discovered | elevation | embed | embedded | end_date | end_label | epochs | etymology | events | excavations | formed | founded | founder | gbgridref | gbgridref_note | governing_body | grid_name | grid_position | height | hes | hillfort | image | image_map | image_map_alt | image_map_caption | image_map_size | image_map_upright | image_size | image_upright | length | location | pushpin_map = World | management | pushpin_alt | pushpin_caption | pushpin_label | pushpin_label_position | pushpin_relief | pushpin_map_size | pushpin_mark_size | material | megaj | name | native_name | nearest_city | nhle | notes | occupants | original_use | other_designation | other_name | owner | part_of | public_access | rebuilt | region | restored | restored_by | sculptor | type | visitors_num | visitors_ref | visitors_year | volume | website | width | year_of_event}}
+
+To get started, copy and paste the following blank template into the top of the article.
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+{{Infobox historic site
+| embed             = 
+| name              = 
+| native_name       = 
+| native_name_lang  = 
+| native_name2      = 
+| native_name_lang2 = 
+| native_name3      = 
+| native_name_lang4 = 
+| other_name        = 
+| image             = 
+| image_size        = 
+| image_upright     = 
+| alt               = 
+| caption           = 
+| image_map         = 
+| image_map_size    = 
+| image_map_upright = 
+| image_map_alt     = 
+| image_map_caption = 
+| coordinates       = <!-- {{coord|LAT|LON|format=dms|display=inline,title}} -->
+| coord_ref         = 
+| mapframe          = <!-- Set to yes to always show a mapframe map -->
+| pushpin_map       = 
+| pushpin_caption   = 
+| pushpin_alt       = 
+| pushpin_relief    = 
+| pushpin_map_size  = 
+| pushpin_mark      = 
+| pushpin_label     = 
+| type              = 
+| location          = 
+| etymology         = 
+| epochs            = 
+| cultures          = 
+| dependency_of     = 
+| occupants         = 
+| region            = 
+| nearest_city      = 
+| part_of           = 
+| gbgridref         = 
+| gbgridref_note    = 
+| grid_name         = 
+| grid_position     = 
+| beginning_label   = 
+| beginning_date    = 
+| formed            = 
+| founded           = 
+| founder           = 
+| built             = 
+| builder           = 
+| built_for         = 
+| original_use      = 
+| demolished        = 
+| abandoned         = 
+| rebuilt           = 
+| restored          = 
+| restored_by       = 
+| condition         = 
+| current_use       = 
+| end_label         = 
+| end_date          = 
+| archaeologists    = 
+| discovered        = 
+| excavations       = 
+| material          = 
+| elevation         = 
+| height            = <!-- use [[Template:Convert]]  -->
+| length            = <!-- use [[Template:Convert]]  -->
+| width             = <!-- use [[Template:Convert]]  -->
+| area              = <!-- use [[Template:Convert]]  -->
+| volume            = <!-- use [[Template:Convert]]  -->
+| diameter          = <!-- use [[Template:Convert]]  -->
+| circumference     = <!-- use [[Template:Convert]]  -->
+| architect         = 
+| sculptor          = 
+| architecture      = 
+| year_of_event     = 
+| events            = 
+| governing_body    = 
+| owner             = 
+| management        = 
+| visitors_num      = 
+| visitors_year     = 
+| visitors_ref      = 
+| public_access     = 
+| website           = <!-- {{URL|example.com}} -->
+| nhle              = 
+| hillfort          = 
+| megaj             = 
+| hes               = 
+| embedded          = 
+| notes             = 
+
+| other_designation       = 
+| designation1            = 
+| designation1_offname    = 
+| designation1_type       = 
+| designation1_criteria   = 
+| designation1_date       = 
+| delisted1_date          = 
+| designation1_partof     = 
+| designation1_number     = 
+| designation1_free1name  = 
+| designation1_free1value = 
+| designation1_free2name  = 
+| designation1_free2value = 
+| designation1_free3name  = 
+| designation1_free3value = 
+<!-- Can be repeated up to 6 times -->
+| designation6            = 
+| designation6_offname    = 
+| designation6_type       = 
+| designation6_criteria   = 
+| designation6_date       = 
+| delisted6_date          = 
+| designation6_partof     = 
+| designation6_number     = 
+| designation6_free1name  = 
+| designation6_free1value = 
+| designation6_free2name  = 
+| designation6_free2value = 
+| designation6_free3name  = 
+| designation6_free3value = 
+}}
+</syntaxhighlight>
+
+==Parameters==
+All fields are optional. The infobox is segmented into several basic parts, including the name of the site, an image, a map of the site's location, basic information about the site, and information pertaining to the registers on which the site is listed. Wikilinks and other formatting are acceptable in any of the Infobox fields except map/image and coordinate parameters.
+
+Please spend some time at the [[Wikipedia:WikiProject Historic sites|Historic sites WikiProject]] and its [[Wikipedia talk:WikiProject Historic sites|talk page]] for standards on presenting names, designations, and other data.
+{| class = "wikitable"
+! Parameter
+! Description
+|-
+| {{code|embed}} 
+| Set to true to embed in another tempalte
+|-
+| {{code|name}} 
+| Most recognizable name of the site. This may or may not be the official name given by any designation registers. See [[WP:TITLE]] for more information.
+|-
+| {{code|native_name}} 
+|rowspan=3| The name of the site in its native language. For sites in countries that have more than one common language, choose the language most closely associated with the specific region of the country in which the site is located, and use the native_name2 and native_name3 parameters for other languages. Only three languages are supported at this time.
+|-
+| {{code|native_name2}} 
+|-
+| {{code|native_name3}} 
+|-
+| {{code|native_name_lang}} 
+|rowspan=3| The language of the native name or its corresponding [[ISO 639-1]], [[ISO 639-2]] or [[ISO 639-3]] language code. This uses the {{tl|lang}} templates to display a link to the article about the language. If a language name (e.g. "French", "Russian", etc.) is specified, {{tl|Lang2iso}} converts it into its ISO abbreviation.
+|-
+| {{code|native_name_lang2}} 
+|-
+| {{code|native_name_lang3}} 
+|-
+| {{code|other_name}} 
+| Other name(s) by which the site is known. Most often this entry is used best for alternative names of the site in English. The transliteration of a foreign-language name into English often produces multiple English names with slightly different spellings.
+|-
+| {{code|image}} 
+| Name of main image displayed. Only the title of the image (i.e. Don't include "File:" or "Image:").
+|-
+| {{code|image_size}} 
+| Width of main image in pixels. 
+|-
+| {{code|caption}} 
+| Caption for main image. Links can be included in this text.
+|-
+| {{code|alt}} 
+| Alt text for image. For more information see [[WP:ALT]].
+|-
+| {{code|image_map}} 
+| Name of site map image displayed. Only the title of the image (i.e. Don't include "File:" or "Image:").
+|-
+| {{code|image_map_size}} 
+| Width of site map image in pixels.
+|-
+| {{code|image_map_caption}} 
+| Caption for site map image. Links can be included in this text.
+|-
+| {{code|image_map_alt}} 
+| Alt text for image. For more information see [[WP:ALT]].
+|-
+| {{code|coordinates}} 
+| The location using {{tl|Coords}}
+|-
+| {{code|coord_ref}} 
+| A reference for the coordinates if avaliable
+|-
+| {{code|pushpin_map}} 
+| If you want a map to be displayed, set this parameter to the region in which the site is located. See {{tl|Location map}} for valid regions. If the parameter is left blank, no location map will be displayed. A mapframe map may still be displayed; see below.
+|-
+| {{code|pushpin_caption}} 
+| Caption for the map.
+|-
+| {{code|pushpin_relief}} 
+| Any non-blank value (yes, 1, etc.) will cause the template to display a [[Relief mapping (computer graphics)|relief map]] image, where available. For additional information, see [[Template:Location map#Relief parameter]].
+|-
+| {{code|pushpin_mark}} 
+| If the template is set to display a location map, this parameter will set the symbol used as the "pin" to mark the site's location. If not specified, defaults to [[:File:Red pog.svg]] ([[File:Red pog.svg|10px]]).
+|-
+| {{code|type}} 
+| Type of object (e.g. Church, Burial Mound)
+|-
+| {{code|location}} 
+| City, country, state, province, etc. in which site is located. If known, the postal address of the site can be included here as well. It is suggested that links are provided to the cities and countries.
+|-
+| {{code|etymology}} 
+| 
+|-
+| {{code|epochs}} 
+| Period(s) during which the site was in use (e.g., Bronze Age II–Iron Age I)
+|-
+| {{code|cultures}} 
+| Cultures which evidence has shown to have occupied the site. This can be an archaeological culture but also a culture in the sense of a people. Mention the archaeological culture in the form of a noun minus the word "culture" and mention a people in the form of an adjective. For example, a wikilink to <syntaxhighlight inline lang="wikitext">[[Vinča culture]]</syntaxhighlight> becomes <syntaxhighlight inline lang="wikitext">[[Vinča culture|Vinča]]</syntaxhighlight>.
+|-
+| {{code|dependency_of}} 
+|  If a satellite dependency (e.g., outlying village, quarry, etc.), specify the controlling nearby city or site
+|-
+| {{code|occupants}} 
+| Significant historical figures occupying or associated with the site
+|-
+| {{code|region}} 
+| 
+|-
+| {{code|nearest_city}} 
+| 
+|-
+| {{code|part_of}} 
+| Name of main site, if part of larger site or complex
+|-
+| {{code|gbgridref}} 
+|rowspan=2| For sites in Great Britain an [[British national grid reference system|Ordnance Survey grid reference]] may be given. Spaces are allowed - see [[template:OS coord/doc|details of format]].
+|-
+| {{code|gbgridref_note}} 
+|-
+| {{code|grid_name}} 
+| ?
+|-
+| {{code|grid_position}} 
+| ?
+|-
+| {{code|formed}} 
+| If the site is a natural land formation or habitat, this parameter describes when it was formed.
+|-
+| {{code|founded}} 
+| If the site is a city or locality which was founded by a group of people, this parameter describes when it was founded.
+|-
+| {{code|founder}} 
+| If the site is a city or locality which was founded by a group of people, this parameter describes who did the founding
+|-
+| {{code|built}} 
+| If the site is a building or manmade structure, this parameter describes when it was built.
+|-
+| {{code|beginning_label}} 
+|rowspan=2| If none of the above labels quite apply to the article's subject (i.e. if the place was "settled" or "discovered"), these parameters can be used to show a customized date. Example: {{para|beginning_label|Settled}} and {{para|beginning_date|15th century}}
+|-
+| {{code|beginning_date}} 
+|-
+| {{code|builder}} 
+| If known, name of person or people who built the site
+|-
+| {{code|built_for}} 
+| If a building or structure was built for a specific person (such as a king or queen) or organization, this parameter identifies them.
+|-
+| {{code|original_use}} 
+| 
+|-
+| {{code|demolished}} 
+| If the site is no longer standing because it has been demolished, this is the date of demolition.
+|-
+| {{code|abandoned}} 
+| If the site was abandoned, this is the date it was abandoned.
+|-
+| {{code|rebuilt}} 
+| If the site was rebuilt, this is the date it was rebuilt.
+|-
+| {{code|restored}} 
+| If the site was restored, this is the date it was restored.
+|-
+| {{code|restored_by}} 
+| The person who restored or remodelled the building.
+|-
+| {{code|condition}} 
+| Present condition of the remains (no extant remains, restored, ruined, etc.)
+|-
+| {{code|current_use}} 
+| 
+|-
+| {{code|end_label}} 
+|
+|-
+| {{code|end_date}} 
+| 
+|-
+| {{code|archaeologists}} 
+| Superintending archeologist(s)
+|-
+| {{code|discovered}} 
+| Year of discovery. 
+|-
+| {{code|excavations}} 
+| Years of major excavation work. 
+|-
+| {{code|material}} 
+| Significant construction materials (stone, plaster, concrete, brick, wood)
+|-
+| {{code|elevation}} 
+| Elevation above sea level. '''Must use {{tl|Convert}}''' to display English alongside metric measurements.
+|-
+| {{code|height}} 
+| Height of designated object, if applicable. Mostly used with statues, obelisks, and some buildings. '''Must use {{tl|Convert}}''' to display English alongside metric measurements.
+|-
+| {{code|length}} 
+| Length of the site. '''Must use {{tl|Convert}}''' to display English alongside metric measurements.
+|-
+| {{code|width}} 
+| Width of the site. '''Must use {{tl|Convert}}''' to display English alongside metric measurements.
+|-
+| {{code|area}} 
+| Land area of the site. Mostly used with districts, parks, and other extended areas. '''Must use {{tl|Convert}}''' to display English alongside metric measurements.
+|-
+| {{code|volume}} 
+| Volume of the site. '''Must use {{tl|Convert}}''' to display English alongside metric measurements.
+|-
+| {{code|diameter}} 
+| Diameter of the site. '''Must use {{tl|Convert}}''' to display English alongside metric measurements.
+|-
+| {{code|circumference}} 
+| Circumference of the site. '''Must use {{tl|Convert}}''' to display English alongside metric measurements.
+|-
+| {{code|architect}} 
+| If the site is a building or manmade structure, this parameter names the architect. If Wikipedia contains an article about the architect, link to that article.
+|-
+| {{code|sculptor}} 
+| 
+|-
+| {{code|architecture}} 
+| If the site is a building or manmade structure, this parameter describes the architectural style. Links are encouraged.
+|-
+| {{code|year_of_event}} 
+| 
+|-
+| {{code|events}} 
+| Significant historical event(s) associated with the site
+|-
+| {{code|governing_body}} 
+| Body that owns/operates the historic site. If there is a Wikipedia article about the governing body, link to it. If the site is owned by a local or national government, be sure to provide adequate regional information.
+|-
+| {{code|owner}} 
+| Who owns the property or is it public?
+|-
+| {{code|management}} 
+| Pertinent info about the management of the site (private manager, admission fee, etc.)
+|-
+| {{code|visitors_num}} 
+|rowspan=3| Most recent figure describing the number of visitors to the site in a given year along with a reference. If a specific year is not known, an estimated annual number of visitors can be included. 
+|-
+| {{code|visitors_year}} 
+|-
+| {{code|visitors_ref}} 
+|-
+| {{code|public_access}} 
+| Is the site open to public visits (Yes, No, Limited)
+|-
+| {{code|website}} 
+|  Use only if the site has an official web presence. Use {{tl|Url}}
+|-
+| {{code|nhle}} 
+| Number of the site in the [[National Heritage List for England]] (NHLE Code), e.g. 1018385
+|-
+| {{code|hillfort}} 
+| number of the site in the [[Atlas of Hillforts of Britain and Ireland]], e.g. 0425, do not include the country code (EN, WA, SC, NI, IR).
+|-
+| {{code|megaj}} 
+| [[Middle Eastern Geodatabase for Antiquities (MEGA)]] Jordan Number
+|-
+| {{code|hes}} 
+| number of the site in the [[Historic Environment Scotland]] database, e.g. SM90209
+
+|-
+| {{code|embedded}} 
+| Any other Infoboxes to embed within this one. 
+|-
+| {{code|notes}} 
+| Any notes to appear at the bottom of the Infobox
+|-
+| {{code|other_designation}} 
+| 
+|-
+!colspan=2|These can all be repeated up to 6 times by incrementing the number
+|-
+| {{code|designation1}} 
+| Input the callname of the designation here. For a list of supported callnames, see [[Template:Designation/doc#Supported designations]].
+|-
+| {{code|designation1_offname}} 
+| The official name of the historic site, as listed in the register. If the official name is the same as the common name at the top of the infobox, this field is not necessary. If more than one name is included on the register, include all of them.
+|-
+| {{code|designation1_type}} 
+| Some registers have certain types of designations (i.e. "Natural" and "Cultural", "Grade I" and "Grade II", etc.). If the type is closely associated with the designation, input that type here.
+|-
+| {{code|designation1_criteria}} 
+| Some registers require sites to meet specific criteria (normally one or more items in a list) for inclusion. If the criteria is known, input it here.
+|-
+| {{code|designation1_date}} 
+| Date when the site received this designation. Normally this parameter needs a reference (make sure it is properly formatted).
+|-
+| {{code|delisted1_date}} 
+| If a site has been removed from a designation's list, this is the date of delisting. Setting a value to this parameter causes the designation's color bar to turn grey and adds the word "Former" to the beginning. This parameter also needs a reference.
+|-
+| {{code|designation1_partof}} 
+| Some designations are part of larger designations (i.e. an individually designated building inside a designated district or an individually designated district in a designated city). For example, [[Ellis Island]] is a part of the [[Statue of Liberty National Monument]]; both are listed as [[New York City Landmarks]]. If the larger designation is listed on the same register, include the name of the larger designation here. If a Wikipedia article exists about that designation, link to it.
+|-
+| {{code|designation1_number}} 
+| Most registers include unique reference numbers for each site so that they can be searched for more easily than by name (There may be two Jones Houses on the register, but they have unique reference numbers). Include this reference number here.
+|-
+|}
+
+=== Pushpin map ===
+{{Location map/doc/infobox parameters}}
+
+=== Mapframe parameters ===
+{{Infobox mapframe/doc/parameters
+  | mapframe-frame-width = 250
+  | mapframe-type = landmark
+  | mapframe-marker = historic
+  | onByDefault = yes, unless any of these are set: {{para|pushpin_map}}, {{para|image_map}}, {{para|embed}}
+}}
+
+=== Use as a child template ===
+The '''embed''' parameter is used when embedding this infobox into another (see the [[Template:Infobox]] documentation which explains [[Template:Infobox/doc#Embedding|embedding]] and [[Template:Infobox/doc#Subboxes|subboxes]]).
+
+<syntaxhighlight lang="wikitext" style="overflow: auto;">
+{{Infobox ABC
+| name = 
+| <!-- etc. -->
+| embedded = <!-- or module= -->
+{{Infobox historic site
+  | embed = yes
+  | <!-- etc. -->
+}}
+}}
+</syntaxhighlight>
+
+=== Embedding other templates ===
+The '''embedded''' parameter is used for embedding other templates into this infobox (see [[Wikipedia:Infobox modules]]).
+
+<syntaxhighlight lang="wikitext" style="overflow: auto;">
+{{Infobox historic site
+| name =
+| <!-- etc. -->
+| embedded =
+{{Infobox ABC
+  | embed = yes <!-- or child=yes or subbox=yes-->
+  | <!-- etc. -->
+}}
+}}
+</syntaxhighlight>
+
+==Example==
+{{Infobox historic site{{#ifeq:{{SUBPAGENAME}}|sandbox |/sandbox}}
+| name = {{unbulleted list|Statue of Liberty|''Liberty Enlightening the World''}}
+| image = Front view of Statue of Liberty (cropped).jpg
+| image_size = 100px
+| caption = Statue of Liberty in June 2024
+| alt = The Statue of Liberty as seen on a partly sunny day in June 2024.
+| location = [[Liberty Island]]<br />[[New York City]], U.S.
+| coordinates = {{coord|40|41|21|N|74|2|40|W|region:US-NY_type:landmark_scale:5000|display=inline,title}}
+| height = {{plainlist|
+* Height of copper statue (to torch): {{convert|151|ft|1|in|0|abbr=off|sp=us}}
+* From ground level to torch: {{convert|305|ft|1|in|0|abbr=off|sp=us}}
+}}
+| beginning_label = Dedicated
+| beginning_date = {{Start date and age|October 28, 1886}}
+| restored = 1938, 1984–1986, 2011–2012
+| sculptor = [[Frédéric Auguste Bartholdi]]
+| visitors_num = 4.5 million
+| visitors_year = 2019
+| visitors_ref =
+| governing_body = [[National Park Service]]
+| designation1 = WHS
+| designation1_date = [[List of World Heritage Sites by year of inscription#1984 (8th session)|1984]] <small>(8th [[World Heritage Committee|session]])</small>
+| designation1_type = Cultural
+| designation1_criteria = i, vi
+| designation1_number = [https://whc.unesco.org/en/list/307 307]
+| designation1_free1name = Region
+| designation1_free1value = [[List of World Heritage Sites in North America|Europe and North America]]
+| designation2 = NMON
+| designation2_date = October 15, 1924
+| designation2_free1name = Designated by
+| designation2_free1value = President [[Calvin Coolidge]]
+| designation3 = NRHP
+| designation3_offname = The Statue of Liberty Enlightening the World
+| designation3_date = September 14, 2017
+| designation3_number = 100000829
+| designation4 = New Jersey Register of Historic Places
+| designation4_offname = Statue of Liberty National Monument, Ellis Island and Liberty Island
+| designation4_date = May 27, 1971
+| designation4_number = 1535
+| designation5 = New York State Register of Historic Places
+| designation5_number = 06101.003324
+| designation5_date = June 23, 1980
+| designation6 = New York City Landmark
+| designation6_date = September 14, 1976
+| designation6_type = Individual
+| designation6_number = 0931
+| website = {{URL|www.nps.gov/stli/index.htm|nps.gov/stli}}
+}}
+<syntaxhighlight lang="wikitext" style="overflow: auto">
+{{Infobox historic site
+| name = {{unbulleted list|Statue of Liberty|''Liberty Enlightening the World''}}
+| image = Front view of Statue of Liberty (cropped).jpg
+| image_size = 100px
+| caption = Statue of Liberty in June 2024
+| alt = The Statue of Liberty as seen on a partly sunny day in June 2024.
+| location = [[Liberty Island]]<br />[[New York City]], U.S.
+| coordinates = {{coord|40|41|21|N|74|2|40|W|region:US-NY_type:landmark_scale:5000|display=inline,title}}
+| height = {{plainlist|
+* Height of copper statue (to torch): {{convert|151|ft|1|in|0|abbr=off|sp=us}}
+* From ground level to torch: {{convert|305|ft|1|in|0|abbr=off|sp=us}}
+}}
+| beginning_label = Dedicated
+| beginning_date = {{Start date and age|October 28, 1886}}
+| restored = 1938, 1984–1986, 2011–2012
+| sculptor = [[Frédéric Auguste Bartholdi]]
+| visitors_num = 4.5 million
+| visitors_year = 2019
+| visitors_ref =
+| governing_body = [[National Park Service]]
+| designation1 = WHS
+| designation1_date = [[List of World Heritage Sites by year of inscription#1984 (8th session)|1984]] <small>(8th [[World Heritage Committee|session]])</small>
+| designation1_type = Cultural
+| designation1_criteria = i, vi
+| designation1_number = [https://whc.unesco.org/en/list/307 307]
+| designation1_free1name = Region
+| designation1_free1value = [[List of World Heritage Sites in North America|Europe and North America]]
+| designation2 = NMON
+| designation2_date = October 15, 1924
+| designation2_free1name = Designated by
+| designation2_free1value = President [[Calvin Coolidge]]
+| designation3 = NRHP
+| designation3_offname = The Statue of Liberty Enlightening the World
+| designation3_date = September 14, 2017
+| designation3_number = 100000829
+| designation4 = New Jersey Register of Historic Places
+| designation4_offname = Statue of Liberty National Monument, Ellis Island and Liberty Island
+| designation4_date = May 27, 1971
+| designation4_number = 1535
+| designation5 = New York State Register of Historic Places
+| designation5_number = 06101.003324
+| designation5_date = June 23, 1980
+| designation6 = New York City Landmark
+| designation6_date = September 14, 1976
+| designation6_type = Individual
+| designation6_number = 0931
+| website = {{URL|www.nps.gov/stli/index.htm|nps.gov/stli}}
+}}
+</syntaxhighlight>
+
+==Tracking categories==
+{{Infobox tracking cats
+}}
+
+==TemplateData==
+{{Collapse top|title=[[Wikipedia:TemplateData|TemplateData]] documentation used by [[Wikipedia:VisualEditor|VisualEditor]] and other tools}}
+{{TemplateData header|noheader=1}}
+<templatedata>
+{
+	"description": "This infobox is part of WikiProject Historic sites. The infobox is meant for use on articles about sites which have been deemed worthy of protection by local, state, provincial, national, or other governmental bodies. Supported designations are listed at the WikiProject's home page. If you would like to add a new designation, contact members of the WikiProject by leaving a comment at the WikiProject talk page and/or see Template:Designation/doc.",
+	"params": {
+		"name": {
+			"label": "name",
+			"description": "Most recognizable name of the site. This may or may not be the official name given by any designation registers. See WP:TITLE for more information.",
+			"type": "string",
+			"required": false
+		},
+		"native_name": {
+			"label": "native name",
+			"description": "The name of the site in its native language. For sites in countries that have more than one common language, choose the language most closely associated with the specific region of the country in which the site is located, and use the native_name2 and native_name3 parameters for other languages. Only three languages are supported at this time.",
+			"type": "string",
+			"required": false
+		},
+		"native_name_lang": {
+			"label": "native language",
+			"description": "The language of the native name or its corresponding ISO 639-1, ISO 639-2 or ISO 639-3language code. This uses the {{lang}} templates to display a link to the article about the language. If a language name (e.g. 'French', 'Russian', etc.) is specified, {{ConvertAbbrev}} converts it into its ISO abbreviation.",
+			"type": "string",
+			"required": false
+		},
+		"native_name2": {
+			"label": "native name2",
+			"description": "The same as the native_name parameter",
+			"type": "string",
+			"required": false
+		},
+		"native_name_lang2": {
+			"label": "native language2",
+			"description": "The same as the native_name_lang parameter ",
+			"type": "string",
+			"required": false
+		},
+		"native_name3": {
+			"label": "native name3",
+			"description": "The same as the native_name parameter",
+			"type": "string",
+			"required": false
+		},
+		"native_name_lang3": {
+			"label": "native language3",
+			"description": "The same as the native_name_lang parameter ",
+			"type": "string",
+			"required": false
+		},
+		"image": {
+			"label": "image",
+			"description": "Name of main image displayed. Only the title of the image (i.e. Don't include 'File:' or 'Image:').",
+			"type": "wiki-file-name",
+			"required": false
+		},
+		"image_size": {
+			"label": "image size",
+			"description": "Width of main image in pixels (Do not include 'px'). Default 250.",
+			"type": "number",
+			"required": false
+		},
+		"caption": {
+			"label": "caption",
+			"description": "Caption for main image. Links can be included in this text.",
+			"type": "string",
+			"required": false
+		},
+		"alt": {
+			"label": "alt",
+			"description": "Alt text for image. For more information see WP:ALT.",
+			"type": "string",
+			"required": false
+		},
+		"pushpin_map": {
+			"label": "pushpin_map",
+			"description": "If you want a map to be displayed, set this parameter to the region in which the site is located. See {{Location map}} for valid regions. If the parameter is left blank, no map will be displayed.",
+			"type": "string",
+			"required": false
+		},
+		"pushpin_relief": {
+			"label": "map relief",
+			"description": "Any non-blank value (yes, 1, etc.) will cause the template to display a relief map image, where available. For additional information, seeTemplate:Location map#Relief parameter.",
+			"type": "string",
+			"required": false
+		},
+		"pushpin_map_size": {
+			"label": "map width",
+			"description": "Width of the map in pixels (Do not include 'px'). Default 235.",
+			"type": "string",
+			"required": false
+		},
+		"pushpin_caption": {
+			"label": "map caption",
+			"description": "Caption displayed under the map. The default caption (automatically displayed) is 'Location of name in region', where name is controlled by the| name = parameter and region is controlled by the | pushpin_map = parameter. If you want to display something different, type it here. Links can be included in this text.",
+			"type": "string",
+			"required": false
+		},
+		"coordinates": {
+			"label": "coordinates",
+			"description": "coordinates",
+			"type": "string",
+			"required": false
+		},
+		"gbgridref": {
+			"label": "gbgridref",
+			"description": "For sites in Great Britain an Ordnance Survey grid reference may be given. Spaces are allowed",
+			"type": "string",
+			"required": false
+		},
+		"gbgridref_note": {
+			"label": "gbgridref",
+			"description": "Additional notes (e.g., a citation) for gbgridref.",
+			"type": "string",
+			"required": false
+		},
+		"location": {
+			"label": "location",
+			"description": "City, country, state, province, etc. in which site is located. If known, the postal address of the site can be included here as well. It is suggested that links are provided to the cities and countries.",
+			"type": "string",
+			"required": false
+		},
+		"area": {
+			"label": "area",
+			"description": "Land area of the site. Mostly used with districts, parks, and other extended areas. {{Convert}} tags may be used to display English alongside metric measurements.",
+			"type": "string",
+			"required": false
+		},
+		"elevation": {
+			"label": "elevation",
+			"description": "Elevation above sea level. {{Convert}} tags may be used to display English alongside metric measurements.",
+			"type": "string",
+			"required": false
+		},
+		"height": {
+			"label": "height",
+			"description": "Height of designated object, if applicable. Mostly used with statues, obelisks, and some buildings. {{Convert}} tags may be used to display English alongside metric measurements.",
+			"type": "string",
+			"required": false
+		},
+		"beginning_label": {
+			"label": "beginning label",
+			"description": "this parameter can be used in conjunction with beginning_date to show a customized date.",
+			"type": "string",
+			"required": false
+		},
+		"beginning_date": {
+			"label": "beginning date",
+			"description": "this parameter can be used in conjunction with beginning_label to show a customized date.",
+			"type": "string",
+			"required": false
+		},
+		"formed": {
+			"label": "formed",
+			"description": "If the site is a natural land formation or habitat, this parameter describes when it was formed.",
+			"type": "string",
+			"required": false
+		},
+		"founded": {
+			"label": "founded",
+			"description": "If the site is a city or locality which was founded by a group of people, this parameter describes when it was founded.",
+			"type": "string",
+			"required": false
+		},
+		"built": {
+			"label": "built",
+			"description": "If the site is a building or manmade structure, this parameter describes when it was built.",
+			"type": "string",
+			"required": false
+		},
+		"built_for": {
+			"label": "built for",
+			"description": "If a building or structure was built for a specific person (such as a king or queen) or organization, this parameter identifies them.",
+			"type": "string",
+			"required": false
+		},
+		"demolished": {
+			"label": "demolished",
+			"description": "If the site is no longer standing because it has been demolished, this is the date of demolition.",
+			"type": "string",
+			"required": false
+		},
+		"rebuilt": {
+			"label": "rebuilt",
+			"description": "If the site was rebuilt after being demolished or destroyed, this is the date the site was rebuilt.",
+			"type": "string",
+			"required": false
+		},
+		"restored": {
+			"label": "restored",
+			"description": "If the site was remodelled or restored to its original condition, this is the date of restoration.",
+			"type": "string",
+			"required": false
+		},
+		"restored_by": {
+			"label": "restored by",
+			"description": "The person who restored or remodelled the building.",
+			"type": "string",
+			"required": false
+		},
+		"architect": {
+			"label": "architect",
+			"description": "If the site is a building or manmade structure, this parameter names the architect. If Wikipedia contains an article about the architect, link to that article.",
+			"type": "string",
+			"required": false
+		},
+		"architecture": {
+			"label": "architecture",
+			"description": " If the site is a building or manmade structure, this parameter describes the architectural style. Links are encouraged.",
+			"type": "string",
+			"required": false
+		},
+		"visitors_num": {
+			"label": "visitors num",
+			"description": "Most recent figure describing the number of visitors to the site in a given year. If a specific year is not known, an estimated annual number of visitors can be included.",
+			"type": "string",
+			"required": false
+		},
+		"visitors_year": {
+			"label": "visitors year",
+			"description": "If a specific year was used for visitors_num, the year goes here. If there is a reference, include it in this parameter, making sure to properly format it.",
+			"type": "string",
+			"required": false
+		},
+		"governing_body": {
+			"label": "governing body",
+			"description": "Body that owns/operates the historic site. If there is a Wikipedia article about the governing body, link to it. If the site is owned by a local or national government, be sure to provide adequate regional information.",
+			"type": "string",
+			"required": false
+		},
+		"owner": {
+			"label": "owner",
+			"description": "owner",
+			"type": "string",
+			"required": false
+		},
+		"designation1": {
+			"label": "designation1",
+			"description": "Input the callname of the designation here. For a list of supported callnames, seeTemplate:Designation/doc#Supported designations.",
+			"type": "string",
+			"required": false
+		},
+		"designation1_offname": {
+			"label": "designation1 offname",
+			"description": "The official name of the historic site, as listed in the register. If the official name is the same as the common name at the top of the infobox, this field is not necessary. If more than one name is included on the register, include all of them.",
+			"type": "string",
+			"required": false
+		},
+		"designation1_type": {
+			"label": "designation1 type",
+			"description": "Some registers have certain types of designations (i.e. 'Natural' and 'Cultural', 'Grade I' and 'Grade II', etc.). If the type is closely associated with the designation, input that type here.",
+			"type": "string",
+			"required": false
+		},
+		"designation1_criteria": {
+			"label": "designation1 criteria",
+			"description": "Some registers require sites to meet specific criteria (normally one or more items in a list) for inclusion. If the criteria is known, input it here.",
+			"type": "string",
+			"required": false
+		},
+		"designation1_date": {
+			"label": "designation1 date",
+			"description": "Date when the site received this designation. Normally this parameter needs a reference (make sure it is properly formatted).",
+			"type": "string",
+			"required": false
+		},
+		"delisted1_date": {
+			"label": "delisted1 date",
+			"description": "If a site has been removed from a designation's list, this is the date of delisting. Setting a value to this parameter causes the designation's color bar to turn grey and adds the word 'Former' to the beginning. This parameter also needs a reference.",
+			"type": "string",
+			"required": false
+		},
+		"designation1_partof": {
+			"label": "designation1 partof",
+			"description": "Some designations are part of larger designations (i.e. an individually designated building inside a designated district or an individually designated district in a designated city). If the larger designation is listed on the same register, include the name of the larger designation here. If a Wikipedia article exists about that designation, link to it.",
+			"type": "string",
+			"required": false
+		},
+		"designation1_number": {
+			"label": "designation1 number",
+			"description": "Most registers include unique reference numbers for each site so that they can be searched for more easily than by name (There may be two Jones Houses on the register, but they have unique reference numbers). Include this reference number here.",
+			"type": "string",
+			"required": false
+		},
+		"designation1_free1name": {
+			"label": "designation1 free1name",
+			"description": "The name (bolded part) of the 1st custom parameter you would like to identify.",
+			"type": "string",
+			"required": false
+		},
+		"designation1_free1value": {
+			"label": "designation1 free1value",
+			"description": "The value to which you want to set the custom parameter.",
+			"type": "string",
+			"required": false
+		},
+		"designation1_free2name": {
+			"label": "designation1 free2name",
+			"description": "The name (bolded part) of the 1st custom parameter you would like to identify.",
+			"type": "string",
+			"required": false
+		},
+		"designation1_free2value": {
+			"label": "designation1 free2value",
+			"description": "The value to which you want to set the custom parameter.",
+			"type": "string",
+			"required": false
+		},
+		"designation1_free3name": {
+			"label": "designation1 free3name",
+			"description": "The name (bolded part) of the 1st custom parameter you would like to identify.",
+			"type": "string",
+			"required": false
+		},
+		"designation1_free3value": {
+			"label": "designation1 free3value",
+			"description": "The value to which you want to set the custom parameter.",
+			"type": "string",
+			"required": false
+		},
+		"designation2": {
+			"label": "designation2",
+			"description": "Input the callname of the designation here. For a list of supported callnames, seeTemplate:Designation/doc#Supported designations.",
+			"type": "string",
+			"required": false
+		},
+		"designation2_offname": {
+			"label": "designation2 offname",
+			"description": "The official name of the historic site, as listed in the register. If the official name is the same as the common name at the top of the infobox, this field is not necessary. If more than one name is included on the register, include all of them.",
+			"type": "string",
+			"required": false
+		},
+		"designation2_type": {
+			"label": "designation2 type",
+			"description": "Some registers have certain types of designations (i.e. 'Natural' and 'Cultural', 'Grade I' and 'Grade II', etc.). If the type is closely associated with the designation, input that type here.",
+			"type": "string",
+			"required": false
+		},
+		"designation2_criteria": {
+			"label": "designation2 criteria",
+			"description": "Some registers require sites to meet specific criteria (normally one or more items in a list) for inclusion. If the criteria is known, input it here.",
+			"type": "string",
+			"required": false
+		},
+		"designation2_date": {
+			"label": "designation2 date",
+			"description": "Date when the site received this designation. Normally this parameter needs a reference (make sure it is properly formatted).",
+			"type": "string",
+			"required": false
+		},
+		"delisted2_date": {
+			"label": "delisted2 date",
+			"description": "If a site has been removed from a designation's list, this is the date of delisting. Setting a value to this parameter causes the designation's color bar to turn grey and adds the word 'Former' to the beginning. This parameter also needs a reference.",
+			"type": "string",
+			"required": false
+		},
+		"designation2_partof": {
+			"label": "designation2 partof",
+			"description": "Some designations are part of larger designations (i.e. an individually designated building inside a designated district or an individually designated district in a designated city). If the larger designation is listed on the same register, include the name of the larger designation here. If a Wikipedia article exists about that designation, link to it.",
+			"type": "string",
+			"required": false
+		},
+		"designation2_number": {
+			"label": "designation2 number",
+			"description": "Most registers include unique reference numbers for each site so that they can be searched for more easily than by name (There may be two Jones Houses on the register, but they have unique reference numbers). Include this reference number here.",
+			"type": "string",
+			"required": false
+		},
+		"designation2_free1name": {
+			"label": "designation2 free1name",
+			"description": "The name (bolded part) of the 1st custom parameter you would like to identify.",
+			"type": "string",
+			"required": false
+		},
+		"designation2_free1value": {
+			"label": "designation2 free1value",
+			"description": "The value to which you want to set the custom parameter.",
+			"type": "string",
+			"required": false
+		},
+		"designation2_free2name": {
+			"label": "designation2 free2name",
+			"description": "The name (bolded part) of the 1st custom parameter you would like to identify.",
+			"type": "string",
+			"required": false
+		},
+		"designation2_free2value": {
+			"label": "designation2 free2value",
+			"description": "The value to which you want to set the custom parameter.",
+			"type": "string",
+			"required": false
+		},
+		"designation2_free3name": {
+			"label": "designation2 free3name",
+			"description": "The name (bolded part) of the 1st custom parameter you would like to identify.",
+			"type": "string",
+			"required": false
+		},
+		"designation2_free3value": {
+			"label": "designation2 free3value",
+			"description": "The value to which you want to set the custom parameter.",
+			"type": "string",
+			"required": false
+		},
+		"designation3": {
+			"label": "designation3",
+			"description": "Input the callname of the designation here. For a list of supported callnames, seeTemplate:Designation/doc#Supported designations.",
+			"type": "string",
+			"required": false
+		},
+		"designation3_offname": {
+			"label": "designation3 offname",
+			"description": "The official name of the historic site, as listed in the register. If the official name is the same as the common name at the top of the infobox, this field is not necessary. If more than one name is included on the register, include all of them.",
+			"type": "string",
+			"required": false
+		},
+		"designation3_type": {
+			"label": "designation3 type",
+			"description": "Some registers have certain types of designations (i.e. 'Natural' and 'Cultural', 'Grade I' and 'Grade II', etc.). If the type is closely associated with the designation, input that type here.",
+			"type": "string",
+			"required": false
+		},
+		"designation3_criteria": {
+			"label": "designation3 criteria",
+			"description": "Some registers require sites to meet specific criteria (normally one or more items in a list) for inclusion. If the criteria is known, input it here.",
+			"type": "string",
+			"required": false
+		},
+		"designation3_date": {
+			"label": "designation3 date",
+			"description": "Date when the site received this designation. Normally this parameter needs a reference (make sure it is properly formatted).",
+			"type": "string",
+			"required": false
+		},
+		"delisted3_date": {
+			"label": "delisted3 date",
+			"description": "If a site has been removed from a designation's list, this is the date of delisting. Setting a value to this parameter causes the designation's color bar to turn grey and adds the word 'Former' to the beginning. This parameter also needs a reference.",
+			"type": "string",
+			"required": false
+		},
+		"designation3_partof": {
+			"label": "designation3 partof",
+			"description": "Some designations are part of larger designations (i.e. an individually designated building inside a designated district or an individually designated district in a designated city). If the larger designation is listed on the same register, include the name of the larger designation here. If a Wikipedia article exists about that designation, link to it.",
+			"type": "string",
+			"required": false
+		},
+		"designation3_number": {
+			"label": "designation3 number",
+			"description": "Most registers include unique reference numbers for each site so that they can be searched for more easily than by name (There may be two Jones Houses on the register, but they have unique reference numbers). Include this reference number here.",
+			"type": "string",
+			"required": false
+		},
+		"designation3_free1name": {
+			"label": "designation3 free1name",
+			"description": "The name (bolded part) of the 1st custom parameter you would like to identify.",
+			"type": "string",
+			"required": false
+		},
+		"designation3_free1value": {
+			"label": "designation3 free1value",
+			"description": "The value to which you want to set the custom parameter.",
+			"type": "string",
+			"required": false
+		},
+		"designation3_free2name": {
+			"label": "designation3 free2name",
+			"description": "The name (bolded part) of the 1st custom parameter you would like to identify.",
+			"type": "string",
+			"required": false
+		},
+		"designation3_free2value": {
+			"label": "designation3 free2value",
+			"description": "The value to which you want to set the custom parameter.",
+			"type": "string",
+			"required": false
+		},
+		"designation3_free3name": {
+			"label": "designation3 free3name",
+			"description": "The name (bolded part) of the 1st custom parameter you would like to identify.",
+			"type": "string",
+			"required": false
+		},
+		"designation3_free3value": {
+			"label": "designation3 free3value",
+			"description": "The value to which you want to set the custom parameter.",
+			"type": "string",
+			"required": false
+		},
+		"designation4": {
+			"label": "designation4",
+			"description": "Input the callname of the designation here. For a list of supported callnames, seeTemplate:Designation/doc#Supported designations.",
+			"type": "string",
+			"required": false
+		},
+		"designation4_offname": {
+			"label": "designation4 offname",
+			"description": "The official name of the historic site, as listed in the register. If the official name is the same as the common name at the top of the infobox, this field is not necessary. If more than one name is included on the register, include all of them.",
+			"type": "string",
+			"required": false
+		},
+		"designation4_type": {
+			"label": "designation4 type",
+			"description": "Some registers have certain types of designations (i.e. 'Natural' and 'Cultural', 'Grade I' and 'Grade II', etc.). If the type is closely associated with the designation, input that type here.",
+			"type": "string",
+			"required": false
+		},
+		"designation4_criteria": {
+			"label": "designation4 criteria",
+			"description": "Some registers require sites to meet specific criteria (normally one or more items in a list) for inclusion. If the criteria is known, input it here.",
+			"type": "string",
+			"required": false
+		},
+		"designation4_date": {
+			"label": "designation4 date",
+			"description": "Date when the site received this designation. Normally this parameter needs a reference (make sure it is properly formatted).",
+			"type": "string",
+			"required": false
+		},
+		"delisted4_date": {
+			"label": "delisted4 date",
+			"description": "If a site has been removed from a designation's list, this is the date of delisting. Setting a value to this parameter causes the designation's color bar to turn grey and adds the word 'Former' to the beginning. This parameter also needs a reference.",
+			"type": "string",
+			"required": false
+		},
+		"designation4_partof": {
+			"label": "designation4 partof",
+			"description": "Some designations are part of larger designations (i.e. an individually designated building inside a designated district or an individually designated district in a designated city). If the larger designation is listed on the same register, include the name of the larger designation here. If a Wikipedia article exists about that designation, link to it.",
+			"type": "string",
+			"required": false
+		},
+		"designation4_number": {
+			"label": "designation4 number",
+			"description": "Most registers include unique reference numbers for each site so that they can be searched for more easily than by name (There may be two Jones Houses on the register, but they have unique reference numbers). Include this reference number here.",
+			"type": "string",
+			"required": false
+		},
+		"designation4_free1name": {
+			"label": "designation4 free1name",
+			"description": "The name (bolded part) of the 1st custom parameter you would like to identify.",
+			"type": "string",
+			"required": false
+		},
+		"designation4_free1value": {
+			"label": "designation4 free1value",
+			"description": "The value to which you want to set the custom parameter.",
+			"type": "string",
+			"required": false
+		},
+		"designation4_free2name": {
+			"label": "designation4 free2name",
+			"description": "The name (bolded part) of the 1st custom parameter you would like to identify.",
+			"type": "string",
+			"required": false
+		},
+		"designation4_free2value": {
+			"label": "designation4 free2value",
+			"description": "The value to which you want to set the custom parameter.",
+			"type": "string",
+			"required": false
+		},
+		"designation4_free3name": {
+			"label": "designation4 free3name",
+			"description": "The name (bolded part) of the 1st custom parameter you would like to identify.",
+			"type": "string",
+			"required": false
+		},
+		"designation4_free3value": {
+			"label": "designation4 free3value",
+			"description": "The value to which you want to set the custom parameter.",
+			"type": "string",
+			"required": false
+		},
+		"designation5": {
+			"label": "designation5",
+			"description": "Input the callname of the designation here. For a list of supported callnames, seeTemplate:Designation/doc#Supported designations.",
+			"type": "string",
+			"required": false
+		},
+		"designation5_offname": {
+			"label": "designation5 offname",
+			"description": "The official name of the historic site, as listed in the register. If the official name is the same as the common name at the top of the infobox, this field is not necessary. If more than one name is included on the register, include all of them.",
+			"type": "string",
+			"required": false
+		},
+		"designation5_type": {
+			"label": "designation5 type",
+			"description": "Some registers have certain types of designations (i.e. 'Natural' and 'Cultural', 'Grade I' and 'Grade II', etc.). If the type is closely associated with the designation, input that type here.",
+			"type": "string",
+			"required": false
+		},
+		"designation5_criteria": {
+			"label": "designation5 criteria",
+			"description": "Some registers require sites to meet specific criteria (normally one or more items in a list) for inclusion. If the criteria is known, input it here.",
+			"type": "string",
+			"required": false
+		},
+		"designation5_date": {
+			"label": "designation5 date",
+			"description": "Date when the site received this designation. Normally this parameter needs a reference (make sure it is properly formatted).",
+			"type": "string",
+			"required": false
+		},
+		"delisted5_date": {
+			"label": "delisted5 date",
+			"description": "If a site has been removed from a designation's list, this is the date of delisting. Setting a value to this parameter causes the designation's color bar to turn grey and adds the word 'Former' to the beginning. This parameter also needs a reference.",
+			"type": "string",
+			"required": false
+		},
+		"designation5_partof": {
+			"label": "designation5 partof",
+			"description": "Some designations are part of larger designations (i.e. an individually designated building inside a designated district or an individually designated district in a designated city). If the larger designation is listed on the same register, include the name of the larger designation here. If a Wikipedia article exists about that designation, link to it.",
+			"type": "string",
+			"required": false
+		},
+		"designation5_number": {
+			"label": "designation5 number",
+			"description": "Most registers include unique reference numbers for each site so that they can be searched for more easily than by name (There may be two Jones Houses on the register, but they have unique reference numbers). Include this reference number here.",
+			"type": "string",
+			"required": false
+		},
+		"designation5_free1name": {
+			"label": "designation5 free1name",
+			"description": "The name (bolded part) of the 1st custom parameter you would like to identify.",
+			"type": "string",
+			"required": false
+		},
+		"designation5_free1value": {
+			"label": "designation5 free1value",
+			"description": "The value to which you want to set the custom parameter.",
+			"type": "string",
+			"required": false
+		},
+		"designation5_free2name": {
+			"label": "designation5 free2name",
+			"description": "The name (bolded part) of the 1st custom parameter you would like to identify.",
+			"type": "string",
+			"required": false
+		},
+		"designation5_free2value": {
+			"label": "designation5 free2value",
+			"description": "The value to which you want to set the custom parameter.",
+			"type": "string",
+			"required": false
+		},
+		"designation5_free3name": {
+			"label": "designation5 free3name",
+			"description": "The name (bolded part) of the 1st custom parameter you would like to identify.",
+			"type": "string",
+			"required": false
+		},
+		"designation5_free3value": {
+			"label": "designation5 free3value",
+			"description": "The value to which you want to set the custom parameter.",
+			"type": "string",
+			"required": false
+	},
+		"designation6": {
+			"label": "designation6",
+			"description": "Input the callname of the designation here. For a list of supported callnames, seeTemplate:Designation/doc#Supported designations.",
+			"type": "string",
+			"required": false
+		},
+		"designation6_offname": {
+			"label": "designation6 offname",
+			"description": "The official name of the historic site, as listed in the register. If the official name is the same as the common name at the top of the infobox, this field is not necessary. If more than one name is included on the register, include all of them.",
+			"type": "string",
+			"required": false
+		},
+		"designation6_type": {
+			"label": "designation6 type",
+			"description": "Some registers have certain types of designations (i.e. 'Natural' and 'Cultural', 'Grade I' and 'Grade II', etc.). If the type is closely associated with the designation, input that type here.",
+			"type": "string",
+			"required": false
+		},
+		"designation6_criteria": {
+			"label": "designation6 criteria",
+			"description": "Some registers require sites to meet specific criteria (normally one or more items in a list) for inclusion. If the criteria is known, input it here.",
+			"type": "string",
+			"required": false
+		},
+		"designation6_date": {
+			"label": "designation6 date",
+			"description": "Date when the site received this designation. Normally this parameter needs a reference (make sure it is properly formatted).",
+			"type": "string",
+			"required": false
+		},
+		"delisted6_date": {
+			"label": "delisted6 date",
+			"description": "If a site has been removed from a designation's list, this is the date of delisting. Setting a value to this parameter causes the designation's color bar to turn grey and adds the word 'Former' to the beginning. This parameter also needs a reference.",
+			"type": "string",
+			"required": false
+		},
+		"designation6_partof": {
+			"label": "designation6 partof",
+			"description": "Some designations are part of larger designations (i.e. an individually designated building inside a designated district or an individually designated district in a designated city). If the larger designation is listed on the same register, include the name of the larger designation here. If a Wikipedia article exists about that designation, link to it.",
+			"type": "string",
+			"required": false
+		},
+		"designation6_number": {
+			"label": "designation6 number",
+			"description": "Most registers include unique reference numbers for each site so that they can be searched for more easily than by name (There may be two Jones Houses on the register, but they have unique reference numbers). Include this reference number here.",
+			"type": "string",
+			"required": false
+		},
+		"designation6_free1name": {
+			"label": "designation6 free1name",
+			"description": "The name (bolded part) of the 1st custom parameter you would like to identify.",
+			"type": "string",
+			"required": false
+		},
+		"designation6_free1value": {
+			"label": "designation6 free1value",
+			"description": "The value to which you want to set the custom parameter.",
+			"type": "string",
+			"required": false
+		},
+		"designation6_free2name": {
+			"label": "designation6 free2name",
+			"description": "The name (bolded part) of the 1st custom parameter you would like to identify.",
+			"type": "string",
+			"required": false
+		},
+		"designation6_free2value": {
+			"label": "designation6 free2value",
+			"description": "The value to which you want to set the custom parameter.",
+			"type": "string",
+			"required": false
+		},
+		"designation6_free3name": {
+			"label": "designation6 free3name",
+			"description": "The name (bolded part) of the 1st custom parameter you would like to identify.",
+			"type": "string",
+			"required": false
+		},
+		"designation6_free3value": {
+			"label": "designation6 free3value",
+			"description": "The value to which you want to set the custom parameter.",
+			"type": "string",
+			"required": false
+		}
+	},
+	"format": "block"
+}
+</templatedata>
+{{Collapse bottom}}
+
+==See also==
+*[[Template:Infobox NRHP]]
+{{Buildings and structures infobox templates}}
+
+<includeonly>{{sandbox other||
+<!-- Categories below this line; interwikis at Wikidata -->
+[[Category:Buildings and structures infobox templates|Historic Site]]
+[[Category:Place infobox templates|Historic site]]
+[[Category:History and events infobox templates|Historic site]]
+[[Category:Templates with coordinates fields]]
+[[Category:Embeddable templates]]
+[[Category:Templates that add a tracking category]]
+
+}}</includeonly>

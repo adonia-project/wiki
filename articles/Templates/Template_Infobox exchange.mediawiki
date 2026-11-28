@@ -1,0 +1,68 @@
+{{Infobox
+| bodyclass  = vcard
+
+| titleclass = fn org
+| title      = {{{name|}}}
+
+| subheader  = {{#if:{{{alt_name|}}}{{{nativename|}}}|<span class="nickname">{{{alt_name|{{{nativename}}}}}}</span>}}
+
+| image1     = {{#invoke:InfoboxImage|InfoboxImage|image={{{logo|}}}|size={{{logosize|{{{logo_size|}}}}}}|sizedefault=100px|upright={{{logoupright|{{{logo_upright|}}}}}}|alt={{{logoalt|{{{logo_alt|}}}}}}|title={{{logotitle|{{{logo_title|}}}}}}|link={{{logolink|{{{logo_link|}}}}}}|border={{{logoborder|{{{logo_border|no}}}}}}|center={{{logocenter|{{{logo_center|yes}}}}}}}}
+| caption1   = {{{logo_caption|{{{caption1|}}}}}}
+
+| image2     = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{imagesize|{{{image_size|}}}}}}|maxsize=325px|upright={{{imageupright|{{{image_upright|}}}}}}|alt={{{alt|}}}|title={{{imagetitle|{{{image_title|}}}}}}|link={{{imagelink|{{{image_link|}}}}}}|border={{{imageborder|{{{image_border|yes}}}}}}|center={{{imagecenter|{{{image_center|yes}}}}}}}}
+| caption2   = {{{image_caption|{{{caption2|}}}}}}
+
+| label1     = Type
+| data1      = {{{type|}}}
+| class1     = note
+
+| label2     = Location
+| data2      = {{#if:{{{city|}}}{{{country|}}}|{{{city}}}, {{{country}}} }}
+| class2     = note
+
+| label3     = Coordinates
+| data3      = {{if empty|{{{coordinates|}}}|{{{coor|}}}}}
+
+| label4     = Founded
+| data4      = {{{founded|{{{foundation|}}}}}}
+
+| label5     = Closed
+| data5      = {{{closed|}}}
+
+| label6     = Owner
+| data6      = {{{owner|}}}
+| class6     = agent
+
+| label7     = Key&nbsp;people
+| data7      = {{{key_people|}}}
+
+| label8     = Currency
+| data8      = {{{currency|}}}
+
+| label9     = Commodities
+| data9      = {{{commodity|}}}
+| class9     = note
+
+| label10    = {{abbr|No.|Number}}&nbsp;of&nbsp;listings
+| data10     = {{{listings|}}}
+
+| label11    = [[Market capitalization|Market cap]]
+| data11     = {{{mcap|}}}
+| class11    = note
+
+| label12    = Volume
+| data12     = {{{volume|}}}
+
+| label13    = Indices
+| data13     = {{{indexes|}}}
+
+| label14    = Website
+| data14     = {{{homepage|}}}
+
+| data99     = {{{module|}}}
+
+| below      = {{{footnotes|}}}
+| belowstyle = text-align: left;
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|}}|preview=Page using [[Template:Infobox exchange]] with unknown parameter "_VALUE_"|showblankpositional=1| name | alt_name | nativename | logo | logosize | logo_size | logoupright | logo_upright | logoalt | logo_alt | logotitle | logo_title | logolink | logo_link | logoborder | logo_border | logocenter | logo_center | logo_caption | caption1 | image | imagesize | image_size | imageupright | image_upright | alt | imagetitle | image_title | imagelink | image_link | imageborder | image_border | imagecenter | image_center | image_caption | caption2 | type | city | country | coordinates | coor | foundation | founded | closed | closed | owner | key_people | currency | commodity | listings | mcap | volume | indexes | homepage | footnotes | module }}<noinclude>
+{{Documentation}}
+</noinclude>

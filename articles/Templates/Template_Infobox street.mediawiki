@@ -1,0 +1,179 @@
+{{Infobox
+| child           = {{{embed|}}}
+| bodyclass       = vcard
+| titleclass      = fn org street-address
+| title           = {{#if:{{{name|}}}|{{{name}}}|{{#ifeq:{{{embed|}}}|yes||{{PAGENAMEBASE}}}}}}
+
+| aboveclass      = adr
+| above           = {{{marker_image|}}}
+
+| subheader      = {{if empty|{{{alternate_name|}}}|{{{other_name|}}}}}
+| subheaderclass = nickname
+
+| image           = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|alt={{{image_alt|}}}}}
+| caption         = {{{caption|}}}
+
+| image2          = {{#if:{{{map_type|}}}
+ | {{#if:{{{coordinates|}}}|{{Location map|{{{map_type}}}
+  | coordinates = {{{coordinates|}}}
+  | width   = {{{map_size|}}}
+  | float   = center
+  | border  = infobox
+  | caption = {{{map_caption|Shown within {{#invoke:Location map|data|{{{map_type}}}|name}}}}}
+  }}}}
+ | {{#invoke:InfoboxImage|InfoboxImage|image={{if empty|{{{image_map|}}}|{{{map|}}}}}|size={{{map_size|}}}|sizedefault=frameless|alt={{{map_alt|}}}|{{{map_caption|}}}}}
+ }}
+| caption2        = {{#if:{{{map_type|}}}||{{{map_caption|}}}}}
+
+| image3 = {{#invoke:Infobox mapframe
+  | autoWithCaption
+  | onByDefault = {{#if:{{{map|}}}{{{image_map|}}}{{{map_type|}}}|no|yes}}
+  | mapframe-stroke-width = 1.5
+  | mapframe-type = landmark
+  | mapframe-length_km = {{{length_km|}}}
+  | mapframe-length_mi = {{{length_mi|}}}
+  | mapframe-caption = Interactive map of {{if empty|{{{name|}}}|{{PAGENAMEBASE}}}}
+}}
+
+| class1     = nickname
+| label1     = Native name
+| data1      = {{native name checker|{{{native_name|}}}}}
+
+| label2          = Former name{{pluralize from text|{{{former_names|}}}|likely=(s)|plural=s}}
+| data2           = {{{former_names|}}}
+| class2          = nickname
+
+| label3          = Part of
+| data3           = {{{part_of|}}}
+
+| label4          = Namesake
+| data4           = {{{namesake|}}}
+
+| label5          = Type
+| data5           = {{{type|}}}
+| class5          = category
+
+| label6          = Owner
+| data6           = {{{owner|}}}
+| class6          = agent
+
+| label7          = Maintained by
+| data7           = {{#if:{{{maint|}}}|{{#ifeq:{{{maint|}}}|none||{{{maint}}}}}}}
+
+| label8          = Length
+| data8           = {{if empty|{{{length|}}}|{{convinfobox|{{{length_mi|}}}|mi|{{{length_km|}}}|km}}|{{convinfobox|{{{length_m|}}}|m|{{{length_ft|}}}|ft}}}}{{#if:{{{length|}}}{{{length_mi|}}}{{{length_km|}}}{{{length_m|}}}{{{length_ft|}}}|{{{length_ref|}}}{{#if:{{{length_notes|}}}|<br/>{{{length_notes}}} }} }}
+
+| label9          = Width
+| data9           = {{{width|}}}
+
+| label10         = Area
+| data10          = {{if empty|{{{surface_area|}}}|{{{area|}}}}}
+
+|label11 = {{#ifeq:{{{country|}}}|AUS|[[Route number#Australia{{!}}Allocation]]|Component<br />highways}}
+|data11  = {{{allocation|}}}
+
+|label12= Tourist<br />routes
+|data12= {{{tourist|}}}
+
+|label13 = Restrictions
+|data13  = {{{restrictions|}}}
+
+<!-- LOCATION -->
+| label21         = Addresses
+| data21          = {{{addresses|}}}
+
+| label22         = Location
+| data22          = {{{location|}}}
+| class22         = locality
+
+| label23         = [[Municipal arrondissements of France|Arrondissement]]
+| data23          = {{{arrondissement|}}}
+
+| label24         = [[Quarter (urban subdivision)|Quarter]]
+| data24          = {{{quarter|}}}
+
+| label25         = {{if empty|{{{postal_code_type|}}}|Postal code}}
+| data25          = {{{postal_code|}}}
+| class25         = postal-code
+
+| label26         = Nearest {{if empty|{{{metro_system|}}}|metro}} station
+| data26          = {{{metro|}}}
+
+| label27         = Coordinates
+| data27          = {{#if:{{{coordinates|}}}|{{#invoke:Coordinates|coordinsert|{{{coordinates|}}}|type:landmark}} }}
+
+| label28         = {{if empty|{{{grid_name|}}}|Grid&nbsp;position}}
+|  data28         = {{{grid_position|}}}
+
+<!-- MAJOR JUNCTIONS -->
+| label41         = {{#if:{{{terminus_a|}}}|{{#if:{{{direction_a|}}}|{{{direction_a}}}&nbsp;end|From}}|}}
+| data41          = {{{terminus_a|}}}
+
+| label42         = Major<br/>junctions
+| data42         = {{{junction|}}}
+
+| label43         = {{#if:{{{terminus_b|}}}|{{#if:{{{direction_b|}}}|{{{direction_b}}}&nbsp;end|To}}|}}
+| data43          = {{{terminus_b|}}}
+
+<!-- ADJACENT -->
+| label51         = North
+| data51          = {{{north|}}}
+
+| label52         = East
+| data52          = {{{east|}}}
+
+| label53         = South
+| data53          = {{{south|}}}
+
+| label54         = West
+| data54          = {{{west|}}}
+
+<!-- CONSTRUCTION -->
+| header60        = {{#if:{{{commissioning_date|}}}{{{construction_start_date|}}}{{{completion_date|}}}{{{inauguration_date|}}}{{{demolition_date|}}}{{{main_contractor|}}}{{{cost|}}}{{{references|}}}|Construction}}
+
+| label61         = Commissioned
+| data61          = {{{commissioning_date|}}}
+
+| label62         = Construction start
+| data62          = {{{construction_start_date|}}}
+
+| label63         = Completion
+| data63          = {{{completion_date|}}}
+
+| label64         = {{if empty|{{{inauguration_label|}}}|Inauguration}}
+| data64          = {{{inauguration_date|}}}
+
+| label65         = Demolished
+| data65          = {{{demolition_date|}}}
+
+<!-- OTHER -->
+| header70        = {{#if:{{{known_for|}}}{{{status|}}}{{{designer|}}}{{{website|}}}|Other}}
+
+| label71         = Designer
+| data71          = {{{designer|}}}
+
+| label72         = Known for
+| data72          = {{{known_for|}}}
+
+| label73         = Status
+| data73          = {{{status|}}}
+
+| label74         = Website
+| data74          = {{{website|}}}
+
+| rowstyle98      = width:100%;  border-collapse:collapse
+| data98          = {{#if:{{{browse|}}}|{{#invoke:Road data/browsetable|browsetable|{{{browse}}}}}}}
+
+<!-- EMBEDDED -->
+| data99          = {{{embedded|}}}
+
+}}{{#if:{{{arrondissement|}}}{{{quarter|}}}|[[Category:Pages using infobox street with Paris-specific parameters]]
+}}{{#ifeq:{{if empty|{{{dot_map_base_alt|}}}|¶}}{{if empty|{{{dot_map_marker|}}}|¶}}{{if empty|{{{dot_map_marker_size|}}}|¶}}{{if empty|{{{dot_mapsize|}}}|¶}}{{if empty|{{{dot_x|}}}|¶}}{{if empty|{{{dot_y|}}}|¶}}{{if empty|{{{image_dot_map|}}}|¶}}|¶¶¶¶¶¶¶||[[Category:Pages using infobox street with unknown parameters|¶]]}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox street with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox street]] with unknown parameter "_VALUE_"|ignoreblank=y|mapframe_args=y| addresses | allocation | alternate_name | area | arrondissement | browse | caption | commissioning_date | completion_date | construction_start_date | coordinates | cost | country | demolition_date | designer | direction_a | direction_b | dot_map_base_alt | dot_map_marker | dot_map_marker_size | dot_mapsize | dot_x | dot_y | east | embed | embedded | former_names | grid_name | grid_position | image | image_alt | image_dot_map | image_map | image_size | inauguration_date | inauguration_label | junction | known_for | length | length_ft | length_km | length_m | length_mi | length_notes | length_ref | location | main_contractor | maint | map | map_alt | map_caption | map_size | map_type | marker_image | metro | metro_system | name | namesake | native_name | north | other_name | owner | part_of | postal_code | postal_code_type | quarter | references | restrictions | south | status | surface_area | terminus_a | terminus_b | tourist | type | website | west | width }}{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox street]]
+| cat = {{main other|Category:Pages using infobox street with conflicting parameters}}
+| alternate_name; other_name 
+| image_map; map 
+| surface_area; area 
+}}<noinclude>
+{{documentation}}
+</noinclude>

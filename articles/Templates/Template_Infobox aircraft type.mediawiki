@@ -1,91 +1,60 @@
-<noinclude>{{Being deleted|2023 January 22|Template:Infobox aircraft begin|merge=Template:Infobox aircraft}}</noinclude><includeonly>
-{{#if:{{{subtemplate|<noinclude>-</noinclude>}}}|
-{{!}} colspan="2" style="text-align: center;" {{!}} {{{subtemplate}}}
-{{!}}-
-}}
-! Role
-{{!}} {{{type}}}<!-- Put short description here instead of at the top to avoid table syntax errors -->{{main other|{{short description|Type of aircraft|noreplace}}}}<!--End short description-->
-{{!}}-
-{{#if:{{{national origin|<noinclude>-</noinclude>}}}|
-! {{nowrap|National origin}} 
-{{!}} {{{national origin}}}
-{{!}}-
-}}
-{{#if:{{{manufacturer|<noinclude>-</noinclude>}}}|
-! Manufacturer{{#if:{{{manufacturers|}}}|s}}
-{{!}} {{{manufacturers|{{{manufacturer}}}}}}
-{{!}}-
-}}
-{{#if:{{{design group|<noinclude>-</noinclude>}}}|
-! Design group
-{{!}} {{{design group}}}
-{{!}}-
-}}
-{{#if:{{{designer|<noinclude>-</noinclude>}}}|
-! Designer
-{{!}} {{{designer}}}
-{{!}}-
-}}
-{{#if:{{{builder|<noinclude>-</noinclude>}}}|
-! Built by
-{{!}} {{{builder}}}
-{{!}}-
-}}
-{{#if:{{{first flight|<noinclude>-</noinclude>}}}|
-! First flight
-{{!}} {{{first flight}}}
-{{!}}-
-}}
-{{#if:{{{introduction|<noinclude>-</noinclude>}}}|
-! Introduction
-{{!}} {{{introduction}}}
-{{!}}-
-}}
-{{#if:{{{introduced|<noinclude>-</noinclude>}}}|
-! Introduction
-{{!}} {{{introduced}}}
-{{!}}-
-}}
-{{#if:{{{retired|<noinclude>-</noinclude>}}}|
-! Retired
-{{!}} {{{retired}}}
-{{!}}-
-}}
-{{#if:{{{status|<noinclude>-</noinclude>}}}|
-! Status
-{{!}} {{{status}}}
-{{!}}-
-}}
-{{#if:{{{primary user|<noinclude>-</noinclude>}}}|
-! Primary&nbsp;user{{#if: {{{more users|}}} |s}}
-{{!}} {{{primary user}}}{{#if:{{{more users|<noinclude>-</noinclude>}}}|
-<br />{{{more users}}} }}
-{{!}}-
-}}
-{{#if:{{{produced|<noinclude>-</noinclude>}}}|
-! Produced
-{{!}} {{{produced}}}
-{{!}}-
-}}
-{{#if:{{{number built|<noinclude>-</noinclude>}}}|
-! {{nowrap|Number built}}
-{{!}} {{{number built}}}
-{{!}}-
-}}
-{{#if:{{{developed from|<noinclude>-</noinclude>}}}|
-! {{nowrap|Developed from}}
-{{!}} {{{developed from}}}
-{{!}}-
-}}
-{{#if:{{{variants with their own articles|<noinclude>-</noinclude>}}}|
-! Variants
-{{!}} {{{variants with their own articles}}}
-{{!}}-
-}}
-{{#if:{{{developed into|<noinclude>-</noinclude>}}}|
-! {{nowrap|Developed into}}
-{{!}} {{{developed into}}}
-{{!}}-
-}}</includeonly><noinclude>
-{{Documentation}}
-</noinclude>
+{{Infobox
+| bodyclass = ib-aircraft
+| title = {{#if:{{{name|}}} | {{{name}}} | <includeonly>{{PAGENAMEBASE}}</includeonly> }}
+| image = {{#invoke:InfoboxImage | InfoboxImage | image={{{image|{{{image1|}}}}}} | size={{{image_size|}}} | sizedefault=frameless | alt={{{image_alt|{{{alt|}}}}}} }}
+| caption = {{{caption|{{{image_caption|}}}}}}
+
+| label1  = Role
+|  data1  = {{{type|}}}
+
+| label2  = National origin
+|  data2  = {{{national origin|{{{national_origin|}}}}}}
+
+| label3  = Manufacturer
+|  data3  = {{{manufacturers|{{{manufacturer|}}}}}}
+
+| label4  = Design group
+|  data4  = {{{design group|{{{design_group|}}}}}}
+
+| label5  = Designer
+|  data5  = {{{designer|}}}
+
+| label6  = Built by
+|  data6  = {{{builder|}}}
+
+| label7  = First flight
+|  data7  = {{{first flight|{{{first_flight|}}}}}}
+
+| label8  = Introduction
+|  data8  = {{{introduction|{{{introduced|}}}}}}
+
+| label9  = Retired
+|  data9  = {{{retired|}}}
+
+| label10 = Status
+|  data10 = {{{status|}}}
+
+| label11 = Primary users
+|  data11 = {{{primary user|{{{primary_users|}}}}}}{{#if:{{{more users|}}}{{{more_users|}}}|<br />{{{more users|{{{more_users|}}}}}}}}
+
+| label12 = Produced
+|  data12 = {{{produced|}}}
+
+| label13 = Number built
+|  data13 = {{{number built|{{{number_built|}}}}}}
+
+| label14 = Program cost
+|  data14 = {{{program cost|{{{program_cost|}}}}}}
+
+| label15 = Unit cost
+|  data15 = {{{unit cost|{{{unit_cost|}}}}}}
+
+| label16 = Developed from
+|  data16 = {{{developed from|{{{developed_from|}}}}}}
+
+| label17 = Variants
+|  data17 = {{{variants with their own articles|{{{variants|}}}}}}
+
+| label18 = Developed into
+|  data18 = {{{developed into|{{{developed_into|}}}}}}
+}}<noinclude>{{Documentation}}</noinclude>

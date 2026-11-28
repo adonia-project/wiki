@@ -1,0 +1,92 @@
+{{Infobox
+| above = {{if empty|{{{court_name|}}}|<includeonly>{{PAGENAME}}</includeonly>}}
+
+| abovestyle = background-color: #Ededed; color:inherit;
+
+| subheader = {{{native_name|}}}
+| imagestyle = padding-bottom:0.4em; border-bottom:solid 1px #aaa;
+| image = {{#invoke:InfoboxImage|InfoboxImage |image={{if empty|{{{image|}}} }}|size={{{imagesize|}}} |upright={{if empty|{{{image_upright|}}}|1}} |alt={{{alt|}}}}}
+| caption = {{{caption|}}}
+| image2 = {{#invoke:InfoboxImage|InfoboxImage |image={{if empty|{{{image2|}}}}}|size={{{imagesize2|}}} |upright={{if empty|{{{image_upright2|}}}|1}} |alt={{{alt2|}}}}}
+| caption2 = {{{caption2|}}}
+
+| image3     = {{#invoke:Infobox mapframe
+  | autoWithCaption
+  | onByDefault = {{#if:{{{map|}}}{{{map_image|}}}|no|yes}}
+  | mapframe-zoom = 13
+  | mapframe-frame-width = 250
+  | mapframe-caption = Interactive map of {{if empty|{{{court_name|}}}|{{PAGENAME}}}}
+}}
+
+|  data1 = {{#if:{{{coordinates|}}}
+ |{{#invoke:Coordinates|coordinsert|{{{coordinates}}}|type:landmark|{{#if:{{{country|}}}|region:{{Country abbreviation|{{{country}}}}}}}}} |}}
+
+| headerstyle = background-color: #Ededed; color:inherit;
+| label2 = Established
+| data2 = {{{established|}}}
+| label3 = Dissolved
+| data3 = {{{dissolved|}}}
+| label4 = Jurisdiction
+| data4 = {{{jurisdiction|}}}
+| label5 = Location
+| data5 = {{{location|}}}
+| label6 = [[Geographic coordinate system|Coordinates]]
+| data6 = {{{coordinates|}}}
+| label7 = Motto
+| data7 = {{{motto|}}}
+| label8 = Composition method
+| data8 = {{{type|}}}
+| label9 = {{engvar |defaultWord=Authorised |defaultLang=en-UK |en-US=Authorized |en-PH=Authorized |en-CA=Authorized |engvar={{{engvar|{{{jurisdiction|}}}}}}}} by
+| data9 = {{{authority|}}}
+| label10 = [[Appellate court|Appeals to]]
+| data10 = {{{appealsto|{{{appeals|}}}}}}
+| label11 = {{nowrap|[[Appeal|Appeals from]]}}
+| data11 = {{{appealsfrom|}}}
+| label12 = Judge term length
+| data12 = {{{terms|}}}
+| label13 = Number of positions
+| data13 = {{{positions|}}}
+| label14 = Annual budget
+| data14 = {{{budget|}}}
+| label15 = Language
+| data15 = {{{language|}}}
+| label16 = Type of tribunal
+| data16 = {{{tribunal-type|}}}
+| label17 = Website
+| data17 = {{{website|}}} 
+
+| header18 = {{{chiefjudgetitle|}}}
+| label19 = Currently
+| data19 = {{{chiefjudgename|}}}
+| label20 = Since
+| data20 = {{{termstart|}}}
+| label21 = Lead position ends
+| data21 = {{{termend|}}}
+| label22 = Jurist term ends
+| data22 = {{{termend2|}}}
+
+| header23 = {{{chiefjudgetitle2|}}}
+| label24 = Currently
+| data24 = {{{chiefjudgename2|}}}
+| label25 = Since
+| data25 = {{{termstart2|}}}
+| label26 = Lead position ends
+| data26 = {{{termend3|}}}
+| label27 = Jurist term ends
+| data27 = {{{termend4|}}}
+
+| header28 = {{{chiefjudgetitle3|}}}
+| label29 = Currently
+| data29 = {{{chiefjudgename3|}}}
+| label30 = Since
+| data30 = {{{termstart3|}}}
+| label31 = Lead position ends
+| data31 = {{{termend5|}}}
+| label32 = Jurist term ends
+| data32 = {{{termend6|}}}
+| header33 = {{#if:{{{division_map|}}}|Division map}}
+| data34  = {{#invoke:InfoboxImage|InfoboxImage|image={{{division_map|}}}|size={{{division_map_size|}}}|alt={{{division_map_alt|}}}}}
+| data35 = {{#if:{{{division_map|}}}|{{{division_caption|}}}}}
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox court with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox court]] with unknown parameter "_VALUE_"|ignoreblank=y|mapframe_args=y| alt | alt2 | appeals | appealsfrom | appealsto | authority | budget | caption | caption2 | chiefjudgename | chiefjudgename2 | chiefjudgename3 | chiefjudgetitle | chiefjudgetitle2 | chiefjudgetitle3 | coordinates | country | court_name | dissolved | division_caption | division_map | division_map_alt | division_map_size | engvar | established | image | image_upright | image_upright2 | image2 | imagesize | imagesize2 | jurisdiction | language | location | map | map_image | motto | native_name | positions | termend | termend2 | termend3 | termend4 | termend5 | termend6 | terms | termstart | termstart2 | termstart3 | tribunal-type | type | website }}<noinclude>
+{{Documentation}}<!-- Add categories to the /doc subpage, interwikis to Wikidata, not here -->
+</noinclude>

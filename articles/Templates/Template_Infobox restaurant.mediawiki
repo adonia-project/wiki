@@ -1,0 +1,113 @@
+{{#if:{{Has short description}} |<!--Do nothing--> |{{main other|{{#invoke:Type in location|main|Restaurant|{{comma separated entries
+ |1= {{{city|}}}
+ |2= {{{county|}}}
+ |3= {{{state|}}}
+ |4= {{{country|}}}
+}}}}}}}}{{Infobox
+| child = {{#ifeq:{{{embed|}}}|yes|yes}}
+| title = {{{title|}}}
+| autoheaders = yes
+| bodyclass   = vcard
+| aboveclass  = fn org
+| above       = {{if empty|{{{name|}}}|{{PAGENAMEBASE}}}}
+| image       = {{#invoke:InfoboxImage|InfoboxImage|image={{{logo|}}}|size={{{logo_width|}}}|sizedefault=250px|maxsize=325px|alt={{{logo_alt|}}}}}
+| image2      = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_width|}}}|sizedefault=250px|maxsize=325px|alt={{{image_alt|}}}}}
+| caption2    = {{{image_caption|}}}
+
+| image3     = {{#invoke:Infobox mapframe
+  | autoWithCaption
+  | onByDefault = {{#if:{{both|{{{pushpin_map|}}}|{{{coordinates|}}}}}|no|yes}}
+  | mapframe-frame-width = 250
+  | mapframe-marker = restaurant
+  | mapframe-caption = Interactive map of {{if empty|{{{name|}}}|{{PAGENAMEBASE}}}}
+}}
+
+| rowclass1 = mergedtoprow
+| data1    = {{#if:{{both|{{{pushpin_map|}}}|{{{coordinates|}}}}}|{{Location map|{{{pushpin_map|}}}
+ |alt     = {{{map_alt|}}}
+ |coordinates = {{{coordinates|}}}
+ |float   = center
+ |label   = 
+ |border  = infobox
+ |caption = {{#if:{{{map_caption|}}}|{{{map_caption}}}|Location within {{#invoke:Location map|data|{{{pushpin_map}}}|name}} }}
+ |width   = {{if empty|{{{map_size|}}}|225}}
+}}}}
+
+| header2  = <span class="category">Restaurant</span> information
+
+| label3   = Established
+| data3    = {{{established|}}}
+
+| label4   = Closed
+| data4    = {{{closed|}}}
+
+| class5   = agent
+| label5   = Owner{{Pluralize from text|{{{current_owner|}}}|likely=(s)|plural=s|br_plural=1}}
+| data5    = {{{current_owner|}}}
+
+| label6   = {{Longitem|Previous owner{{Pluralize from text|{{{previous_owner|}}}|likely=(s)|plural=s|br_plural=1}}}}
+| data6    = {{{previous_owner|}}}
+
+| class7   = agent
+| label7   = Manager{{Pluralize from text|{{{manager|}}}|likely=(s)|plural=s |br_plural=1}}
+| data7    = {{{manager|}}}
+
+| class8   = agent
+| label8   = Head&nbsp;chef
+| data8    = {{{head_chef|}}}
+
+| class9   = agent
+| label9   = Chef
+| data9    = {{{chef|}}}
+
+| class10  = agent
+| label10  = {{nowrap|[[Pastry chef]]}}
+| data10   = {{{pastry_chef|}}}
+
+| class11  = category
+| label11  = Food&nbsp;type
+| data11   = {{{food_type|}}}
+
+| class12  = category
+| label12  = Dress&nbsp;code
+| data12   = {{{dress_code|}}}
+
+| label13  = Rating
+| data13   = {{{rating|}}}
+
+| label14  = Location
+| data14   = {{Csv
+ |{{{street_address|}}}
+ |{{{city|}}}
+ |{{{county|}}}
+ |{{{state|}}}
+ |{{{province|}}}
+ |{{if empty|{{{postcode|}}}|{{{zip|}}}|{{{postalcode|}}}}}
+ |{{{country|}}}
+}}
+
+| label15  = Coordinates
+| data15   = {{#if:{{{coordinates|}}}|{{#invoke:Coordinates|coordinsert|{{{coordinates}}}|type:landmark|{{#if:{{{country|}}}|region:{{Country abbreviation|{{{country}}}}}}}}}}} 
+
+| label16  = {{Longitem|Seating capacity}}
+| data16   = {{{seating_capacity|}}}
+
+| label17  = Reservations
+| data17   = {{{reservations|}}}
+
+| label18  = {{Longitem|Other locations}}
+| data18   = {{{other_locations|}}}
+
+| label19  = {{Longitem|{{if empty|{{{other_label|}}}|Other information}}}}
+| data19   = {{{other_information|}}}
+
+| label20  = Website
+| data20   = {{{website|}}}
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox restaurant with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox restaurant]] with unknown parameter "_VALUE_"|ignoreblank=y|mapframe_args=y| chef | city | closed | coordinates | country | county | current_owner | dress_code | embed | established | food_type | head_chef | image | image_alt | image_caption | image_width | logo | logo_alt | logo_width | manager | map_alt | map_caption | map_size | name | other_information | other_label | other_locations | pastry_chef | postalcode | postcode | previous_owner | province | pushpin_map | rating | reservations | seating_capacity | state | street_address | title | website | zip }}{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox restaurant]]
+| cat = {{main other|Category:Pages using infobox restaurant with conflicting parameters}}
+| postcode; zip; postalcode 
+}}<noinclude>
+{{Documentation}}
+<!-- Add categories to the /doc subpage and interwikis in Wikidata, not here! -->
+</noinclude>

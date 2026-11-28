@@ -1,0 +1,43 @@
+{{Infobox
+| bodyclass      = vcard
+
+| title          = {{{name|}}}
+| titleclass     = fn n org
+
+| image1         = {{#invoke:InfoboxImage|InfoboxImage|image={{{logo|}}}|upright={{{logo_upright|1}}}|alt=Logo}}
+| imagerowclass1 = logo
+
+| image2         = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|upright={{{image_upright|1}}}|alt={{{alt|}}}}}
+| caption2       = {{{caption|}}}
+| imagerowclass2 = image
+
+| label1         = Foundation
+| data1          = {{{foundation|}}}
+| label2         = Base level
+| data2          = {{{base level|}}}
+| label3         = Operator
+| data3          = {{{operator|}}}
+| label4         = [[Stock exchange|Exchanges]]
+| data4          = {{{exchanges|}}}
+| label5         = Trading symbol
+| data5          = {{{symbol|}}}
+| label6         = Constituents
+| data6          = {{{constituents|}}}
+| label7         = Type
+| data7          = {{{cap_level|}}}
+| label8         = [[Market capitalization|Market cap]]
+| data8          = {{{mcap|}}}
+| label9         = Weighting method
+| data9          = {{{weighting|}}}
+| label10         = Related indices
+| data10          = {{{related|}}}
+| label11         = Website
+| data11          = {{{homepage|}}}
+| label12         = [[International_Securities_Identification_Number|ISIN]]
+| data12          = {{{isin|}}}
+| label13         = [[Reuters_Instrument_Code|Reuters]]
+| data13          = {{{reuters|}}}
+| label14         = [[Bloomberg_L.P.|Bloomberg]]
+| data14          = {{{bloomberg|}}}
+}}<noinclude>
+{{Documentation}}</noinclude>

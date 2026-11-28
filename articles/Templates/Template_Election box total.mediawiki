@@ -1,0 +1,13 @@
+<noinclude><!-- Election box total (adapted for TALOD)
+     -->{{Election box begin}}
+</noinclude>|-
+| colspan="3" style="background-color:#F9F9F9; text-align:right;" | '''Total votes'''
+| style="background-color:#F9F9F9; text-align:right;" | {{{votes}}}
+| style="background-color:#F9F9F9; text-align:right;" | {{{percentage}}}
+| style="background-color:#F9F9F9;" |
+|-
+<noinclude>
+{{Election box end}}
+{{documentation}}
+[[Category:Election templates|Election box total]]
+</noinclude>

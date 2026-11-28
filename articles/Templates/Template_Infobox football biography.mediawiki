@@ -1,0 +1,586 @@
+{{#invoke:Infobox3cols|infoboxTemplate
+| child       = {{Yesno|{{if empty|{{{embed|}}}|no}}}}
+| bodyclass   = vcard
+| bodystyle   = line-height: 1.2em; max-width: 420px !important;
+
+| title       = {{#ifeq:{{Yesno|{{if empty|{{{embed|}}}|no}}}}|yes|{{#if:{{{header-color|}}}|<hr style="color: #202122;background-color: {{if empty|{{{header-color|}}}|transparent}}; height: 3px;" />|}}<div style="text-align: center;">{{if empty|{{{embed-header|}}}|Association football career}}</div>|{{if empty|{{{name|}}}|{{PAGENAMEBASE}}}} }}
+| titleclass  = fn
+| titlestyle  = line-height: 1.2em; {{#ifeq:{{Yesno|{{if empty|{{{embed|}}}|no}}}}|yes||font-size: 125%}}
+
+| image       = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|upright={{{upright|}}}|alt={{{alt|}}}|suppressplaceholder=yes}}
+| caption     = {{{caption|}}}
+| captionstyle= padding:0.2em 0 0 0;
+
+| headerstyle = color: #202122;background-color: {{#ifeq:{{Yesno|{{if empty|{{{embed|}}}|no}}}}|yes|{{if empty|{{{header-color|}}}|transparent}}|#b0c4de}}; line-height: 1.5em
+| labelstyle  = white-space: nowrap; vertical-align: baseline; text-align: left
+| datastyle   = white-space: nowrap; vertical-align: baseline;
+| datastylea  = white-space: nowrap; vertical-align: baseline;
+| datastyleb  = white-space: nowrap; vertical-align: baseline; text-align: right
+| datastylec  = white-space: nowrap; vertical-align: baseline; text-align: right
+
+| header1     = {{#ifeq:{{Yesno|{{if empty|{{{embed|}}}|no}}}}|yes||{{#if:{{{full_name|}}}{{{fullname|}}}{{{birth_name|}}}{{{birth_date|}}}{{{birth_place|}}}{{{death_date|}}}{{{death_place|}}}{{{height|}}}{{{position|}}}|Personal information}} }}
+
+| label2      = Full name
+| data2       = {{if empty|{{{full_name|}}}|{{{fullname|}}}}}
+|extracellstyles=2,3,4,5,6,7,8,9,11=white-space: normal;
+| class2      = nickname
+| label3      = Birth name
+| data3       = {{{birth_name|}}}
+| class3      = nickname
+| label4      = Date of birth
+| data4       = {{#invoke:person date|birth}}
+| label5      = Place of birth
+| data5       = {{{birth_place|}}}
+| class5      = birthplace
+| label6      = Date of death
+| data6       = {{#invoke:person date|death}}
+| label7      = Place of death
+| class7      = deathplace
+| data7       = {{{death_place|}}}
+| label8      = Height
+| data8       = {{#if:{{{height|}}} | {{#invoke:person height|main|{{{height|}}}|enforce=m|ri=cmin}} }}
+| label9      = Position{{pluralize from text|{{#invoke:Footballer positions|main|{{{position|}}}}}|likely=(s)|plural=s}}
+| class9      = role
+| data9       = {{#if:{{{position|}}}|{{#invoke:Footballer positions|main|{{{position}}}}}}}
+
+| header10    = {{#if:{{#switch:{{lc:{{{currentclub|}}}}}|n/a|[[n/a]]|na|none|no|unknown|-|–|—|―|free agent|[[free agent]]|unattached|?|retired=|{{{currentclub|}}}}}|Team information}}
+
+| label11     = {{Longitem|Current team}}
+| class11     = org
+| data11      = {{#switch:{{lc:{{{currentclub|}}}}}|n/a|[[n/a]]|na|none|no|unknown|-|–|—|―|free agent|[[free agent]]|unattached|?|retired=|{{{currentclub|}}}}}
+| label12     = Number
+| data12      = {{#if:{{#switch:{{lc:{{{currentclub|}}}}}|n/a|[[n/a]]|na|none|no|unknown|-|–|—|―|free agent|[[free agent]]|unattached|?|retired=|{{{currentclub|}}}}}|{{#switch:{{lc:{{{clubnumber|}}}}}|n/a|na|none|no|tbd|tbc|tba|unknown|-|–|—|―|?=|{{{clubnumber|}}}}}}}
+
+| header13    = {{#if:{{{youthclubs1|}}}|Youth career}}
+
+| label14     = {{#if:{{{clubs1|}}}{{{nationalteam1|}}}{{{college1|}}}||{{#if:{{{youthclubs1|}}}|Years}} }}
+| data14      = {{#if:{{{clubs1|}}}{{{nationalteam1|}}}{{{college1|}}}||{{#if:{{{youthclubs1|}}}|'''Team'''}} }}
+
+| label15     = {{#if:{{{youthclubs1|}}}|<span style="font-weight:normal">{{{youthyears1|}}}</span>}}
+| data15      = {{{youthclubs1|}}}
+| label16     = {{#if:{{{youthclubs2|}}}|<span style="font-weight:normal">{{{youthyears2|}}}</span>}}
+| data16      = {{{youthclubs2|}}}
+| label17     = {{#if:{{{youthclubs3|}}}|<span style="font-weight:normal">{{{youthyears3|}}}</span>}}
+| data17      = {{{youthclubs3|}}}
+| label18     = {{#if:{{{youthclubs4|}}}|<span style="font-weight:normal">{{{youthyears4|}}}</span>}}
+| data18      = {{{youthclubs4|}}}
+| label19     = {{#if:{{{youthclubs5|}}}|<span style="font-weight:normal">{{{youthyears5|}}}</span>}}
+| data19      = {{{youthclubs5|}}}
+| label20     = {{#if:{{{youthclubs6|}}}|<span style="font-weight:normal">{{{youthyears6|}}}</span>}}
+| data20      = {{{youthclubs6|}}}
+| label21     = {{#if:{{{youthclubs7|}}}|<span style="font-weight:normal">{{{youthyears7|}}}</span>}}
+| data21      = {{{youthclubs7|}}}
+| label22     = {{#if:{{{youthclubs8|}}}|<span style="font-weight:normal">{{{youthyears8|}}}</span>}}
+| data22      = {{{youthclubs8|}}}
+| label23     = {{#if:{{{youthclubs9|}}}|<span style="font-weight:normal">{{{youthyears9|}}}</span>}}
+| data23      = {{{youthclubs9|}}}
+| label24     = {{#if:{{{youthclubs10|}}}|<span style="font-weight:normal">{{{youthyears10|}}}</span>}}
+| data24      = {{{youthclubs10|}}}
+| label25     = {{#if:{{{youthclubs11|}}}|<span style="font-weight:normal">{{{youthyears11|}}}</span>}}
+| data25      = {{{youthclubs11|}}}
+| label26     = {{#if:{{{youthclubs12|}}}|<span style="font-weight:normal">{{{youthyears12|}}}</span>}}
+| data26      = {{{youthclubs12|}}}
+
+| header27    = {{#if:{{{college1|}}}|College career}}
+
+| label28     = {{#if:{{{college1|}}}|Years}}
+| data28a     = '''Team'''
+| data28b     = '''{{abbr|Apps|College appearances}}'''
+| data28c     = '''({{abbr|Gls|College goals}})'''
+
+| label29     = {{#if:{{{college1|}}}|<span style="font-weight:normal">{{{collegeyears1|}}}</span>}}
+| data29a     = {{{college1|}}}
+| data29b     = {{{collegecaps1|}}}
+| data29c     = {{#if:{{{collegegoals1|}}}|({{{collegegoals1}}})}}
+| label30     = {{#if:{{{college2|}}}|<span style="font-weight:normal">{{{collegeyears2|}}}</span>}}
+| data30a     = {{{college2|}}}
+| data30b     = {{{collegecaps2|}}}
+| data30c     = {{#if:{{{collegegoals2|}}}|({{{collegegoals2}}})}}
+| label31     = {{#if:{{{college3|}}}|<span style="font-weight:normal">{{{collegeyears3|}}}</span>}}
+| data31a     = {{{college3|}}}
+| data31b     = {{{collegecaps3|}}}
+| data31c     = {{#if:{{{collegegoals3|}}}|({{{collegegoals3}}})}}
+| label32     = {{#if:{{{college4|}}}|<span style="font-weight:normal">{{{collegeyears4|}}}</span>}}
+| data32a     = {{{college4|}}}
+| data32b     = {{{collegecaps4|}}}
+| data32c     = {{#if:{{{collegegoals4|}}}|({{{collegegoals4}}})}}
+
+| header33    = {{#if:{{{clubs1|}}}|Senior career*}}
+
+| label34     = {{#if:{{{clubs1|}}}|Years}}
+| data34a     = '''Team'''
+| data34b     = '''{{abbr|Apps|League appearances}}'''
+| data34c     = '''({{abbr|Gls|League goals}})'''
+
+| label35     = {{#if:{{{clubs1|}}}|<span style="font-weight:normal">{{{years1|}}}</span>}}
+| data35a     = {{{clubs1|}}}
+| data35b     = {{{caps1|}}}
+| data35c     = {{#if:{{{goals1|}}}|({{{goals1}}})}}
+| label36     = {{#if:{{{clubs2|}}}|<span style="font-weight:normal">{{{years2|}}}</span>}}
+| data36a     = {{{clubs2|}}}
+| data36b     = {{{caps2|}}}
+| data36c     = {{#if:{{{goals2|}}}|({{{goals2}}})}}
+| label37     = {{#if:{{{clubs3|}}}|<span style="font-weight:normal">{{{years3|}}}</span>}}
+| data37a     = {{{clubs3|}}}
+| data37b     = {{{caps3|}}}
+| data37c     = {{#if:{{{goals3|}}}|({{{goals3}}})}}
+| label38     = {{#if:{{{clubs4|}}}|<span style="font-weight:normal">{{{years4|}}}</span>}}
+| data38a     = {{{clubs4|}}}
+| data38b     = {{{caps4|}}}
+| data38c     = {{#if:{{{goals4|}}}|({{{goals4}}})}}
+| label39     = {{#if:{{{clubs5|}}}|<span style="font-weight:normal">{{{years5|}}}</span>}}
+| data39a     = {{{clubs5|}}}
+| data39b     = {{{caps5|}}}
+| data39c     = {{#if:{{{goals5|}}}|({{{goals5}}})}}
+| label40     = {{#if:{{{clubs6|}}}|<span style="font-weight:normal">{{{years6|}}}</span>}}
+| data40a     = {{{clubs6|}}}
+| data40b     = {{{caps6|}}}
+| data40c     = {{#if:{{{goals6|}}}|({{{goals6}}})}}
+| label41     = {{#if:{{{clubs7|}}}|<span style="font-weight:normal">{{{years7|}}}</span>}}
+| data41a     = {{{clubs7|}}}
+| data41b     = {{{caps7|}}}
+| data41c     = {{#if:{{{goals7|}}}|({{{goals7}}})}}
+| label42     = {{#if:{{{clubs8|}}}|<span style="font-weight:normal">{{{years8|}}}</span>}}
+| data42a     = {{{clubs8|}}}
+| data42b     = {{{caps8|}}}
+| data42c     = {{#if:{{{goals8|}}}|({{{goals8}}})}}
+| label43     = {{#if:{{{clubs9|}}}|<span style="font-weight:normal">{{{years9|}}}</span>}}
+| data43a     = {{{clubs9|}}}
+| data43b     = {{{caps9|}}}
+| data43c     = {{#if:{{{goals9|}}}|({{{goals9}}})}}
+| label44     = {{#if:{{{clubs10|}}}|<span style="font-weight:normal">{{{years10|}}}</span>}}
+| data44a     = {{{clubs10|}}}
+| data44b     = {{{caps10|}}}
+| data44c     = {{#if:{{{goals10|}}}|({{{goals10}}})}}
+| label45     = {{#if:{{{clubs11|}}}|<span style="font-weight:normal">{{{years11|}}}</span>}}
+| data45a     = {{{clubs11|}}}
+| data45b     = {{{caps11|}}}
+| data45c     = {{#if:{{{goals11|}}}|({{{goals11}}})}}
+| label46     = {{#if:{{{clubs12|}}}|<span style="font-weight:normal">{{{years12|}}}</span>}}
+| data46a     = {{{clubs12|}}}
+| data46b     = {{{caps12|}}}
+| data46c     = {{#if:{{{goals12|}}}|({{{goals12}}})}}
+| label47     = {{#if:{{{clubs13|}}}|<span style="font-weight:normal">{{{years13|}}}</span>}}
+| data47a     = {{{clubs13|}}}
+| data47b     = {{{caps13|}}}
+| data47c     = {{#if:{{{goals13|}}}|({{{goals13}}})}}
+| label48     = {{#if:{{{clubs14|}}}|<span style="font-weight:normal">{{{years14|}}}</span>}}
+| data48a     = {{{clubs14|}}}
+| data48b     = {{{caps14|}}}
+| data48c     = {{#if:{{{goals14|}}}|({{{goals14}}})}}
+| label49     = {{#if:{{{clubs15|}}}|<span style="font-weight:normal">{{{years15|}}}</span>}}
+| data49a     = {{{clubs15|}}}
+| data49b     = {{{caps15|}}}
+| data49c     = {{#if:{{{goals15|}}}|({{{goals15}}})}}
+| label50     = {{#if:{{{clubs16|}}}|<span style="font-weight:normal">{{{years16|}}}</span>}}
+| data50a     = {{{clubs16|}}}
+| data50b     = {{{caps16|}}}
+| data50c     = {{#if:{{{goals16|}}}|({{{goals16}}})}}
+| label51     = {{#if:{{{clubs17|}}}|<span style="font-weight:normal">{{{years17|}}}</span>}}
+| data51a     = {{{clubs17|}}}
+| data51b     = {{{caps17|}}}
+| data51c     = {{#if:{{{goals17|}}}|({{{goals17}}})}}
+| label52     = {{#if:{{{clubs18|}}}|<span style="font-weight:normal">{{{years18|}}}</span>}}
+| data52a     = {{{clubs18|}}}
+| data52b     = {{{caps18|}}}
+| data52c     = {{#if:{{{goals18|}}}|({{{goals18}}})}}
+| label53     = {{#if:{{{clubs19|}}}|<span style="font-weight:normal">{{{years19|}}}</span>}}
+| data53a     = {{{clubs19|}}}
+| data53b     = {{{caps19|}}}
+| data53c     = {{#if:{{{goals19|}}}|({{{goals19}}})}}
+| label54     = {{#if:{{{clubs20|}}}|<span style="font-weight:normal">{{{years20|}}}</span>}}
+| data54a     = {{{clubs20|}}}
+| data54b     = {{{caps20|}}}
+| data54c     = {{#if:{{{goals20|}}}|({{{goals20}}})}}
+| label55     = {{#if:{{{clubs21|}}}|<span style="font-weight:normal">{{{years21|}}}</span>}}
+| data55a     = {{{clubs21|}}}
+| data55b     = {{{caps21|}}}
+| data55c     = {{#if:{{{goals21|}}}|({{{goals21}}})}}
+| label56     = {{#if:{{{clubs22|}}}|<span style="font-weight:normal">{{{years22|}}}</span>}}
+| data56a     = {{{clubs22|}}}
+| data56b     = {{{caps22|}}}
+| data56c     = {{#if:{{{goals22|}}}|({{{goals22}}})}}
+| label57     = {{#if:{{{clubs23|}}}|<span style="font-weight:normal">{{{years23|}}}</span>}}
+| data57a     = {{{clubs23|}}}
+| data57b     = {{{caps23|}}}
+| data57c     = {{#if:{{{goals23|}}}|({{{goals23}}})}}
+| label58     = {{#if:{{{clubs24|}}}|<span style="font-weight:normal">{{{years24|}}}</span>}}
+| data58a     = {{{clubs24|}}}
+| data58b     = {{{caps24|}}}
+| data58c     = {{#if:{{{goals24|}}}|({{{goals24}}})}}
+| label59     = {{#if:{{{clubs25|}}}|<span style="font-weight:normal">{{{years25|}}}</span>}}
+| data59a     = {{{clubs25|}}}
+| data59b     = {{{caps25|}}}
+| data59c     = {{#if:{{{goals25|}}}|({{{goals25}}})}}
+| label60     = {{#if:{{{clubs26|}}}|<span style="font-weight:normal">{{{years26|}}}</span>}}
+| data60a     = {{{clubs26|}}}
+| data60b     = {{{caps26|}}}
+| data60c     = {{#if:{{{goals26|}}}|({{{goals26}}})}}
+| label61     = {{#if:{{{clubs27|}}}|<span style="font-weight:normal">{{{years27|}}}</span>}}
+| data61a     = {{{clubs27|}}}
+| data61b     = {{{caps27|}}}
+| data61c     = {{#if:{{{goals27|}}}|({{{goals27}}})}}
+| label62     = {{#if:{{{clubs28|}}}|<span style="font-weight:normal">{{{years28|}}}</span>}}
+| data62a     = {{{clubs28|}}}
+| data62b     = {{{caps28|}}}
+| data62c     = {{#if:{{{goals28|}}}|({{{goals28}}})}}
+| label63     = {{#if:{{{clubs29|}}}|<span style="font-weight:normal">{{{years29|}}}</span>}}
+| data63a     = {{{clubs29|}}}
+| data63b     = {{{caps29|}}}
+| data63c     = {{#if:{{{goals29|}}}|({{{goals29}}})}}
+| label64     = {{#if:{{{clubs30|}}}|<span style="font-weight:normal">{{{years30|}}}</span>}}
+| data64a     = {{{clubs30|}}}
+| data64b     = {{{caps30|}}}
+| data64c     = {{#if:{{{goals30|}}}|({{{goals30}}})}}
+| label65     = {{#if:{{{clubs31|}}}|<span style="font-weight:normal">{{{years31|}}}</span>}}
+| data65a     = {{{clubs31|}}}
+| data65b     = {{{caps31|}}}
+| data65c     = {{#if:{{{goals31|}}}|({{{goals31}}})}}
+| label66     = {{#if:{{{clubs32|}}}|<span style="font-weight:normal">{{{years32|}}}</span>}}
+| data66a     = {{{clubs32|}}}
+| data66b     = {{{caps32|}}}
+| data66c     = {{#if:{{{goals32|}}}|({{{goals32}}})}}
+| label67     = {{#if:{{{clubs33|}}}|<span style="font-weight:normal">{{{years33|}}}</span>}}
+| data67a     = {{{clubs33|}}}
+| data67b     = {{{caps33|}}}
+| data67c     = {{#if:{{{goals33|}}}|({{{goals33}}})}}
+| label68     = {{#if:{{{clubs34|}}}|<span style="font-weight:normal">{{{years34|}}}</span>}}
+| data68a     = {{{clubs34|}}}
+| data68b     = {{{caps34|}}}
+| data68c     = {{#if:{{{goals34|}}}|({{{goals34}}})}}
+| label69     = {{#if:{{{clubs35|}}}|<span style="font-weight:normal">{{{years35|}}}</span>}}
+| data69a     = {{{clubs35|}}}
+| data69b     = {{{caps35|}}}
+| data69c     = {{#if:{{{goals35|}}}|({{{goals35}}})}}
+| label70     = {{#if:{{{clubs36|}}}|<span style="font-weight:normal">{{{years36|}}}</span>}}
+| data70a     = {{{clubs36|}}}
+| data70b     = {{{caps36|}}}
+| data70c     = {{#if:{{{goals36|}}}|({{{goals36}}})}}
+| label71     = {{#if:{{{clubs37|}}}|<span style="font-weight:normal">{{{years37|}}}</span>}}
+| data71a     = {{{clubs37|}}}
+| data71b     = {{{caps37|}}}
+| data71c     = {{#if:{{{goals37|}}}|({{{goals37}}})}}
+| label72     = {{#if:{{{clubs38|}}}|<span style="font-weight:normal">{{{years38|}}}</span>}}
+| data72a     = {{{clubs38|}}}
+| data72b     = {{{caps38|}}}
+| data72c     = {{#if:{{{goals38|}}}|({{{goals38}}})}}
+| label73     = {{#if:{{{clubs39|}}}|<span style="font-weight:normal">{{{years39|}}}</span>}}
+| data73a     = {{{clubs39|}}}
+| data73b     = {{{caps39|}}}
+| data73c     = {{#if:{{{goals39|}}}|({{{goals39}}})}}
+| label74     = {{#if:{{{clubs40|}}}|<span style="font-weight:normal">{{{years40|}}}</span>}}
+| data74a     = {{{clubs40|}}}
+| data74b     = {{{caps40|}}}
+| data74c     = {{#if:{{{goals40|}}}|({{{goals40}}})}}
+| label75     = {{#if:{{{clubs41|}}}|<span style="font-weight:normal">{{{years41|}}}</span>}}
+| data75a     = {{{clubs41|}}}
+| data75b     = {{{caps41|}}}
+| data75c     = {{#if:{{{goals41|}}}|({{{goals41}}})}}
+| label76     = {{#if:{{{clubs42|}}}|<span style="font-weight:normal">{{{years42|}}}</span>}}
+| data76a     = {{{clubs42|}}}
+| data76b     = {{{caps42|}}}
+| data76c     = {{#if:{{{goals42|}}}|({{{goals42}}})}}
+| label77     = {{#if:{{{clubs43|}}}|<span style="font-weight:normal">{{{years43|}}}</span>}}
+| data77a     = {{{clubs43|}}}
+| data77b     = {{{caps43|}}}
+| data77c     = {{#if:{{{goals43|}}}|({{{goals43}}})}}
+| label78     = {{#if:{{{clubs44|}}}|<span style="font-weight:normal">{{{years44|}}}</span>}}
+| data78a     = {{{clubs44|}}}
+| data78b     = {{{caps44|}}}
+| data78c     = {{#if:{{{goals44|}}}|({{{goals44}}})}}
+| label79     = {{#if:{{{clubs45|}}}|<span style="font-weight:normal">{{{years45|}}}</span>}}
+| data79a     = {{{clubs45|}}}
+| data79b     = {{{caps45|}}}
+| data79c     = {{#if:{{{goals45|}}}|({{{goals45}}})}}
+| label80     = {{#if:{{{clubs46|}}}|<span style="font-weight:normal">{{{years46|}}}</span>}}
+| data80a     = {{{clubs46|}}}
+| data80b     = {{{caps46|}}}
+| data80c     = {{#if:{{{goals46|}}}|({{{goals46}}})}}
+| label81     = {{#if:{{{clubs47|}}}|<span style="font-weight:normal">{{{years47|}}}</span>}}
+| data81a     = {{{clubs47|}}}
+| data81b     = {{{caps47|}}}
+| data81c     = {{#if:{{{goals47|}}}|({{{goals47}}})}}
+| label82     = {{#if:{{{clubs48|}}}|<span style="font-weight:normal">{{{years48|}}}</span>}}
+| data82a     = {{{clubs48|}}}
+| data82b     = {{{caps48|}}}
+| data82c     = {{#if:{{{goals48|}}}|({{{goals48}}})}}
+| label83     = {{#if:{{{clubs49|}}}|<span style="font-weight:normal">{{{years49|}}}</span>}}
+| data83a     = {{{clubs49|}}}
+| data83b     = {{{caps49|}}}
+| data83c     = {{#if:{{{goals49|}}}|({{{goals49}}})}}
+| label84     = {{#if:{{{clubs50|}}}|<span style="font-weight:normal">{{{years50|}}}</span>}}
+| data84a     = {{{clubs50|}}}
+| data84b     = {{{caps50|}}}
+| data84c     = {{#if:{{{goals50|}}}|({{{goals50}}})}}
+| label85     = {{#if:{{{clubs51|}}}|<span style="font-weight:normal">{{{years51|}}}</span>}}
+| data85a     = {{{clubs51|}}}
+| data85b     = {{{caps51|}}}
+| data85c     = {{#if:{{{goals51|}}}|({{{goals51}}})}}
+| label86     = {{#if:{{{clubs52|}}}|<span style="font-weight:normal">{{{years52|}}}</span>}}
+| data86a     = {{{clubs52|}}}
+| data86b     = {{{caps52|}}}
+| data86c     = {{#if:{{{goals52|}}}|({{{goals52}}})}}
+
+| label87     = Total
+| data87b     = {{#if:{{{totalcaps|}}}|'''{{{totalcaps}}}'''}}
+| data87c     = {{#if:{{{totalgoals|}}}|'''({{{totalgoals}}})'''}}
+
+| header88    = {{#if:{{{nationalteam1|}}}|International career{{#if:{{{ntupdate|}}}{{{nationalteam-update|}}}|<sup>‡</sup> }} }}
+
+| label89     = {{#if:{{{clubs1|}}}{{{college1|}}}||{{#if:{{{nationalteam1|}}}|Years}} }}
+| data89a     = {{#if:{{{clubs1|}}}{{{college1|}}}||'''Team''' }}
+| data89b     = {{#if:{{{clubs1|}}}{{{college1|}}}||'''{{abbr|Apps|National team appearances}}''' }}
+| data89c     = {{#if:{{{clubs1|}}}{{{college1|}}}||'''({{abbr|Gls|National team goals}})''' }}
+
+| label90     = {{#if:{{{nationalteam1|}}}|<span style="font-weight:normal">{{{nationalyears1|}}}</span>}}
+| data90a     = {{{nationalteam1|}}}
+| data90b     = {{{nationalcaps1|}}}
+| data90c     = {{#if:{{{nationalgoals1|}}}|({{{nationalgoals1}}})}}
+| label91     = {{#if:{{{nationalteam2|}}}|<span style="font-weight:normal">{{{nationalyears2|}}}</span>}}
+| data91a     = {{{nationalteam2|}}}
+| data91b     = {{{nationalcaps2|}}}
+| data91c     = {{#if:{{{nationalgoals2|}}}|({{{nationalgoals2}}})}}
+| label92     = {{#if:{{{nationalteam3|}}}|<span style="font-weight:normal">{{{nationalyears3|}}}</span>}}
+| data92a     = {{{nationalteam3|}}}
+| data92b     = {{{nationalcaps3|}}}
+| data92c     = {{#if:{{{nationalgoals3|}}}|({{{nationalgoals3}}})}}
+| label93     = {{#if:{{{nationalteam4|}}}|<span style="font-weight:normal">{{{nationalyears4|}}}</span>}}
+| data93a     = {{{nationalteam4|}}}
+| data93b     = {{{nationalcaps4|}}}
+| data93c     = {{#if:{{{nationalgoals4|}}}|({{{nationalgoals4}}})}}
+| label94     = {{#if:{{{nationalteam5|}}}|<span style="font-weight:normal">{{{nationalyears5|}}}</span>}}
+| data94a     = {{{nationalteam5|}}}
+| data94b     = {{{nationalcaps5|}}}
+| data94c     = {{#if:{{{nationalgoals5|}}}|({{{nationalgoals5}}})}}
+| label95     = {{#if:{{{nationalteam6|}}}|<span style="font-weight:normal">{{{nationalyears6|}}}</span>}}
+| data95a     = {{{nationalteam6|}}}
+| data95b     = {{{nationalcaps6|}}}
+| data95c     = {{#if:{{{nationalgoals6|}}}|({{{nationalgoals6}}})}}
+| label96     = {{#if:{{{nationalteam7|}}}|<span style="font-weight:normal">{{{nationalyears7|}}}</span>}}
+| data96a     = {{{nationalteam7|}}}
+| data96b     = {{{nationalcaps7|}}}
+| data96c     = {{#if:{{{nationalgoals7|}}}|({{{nationalgoals7}}})}}
+| label97     = {{#if:{{{nationalteam8|}}}|<span style="font-weight:normal">{{{nationalyears8|}}}</span>}}
+| data97a     = {{{nationalteam8|}}}
+| data97b     = {{{nationalcaps8|}}}
+| data97c     = {{#if:{{{nationalgoals8|}}}|({{{nationalgoals8}}})}}
+| label98     = {{#if:{{{nationalteam9|}}}|<span style="font-weight:normal">{{{nationalyears9|}}}</span>}}
+| data98a     = {{{nationalteam9|}}}
+| data98b     = {{{nationalcaps9|}}}
+| data98c     = {{#if:{{{nationalgoals9|}}}|({{{nationalgoals9}}})}}
+| label99     = {{#if:{{{nationalteam10|}}}|<span style="font-weight:normal">{{{nationalyears10|}}}</span>}}
+| data99a     = {{{nationalteam10|}}}
+| data99b     = {{{nationalcaps10|}}}
+| data99c     = {{#if:{{{nationalgoals10|}}}|({{{nationalgoals10}}})}}
+
+| header100   = {{#if:{{{managerclubs1|}}}|Managerial career}}
+
+| label101    = {{#if:{{{clubs1|}}}{{{nationalteam1|}}}{{{college1|}}}{{{youthclubs1|}}}||{{#if:{{{managerclubs1|}}}|Years}} }}
+| data101     = {{#if:{{{clubs1|}}}{{{nationalteam1|}}}{{{college1|}}}{{{youthclubs1|}}}||{{#if:{{{managerclubs1|}}}|'''Team'''}} }}
+
+| label102    = {{#if:{{{managerclubs1|}}}|<span style="font-weight:normal">{{{manageryears1|}}}</span>}}
+| data102     = {{{managerclubs1|}}}
+| label103    = {{#if:{{{managerclubs2|}}}|<span style="font-weight:normal">{{{manageryears2|}}}</span>}}
+| data103     = {{{managerclubs2|}}}
+| label104    = {{#if:{{{managerclubs3|}}}|<span style="font-weight:normal">{{{manageryears3|}}}</span>}}
+| data104     = {{{managerclubs3|}}}
+| label105    = {{#if:{{{managerclubs4|}}}|<span style="font-weight:normal">{{{manageryears4|}}}</span>}}
+| data105     = {{{managerclubs4|}}}
+| label106    = {{#if:{{{managerclubs5|}}}|<span style="font-weight:normal">{{{manageryears5|}}}</span>}}
+| data106     = {{{managerclubs5|}}}
+| label107    = {{#if:{{{managerclubs6|}}}|<span style="font-weight:normal">{{{manageryears6|}}}</span>}}
+| data107     = {{{managerclubs6|}}}
+| label108    = {{#if:{{{managerclubs7|}}}|<span style="font-weight:normal">{{{manageryears7|}}}</span>}}
+| data108     = {{{managerclubs7|}}}
+| label109    = {{#if:{{{managerclubs8|}}}|<span style="font-weight:normal">{{{manageryears8|}}}</span>}}
+| data109     = {{{managerclubs8|}}}
+| label110    = {{#if:{{{managerclubs9|}}}|<span style="font-weight:normal">{{{manageryears9|}}}</span>}}
+| data110     = {{{managerclubs9|}}}
+| label111    = {{#if:{{{managerclubs10|}}}|<span style="font-weight:normal">{{{manageryears10|}}}</span>}}
+| data111     = {{{managerclubs10|}}}
+| label112    = {{#if:{{{managerclubs11|}}}|<span style="font-weight:normal">{{{manageryears11|}}}</span>}}
+| data112     = {{{managerclubs11|}}}
+| label113    = {{#if:{{{managerclubs12|}}}|<span style="font-weight:normal">{{{manageryears12|}}}</span>}}
+| data113     = {{{managerclubs12|}}}
+| label114    = {{#if:{{{managerclubs13|}}}|<span style="font-weight:normal">{{{manageryears13|}}}</span>}}
+| data114     = {{{managerclubs13|}}}
+| label115    = {{#if:{{{managerclubs14|}}}|<span style="font-weight:normal">{{{manageryears14|}}}</span>}}
+| data115     = {{{managerclubs14|}}}
+| label116    = {{#if:{{{managerclubs15|}}}|<span style="font-weight:normal">{{{manageryears15|}}}</span>}}
+| data116     = {{{managerclubs15|}}}
+| label117    = {{#if:{{{managerclubs16|}}}|<span style="font-weight:normal">{{{manageryears16|}}}</span>}}
+| data117     = {{{managerclubs16|}}}
+| label118    = {{#if:{{{managerclubs17|}}}|<span style="font-weight:normal">{{{manageryears17|}}}</span>}}
+| data118     = {{{managerclubs17|}}}
+| label119    = {{#if:{{{managerclubs18|}}}|<span style="font-weight:normal">{{{manageryears18|}}}</span>}}
+| data119     = {{{managerclubs18|}}}
+| label120    = {{#if:{{{managerclubs19|}}}|<span style="font-weight:normal">{{{manageryears19|}}}</span>}}
+| data120     = {{{managerclubs19|}}}
+| label121    = {{#if:{{{managerclubs20|}}}|<span style="font-weight:normal">{{{manageryears20|}}}</span>}}
+| data121     = {{{managerclubs20|}}}
+| label122    = {{#if:{{{managerclubs21|}}}|<span style="font-weight:normal">{{{manageryears21|}}}</span>}}
+| data122     = {{{managerclubs21|}}}
+| label123    = {{#if:{{{managerclubs22|}}}|<span style="font-weight:normal">{{{manageryears22|}}}</span>}}
+| data123     = {{{managerclubs22|}}}
+| label124    = {{#if:{{{managerclubs23|}}}|<span style="font-weight:normal">{{{manageryears23|}}}</span>}}
+| data124     = {{{managerclubs23|}}}
+| label125    = {{#if:{{{managerclubs24|}}}|<span style="font-weight:normal">{{{manageryears24|}}}</span>}}
+| data125     = {{{managerclubs24|}}}
+| label126    = {{#if:{{{managerclubs25|}}}|<span style="font-weight:normal">{{{manageryears25|}}}</span>}}
+| data126     = {{{managerclubs25|}}}
+| label127    = {{#if:{{{managerclubs26|}}}|<span style="font-weight:normal">{{{manageryears26|}}}</span>}}
+| data127     = {{{managerclubs26|}}}
+| label128    = {{#if:{{{managerclubs27|}}}|<span style="font-weight:normal">{{{manageryears27|}}}</span>}}
+| data128     = {{{managerclubs27|}}}
+| label129    = {{#if:{{{managerclubs28|}}}|<span style="font-weight:normal">{{{manageryears28|}}}</span>}}
+| data129     = {{{managerclubs28|}}}
+| label130    = {{#if:{{{managerclubs29|}}}|<span style="font-weight:normal">{{{manageryears29|}}}</span>}}
+| data130     = {{{managerclubs29|}}}
+| label131    = {{#if:{{{managerclubs30|}}}|<span style="font-weight:normal">{{{manageryears30|}}}</span>}}
+| data131     = {{{managerclubs30|}}}
+| label132    = {{#if:{{{managerclubs31|}}}|<span style="font-weight:normal">{{{manageryears31|}}}</span>}}
+| data132     = {{{managerclubs31|}}}
+| label133    = {{#if:{{{managerclubs32|}}}|<span style="font-weight:normal">{{{manageryears32|}}}</span>}}
+| data133     = {{{managerclubs32|}}}
+| label134    = {{#if:{{{managerclubs33|}}}|<span style="font-weight:normal">{{{manageryears33|}}}</span>}}
+| data134     = {{{managerclubs33|}}}
+| label135    = {{#if:{{{managerclubs34|}}}|<span style="font-weight:normal">{{{manageryears34|}}}</span>}}
+| data135     = {{{managerclubs34|}}}
+| label136    = {{#if:{{{managerclubs35|}}}|<span style="font-weight:normal">{{{manageryears35|}}}</span>}}
+| data136     = {{{managerclubs35|}}}
+| label137    = {{#if:{{{managerclubs36|}}}|<span style="font-weight:normal">{{{manageryears36|}}}</span>}}
+| data137     = {{{managerclubs36|}}}
+| label138    = {{#if:{{{managerclubs37|}}}|<span style="font-weight:normal">{{{manageryears37|}}}</span>}}
+| data138     = {{{managerclubs37|}}}
+| label139    = {{#if:{{{managerclubs38|}}}|<span style="font-weight:normal">{{{manageryears38|}}}</span>}}
+| data139     = {{{managerclubs38|}}}
+| label140    = {{#if:{{{managerclubs39|}}}|<span style="font-weight:normal">{{{manageryears39|}}}</span>}}
+| data140     = {{{managerclubs39|}}}
+| label141    = {{#if:{{{managerclubs40|}}}|<span style="font-weight:normal">{{{manageryears40|}}}</span>}}
+| data141     = {{{managerclubs40|}}}
+| label142    = {{#if:{{{managerclubs41|}}}|<span style="font-weight:normal">{{{manageryears41|}}}</span>}}
+| data142     = {{{managerclubs41|}}}
+| label143    = {{#if:{{{managerclubs42|}}}|<span style="font-weight:normal">{{{manageryears42|}}}</span>}}
+| data143     = {{{managerclubs42|}}}
+| label144    = {{#if:{{{managerclubs43|}}}|<span style="font-weight:normal">{{{manageryears43|}}}</span>}}
+| data144     = {{{managerclubs43|}}}
+| label145    = {{#if:{{{managerclubs44|}}}|<span style="font-weight:normal">{{{manageryears44|}}}</span>}}
+| data145     = {{{managerclubs44|}}}
+| label146    = {{#if:{{{managerclubs45|}}}|<span style="font-weight:normal">{{{manageryears45|}}}</span>}}
+| data146     = {{{managerclubs45|}}}
+| label147    = {{#if:{{{managerclubs46|}}}|<span style="font-weight:normal">{{{manageryears46|}}}</span>}}
+| data147     = {{{managerclubs46|}}}
+| label148    = {{#if:{{{managerclubs47|}}}|<span style="font-weight:normal">{{{manageryears47|}}}</span>}}
+| data148     = {{{managerclubs47|}}}
+| label149    = {{#if:{{{managerclubs48|}}}|<span style="font-weight:normal">{{{manageryears48|}}}</span>}}
+| data149     = {{{managerclubs48|}}}
+| label150    = {{#if:{{{managerclubs49|}}}|<span style="font-weight:normal">{{{manageryears49|}}}</span>}}
+| data150     = {{{managerclubs49|}}}
+| label151    = {{#if:{{{managerclubs50|}}}|<span style="font-weight:normal">{{{manageryears50|}}}</span>}}
+| data151     = {{{managerclubs50|}}}
+| label152    = {{#if:{{{managerclubs51|}}}|<span style="font-weight:normal">{{{manageryears51|}}}</span>}}
+| data152     = {{{managerclubs51|}}}
+| label153    = {{#if:{{{managerclubs52|}}}|<span style="font-weight:normal">{{{manageryears52|}}}</span>}}
+| data153     = {{{managerclubs52|}}}
+| label154    = {{#if:{{{managerclubs53|}}}|<span style="font-weight:normal">{{{manageryears53|}}}</span>}}
+| data154     = {{{managerclubs53|}}}
+| label155    = {{#if:{{{managerclubs54|}}}|<span style="font-weight:normal">{{{manageryears54|}}}</span>}}
+| data155     = {{{managerclubs54|}}}
+| label156    = {{#if:{{{managerclubs55|}}}|<span style="font-weight:normal">{{{manageryears55|}}}</span>}}
+| data156     = {{{managerclubs55|}}}
+| label157    = {{#if:{{{managerclubs56|}}}|<span style="font-weight:normal">{{{manageryears56|}}}</span>}}
+| data157     = {{{managerclubs56|}}}
+| label158    = {{#if:{{{managerclubs57|}}}|<span style="font-weight:normal">{{{manageryears57|}}}</span>}}
+| data158     = {{{managerclubs57|}}}
+| label159    = {{#if:{{{managerclubs58|}}}|<span style="font-weight:normal">{{{manageryears58|}}}</span>}}
+| data159     = {{{managerclubs58|}}}
+| label160    = {{#if:{{{managerclubs59|}}}|<span style="font-weight:normal">{{{manageryears59|}}}</span>}}
+| data160     = {{{managerclubs59|}}}
+| label161    = {{#if:{{{managerclubs60|}}}|<span style="font-weight:normal">{{{manageryears60|}}}</span>}}
+| data161     = {{{managerclubs60|}}}
+| label162    = {{#if:{{{managerclubs61|}}}|<span style="font-weight:normal">{{{manageryears61|}}}</span>}}
+| data162     = {{{managerclubs61|}}}
+| label163    = {{#if:{{{managerclubs62|}}}|<span style="font-weight:normal">{{{manageryears62|}}}</span>}}
+| data163     = {{{managerclubs62|}}}
+| label164    = {{#if:{{{managerclubs63|}}}|<span style="font-weight:normal">{{{manageryears63|}}}</span>}}
+| data164     = {{{managerclubs63|}}}
+| label165    = {{#if:{{{managerclubs64|}}}|<span style="font-weight:normal">{{{manageryears64|}}}</span>}}
+| data165     = {{{managerclubs64|}}}
+| label166    = {{#if:{{{managerclubs65|}}}|<span style="font-weight:normal">{{{manageryears65|}}}</span>}}
+| data166     = {{{managerclubs65|}}}
+| label167    = {{#if:{{{managerclubs66|}}}|<span style="font-weight:normal">{{{manageryears66|}}}</span>}}
+| data167     = {{{managerclubs66|}}}
+| label168    = {{#if:{{{managerclubs67|}}}|<span style="font-weight:normal">{{{manageryears67|}}}</span>}}
+| data168     = {{{managerclubs67|}}}
+| label169    = {{#if:{{{managerclubs68|}}}|<span style="font-weight:normal">{{{manageryears68|}}}</span>}}
+| data169     = {{{managerclubs68|}}}
+| label170    = {{#if:{{{managerclubs69|}}}|<span style="font-weight:normal">{{{manageryears69|}}}</span>}}
+| data170     = {{{managerclubs69|}}}
+| label171    = {{#if:{{{managerclubs70|}}}|<span style="font-weight:normal">{{{manageryears70|}}}</span>}}
+| data171     = {{{managerclubs70|}}}
+| label172    = {{#if:{{{managerclubs71|}}}|<span style="font-weight:normal">{{{manageryears71|}}}</span>}}
+| data172     = {{{managerclubs71|}}}
+| label173    = {{#if:{{{managerclubs72|}}}|<span style="font-weight:normal">{{{manageryears72|}}}</span>}}
+| data173     = {{{managerclubs72|}}}
+| label174    = {{#if:{{{managerclubs73|}}}|<span style="font-weight:normal">{{{manageryears73|}}}</span>}}
+| data174     = {{{managerclubs73|}}}
+| label175    = {{#if:{{{managerclubs74|}}}|<span style="font-weight:normal">{{{manageryears74|}}}</span>}}
+| data175     = {{{managerclubs74|}}}
+| label176    = {{#if:{{{managerclubs75|}}}|<span style="font-weight:normal">{{{manageryears75|}}}</span>}}
+| data176     = {{{managerclubs75|}}}
+| label177    = {{#if:{{{managerclubs76|}}}|<span style="font-weight:normal">{{{manageryears76|}}}</span>}}
+| data177     = {{{managerclubs76|}}}
+| label178    = {{#if:{{{managerclubs77|}}}|<span style="font-weight:normal">{{{manageryears77|}}}</span>}}
+| data178     = {{{managerclubs77|}}}
+| label179    = {{#if:{{{managerclubs78|}}}|<span style="font-weight:normal">{{{manageryears78|}}}</span>}}
+| data179     = {{{managerclubs78|}}}
+| label180    = {{#if:{{{managerclubs79|}}}|<span style="font-weight:normal">{{{manageryears79|}}}</span>}}
+| data180     = {{{managerclubs79|}}}
+| label181    = {{#if:{{{managerclubs80|}}}|<span style="font-weight:normal">{{{manageryears80|}}}</span>}}
+| data181     = {{{managerclubs80|}}}
+
+| header182   = {{Infobox medal templates
+ |title  = Medal record
+ |medals = {{{medaltemplates|}}}
+ |expand = {{yesno|{{{medaltemplates-expand|}}}}}
+ }}
+
+| data183     = {{#if:{{{module|}}}|<nowiki />
+{{{!}} style="text-align:left; width:100%; margin:0; border-spacing:0; line-height: normal"
+{{!}}-
+{{!}}
+{{{module|}}}
+{{!}}}
+}}
+| belowstyle  = color:darkslategray; 
+| below       = {{br separated entries
+ | 1 = {{#if:{{{clubs1|}}}|<nowiki>*</nowiki> Club domestic league appearances and goals{{#if:{{{pcupdate|}}}{{{club-update|}}}|&nbsp;as of {{if empty|{{{pcupdate|}}}|{{{club-update}}}}}}} }}
+ | 2 = {{#if:{{{ntupdate|}}}{{{nationalteam-update|}}}|‡ National team caps and goals as of {{if empty|{{{ntupdate|}}}|{{{nationalteam-update}}}}} }}
+ }}
+}}<includeonly><!--
+-->{{#if:{{{height|}}}|{{main other|{{#invoke:Check height|main|{{{height}}}|metric=m|cat=Pages using infobox football biography with height issues}}}}}}<!--
+-->{{#if:{{{clubnumber|}}}|{{#ifeq:{{#invoke:String|match|s={{#invoke:String|replace|source={{{clubnumber}}}|pattern=%c'"`UNIQ%-%-ref%-.-%-QINU`"'%c|replace=|plain=false}}|pattern=^[1-9]%d?$|nomatch=n}}|n|{{main other|[[Category:Pages using infobox football biography with invalid clubnumber]]}}}}}}<!--
+-->{{#ifeq:{{Yesno|{{if empty|{{{embed|}}}|no}}}}|yes||{{Wikidata image|1={{{image|}}}|2={{{nocat_wdimage|}}} }} }}<!--
+-->{{#if:{{{module|}}}|{{main other|[[Category:Pages using infobox football biography with a module]]}}}}<!--
+-->{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox football biography with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox football biography]] with unknown parameter "_VALUE_"| alt | birth_date | birth_name | birth_place | caption | club-update | clubnumber | currentclub | death_date | death_place | embed | embed-header | full_name | fullname | header-color | height | image | image_size | medaltemplates | medaltemplates-expand | module | name | nationalteam-update | nocat_wdimage | ntupdate | pcupdate | position | upright
+| regexp1 = youthyears[1-9] | regexp2 = youthclubs[1-9]
+| regexp3 = youthyears1[0-2] | regexp4 = youthclubs1[0-2]
+| regexp5 = collegeyears[1-4] | regexp6 = college[1-4] | regexp7 = collegecaps[1-4] | regexp8 = collegegoals[1-4]
+| regexp9 = years[1-9] | regexp10 = clubs[1-9] | regexp11 = caps[1-9] | regexp12 = goals[1-9]
+| regexp13 = years[1-4][%d] | regexp14 = clubs[1-4][%d] | regexp15 = caps[1-4][%d] | regexp16 = goals[1-4][%d]
+| regexp17 = years5[0-2] | regexp18 = clubs5[0-2] | regexp19 = caps5[0-2] | regexp20 = goals5[0-2]
+| totalcaps | totalgoals
+| regexp21 = nationalyears[1-9] | regexp22 = nationalteam[1-9] | regexp23 = nationalcaps[1-9] | regexp24 = nationalgoals[1-9]
+| nationalyears10 | nationalteam10 | nationalcaps10 | nationalgoals10
+| regexp25 = manageryears[1-9] | regexp26 = managerclubs[1-9]
+| regexp27 = manageryears[1-7][%d] | regexp28 = managerclubs[1-7][%d]
+| manageryears80 | managerclubs80
+}}</includeonly>{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox football biography]]
+| cat = {{main other|Category:Pages using infobox football biography with conflicting parameters}}
+| full_name; fullname 
+| pcupdate; club-update 
+| ntupdate; nationalteam-update 
+}}<noinclude>
+{{documentation}}
+</noinclude>

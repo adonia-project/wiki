@@ -1,0 +1,108 @@
+<!-- Electoral history template (adapted for TALOD)
+     See Template:Electoral history election for usage
+    -->
+<noinclude>{{Electoral history begin |title=(This row helps format the preview)}}
+</noinclude>|- class="vcard"
+! style="text-align:center;" | {{{year}}}
+| rowspan="{{{rows}}}" style="text-align:center;" | '''{{{electorate}}}'''
+| rowspan="{{{rows}}}" style="max-width:5px; background:{{Political party|{{{party}}}|color}};" |
+| rowspan="{{{rows}}}" style="min-width:100px;max-width:100px" | {{Political party|{{{party}}}|shortname}}
+| style="text-align:right;" | {{{votes}}}
+| style="text-align:right;" | {{{percent}}}
+| style="text-align:right;" | {{{change}}}
+{{#switch: {{{elected|}}}
+  | Elected = {{!}} style="text-align:center;" {{!}} {{yes|Elected}}
+  | Not elected = {{!}} style="text-align:center;" {{!}} {{no|Not elected}}
+  | Re-elected = {{!}} style="text-align:center;" {{!}} {{yes|Re-elected}}
+  | Lost = {{!}} style="text-align:center;" {{!}} {{no|Lost}}
+  | {{!}} style="text-align:center;" {{!}} {{{elected|}}}
+}}
+|- {{#if: {{{year2|}}}| | style="display: none;"}}
+  ! style="text-align:center;" | {{{year2}}}
+  | style="text-align:right;" | {{{votes2}}}
+  | style="text-align:right;" | {{{percent2}}}
+  | style="text-align:right;" | {{{change2}}}
+  {{#switch: {{{elected2|}}}
+    | Elected = {{!}} style="text-align:center;" {{!}} {{yes|Elected}}
+    | Not elected = {{!}} style="text-align:center;" {{!}} {{no|Not elected}}
+    | Re-elected = {{!}} style="text-align:center;" {{!}} {{yes|Re-elected}}
+    | Lost = {{!}} style="text-align:center;" {{!}} {{no|Lost}}
+    | {{!}} style="text-align:center;" {{!}} {{{elected2|}}}
+  }}
+|- {{#if: {{{year3|}}}| | style="display: none;"}}
+  ! style="text-align:center;" | {{{year3}}}
+  | style="text-align:right;" | {{{votes3}}}
+  | style="text-align:right;" | {{{percent3}}}
+  | style="text-align:right;" | {{{change3}}}
+  {{#switch: {{{elected3|}}}
+    | Elected = {{!}} style="text-align:center;" {{!}} {{yes|Elected}}
+    | Not elected = {{!}} style="text-align:center;" {{!}} {{no|Not elected}}
+    | Re-elected = {{!}} style="text-align:center;" {{!}} {{yes|Re-elected}}
+    | Lost = {{!}} style="text-align:center;" {{!}} {{no|Lost}}
+    | {{!}} style="text-align:center;" {{!}} {{{elected3|}}}
+  }}
+|- {{#if: {{{year4|}}}| | style="display: none;"}}
+  ! style="text-align:center;" | {{{year4}}}
+  | style="text-align:right;" | {{{votes4}}}
+  | style="text-align:right;" | {{{percent4}}}
+  | style="text-align:right;" | {{{change4}}}
+  {{#switch: {{{elected4|}}}
+    | Elected = {{!}} style="text-align:center;" {{!}} {{yes|Elected}}
+    | Not elected = {{!}} style="text-align:center;" {{!}} {{no|Not elected}}
+    | Re-elected = {{!}} style="text-align:center;" {{!}} {{yes|Re-elected}}
+    | Lost = {{!}} style="text-align:center;" {{!}} {{no|Lost}}
+    | {{!}} style="text-align:center;" {{!}} {{{elected4|}}}
+  }}
+|- {{#if: {{{year5|}}}| | style="display: none;"}}
+  ! style="text-align:center;" | {{{year5}}}
+  | style="text-align:right;" | {{{votes5}}}
+  | style="text-align:right;" | {{{percent5}}}
+  | style="text-align:right;" | {{{change5}}}
+  {{#switch: {{{elected5|}}}
+    | Elected = {{!}} style="text-align:center;" {{!}} {{yes|Elected}}
+    | Not elected = {{!}} style="text-align:center;" {{!}} {{no|Not elected}}
+    | Re-elected = {{!}} style="text-align:center;" {{!}} {{yes|Re-elected}}
+    | Lost = {{!}} style="text-align:center;" {{!}} {{no|Lost}}
+    | {{!}} style="text-align:center;" {{!}} {{{elected5|}}}
+  }}
+|- {{#if: {{{year6|}}}| | style="display: none;"}}
+  ! style="text-align:center;" | {{{year6}}}
+  | style="text-align:right;" | {{{votes6}}}
+  | style="text-align:right;" | {{{percent6}}}
+  | style="text-align:right;" | {{{change6}}}
+  {{#switch: {{{elected6|}}}
+    | Elected = {{!}} style="text-align:center;" {{!}} {{yes|Elected}}
+    | Not elected = {{!}} style="text-align:center;" {{!}} {{no|Not elected}}
+    | Re-elected = {{!}} style="text-align:center;" {{!}} {{yes|Re-elected}}
+    | Lost = {{!}} style="text-align:center;" {{!}} {{no|Lost}}
+    | {{!}} style="text-align:center;" {{!}} {{{elected6|}}}
+  }}
+|- {{#if: {{{year7|}}}| | style="display: none;"}}
+  ! style="text-align:center;" | {{{year7}}}
+  | style="text-align:right;" | {{{votes7}}}
+  | style="text-align:right;" | {{{percent7}}}
+  | style="text-align:right;" | {{{change7}}}
+  {{#switch: {{{elected7|}}}
+    | Elected = {{!}} style="text-align:center;" {{!}} {{yes|Elected}}
+    | Not elected = {{!}} style="text-align:center;" {{!}} {{no|Not elected}}
+    | Re-elected = {{!}} style="text-align:center;" {{!}} {{yes|Re-elected}}
+    | Lost = {{!}} style="text-align:center;" {{!}} {{no|Lost}}
+    | {{!}} style="text-align:center;" {{!}} {{{elected7|}}}
+  }}
+|- {{#if: {{{year8|}}}| | style="display: none;"}}
+  ! style="text-align:center;" | {{{year8}}}
+  | style="text-align:right;" | {{{votes8}}}
+  | style="text-align:right;" | {{{percent8}}}
+  | style="text-align:right;" | {{{change8}}}
+  {{#switch: {{{elected8|}}}
+    | Elected = {{!}} style="text-align:center;" {{!}} {{yes|Elected}}
+    | Not elected = {{!}} style="text-align:center;" {{!}} {{no|Not elected}}
+    | Re-elected = {{!}} style="text-align:center;" {{!}} {{yes|Re-elected}}
+    | Lost = {{!}} style="text-align:center;" {{!}} {{no|Lost}}
+    | {{!}} style="text-align:center;" {{!}} {{{elected8|}}}
+  }}
+|-
+<noinclude>
+{{End}}
+{{documentation}}
+</noinclude>

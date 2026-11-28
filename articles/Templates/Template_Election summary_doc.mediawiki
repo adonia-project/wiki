@@ -1,0 +1,128 @@
+{{Documentation subpage}}
+== Usage ==
+The election summary group of templates is used for summarising the results of a parliamentary election.
+
+An election summary begins with the election summary begin template, followed by a number of election summary party templates, followed by an election summary total template.
+
+== Example ==
+
+
+{{Election summary begin|title = 2022 Hillingdon London Borough Council election}}
+{{Election summary party|
+  |party      = Conservative Party (UK)
+  |seats      = '''30'''
+  |gain       = 0
+  |loss       = 3
+  |net        = {{decrease}} 3
+  |seats %    =56.6
+  |votes %    = 48.2
+  |votes      = 85,819
+  |plus/minus = -6.0
+}}
+{{Election summary party|
+  |party      = Labour Party (UK)
+  |seats      = '''23'''
+  |gain       = 3
+  |loss       = 0
+  |net        = {{increase}} 3
+  |seats %    =43.4
+  |votes %    = 41.5
+  |votes      = 73,926
+  |plus/minus = +3.0
+}}
+{{Election summary party|
+  |party      = Green Party of England and Wales
+  |seats      = '''0'''
+  |gain       = 0
+  |loss       = 0
+  |net        = {{steady}}
+  |seats %    =0.0
+  |votes %    = 7.6
+  |votes      = 13,524
+  |plus/minus = +2.7
+}}
+{{Election summary party|
+  |party      = Liberal Democrats (UK)
+  |seats      = '''0'''
+  |gain       = 0
+  |loss       = 0
+  |net        = {{steady}}
+  |seats %    =0.0
+  |votes %    = 1.7
+  |votes      = 2,963
+  |plus/minus = +0.1
+}}
+{{Election summary party|
+  |party      = Trade Unionist and Socialist Coalition
+  |seats      = '''0'''
+  |gain       = 0
+  |loss       = 0
+  |net        = {{steady}}
+  |seats %    =0.0
+  |votes %    = 0.3
+  |votes      = 492
+  |plus/minus = ''New''
+}}
+{{Election summary party|
+  |party      = Independent politician
+  |seats      = '''0'''
+  |gain       = 0
+  |loss       = 0
+  |net        = {{steady}}
+  |seats %    =0.0
+  |votes %    = 0.2
+  |votes      = 298
+  |plus/minus = -0.3
+}}
+{{Election summary party|
+  |party      = Social Democratic Party (UK, 1990-present)
+  |seats      = '''0'''
+  |gain       = 0
+  |loss       = 0
+  |net        = {{steady}}
+  |seats %    =0.0
+  |votes %    = 0.2
+  |votes      = 293
+  |plus/minus = ''New''
+}}
+{{Election summary party|
+  |party      = National Health Action Party
+  |seats      = '''0'''
+  |gain       = 0
+  |loss       = 0
+  |net        = {{steady}}
+  |seats %    =0.0
+  |votes %    = 0.1
+  |votes      = 219
+  |plus/minus = ''New''
+}}
+{{Election summary party|
+  |party      = Let London Live
+  |seats      = '''0'''
+  |gain       = 0
+  |loss       = 0
+  |net        = {{steady}}
+  |seats %    =0.0
+  |votes %    = 0.1
+  |votes      = 212
+  |plus/minus = ''New''
+}}
+{{Election summary party|
+  |party      = UKIP
+  |seats      = '''0'''
+  |gain       = 0
+  |loss       = 0
+  |net        = {{steady}}
+  |seats %    =0.0
+  |votes %    = 0.1
+  |votes      = 199
+  |plus/minus = ''New''
+}}
+{{election summary total
+|seats=53
+|votes=177,945}}
+
+<includeonly>{{Sandbox other||
+<!-- Categories below this line -->
+
+}}</includeonly>

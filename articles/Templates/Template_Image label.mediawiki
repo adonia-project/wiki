@@ -1,1 +1,8 @@
-<includeonly><div style="position:absolute;text-align:{{{text-align|center}}};left:{{#expr:{{{x|0}}}*{{{scale|1}}}-6}}px;top:{{#expr:{{{y|0}}}*{{{scale|1}}}-8}}px">{{{text}}}</div></includeonly><noinclude>
+<includeonly><div style="position:absolute;
+                         {{#if:{{{text-align|}}}|text-align:{{{text-align}}};}}
+                         {{#if:{{{font-size|}}}|font-size:{{{font-size}}};}}
+                         {{#if:{{{font-stretch|}}}|font-stretch:{{{font-stretch}}};}}
+                         {{#if:{{{background|}}}|background-color: rgba(255, 255, 255, 0.5); padding: 0 2px;}}
+                         left:{{#expr:{{{x|0}}}*{{#if:{{{scale|}}}|{{{scale}}}|400}}-6}}px;
+                         top:{{#expr:{{{y|0}}}*{{#if:{{{scale|}}}|{{{scale}}}|400}}-8}}px">{{{text}}}</div></includeonly><noinclude>
+{{Documentation|Template:Image label begin/doc}}</noinclude>

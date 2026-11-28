@@ -1,0 +1,46 @@
+{{Documentation subpage}}
+<!-- Please place categories where indicated at the bottom of this page and interwikis at Wikidata (see [[Wikipedia:Wikidata]]) -->
+{{High-use}}
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Check for unknown parameters}}
+
+This template is intended to be used for a variety of official posts. It is not meant only for "political offices" ''per se'', but can also be used for civil service, diplomatic, ecclesiastical, judicial, law enforcement, military and other posts of an official and permanent nature. 
+
+Note that the template is intended to be used on articles about the '''''post''''', rather than the ''person'' holding it for the moment. For the infobox for use on articles about the actual person who is holding the office or held it in the past, see: {{tlx|Infobox officeholder}}.
+
+== Usage ==
+{{Parameter names example | post | body | native_name | insignia | insignia_size | insignia_caption | insignia_alt | insignia_class | flag | flag_size | flag_alt | flag_border | flag_caption | flag_class | image | image_size | alt | image_caption | image_class | incumbent | acting | incumbent_since | department | style | type | status | abbreviation | member_of | reports_to | residence | seat | nominator | appointer | appointer_qualified | term_length | term_length_qualified | constituting_instrument | precursor | superseded_by | inaugural | formation | first | last | abolished | succession | unofficial_names | deputy | salary | website | footnotes }}
+
+All parameters are optional, except for ''post''. It is preferable to have wikilinks to persons, institutions and other items in the template wherever that is possible.
+
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+{{Infobox official post
+| post                    = 
+| body                    = 
+| native_name             = <!--{{native name||}} -->
+| insignia                = 
+| insignia_size           = 
+| insignia_caption        = 
+| insignia_alt            = 
+| insignia_class          = 
+| flag                    = 
+| flag_size               = 
+| flag_alt                = 
+| flag_border             = 
+| flag_caption            = 
+| flag_class              = 
+| image                   = 
+| image_size              = 
+| alt                     = 
+| image_caption           = 
+| image_class             = 
+| incumbent               = 
+| acting                  = 
+| incumbent_since         = 
+| department              = 
+| style                   = 
+| type                    = 
+| status                  = 
+| abbreviation            = 
+| member_of               = 
+| reports_to              = 
+| residence               =

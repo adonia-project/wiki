@@ -1,0 +1,177 @@
+{{Short description|Open-source artificial intelligence platform developed in Nakamizu}}
+{{Infobox software
+| name                   = Koishi System
+| logo                   = 
+| screenshot             = 
+| caption                = 
+| developer              = [[Koishi Systems]]
+| initial_release        = {{Start date|2024|02|24}}
+| stable_release         = {{Start date and age|2026|06|01}}
+| preview_release        = 
+| operating_system       = [[Okami OS]], [[Toyozawa Enterprise Linux]], Linux-based systems, proprietary embedded systems
+| platform               = Distributed cloud infrastructure, commodity processors
+| language               = Sanese, [[Volisanian language|Volisanian]], [[Zongese language|Zongese]]
+| programming_language   = [[w:Rust (programming language)|Rust]], [[w:Python (programming language)|Python]], open neural framework
+| genre                  = [[Artificial intelligence platform]], [[Decision support system]]
+| license                = [[w:Open-source software|Open-source]] (Apache 2.0)
+| website                = {{URL|koishi.nm}}
+}}
+
+The '''Koishi System''' ({{nihongo|コイシ|Koishi}}, originating from {{nihongo|恋思|Koishi}}, meaning "love" and "thought") is an [[open-source]] [[artificial intelligence]] platform developed by [[Koishi Systems]], headquartered in [[Moriya]], [[Shibusawa Prefecture]], [[Nakamizu]]. Founded on February 24, 2024, by former [[Kizan Systems]] engineer Toshiaki Komeiji, the Koishi System was created as an alternative to [[Satori AI]]—[[Okaiken]]'s dominant proprietary AI platform—emphasizing transparency, encryption, and architectural stability.
+
+Unlike Satori AI, which operates as a closed proprietary system tied to [[Kizan Systems]]' [[Kiryū]] processors, the Koishi System is built on an open-source framework designed to run on commodity hardware. Its architecture prioritizes end-to-end encryption, system isolation, and decentralized data processing—features that its proponents argue address the fundamental vulnerabilities exposed by the [[Satori AI Blackout Crisis]] of May 2026.
+
+While the Koishi System gained significant public attention following the blackout, it had already been deployed in several sectors across Nakamizu prior to the crisis, including municipal governance, healthcare coordination, and transportation scheduling—though on a smaller scale than Satori AI's near-total penetration of Okaiken's infrastructure.
+
+Following the blackout, the Koishi System became the subject of conspiracy theories alleging that Koishi Systems had orchestrated or contributed to the catastrophic failure of Satori AI, motivated by the competitive rivalry between the two platforms and Komeiji's history as a former Kizan Systems employee. These allegations were never substantiated by any investigation.
+
+== History ==
+
+=== Founding ===
+[[File:Toshiaki Komeiji2.jpg|thumb|right|200px|Toshiaki Komeiji, founder of Koishi Systems, photographed in 2025]]
+
+Toshiaki Komeiji ({{nihongo|小路通明|Komeiji Toshiaki}}) is a Sanese national who worked as a senior software engineer at [[Kizan Systems]] from 2016 to 2023. During his tenure, Komeiji was part of the core neural architecture team responsible for Satori AI's data management systems. According to interviews and public statements, Komeiji grew increasingly concerned about what he described as "systemic architectural negligence"—specifically the lack of system isolation between production and backup environments, excessive permissions granted to automated procedures, and undocumented interconnections that had accumulated over years of rapid development.
+
+Komeiji resigned from Kizan Systems in November 2023. Three months later, on February 24, 2024, he incorporated Koishi Systems in [[Moriya]], [[Shibusawa Prefecture]], [[Nakamizu]]. The choice of Nakamizu—rather than Komeiji's native Okaiken—was attributed to several factors: Nakamizu's regulatory environment for open-source technology was more permissive, the nation offered substantial incentives for technology firms establishing operations outside traditional industrial centers, and the historical rivalry between Nakamizu and Okaiken created a receptive political climate for a domestic alternative to Satori AI.
+
+The name "Koishi" (恋思) was chosen by Komeiji as a deliberate contrast to "Satori" (悟, "awakening"). Where Satori implied enlightenment achieved through a singular, proprietary system, Koishi combined "koi" (恋, "love") and "shi" (思, "thought")—suggesting an intelligence built on collective care and shared reasoning rather than centralized authority.
+
+=== Early development (2024–2025) ===
+Koishi Systems began with a team of fifteen engineers, including several former colleagues from Kizan Systems who had followed Komeiji's departure. The company's initial funding came from a combination of personal savings, Nakamizu government technology grants, and private investment from Nakamizu-based venture capital firms.
+
+The first stable release of the Koishi System, version 1.0, was published on February 24, 2024—the same day as the company's incorporation—under the Apache 2.0 open-source license. The initial release was a modest platform focused on municipal data processing and healthcare scheduling, capabilities that Komeiji's team had experience developing at Kizan Systems but rebuilt from scratch with a fundamentally different architecture.
+
+Key design principles of the Koishi System included:
+
+* '''System isolation''': Production, staging, development, and backup environments are fully air-gapped with no shared administrative interfaces. This was a direct response to what Komeiji identified as the most dangerous flaw in Satori's architecture.
+* '''End-to-end encryption''': All data in transit and at rest is encrypted using open standards, with keys managed by client organizations rather than centralized with the platform provider.
+* '''Decentralized processing''': Unlike Satori's centralized neural architecture, Koishi distributes processing across client-managed nodes, reducing single points of failure.
+* '''Open-source transparency''': The entire codebase is publicly available for audit, allowing independent security researchers to verify the system's integrity.
+
+=== Adoption in Nakamizu (2024–2026) ===
+Prior to the Satori AI Blackout Crisis, the Koishi System saw gradual but limited adoption across Nakamizu. By early 2026, the platform had been deployed in:
+
+* '''Municipal governance''': The city governments of [[Moriya]] and two other Shibusawa Prefecture cities adopted Koishi for administrative data processing and citizen service coordination.
+* '''Healthcare coordination''': Three regional hospitals in the Seibu Region used Koishi for patient scheduling and pharmaceutical supply management.
+* '''Transportation scheduling''': A regional bus network in southern Shibusawa implemented Koishi for route optimization and timetable management.
+
+However, Koishi's adoption was not as widespread as Satori AI's in Okaiken. Industry analysts attributed this to several factors: Nakamizu's infrastructure was less digitized than Okaiken's, reducing the immediate need for a comprehensive AI platform; Koishi Systems lacked the government contract access that had fueled Satori's dominance; and the open-source model, while appealing to privacy advocates, faced skepticism from institutional clients accustomed to vendor support guarantees.
+
+=== The Satori AI Blackout Crisis (May 2026) ===
+{{main|Satori AI Blackout Crisis}}
+The catastrophic failure of [[Satori AI]] on May 1, 2026, fundamentally altered the trajectory of the Koishi System. As Okaiken's national infrastructure collapsed over 72 hours—paralyzing rail networks, grounding air traffic, and disrupting healthcare systems—the architectural failures that Komeiji had publicly warned about were vindicated in the most dramatic possible fashion.
+
+The Diet investigation into the crisis identified the root causes as exactly the types of vulnerabilities Komeiji had cited since his departure from Kizan Systems: lack of system isolation between production and backup environments, excessive permissions granted to automated procedures, and undocumented interconnections that prevented engineers from halting the cascade.
+
+In the immediate aftermath of the blackout, the Koishi System saw a surge of interest from both Nakamizu and international organizations seeking alternatives to Satori AI. Koishi Systems reported a 400% increase in inquiries during the month following the crisis, and the Nakamizu government announced a review of national AI infrastructure policy with explicit reference to the Koishi System's architectural model.
+
+Komeiji issued a public statement on May 5, 2026, expressing condolences for the victims of the blackout and stating: "What happened was not an accident. It was an inevitable consequence of architectural choices that prioritized speed over safety. We built Koishi to prove that another approach is possible."
+
+== Technical architecture ==
+
+=== Hardware ===
+Unlike Satori AI, which runs exclusively on [[Kizan Systems]]' proprietary [[Kiryū]] processors, the Koishi System is designed to run on commodity hardware. The platform supports a range of processors from multiple manufacturers, reducing dependency on any single supplier. This hardware-agnostic approach was a deliberate design choice, reflecting Komeiji's concern about the strategic vulnerability created by Satori's exclusive reliance on Kiryū processors manufactured with foreign lithography equipment.
+
+The system's distributed architecture allows client organizations to deploy processing nodes on their own infrastructure, with data remaining under client control rather than being processed in centralized data centers managed by the platform developer.
+
+=== Software ===
+The Koishi System's neural architecture is built on an open framework published under the Apache 2.0 license. Unlike Satori's proprietary hybrid architecture, Koishi utilizes a modular design that allows independent developers to contribute improvements and extensions.
+
+The platform's core training data is drawn from publicly available datasets and client-provided data, with all processing subject to the client's encryption and access controls. This contrasts with Satori's model, in which training data is centralized and controlled by Kizan Systems.
+
+=== Security model ===
+The Koishi System's security architecture is its most significant point of differentiation from Satori AI. Key features include:
+
+* '''Air-gapped environments''': Production, staging, development, and backup systems are physically and logically isolated with no shared interfaces.
+* '''Client-managed encryption''': All data is encrypted end-to-end, with encryption keys held by client organizations rather than the platform provider.
+* '''Granular permissions''': Automated procedures are restricted to narrowly scoped permissions with mandatory human confirmation for modifications to critical systems.
+* '''Comprehensive audit trails''': All system changes are logged to independent, append-only audit repositories that cannot be modified by the systems they monitor.
+* '''Open review''': The full codebase is available for independent security audit, with results published publicly.
+
+=== Model versions ===
+{| class="wikitable"
+|+ Koishi System Model Versions
+|-
+! Version !! Release Date !! Status !! Description
+|-
+| Koishi 1.0 || February 2024 || Supported || Initial release for municipal and healthcare applications
+|-
+| Koishi 1.1 || June 2024 || Supported || Added transportation scheduling capabilities
+|-
+| Koishi 1.2 || November 2024 || Supported || Improved multilingual support and decentralized processing
+|-
+| Koishi 1.5 || March 2025 || Supported || Enhanced encryption framework and audit trail system
+|-
+| Koishi 2.0 || June 2026 || Current || Post-blackout release with expanded infrastructure capabilities
+|}
+
+== Controversies ==
+
+=== Blackout conspiracy allegations ===
+Following the [[Satori AI Blackout Crisis]], conspiracy theories emerged alleging that Koishi Systems—or Toshiaki Komeiji personally—had orchestrated or contributed to the catastrophic failure of Satori AI. These theories were promoted primarily by nationalist commentators in Okaiken and gained limited traction in Sanese social media.
+
+The allegations rested on several circumstantial factors:
+
+* '''Komeiji's employment history''': As a former senior engineer at Kizan Systems who had worked on Satori's neural architecture, Komeiji possessed detailed knowledge of the system's internal structure. Proponents of the conspiracy theory argued that this knowledge could have been used to identify or exploit vulnerabilities.
+* '''Competitive motive''': The blackout directly benefited Koishi Systems by demonstrating the validity of its architectural criticisms and driving demand for its alternative platform.
+* '''Nakamizu rivalry''': The historical rivalry between Nakamizu and Okaiken, dating to the [[Schism of the Dual Suns]], led some nationalist commentators in Okaiken to frame the crisis as an act of strategic sabotage by a rival nation.
+* '''Timing''': Koishi Systems' incorporation in February 2024—just over a year before the blackout—was cited as suspicious by some theorists, who argued that the company had been established specifically to capitalize on Satori's failure.
+
+No investigation—by the [[Okaiken]] Diet Special Committee, the [[Independent Accountability Act|Satori AI Commission]], or any international body—found any evidence linking Koishi Systems or Komeiji to the blackout. The Diet investigation concluded that the crisis resulted from architectural negligence within Kizan Systems, not external sabotage. The official root cause analysis identified specific engineering failures—lack of system isolation, excessive permissions, undocumented interconnections, and circular dependencies in emergency systems—that were internal to Satori's development process.
+
+Komeiji publicly denied the allegations on multiple occasions, stating: "I left Kizan Systems because I could not in good conscience continue building a system I believed was dangerous. I did not sabotage it. I warned about it. There is a difference between predicting a failure and causing one."
+
+The Nakamizu government dismissed the allegations as "baseless conspiracy theories rooted in historical prejudice," and no formal accusation was ever brought against Koishi Systems or its employees by any judicial or legislative body.
+
+=== Open-source security debate ===
+Some cybersecurity experts raised concerns about the security implications of the Koishi System's open-source model. Critics argued that publishing the full codebase—including its security architecture—could allow malicious actors to identify vulnerabilities. This concern was particularly prominent in Okaiken, where the proprietary nature of Satori AI was often cited as a security feature.
+
+Proponents of the open-source model countered that transparency enables faster identification and resolution of vulnerabilities, and that the "security through obscurity" approach had demonstrably failed in the case of Satori AI, whose proprietary architecture contained critical flaws that went undetected for years precisely because independent review was impossible.
+
+== Corporate affairs ==
+
+=== Governance ===
+Koishi Systems is privately held, with its headquarters in [[Moriya]], [[Shibusawa Prefecture]], [[Nakamizu]]. The company maintains additional infrastructure facilities across Nakamizu, including processing nodes in the Seibu Region and data coordination centers in neighboring prefectures.
+
+Toshiaki Komeiji serves as CEO and maintains a controlling stake in the company. The board of directors includes representatives from Nakamizu's technology sector and open-source community leaders, though the company has faced criticism for its relatively small board and Komeiji's concentrated authority.
+
+=== Financial performance ===
+Koishi Systems is not publicly traded and does not disclose detailed financial information. Industry estimates placed the company's 2025 revenue at approximately 円3.2 billion, modest compared to Kizan Systems' 円1.87 trillion. The company's funding has come primarily from Nakamizu government grants, private investment, and revenue from consulting and deployment services.
+
+Following the blackout, Koishi Systems announced plans to expand operations and hire additional engineers, though the company remains significantly smaller than Kizan Systems.
+
+== Reception ==
+
+=== Industry ===
+Within Nakamizu, the Koishi System has been praised as a demonstration of the nation's growing technological capability and a viable alternative to Okaiken-dominated AI infrastructure. The [[Nakamizu Ministry of Technology]] cited the Koishi System as an example of "sovereign digital infrastructure" in its 2025 strategic review.
+
+International reception has been mixed. [[Illypnia|Illypnian]] AI researchers have noted that the Koishi System's open-source model is more aligned with international best practices than Satori AI's proprietary approach, but have questioned whether the platform's capabilities match its architectural principles. A 2025 review by the [[Volisanian]] Institute of Technology described Koishi as "architecturally sound but functionally limited," noting that its smaller training datasets and shorter development history resulted in narrower capabilities than more established platforms.
+
+=== Public opinion ===
+Public opinion on the Koishi System has been shaped by the blackout and the subsequent conspiracy theories. In Nakamizu, the platform is generally viewed favorably as a domestic success story. In Okaiken, opinion is more divided: supporters see it as a necessary alternative to the discredited Satori AI, while critics view it with suspicion due to the conspiracy allegations and the historical rivalry between the two nations.
+
+A 2026 poll conducted by the ''Moriya Shimbun'' found that 67% of Nakamizu respondents viewed the Koishi System favorably, while 18% viewed it unfavorably and 15% were undecided. No comparable polling data exists for Okaiken.
+
+== See also ==
+* [[Satori AI]]
+* [[Kizan Systems]]
+* [[Satori AI Blackout Crisis]]
+* [[Moriya]]
+* [[Nakamizu]]
+* [[Shibusawa Prefecture]]
+* [[Artificial intelligence in Nakamizu]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|koishi.nm}}
+* [https://github.com/koishi-systems Koishi Systems source code repository]
+
+[[Category:Artificial intelligence]]
+[[Category:2024 software]]
+[[Category:Companies of Nakamizu]]
+[[Category:Technology companies of Nakamizu]]
+[[Category:Open-source software]]
+[[Category:Companies based in Moriya]]
+[[Category:Nakamizu]]

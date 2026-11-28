@@ -1,0 +1,148 @@
+{{Documentation subpage}}
+{{High-use}}
+<!-- Please place categories where indicated at the bottom of this page and interwikis at Wikidata (see [[Wikipedia:Wikidata]]) -->
+{{Auto short description}}
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Check for unknown parameters}}
+
+===Usage===
+{{Infobox football league
+| name                = {{{name}}}
+| image               = {{{image}}}
+| pixels              = {{{pixels}}}
+| upright             = {{{upright}}}
+| organiser           = {{{organiser}}}
+| founded             = {{{founded}}}
+| first               = {{{first}}}
+| folded              = {{{folded}}}
+| country             = {{{country}}}
+| other countries     = {{{other countries}}}
+| confed              = {{{confed}}}
+| divisions           = {{{divisions}}}
+| conferences         = {{{conferences}}}
+| teams               = {{{teams}}}
+| levels              = {{{levels}}}
+| pyramid             = {{{pyramid}}}
+| feeds               = {{{feeds}}}
+| promotion           = {{{promotion}}}
+| relegation          = {{{relegation}}}
+| domest_cup          = {{{domest_cup}}}
+| league_cup          = {{{league_cup}}}
+| confed_cup          = {{{confed_cup}}}
+| champions           = {{{champions}}}
+| season              = {{{season}}}
+| premiers            = {{{premiers}}}
+| prem_season         = {{{prem_season}}}
+| mlscupchamps        = {{{mlscupchamps}}}
+| mlscupseason        = {{{mlscupseason}}}
+| shieldtitle         = {{{shieldtitle}}}
+| shieldchamps        = {{{shieldchamps}}}
+| shieldseason        = {{{shieldseason}}}
+| shield              = {{{shield}}}
+| most_champs         = {{{most_champs}}}
+| most_prems          = {{{most_prems}}}
+| most_mlscups        = {{{most_mlscups}}}
+| most_shields        = {{{most_shields}}}
+| most_appearances    = {{{most_appearances}}}
+| top_goalscorer      = {{{top_goalscorer}}}
+| broadcaster         = {{{broadcaster}}}
+| sponsor             = {{{sponsor}}}
+| website             = {{{website}}}
+| current             = {{{current}}}
+}}
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+{{Infobox football league
+| name                = 
+| image               = 
+| pixels              = 
+| upright             = 
+| organiser           = 
+| founded             = 
+| first               = 
+| folded              = 
+| country             = 
+| other countries     = 
+| confed              = 
+| divisions           = 
+| teams               = 
+| feeds               = 
+| promotion           = 
+| relegation          = 
+| levels              = 
+| domest_cup          = 
+| league_cup          = 
+| overseas_tournament = 
+| confed_cup          = 
+| champions           = 
+| season              = 
+| premiers            = 
+| prem_season         = 
+| mlscupchamps        = 
+| mlscupseason        = 
+| shieldchamps        = 
+| shieldseason        = 
+| shieldtitle         = 
+| shield              = 
+| most_champs         = 
+| most_prems          = 
+| most_mlscups        = 
+| most_shields        = 
+| most_appearances    = 
+| top_goalscorer      = 
+| broadcaster         =
+| sponsor             = 
+| website             = 
+| current             = 
+}}
+</syntaxhighlight>
+
+== Parameters ==
+; name: 
+; image: Use only the image name, such as logo.png
+; pixels: Logo size (default is 200px width), add a number here (i.e. 300) to override
+; upright: If upright=yes, adds "upright" which displays image at 75% of default image size (which is 220px if not changed at [[Special:Preferences]]). If a value, adds "upright=value" to image, where values less than 1 scale the image down (0.9 = 90%) and values greater than 1 scale the image up (1.15 = 115%).
+; organiser: Organising body of the competition
+; founded: Year or date founded
+; folded: Year or date folded
+; country: Country whose national association administers the league
+; other_countries: When teams that are based (not merely follow owned) outside the host country participate, regardless of what national association they are part of, the country/ies in which such clubs are based is noted here. 
+; confed: Confederation
+; divisions: Number of divisions (or use '''conferences''')
+; conferences: Number of conferences (or use '''divisions''')
+; teams: Number of teams
+; levels: The level that the league sits within that country's football pyramid. 
+This should be followed by a date range indicating when it operated at that level. If the league has at times operated at a different level this should be included as a separate entry within the field (again, with a date added)
+; pyramid: Alternative link for the pyramid
+; feeds: Feeder to
+; promotion: [[Promotion and relegation|Promotion]] to
+; relegation: [[Promotion and relegation|Relegation]] to
+; domest_cup: Names of domestic cups
+; league_cup: Names of league cups
+; overseas_tournament: Names of tournaments played overseas, e.g. [[Premier League Asia Trophy]]
+; confed_cup: Names of international cups run by confederation
+; shieldtitle: name of the regular season championship, if not Supporter's Shield
+; champions: Name of most recent champion
+; season: Years of most recent champion
+; premiers: Name of most recent premier
+; prem_season: Years of most recent premier
+; most_champs: Name of the club with the most championships
+; most_prems: Name of the club with the most premierships
+; most_appearances: Name of the player who has made the most appearances in the league (number of games)
+; top_goalscorer: Name of the league's all-time top goalscorer (number of goals)
+; broadcaster: Names of the domestic TV partners
+; sponsor: Names of sponsor
+; website: a complete URL, e.g. http://www.premierleague.com/
+; current: a wikilink to the name of the article on the current season
+
+== Tracking categories ==
+* {{clc|Pages using infobox football league with province, state, or region}}
+* {{clc|Articles with shield param}}
+
+== See also ==
+* {{tl|Infobox sports league}}
+
+<includeonly>{{Sandbox other||
+<!-- Categories below this line, please; interwikis at Wikidata -->
+
+[[Category:Association football infobox templates|Football league]]
+[[Category:Templates that add a tracking category|{{PAGENAME}}]]
+}}</includeonly>

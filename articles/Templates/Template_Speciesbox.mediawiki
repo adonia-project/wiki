@@ -1,0 +1,167 @@
+<noinclude><!--
+-====================================================================
+-  Template:Speciesbox - Generate a taxobox infobox for species
+-====================================================================
+--
+--   This template chooses parameters to send to {Taxobox/core}, to
+--   generate a right-side taxobox infobox.  Most parameters are just
+--   passed directly; some are explained with a comment.  When run as
+--   stand-alone, the template shows Acacia aemula as sample output.
+--
+--   The genus name of the species is found by looking in order at
+--   (1) the genus parameter
+--   (2) the first word of the taxon parameter
+--   (3) the first word of the page name.
+--   The species name/specific epithet is found by looking in order at
+--   (1) the species parameter
+--   (2) the rest of the taxon parameter after removing the first word
+--   (3) the rest of the page name after removing any final part in
+--       parentheses and then removing the first word.
+--
+--   The genus name is then the entry into the taxonomic hierarchy.
+--
+--   A complication is that if the taxonomy template for the genus needs
+--   disambiguation (i.e. is "Template:Taxonomy/GENUS (DISAMBIG)") then
+--   the parameters will be genus=GENUS (DISAMBIG) | species=EPITHET
+--   Can also have genus=GENUS/QUALIFIER
+--
+-------------------------------- Invoke {Taxobox/core}
+The nowiki that follows is needed because of parser bug T18700--></noinclude><nowiki/>{{Taxobox/core<includeonly>
+| edit link = {{if empty|{{{edit link|}}}|{{{edit_link|}}}|edit}}</includeonly><noinclude><!--
+  --
+  -- fossil_range:  If the specified fossil range is a period supported
+  -- by templates {period_start} and {next_period}, then it incorporates
+  -- the specified range in template {geological range}, but checking
+  -- to display properly. Otherwise, just passes parameter.
+  --></noinclude>
+| temporal_range = {{#if:{{{fossil_range|}}}{{{fossil range|}}}|{{#iferror:{{geological range|{{if empty|{{{temporal_range|}}}|{{{temporal range|}}}|{{{fossil_range|}}}|{{{fossil range|}}}}} }}|{{if empty|{{{temporal_range|}}}|{{{temporal range|}}}|{{{fossil_range|}}}|{{{fossil range|}}}}}|{{geological range|{{if empty|{{{temporal_range|}}}|{{{temporal range|}}}|{{{fossil_range|}}}|{{{fossil range|}}}}} }} }} | {{#if:{{{oldest fossil|}}}{{{oldest_fossil|}}}|{{geological range|{{if empty|{{{oldest fossil|}}}|{{{oldest_fossil}}}}}|{{if empty|{{{youngest fossil|}}}|{{{youngest_fossil|}}}|Recent}} }} }} }}<noinclude><!-- 
+PARENT: this is the taxon whose taxonomy template is used to find the taxonomic hierarchy; if
+not supplied as a parameter value, it defaults to the genus name.
+Template:Taxonomy/PARENT must exist. --></noinclude>
+| parent = <includeonly>{{{parent|{{Speciesbox/getGenus|{{{taxon|}}}|{{{genus|}}}}}}}}</includeonly><noinclude>Acacia<!--
+DISPLAY PARENTS:
+ Number of immediate parents to display. Defaults to 1 above species, normally the genus (which is displayed as
+ a major rank, anyway).
+--></noinclude>
+| display_taxa = {{#expr:{{if empty|{{{display parents|}}}|{{{display_parents|}}}|1}}-1}}<noinclude><!--
+AUTHORITY (etc):
+In the format "author, year".  
+Species-authority is redundant to binomial_authority; we'll just list it the once.  (This avoids reference-duplication errors, too. 
+| species_authority = {{if empty|{{{authority|}}}|{{{binomial authority|}}}|{{{binomial_authority|}}}}}--></noinclude>
+| authority = {{{authority|}}}
+| parent_authority = {{if empty|{{{parent_authority|}}}|{{{parent authority|}}}}}
+| grandparent_authority = {{if empty|{{{grandparent_authority|}}}|{{{grandparent authority|}}}}}
+| greatgrandparent_authority = {{if empty|{{{greatgrandparent_authority|}}}|{{{greatgrandparent authority|}}}}}
+| greatgreatgrandparent_authority = {{if empty|{{{greatgreatgrandparent_authority|}}}|{{{greatgreatgrandparent authority|}}}}}
+| greatgreatgreatgrandparent_authority = {{if empty|{{{greatgreatgreatgrandparent_authority|}}}|{{{greatgreatgreatgrandparent authority|}}}}}
+| offset = 1
+<noinclude><!--
+NAME:
+{{Speciesbox/name}} both determines the taxobox name and whether the page title should be italicized by
+adding the {{italic title}} template.
+--></noinclude>
+| name = {{Speciesbox/name|{{if empty|{{{name|}}}|<noinclude>''Acacia aemula''</noinclude>}}|{{{taxon|}}}|{{{genus|}}}|{{{species|}}}|{{PAGENAMEBASE}}|{{if empty|{{{italic_title|}}}|{{{italic title|}}}|yes}}}}<noinclude><!--
+ -- colour:  (Note UK spelling here) There are two cases:
+ 1) the parameter color_as has a value – the colour is found directly using {{Taxobox colour|color_as}}
+ 2) otherwise – Module:Autotaxobox|taxoboxColour searches up the taxonomic hierarchy to try to find a taxon that
+    determines the taxobox colour
+--></noinclude>
+| colour  = {{#if:{{{color_as|}}}{{{colour_as|}}}{{{color as|}}}{{{colour as|}}}|{{Taxobox colour|{{if empty|{{{color_as|}}}|{{{colour_as|}}}|{{{color as|}}}|{{{colour as|}}}}}}}|{{#invoke:Autotaxobox|taxoboxColour|<includeonly>{{{parent|{{Speciesbox/getGenus|{{{taxon|}}}|{{{genus|}}}}}}}}</includeonly><noinclude>Acacia</noinclude> }} }}
+| status  = {{{status|}}}
+| status_system = {{if empty|{{{status system|}}}|{{{status_system|}}}}}
+| status_ref = {{if empty|{{{status ref|}}}|{{{status_ref|}}}}}
+| status2  = {{{status2|}}}
+| status2_system = {{if empty|{{{status2 system|}}}|{{{status2_system|}}}}}
+| status2_ref = {{if empty|{{{status2 ref|}}}|{{{status2_ref|}}}}}
+| status3  = {{{status3|}}}
+| status3_system = {{if empty|{{{status3 system|}}}|{{{status3_system|}}}}}
+| status3_ref = {{if empty|{{{status3 ref|}}}|{{{status3_ref|}}}}}
+| trend = {{{trend|}}}
+| image = {{{image|}}}
+| upright = {{if empty|{{{image_upright|}}}|{{{image upright|}}}}}
+| image_alt = {{if empty|{{{image alt|}}}|{{{image_alt|}}}}}
+| image_caption = {{if empty|{{{image caption|}}}|{{{image_caption|}}}}}
+| image2 = {{{image2|}}}
+| upright2 = {{if empty|{{{image2_upright|}}}|{{{image2 upright|}}}}}
+| image2_alt = {{if empty|{{{image2 alt|}}}|{{{image2_alt|}}}}}
+| image2_caption = {{if empty|{{{image2 caption|}}}|{{{image2_caption|}}}}}
+| classification_status = {{if empty|{{{classification status|}}}|{{{classification_status|}}}}}
+| diversity = {{{diversity|}}}
+| diversity_ref = {{if empty|{{{diversity ref|}}}|{{{diversity_ref|}}}}}
+| diversity_link = {{if empty|{{{diversity link|}}}|{{{diversity_link|}}}}}
+| extinct = {{{extinct|}}}
+| species = {{#if:{{{extinct|}}}|&dagger;|{{#ifeq:{{{status|}}}|EX|&dagger;|{{Taxon info|<includeonly>{{Speciesbox/getGenus|{{{taxon|}}}|{{{genus|}}}}}</includeonly><noinclude>Acacia</noinclude>|dagger}}}}}}<!--
+-->'''{{taxon italics|abbreviated=yes|<includeonly>{{Speciesbox/trim|{{Speciesbox/getGenus|{{{taxon|}}}|{{{genus|}}}}}}} {{Speciesbox/getSpecies|{{{taxon|}}}|{{{species|}}}}}</includeonly><noinclude>Acacia aemula</noinclude>}}'''
+| binomial = <span style="font-weight:normal;">{{#if:{{{extinct|}}}|&dagger;|{{#ifeq:{{{status|}}}|EX|&dagger;|{{Taxon info|<includeonly>{{Speciesbox/getGenus|{{{taxon|}}}|{{{genus|}}}}}</includeonly><noinclude>Acacia</noinclude>|dagger}}}}}}</span><!--
+-->{{taxon italics|<includeonly>{{Speciesbox/trim|{{Speciesbox/getGenus|{{{taxon|}}}|{{{genus|}}}}}}} {{Speciesbox/getSpecies|{{{taxon|}}}|{{{species|}}}}}</includeonly><noinclude>Acacia aemula</noinclude>}}
+| binomial_authority = {{if empty|{{{authority|}}}|{{{binomial authority|}}}|{{{binomial_authority|}}}}}
+| subdivision = {{{subdivision|}}}
+| subdivision_ranks = {{if empty|{{{subdivision ranks|}}}|{{{subdivision_ranks|}}}|Subspecies}}
+| subdivision_ref = {{if empty|{{{subdivision_ref|}}}|{{{subdivision ref|}}}}}
+| type_strain = {{if empty|{{{type strain|}}}|{{{type_strain|}}}}}
+| type_strain_ref = {{if empty|{{{type_strain_ref|}}}|{{{type strain ref|}}}}}
+| range_map = {{if empty|{{{range map|}}}|{{{range_map|}}}}}
+| range_map_upright = {{if empty|{{{range_map_upright|}}}|{{{range map upright|}}}}}
+| range_map_alt = {{if empty|{{{range map alt|}}}|{{{range_map_alt|}}}}}
+| range_map_caption = {{if empty|{{{range map caption|}}}|{{{range_map_caption|}}}}}
+| range_map2 = {{if empty|{{{range map2|}}}|{{{range_map2|}}}}}
+| range_map2_upright = {{if empty|{{{range_map2_upright|}}}|{{{range map2 upright|}}}}}
+| range_map2_alt = {{if empty|{{{range map2 alt|}}}|{{{range_map2_alt|}}}}}
+| range_map2_caption = {{if empty|{{{range map2 caption|}}}|{{{range_map2_caption|}}}}}
+| range_map3 = {{if empty|{{{range map3|}}}|{{{range_map3|}}}}}
+| range_map3_upright = {{if empty|{{{range_map3_upright|}}}|{{{range map3 upright|}}}}}
+| range_map3_alt = {{if empty|{{{range map3 alt|}}}|{{{range_map3_alt|}}}}}
+| range_map3_caption = {{if empty|{{{range map3 caption|}}}|{{{range_map3_caption|}}}}}
+| range_map4 = {{#invoke:Infobox mapframe|autoWithCaption}}
+| synonyms_ref = {{if empty|{{{synonyms ref|}}}|{{{synonyms_ref|}}}}}
+| synonyms = {{{synonyms|}}}
+| audio = {{{audio|}}}
+| audio_caption = {{if empty|{{{audio caption|}}}|{{{audio_caption|}}}}}
+}}{{Speciesbox/parameterCheck|{{{taxon|}}}|{{{genus|}}}|{{{species|}}}}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using speciesbox with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Speciesbox]] with unknown parameter "_VALUE_"|ignoreblank=y| mapframe_args = y | audio | audio_caption | authority | binomial authority | binomial_authority | classification status | classification_status | color as | color_as | colour as | colour_as | display parents | display_parents | diversity | diversity link | diversity ref | diversity_link | diversity_ref | edit link | edit_link | extinct | fossil range | fossil_range | genus | grandparent authority | grandparent_authority | greatgrandparent authority | greatgrandparent_authority | greatgreatgrandparent authority | greatgreatgrandparent_authority | greatgreatgreatgrandparent authority | greatgreatgreatgrandparent_authority | image | image alt | image caption | image upright | image_alt | image_caption | image_upright | image2 | image2 alt | image2 caption | image2 upright | image2_alt | image2_caption | image2_upright | italic title | italic_title | name | oldest fossil | oldest_fossil | parent | parent authority | parent_authority | range map | range map alt | range map caption | range map upright | range map2 | range map2 alt | range map2 caption | range map2 upright | range map3 | range map3 alt | range map3 caption | range map3 upright | range_map | range_map_alt | range_map_caption | range_map_upright | range_map2 | range_map2_alt | range_map2_caption | range_map2_upright | range_map3 | range_map3_alt | range_map3_caption | range_map3_upright | species | status | status ref | status system | status_ref | status_system | status2 | status2 ref | status2 system | status2_ref | status2_system | status3 | status3_ref | status3_system | subdivision | subdivision ranks | subdivision ref | subdivision_ranks | subdivision_ref | synonyms | synonyms ref | synonyms_ref | taxon | temporal range | temporal_range | trend | type strain | type strain ref | type_strain | type_strain_ref | youngest fossil | youngest_fossil }}{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Speciesbox]]
+| cat = {{main other|Category:Pages using speciesbox with conflicting parameters}}
+| edit link; edit_link 
+| temporal_range; temporal range; fossil_range; fossil range 
+| oldest fossil; oldest_fossil 
+| youngest fossil; youngest_fossil 
+| display parents; display_parents 
+| authority; binomial authority; binomial_authority 
+| parent_authority; parent authority 
+| grandparent_authority; grandparent authority 
+| greatgrandparent_authority; greatgrandparent authority 
+| greatgreatgrandparent_authority; greatgreatgrandparent authority 
+| greatgreatgreatgrandparent_authority; greatgreatgreatgrandparent authority 
+| italic_title; italic title 
+| color_as; colour_as; color as; colour as 
+| status system; status_system 
+| status ref; status_ref 
+| status2 system; status2_system 
+| status2 ref; status2_ref 
+| image_upright; image upright 
+| image alt; image_alt 
+| image caption; image_caption 
+| image2_upright; image2 upright 
+| image2 alt; image2_alt 
+| image2 caption; image2_caption 
+| classification status; classification_status 
+| diversity ref; diversity_ref 
+| diversity link; diversity_link 
+| subdivision ranks; subdivision_ranks 
+| subdivision_ref; subdivision ref 
+| type strain; type_strain 
+| type_strain_ref; type strain ref 
+| range map; range_map 
+| range_map_upright; range map upright 
+| range map alt; range_map_alt 
+| range map caption; range_map_caption 
+| range map2; range_map2 
+| range_map2_upright; range map2 upright 
+| range map2 alt; range_map2_alt 
+| range map2 caption; range_map2_caption 
+| range map3; range_map3 
+| range_map3_upright; range map3 upright 
+| range map3 alt; range_map3_alt 
+| range map3 caption; range_map3_caption 
+| synonyms ref; synonyms_ref 
+}}<noinclude>
+{{documentation}}</noinclude>

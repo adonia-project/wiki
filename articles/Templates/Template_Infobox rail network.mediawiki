@@ -1,0 +1,136 @@
+{{Infobox
+|above = {{#if:{{{color|}}}|{{color box|#{{{color}}}}}}} {{{name|<includeonly>{{PAGENAMEBASE}}</includeonly>}}}
+
+| image1     = {{#invoke:InfoboxImage|InfoboxImage|image={{{logo|}}}|size={{{logo_width|}}}|alt={{{alt|}}}}} 
+| image2     = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_width|}}}|alt={{{alt|}}}}} 
+| caption2 = {{{caption|}}}
+
+|header1 = {{#if:{{{nationalrailway|}}}
+{{{infrastructure|}}}
+{{{majoroperators|}}}|Operation}}
+|label2 = National railway
+ |data2 = {{{nationalrailway|}}}
+|label3 = Infrastructure company
+ |data3 = {{{infrastructure|}}}
+|label4 = Major operators
+ |data4 = {{{majoroperators|}}}
+
+|header5 = {{#if:{{{ridership|}}}
+{{{passkm|}}}
+{{{freight|}}}|Statistics}}
+|label6 = [[Ridership]]
+ |data6 = {{{ridership|}}}
+|label7 = [[Passenger kilometer|Passenger km]]
+ |data7 = {{{passkm|}}}
+|label8 = Freight
+ |data8 = {{{freight|}}}
+
+|header9 = {{#if:{{{length|}}}
+{{{doublelength|}}}
+{{{ellength|}}}
+{{{freightlength|}}}
+{{{hslength|}}}
+{{{ogaugelength|}}}|System length}}
+|label10 = Total
+ |data10 = {{{length|}}}
+|label11 = [[Double track]]
+ |data11 = {{{doublelength|}}}
+|label12 = [[Railway electrification|Electrified]]
+ |data12 = {{{ellength|}}}
+|label13 = Freight only
+ |data13 = {{{freightlength|}}}
+|label14 = [[High-speed railway|High-speed]]
+ |data14 = {{{hslength|}}}
+|label15 = Old gauge
+ |data15 = {{{ogaugelength|}}}
+
+|header16 = {{#if:{{{ogauge|}}}
+{{{gauge|}}}
+{{{hsgauge|}}}
+{{{gauge1length|}}}
+{{{gauge2length|}}}
+{{{gauge3length|}}}
+{{{gauge4length|}}}|[[Track gauge]]}}
+|label17 = Old gauge
+ |data17 = {{{ogauge|}}}
+|label18 = Main
+ |data18 = {{{gauge|}}}
+|label19 = High-speed
+ |data19 = {{{hsgauge|}}}
+|label20 = {{{gauge1}}}
+ |data20 = {{{gauge1length|}}}
+|label21 = {{{gauge2}}}
+ |data21 = {{{gauge2length|}}}
+|label22 = {{{gauge3}}}
+ |data22 = {{{gauge3length|}}}
+|label23 = {{{gauge4}}}
+ |data23 = {{{gauge4length|}}}
+
+|header24 = {{#if:{{{el|}}}
+{{{el1length|}}}
+{{{el2length|}}}
+{{{el3length|}}}
+{{{el4length|}}}|[[Railway electrification|Electrification]]}}
+|label25 = Main
+ |data25 = {{{el|}}}
+|label26 = {{{el1}}}
+ |data26 = {{{el1length|}}}
+|label27 = {{{el2}}}
+ |data27 = {{{el2length|}}}
+|label28 = {{{el3}}}
+ |data28 = {{{el3length|}}}
+|label29 = {{{el4}}}
+ |data29 = {{{el4length|}}}
+
+|header30 = {{#if:{{{notunnels|}}}
+{{{tunnellength|}}}
+{{{longesttunnel|}}}
+{{{nobridges|}}}
+{{{longestbridge|}}}
+{{{nostations|}}}
+{{{highelevation|}}}
+{{{highelat|}}}
+{{{lowelevation|}}}
+{{{lowelat|}}}|Features}}
+|label31 = [[Tunnel|No. tunnels]]
+ |data31 = {{{notunnels|}}}
+|label32 = Tunnel length
+ |data32 = {{{tunnellength|}}}
+|label33 = Longest tunnel
+ |data33 = {{{longesttunnel|}}}
+|label34 = [[Bridge|No. bridges]]
+ |data34 = {{{nobridges|}}}
+|label35 = Longest bridge
+ |data35 = {{{longestbridge|}}}
+|label36 = [[Railway station|No. stations]]
+ |data36 = {{{nostations|}}}
+|label37 = Highest elevation
+ |data37 = {{{highelevation|}}}
+|label38 = {{Pad|1em}}at
+ |data38 = {{{highelat|}}}
+|label39 = Lowest elevation
+ |data39 = {{{lowelevation|}}}
+|label40 = {{Pad|1em}}at
+ |data40 = {{{lowelat|}}}
+|label41 = [[Minimum railway curve radius|Minimum radius]]
+| data41 = {{Convinfobox|{{{minradius_m|}}}|m|{{{minradius_ft|}}}|ft}}{{{minradius|}}}
+|label42 = Operating speed
+| data42 = {{Convinfobox|{{{speed_km/h|}}}|km/h|{{{speed_mph|}}}|mph}}{{{speed|}}}
+|label43 = [[Grade (slope)|Maximum incline]]
+| data43 = {{{maxincline|}}}
+
+|data44 = {{#if:{{{map|}}}|{{Infobox
+ |above = Map
+
+ |image = {{{map|}}}
+  |caption = {{{mapcaption|}}}
+
+ |bodystyle = {{Infobox subbox bodystyle}}
+ |bodyclass = collapsible {{{map_state|}}}
+ |abovestyle = font-size: inherit; background-color: #efefef; color:inherit;
+ }}}}
+
+|headerstyle = background-color: #efefef; color:inherit;
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|}}|preview=Page using [[Template:rail network]] with unknown parameter "_VALUE_"| name | color | logo | image | caption | nationalrailway | infrastructure | majoroperators | ridership | passkm | freight | length | doublelength | ellength | freightlength | hslength | ogauge | ogaugelength | gauge | hsgauge | gauge1 | gauge1length | gauge2 | gauge2length | gauge3 | gauge3length | gauge4 | gauge4length | el | el1 | el1length | el2 | el2length | el3 | el3length | notunnels | tunnellength | longesttunnel | nobridges | longestbridge | nostations | highelevation | highelat | lowelevation | lowelat | map | mapcaption }}<noinclude>
+{{documentation}}
+<!-- PLEASE ADD CATEGORIES TO THE /doc SUBPAGE, THANKS --></noinclude>

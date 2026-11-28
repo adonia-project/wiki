@@ -1,0 +1,28 @@
+<includeonly>{{{{{|safesubst:}}}#ifeq:{{ {{{|safesubst:}}}issubst}}|yes||{{#if:{{{demo|}}}||{{ {{{|safesubst:}}}error
+       | Template:Requested move/end ''must'' be [[Wikipedia:Template substitution|substituted]]}}[[Category:Pages with incorrectly transcluded templates]]}}}}</includeonly>{{check talk wp}}
+{{Tmbox
+|small = {{{small|}}}
+|imageright = {{{{{|safesubst:}}}#ifeq:{{{{{{{{|safesubst:}}}#ifeq:{{{multiple}}}|yes|new1|1}}|{{{target}}}}}}|?
+ |[[File:Symbol question.svg|30px]]
+}}
+|image = [[File:Wikipedia page mover.svg|45px|link=|alt=]]
+|type = move
+|text = {{{{{|safesubst:}}}#ifeq:{{{1|{{{target}}}}}}|{{{{{|safesubst:}}}SUBJECTPAGENAME}}
+ |'''The request to rename this article to [[{{{target|{{{1}}}}}}]] has been carried out.'''
+ |It was proposed in this section that {{{{{|safesubst:}}}#ifeq:{{{multiple}}}|yes|multiple pages|[[:{{{{{|safesubst:}}}ARTICLEPAGENAME}}]]}} be [[Wikipedia:Moving a page|renamed and moved]]{{{{{|safesubst:}}}#ifeq:{{{{{{{{|safesubst:}}}#ifeq:{{{multiple}}}|yes|new1|1}}|{{{target}}}}}}|?|&#32;somewhere else, with the name{{{{{|safesubst:}}}#ifeq:{{{multiple}}}|yes|s|}} being decided below|{{{{{|safesubst:}}}#ifeq:{{{multiple}}}|yes||&#32;to {{no redirect|{{{1|{{error|New name was not specified}}}}}}}}}}}.
+----
+{{{{{|safesubst:}}}#if:{{{result|}}}|<small>'''{{smallcaps|result:}}'''</small><br />{{{result}}}|The discussion has been closed, and the result will be found in the closer's comment.}}
+----
+<div class="floatleft" style="font-size:75%">''Move logs: [{{fullurl:Special:Log/move|page={{Urlencode:{{{{{|safesubst:}}}ARTICLEPAGENAME}}}}}} source title]{{·}} [{{fullurl:Special:Log/move|page={{Urlencode:{{{{{|safesubst:}}}SUBJECTPAGENAME}}}}}} target title]''</div>
+<div class="floatright" style="font-size:65%">''This is template {{tls|Requested move/end}}''</div>
+
+}}{{{{{|safesubst:}}}#if:{{{nocat|}}}{{{category|}}}|{{{{{|safesubst:}}}category handler
+ |all=
+ |nocat={{{{{|safesubst:}}}#ifeq:{{{demo|<noinclude>yes</noinclude>}}}|yes|true}}
+ |category2={{{category|¬}}}
+}}}}
+<!-- This is template "Requested move/end". -->
+}}<noinclude>
+{{documentation}}
+<!-- Categories go on the /doc subpage, and interwikis go on Wikidata. -->
+</noinclude>

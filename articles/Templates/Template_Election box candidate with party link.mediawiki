@@ -1,0 +1,16 @@
+<noinclude><!-- Election candidates and results template (adapted for TALOD)
+     Uses {{Political party}} for color/shortname lookup
+     -->{{Election box begin}}
+</noinclude>|- class="vcard"
+{{!}} style="color:inherit; background-color: {{Political party|{{{party}}}|color}}; width: 5px;" {{!}}
+{{!}} class="org" style="width: 130px" {{!}} {{#if:{{{party|}}}|{{#ifeq:{{lc:{{{party}}}}}|independent|[[Independent politician|Independent]]|[[{{{party}}}|{{Political party|{{{party}}}|shortname}}]]}}}}{{{party_note|}}}
+!scope=row style="text-align:left; font-weight:normal; color:inherit; background:inherit;" class="fn" {{!}} {{{candidate}}}
+{{!}} style="text-align:right;" {{!}} {{{votes}}}
+{{!}} style="text-align:right;" {{!}} {{{percentage}}}
+{{!}} style="text-align:right;" {{!}} {{{change|}}}
+|-
+<noinclude>
+{{Election box end}}
+{{documentation}}
+[[Category:Election templates|Election box candidate with party link]]
+</noinclude>

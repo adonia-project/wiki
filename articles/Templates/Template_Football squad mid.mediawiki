@@ -1,0 +1,16 @@
+<noinclude>{{Football squad start}}
+</noinclude>|}
+| style="background-color:var(--background-color-base, #FFFFFF); color: inherit; vertical-align:top;"|
+{| class="wikitable football-squad {{{class|nogrid}}}" style="display:inline-table;"
+|+{{{squad|{{{team|}}}}}}
+{{#if:{{{nonumber|}}}||
+! style="{{#if:{{{color|}}}|color:#{{{color}}}}}; {{#if:{{{bg|}}}|background:#{{{bg}}}}}" scope="col" {{!}} <abbr title="Number">No.</abbr> }}
+! style="{{#if:{{{color|}}}|color:#{{{color}}}}}; {{#if:{{{bg|}}}|background:#{{{bg}}}}}" scope="col" {{!}} <abbr title="Position">Pos.</abbr> {{#if:{{{natlast|}}}|<nowiki />
+! style="{{#if:{{{color|}}}|color:#{{{color}}}}}; {{#if:{{{bg|}}}|background:#{{{bg}}}}}" scope="col" {{!}} Player {{#if:{{{nonat|}}}||<nowiki />
+! style="{{#if:{{{color|}}}|color:#{{{color}}}}}; {{#if:{{{bg|}}}|background:#{{{bg}}}}}" scope="col" {{!}} Nation}}|<nowiki />{{#if:{{{nonat|}}}||<nowiki />
+! style="{{#if:{{{color|}}}|color:#{{{color}}}}}; {{#if:{{{bg|}}}|background:#{{{bg}}}}}" scope="col" {{!}} Nation}}
+! style="{{#if:{{{color|}}}|color:#{{{color}}}}}; {{#if:{{{bg|}}}|background:#{{{bg}}}}}" scope="col" {{!}} Player}}<noinclude>
+{{Football squad end}}
+
+{{documentation|Template:football squad player/doc}}
+</noinclude>

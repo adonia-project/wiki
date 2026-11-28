@@ -1,0 +1,152 @@
+<includeonly>{{infobox
+|bodyclass      = vcard
+|subheaderstyle = font-size: 100%;
+|child          = {{{child|}}}
+
+|aboveclass     = fn org
+|above          = {{if empty|{{{name|}}}|{{PAGENAMEBASE}}}}
+
+|subheader1     = {{{alt_name|}}}
+
+|subheader2     = {{IUCN banner|{{{iucn_category|}}}|{{{iucn_ref|}}}}}
+
+| image1   = {{#invoke:InfoboxImage|InfoboxImage|image={{{logo|}}}|upright={{{logo_upright|}}}|alt={{{logo_alt|}}}}}
+| caption1 = {{{logo_caption|}}}
+
+| image2   = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|maxsize=300px|sizedefault=284px|alt={{{image_alt|}}}}}
+| caption2 = {{{image_caption|}}}
+
+| image3   = {{#invoke:Location map|infobox_pushpin_map
+   | pushpin_relief = {{if empty|{{{pushpin_relief|}}}|1}}
+   | default_width  = 284
+   | max_width      = 300
+}}
+
+| image4   = {{#invoke:InfoboxImage|InfoboxImage|image={{{image_map|}}}|size={{{map_size|}}}|maxsize=300px|sizedefault=284px|alt={{{map_alt|}}}}}
+| caption4 = {{{map_caption|}}}
+
+| image5     = {{#invoke:Infobox mapframe
+    | autoWithCaption
+    | onByDefault = {{#if:{{{pushpin_map|}}}{{{image_map|}}}{{{child|}}}|no|yes}}
+    | mapframe-marker = natural
+    | mapframe-type = {{if empty|{{{geohack-type|}}}|landmark}}
+    | mapframe-area_mi2 = {{{area_sqmi|}}}
+    | mapframe-area_km2 = {{{area_km2|}}}
+    | mapframe-area_ha = {{{area_ha|}}}
+    | mapframe-area_acre = {{{area_acre|}}}
+    | mapframe-length_km = {{{length_km|}}}
+    | mapframe-length_mi = {{{length_mi|}}}
+    | mapframe-width_km = {{{width_km|}}}
+    | mapframe-width_mi = {{{width_mi|}}}
+    | mapframe-wikidata = yes
+    | mapframe-stroke-color = #008000
+    | mapframe-stroke-width = 1
+    | mapframe-shape-fill = #5CE65C
+    | mapframe-marker-color = #62AB22
+    | mapframe-frame-width = 284
+    | mapframe-frame-height = 208
+    | mapframe-caption = Interactive map of {{if empty|{{{name|}}}|{{PAGENAMEBASE}}}}
+}}
+
+| label1  = Location
+| data1   = {{{location|}}}
+
+| label2  = {{#if:{{{nearest_city|}}}|Nearest&nbsp;city
+             | {{#if:{{{nearest_town|}}}|Nearest&nbsp;town }}}}
+| data2   = {{if empty|{{{nearest_city|}}}|{{{nearest_town|}}}}}
+
+| label3  = Coordinates
+| data3   = {{#if:{{{coordinates|}}}|{{#invoke:Coordinates|coordinsert|{{{coordinates|}}}|type:{{if empty|{{{geohack-type|}}}|landmark}}|<!--
+               -->{{#if:{{{area_km2|}}}{{{area_sqmi|}}}{{{area_acre|}}}{{{area_ha|}}}<!--
+                        -->{{{length_km|}}}{{{length_mi|}}}{{{width_km|}}}{{{width_mi|}}}|<!---
+                     -->dim:{{Infobox dim|length_km={{{length_km|}}}|length_mi={{{length_mi|}}}|<!--
+                           -->width_km={{{width_km|}}}|width_mi={{{width_mi|}}}|<!--
+                           -->area_km2={{{area_km2|}}}|area_mi2={{{area_sqmi|}}}|<!--
+                           -->area_ha={{{area_ha|}}}|area_acre={{{area_acre|}}} }} }}<!--
+               -->}}{{{coords_ref|}}}|}}
+
+
+| label4  = Length
+| data4   = {{#if:{{{length|}}}|{{{length}}}|{{#if:{{{length_km|}}}{{{length_mi|}}}|<!--
+             -->{{convinfobox|{{{length_km|}}}|km|{{{length_mi|}}}|mi}} }} }}
+
+| label5  = Width
+| data5   = {{#if:{{{width|}}}|{{{width}}}|{{#if:{{{width_km|}}}{{{width_mi|}}}|<!--
+             -->{{convinfobox|{{{width_km|}}}|km|{{{width_mi|}}}|mi}} }} }}
+
+| label6  = Area
+| data6   = {{#switch: 1
+               | {{#if:{{{area_km2|}}}{{{area_sqmi|}}}|1|0}} = {{convinfobox|{{{area_km2|}}}|km2|{{{area_sqmi|}}}|sqmi}}{{{area_ref|}}}
+               | {{#expr: {{formatnum:{{{area_acre|}}}|R}} > 988}} = {{convinfobox|{{{area_acre}}}|acres||km2}}{{{area_ref|}}}
+               | {{#expr: {{formatnum:{{{area_ha|}}}|R}} > 1036}} = {{convinfobox|{{{area_ha}}}|ha||sqmi}}{{{area_ref|}}}
+               | {{#if:{{{area_ha|}}}{{{area_acre|}}}|1|0}} = {{convinfobox|{{{area_ha|}}}|ha|{{{area_acre|}}}|acre}}{{{area_ref|}}}
+               | {{#if:{{{area|}}}|1|0}} = {{{area|}}}{{{area_ref|}}} }}
+
+| label7  = {{#if:{{{elevation_avg|}}}|Average elevation|Elevation}}
+| data7   = {{if empty|{{{elevation_avg|}}}|{{{elevation|}}}}}
+
+| label8  = Max. elevation
+| data8   = {{{elevation_max|}}}
+
+| label9  = Min. elevation
+| data9   = {{{elevation_min|}}}
+
+| label10 = Dimensions
+| data10  = {{{dimensions|}}}
+
+| label11 = Designation
+| data11  = {{{designation|}}}
+
+| label12 = Authorized
+| data12  = {{{authorized|}}}
+
+| label13 = Created
+| data13  = {{{created|}}}
+
+| label14 = Established
+| data14  = {{{established|}}}
+
+| label15 = Designated
+| data15  = {{{designated|}}}
+
+| label16 = Disestablished
+| data16  = {{{disestablished|}}}
+
+| label17 = Named for
+| data17  = {{{named_for|}}}
+
+| label18 = Visitors
+| data18  = {{#if:{{{visitation_num|}}}|{{{visitation_num|}}}<!--
+             -->{{#if:{{{visitation_year|}}}|{{sp}}(in&nbsp;{{{visitation_year|}}}) }}<!--
+             -->{{#if:{{{visitation_ref|}}}|{{{visitation_ref|}}}}} }}
+
+| label19 = Governing&nbsp;body
+| data19  = {{{governing_body|}}}
+
+| label20 = Operator
+| data20  = {{{operator|}}}
+
+| label21 = Owner
+| data21  = {{{owner|}}}
+
+| label22 = Administrator
+| data22  = {{{administrator|}}}
+
+| label23 = World&nbsp;Heritage site
+| data23  = {{{world_heritage_site|}}}
+
+| label24 = Website
+| data24  = {{{website|}}}
+
+| data25  = {{{module|}}}
+| data26  = {{{module2|}}}
+
+}}</includeonly>{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox protected area with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox protected area]] with unknown parameter "_VALUE_"|ignoreblank=y|mapframe_args=y|pushpin_map_args=y| administrator | alt_name | area | area_acre | area_ha | area_km2 | area_ref | area_sqmi | authorized | child | coordinates | coords_ref | created | designated | designation | dimensions | disestablished | elevation | elevation_avg | elevation_max | elevation_min | established | geohack-type | governing_body | image | image_alt | image_caption | image_map | image_size | iucn_category | iucn_ref | length | length_km | length_mi | location | logo | logo_alt | logo_caption | logo_upright | map_alt | map_caption | map_size | module | module2 | name | named_for | nearest_city | nearest_town | operator | owner | visitation_num | visitation_ref | visitation_year | website | width | width_km | width_mi | world_heritage_site }}{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox protected area]]
+| cat = {{main other|Category:Pages using infobox protected area with conflicting parameters}}
+| nearest_city; nearest_town 
+| elevation_avg; elevation 
+}}<noinclude>
+{{documentation}}
+<!-- PLEASE ADD CATEGORIES TO THE /doc SUBPAGE, THANKS -->
+</noinclude>

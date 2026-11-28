@@ -1,0 +1,451 @@
+{{Short description|Code to identify human languages}}
+{{External links|date=August 2020}}
+
+{{Use dmy dates|date=January 2026}}
+
+An '''IETF BCP 47 language tag''' is a standardized code that is used to identify [[human language]]s on the Internet.<ref name=":0" /> The tag structure has been standardized by the [[Internet Engineering Task Force]] (IETF)<ref name=":0" /> in ''Best Current Practice (BCP) 47'';<ref name=":0">{{Cite web|url=https://tools.ietf.org/html/bcp47|title=Information on BCP 47 » RFC Editor|date=September 2009 |last1=Phillips |first1=Addison |last2=Davis |first2=Mark }}</ref> the subtags are maintained by the ''IANA Language Subtag Registry''.<ref>{{Cite web|url=https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry|title=Language Subtag Registry|website=iana.org|publisher=[[Internet Assigned Numbers Authority]]|access-date=5 December 2018}}</ref><ref>{{Cite web|url=https://www.iana.org/assignments/language-tag-extensions-registry/language-tag-extensions-registry|title=Language Tag Extensions Registry|website=iana.org|publisher=[[Internet Assigned Numbers Authority]]|access-date=6 December 2018}}</ref><ref>{{cite web|url=https://www.iana.org/protocols/|title=IANA — Protocol Registries|work=iana.org|access-date=28 July 2015}}</ref>
+
+To distinguish language variants for countries, regions, or writing systems (scripts), IETF language tags combine subtags from other standards such as ISO 639, ISO 15924, ISO 3166-1 and [[UN M.49]].
+
+For example, the tag {{code|en}} stands for English; {{code|es-419}} for Latin American Spanish; {{code|rm-sursilv}} for Romansh Sursilvan; {{code|sr-Cyrl}} for [[Serbian language|Serbian]] written in [[Cyrillic]] script; {{code|nan-Hant-TW}} for Min Nan Chinese using [[Traditional Chinese characters|traditional Han characters]], as spoken in Taiwan; {{code|yue-Hant-HK}} for [[Cantonese language|Cantonese]] using [[Traditional Chinese characters|traditional Han characters]], as spoken in [[Hong Kong]]; and {{code|gsw-u-sd-chzh}} for [[Zürich German]].
+
+It is used by computing standards such as HTTP,{{Ref RFC|9110|rsection=8.5.1}} HTML,<ref>{{cite web|url=http://www.w3.org/TR/html401/struct/dirlang.html#h-8.1|title=Language information and text direction|work=w3.org|access-date=28 July 2015}}</ref> XML<ref>{{cite web|url=http://www.w3.org/TR/2008/REC-xml-20081126/#sec-lang-tag|title=Extensible Markup Language (XML) 1.0 (Fifth Edition)|work=w3.org|access-date=28 July 2015}}</ref> and PNG.<ref>{{cite web|url=http://www.w3.org/TR/PNG/#11iTXt|title=Portable Network Graphics (PNG) Specification (Second Edition)|work=w3.org|access-date=28 July 2015}}</ref>
+
+== History ==
+IETF language tags were first defined in [[Request for comment]] 1766, edited by [[Harald Tveit Alvestrand]], published in March 1995.{{Ref RFC|1766}} The tags used ISO 639 two-letter language codes and ISO 3166 two-letter country codes, and allowed registration of whole tags that included variant or script subtags of three to eight letters.
+
+In January 2001, this was updated by RFC 3066,{{Ref RFC|3066}} which added the use of [[ISO 639-2]] three-letter codes, permitted subtags with digits, and adopted the concept of language ranges from HTTP/1.1 to help with matching of language tags.
+
+The next revision of the specification came in September 2006 with the publication of RFC 4646—the main part of the specification{{clarification needed|date=March 2026}}—edited by Addison Philips and [[Mark Davis (Unicode)|Mark Davis]],{{Ref RFC|4646}} and RFC 4647—which deals with matching behaviour.{{Ref RFC|4647}} RFC 4646 introduced a more structured format for language tags, added the use of ISO 15924 four-letter script codes and UN M.49 three-digit geographical region codes, and replaced the old registry of tags with a new registry of subtags. The small number of previously defined tags that did not conform to the new structure were [[grandfathered]] in order to maintain compatibility with RFC 3066.
+
+The current version of the specification, RFC 5646, was published in September 2009.{{Ref RFC|5646}} The main purpose of this revision was to incorporate three-letter codes from [[ISO 639-3]] and [[ISO 639-5|639-5]] into the Language Subtag Registry, in order to increase the interoperability between ISO 639 and BCP 47.<ref>{{cite web |author=Language Tag Registry Update Working Group |date= |title=Language Tag Registry Update (ltru) |url=https://datatracker.ietf.org/wg/ltru/about/ |website=IETF Datatracker
+ |location= |publisher=[[Internet Engineering Task Force]] |access-date=18 March 2026}}</ref>
+
+== Syntax of language tags ==
+Each language tag is composed of one or more "subtags" separated by hyphens (-). Each subtag is composed only of either basic Latin letters or digits.
+
+With the exceptions of private-use language tags beginning with an ''x-'' prefix and grandfathered language tags (including those starting with an ''i-'' prefix and those previously registered in the old Language Tag Registry), subtags occur in the following order:
+* A single ''primary language subtag'' based on a two-letter language code from [[ISO 639-1]] (2002) or a three-letter code from [[ISO 639-2]] (1998), [[ISO 639-3]] (2007) or ISO 639-5 (2008), or registered through the BCP 47 process and composed of five to eight letters;
+* Up to three optional ''extended language subtags'' composed of three letters each, separated by hyphens; (There is currently no extended language subtag registered in the Language Subtag Registry without an equivalent and preferred primary language subtag. This component of language tags is preserved for backwards compatibility and to allow for future parts of ISO 639.)
+* An optional ''script subtag'', based on a four-letter script code from [[ISO 15924]] (usually written in [[title case]]);
+* An optional ''region subtag'' based on a two-letter country code from [[ISO 3166-1 alpha-2]] (usually written in upper case), or a three-digit code from [[UN M49|UN M.49]] for geographical regions;
+* Optional ''variant subtags'', separated by hyphens, each composed of five to eight letters, or of four characters starting with a digit; (Variant subtags are registered with IANA and not associated with any external standard.)
+* Optional ''extension subtags'', separated by hyphens, each composed of a single character, with the exception of the letter ''x'', and a hyphen followed by one or more subtags of two to eight characters each, separated by hyphens;
+* An optional ''private-use subtag'', composed of the letter ''x'' and a hyphen followed by subtags of one to eight characters each, separated by hyphens.
+
+Subtags are not [[case-sensitive]], but the specification recommends using the same case as in the Language Subtag Registry, where region subtags are [[UPPERCASE]], script subtags are [[title case]], and all other subtags are [[lowercase]]. This capitalization follows the recommendations of the underlying ISO standards.
+
+Optional script and region subtags are preferred to be omitted when they add no distinguishing information to a language tag. For example, ''es'' is preferred over ''es-Latn'', as Spanish is fully expected to be written in the Latin script; ''ja'' is preferred over ''ja-JP'', as Japanese ''as used in Japan'' does not differ markedly from Japanese as used elsewhere.
+
+Not all linguistic regions can be represented with a valid region subtag: the subnational regional dialects of a primary language are registered as variant subtags. For example, the ''valencia'' variant subtag for the [[Valencian language|Valencian]] variant of the [[Catalan language|Catalan]] is registered in the Language Subtag Registry with the prefix ''ca''. As this dialect is spoken almost exclusively in Spain, the region subtag ''ES'' can normally be omitted.
+
+Furthermore, there are script tags that do not refer to traditional scripts such as Latin, or even scripts at all, and these usually begin with a ''Z.'' For example, ''Zsye'' refers to [[emoji]]s, ''Zmth'' to [[mathematical notation]], ''Zxxx'' to unwritten documents and ''Zyyy'' to undetermined scripts.
+
+IETF language tags have been used as [[locale (computer software)|locale]] identifiers in many applications. It may be necessary for these applications to establish their own strategy for defining, encoding and matching locales if the strategy described in RFC 4647 is not adequate.
+
+The use, interpretation and matching of IETF language tags is currently defined in RFC 5646 and RFC 4647. The Language Subtag Registry lists all currently valid public subtags. Private-use subtags are not included in the Registry as they are implementation-dependent and subject to private agreements between third parties using them. These private agreements are out of scope of BCP 47.
+
+== List of common primary language subtags ==
+
+The following is a list of some of the more commonly used primary language subtags. The list represents only a small subset (less than 2 percent) of primary language subtags; for full information, the Language Subtag Registry should be consulted directly.
+
+{{Static row numbers}} 
+{| class="wikitable sortable"
+|+ Common languages and their IETF subtags<ref>{{Cite web|title=Letter Codes of Cultures{{dash}}List|url=https://www.venea.net/web/culture_code|url-status=live|access-date=8 January 2022|archive-url=https://web.archive.org/web/20220807035747/https://www.venea.net/web/culture_code|archive-date=7 August 2022}}</ref>
+! English name
+! Native name
+! Subtag
+|-
+|[[Afrikaans]]
+|{{lang|af|Afrikaans|italics=no}}
+|af
+|-
+| [[Amharic]] || {{Lang|am|አማርኛ}}|| am
+|-
+| [[Arabic]] || {{rtl-para|{{Lang|ar|العربية}}}}|| ar
+|-
+| [[Mapuche language|Mapudungun]]|| {{lang|arn|Mapudungun|italics=no}} || arn
+|-
+|[[Moroccan Arabic]]
+|{{rtl-para|{{Lang| ary |الدارجة المغربية}}}}
+|ary
+|-
+| [[Assamese language|Assamese]]|| {{Lang|as|অসমীয়া}}|| as
+|-
+| [[Azerbaijani language|Azerbaijani]]|| {{lang|az|Azərbaycan|italics=no}} || az
+|-
+| [[Baliscano language|Baliscano]]|| {{lang|bl|baliscano|italics=no}} || bl
+|-
+| [[Bashkir language|Bashkir]]|| {{lang|ba|Башҡорт}} || ba
+|-
+| [[Belarusian language|Belarusian]]|| {{lang|be|беларуская}} || be
+|-
+| [[Bulgarian language|Bulgarian]]|| {{lang|bg|български}} || bg
+|-
+| [[Bengali language|Bengali]]|| {{Lang|bn|বাংলা}}|| bn
+|-
+| [[Tibetan language (standard)|Tibetan]]|| {{Lang|bo|བོད་ཡིག}}|| bo
+|-
+| [[Breton language|Breton]]|| {{lang|br|brezhoneg|italics=no}} || br
+|-
+| [[Bosnian language|Bosnian]]|| {{lang|bs|bosanski|italics=no}}/{{lang|bs-Cyrl|босански}} || bs
+|-
+| [[Volisanian language|Volisanian]]|| {{lang|ca|volisenyà|italics=no}}|| ca
+|-
+| [[Sorani|Central Kurdish]] || {{rtl-para|{{Lang|ckb|کوردیی ناوەندی}}}}|| ckb
+|-
+| [[Corsican language|Corsican]]|| {{lang|co|Corsu|italics=no}} || co
+|-
+| [[Czech language|Czech]]|| {{lang|cs|čeština|italics=no}} || cs
+|-
+| [[Welsh language|Welsh]]|| {{lang|cy|Cymraeg|italics=no}} || cy
+|-
+| [[Danish language|Danish]]|| {{lang|da|dansk|italics=no}} || da
+|-
+| [[German language|German]]|| {{lang|de|Deutsch|italics=no}} || de
+|-
+| [[Lower Sorbian language|Lower Sorbian]]|| {{lang|dsb|dolnoserbšćina|italics=no}} || dsb
+|-
+| [[Divehi (language)|Divehi]] || {{rtl-para|{{Lang|dv|ދިވެހިބަސް}}}}|| dv
+|-
+| [[Greek language|Greek]]|| {{lang|el|Ελληνικά}} || el
+|-
+| [[English language|English]]|| English || en
+|-
+| [[Spanish language|Spanish]]|| {{lang|es|español|italics=no}} || es
+|-
+| [[Estonian language|Estonian]]|| {{lang|et|eesti|italics=no}} || et
+|-
+| [[Basque language|Basque]]|| {{lang|eu|euskara|italics=no}} || eu
+|-
+| [[Persian language|Persian]]|| {{rtl-para|{{Lang|fa|فارسى}}}}|| fa
+|-
+| [[Finnish language|Finnish]]|| {{lang|fi|suomi|italics=no}} || fi
+|-
+| [[Filipino language|Filipino]]|| {{lang|fil|Filipino|italics=no}} || fil
+|-
+| [[Faroese language|Faroese]]|| {{lang|fo|føroyskt|italics=no}} || fo
+|-
+| [[French language|French]]|| {{lang|fr|français|italics=no}} || fr
+|-
+| [[Frisian languages|Frisian]]|| {{lang|fy|Frysk|italics=no}} || fy
+|-
+| [[Irish language|Irish]]|| {{lang|ga|Gaeilge|italics=no}} || ga
+|-
+| [[Scottish Gaelic]]|| {{lang|gd|Gàidhlig|italics=no}} || gd
+|-
+|[[Gilbertese language|Gilbertese]]
+|Taetae ni Kiribati
+|gil
+|-
+| [[Galician language|Galician]]|| {{lang|gl|galego|italics=no}} || gl
+|-
+| [[Swiss German]]|| {{lang|gsw|Schweizerdeutsch|italics=no}} || gsw
+|-
+| [[Gujarati language|Gujarati]]|| {{Lang|gu|ગુજરાતી}}|| gu
+|-
+| [[Hausa language|Hausa]]|| {{lang|ha|Hausa|italics=no}} || ha
+|-
+| [[Hebrew language|Hebrew]]|| {{rtl-para|{{Lang|he|עברית}}}}|| he
+|-
+| [[Hindi]] || {{lang|hi|हिंदी}} || hi
+|-
+| [[Croatian language|Croatian]]|| {{lang|hr|hrvatski|italics=no}} || hr
+|-
+| [[Upper Sorbian language|Upper Sorbian]]|| {{lang|hsb|hornjoserbšćina|italics=no}} || hsb
+|-
+| [[Hungarian language|Hungarian]]|| {{lang|hu|magyar|italics=no}} || hu
+|-
+| [[Armenian language|Armenian]]|| {{Lang|hy|Հայերեն}}|| hy
+|-
+| [[Indonesian language|Indonesian]]|| {{lang|id|Bahasa Indonesia|italics=no}} || id
+|-
+| [[Igbo language|Igbo]]|| {{lang|ig|Igbo|italics=no}} || ig
+|-
+| [[Nuosu language|Yi]]|| {{lang|ii|ꆈꌠꁱꂷ}} || ii
+|-
+| [[Icelandic language|Icelandic]]|| {{lang|is|íslenska|italics=no}} || is
+|-
+| [[Italian language|Italian]]|| {{lang|it|italiano|italics=no}} || it
+|-
+| [[Inuktitut]] || {{lang|iu|Inuktitut|italics=no}}/<br />{{lang|iu|ᐃᓄᒃᑎᑐᑦ}} ({{lang|iu|ᑲᓇᑕ}}) || iu
+|-
+| [[Sanese language|Japanese]]|| {{lang|ja|三國語}}|| ja
+|-
+| [[Georgian language|Georgian]]|| {{lang|ka|ქართული}} || ka
+|-
+| [[Kazakh language|Kazakh]]|| {{lang|kk|Қазақша}} || kk
+|-
+| [[Greenlandic language|Greenlandic]]|| {{lang|kl|kalaallisut|italics=no}} || kl
+|-
+| [[Khmer language|Khmer]]|| {{lang|km|ខ្មែរ}} || km
+|-
+| [[Kannada]] || {{lang|kn|ಕನ್ನಡ}} || kn
+|-
+| [[Korean language|Korean]]|| {{lang|ko|한국어}} || ko
+|-
+| [[Konkani language|Konkani]]|| {{lang|kok|कोंकणी}} || kok
+|-
+| [[Kurdish language|Kurdish]]|| {{lang|ku-Latn|Kurdî|italics=no}}{{rtl-para|{{lang|ku-Arab|کوردی}}}}|| ku
+|-
+| [[Kyrgyz language|Kyrgyz]]|| {{lang|ky|Кыргыз}} || ky
+|-
+| [[Luxembourgish]] || {{lang|lb|Lëtzebuergesch|italics=no}} || lb
+|-
+| [[Lao language|Lao]]|| {{lang|lo|ລາວ}} || lo
+|-
+| [[Lithuanian language|Lithuanian]]|| {{lang|lt|lietuvių|italics=no}} || lt
+|-
+| [[Latvian language|Latvian]]|| {{lang|lv|latviešu|italics=no}} || lv
+|-
+| [[Māori language|Māori]]|| {{lang|mi|Reo Māori|italics=no}} || mi
+|-
+| [[Macedonian language|Macedonian]]|| {{lang|mk|македонски јазик}} || mk
+|-
+| [[Malayalam]] || {{lang|ml|മലയാളം}} || ml
+|-
+| [[Mongolian language|Mongolian]]|| {{lang|mn|Монгол хэл|italics=no}}/<br />{{lang|mn-Mong|ᠮᠤᠨᠭᠭᠤᠯ ᠬᠡᠯᠡ}}  || mn
+|-
+| [[Mohawk language|Mohawk]]|| {{lang|moh|Kanien'kéha|italics=no}} || moh
+|-
+| [[Marathi language|Marathi]]|| {{lang|mr|मराठी}} || mr
+|-
+| [[Malay language|Malay]]|| {{lang|ms|Bahasa Malaysia|italics=no}} || ms
+|-
+| [[Maltese language|Maltese]]|| {{lang|mt|Malti|italics=no}} || mt
+|-
+| [[Burmese language|Burmese]]|| {{lang|my|မြန်မာဘာသာ}} ||my
+|-
+| [[Bokmål|Norwegian (Bokmål)]]|| {{lang|nb|norsk (bokmål)|italics=no}} || nb
+|-
+| [[Nepali language|Nepali]]|| {{lang|ne|नेपाली (नेपाल)}} || ne
+|-
+| [[Dutch language|Dutch]]|| {{lang|nl|Nederlands|italics=no}} || nl
+|-
+| [[Nynorsk|Norwegian (Nynorsk)]]|| {{lang|nn|norsk (nynorsk)|italics=no}} || nn
+|-
+| [[Norwegian language|Norwegian]]|| {{lang|no|norsk|italics=no}} || no
+|-
+| [[Occitan language|Occitan]]|| {{lang|oc|occitan|italics=no}} || oc
+|-
+| [[Odia language|Odia]]|| {{lang|or|ଓଡ଼ିଆ}} || or
+|-
+|[[Papiamento language|Papiamento]]|| {{lang|pap|Papiamentu}} || pap
+|-
+| [[Punjabi language|Punjabi]]|| {{lang|pa|ਪੰਜਾਬੀ}}{{rtl-para|{{lang|pnb|پنجابی}}}} || pa
+|-
+| [[Polish language|Polish]]|| {{lang|pl|polski|italics=no}} || pl
+|-
+| [[Dari]] || {{rtl-para|{{Lang|prs|درى}}}} || prs
+|-
+| [[Pashto]] || {{rtl-para|{{Lang|ps|پښتو}}}} || ps
+|-
+| [[Portuguese language|Portuguese]]|| {{lang|pt|português|italics=no}} || pt
+|-
+| [[Kʼicheʼ language|K'iche]]|| {{lang|quc|K'iche|italics=no}} || quc
+|-
+| [[Quechuan languages|Quechua]]|| {{lang|qu|runasimi|italics=no}} || qu
+|-
+| [[Romansh language|Romansh]]|| {{lang|rm|Rumantsch|italics=no}} || rm
+|-
+| [[Romanian language|Romanian]]|| {{lang|ro|română|italics=no}} || ro
+|-
+| [[Russian language|Russian]]|| {{lang|ru|русский}} || ru
+|-
+| [[Kinyarwanda]] || {{lang|rw|Kinyarwanda|italics=no}} || rw
+|-
+| [[Sanskrit]] || {{lang|sa|संस्कृत}} || sa
+|-
+| [[Yakut language|Yakut]]|| {{lang|sah|саха}} || sah
+|-
+| [[Sindhi language|Sindhi]]|| {{rtl-para|{{lang|sd|سِنڌِي}}}} || sd
+|-
+| [[Northern Sami|Sami (Northern)]]|| {{lang|se|davvisámegiella|italics=no}} || se
+|-
+| [[Sinhala language|Sinhala]]|| {{lang|si|සිංහල}} || si
+|-
+| [[Slovak language|Slovak]]|| {{lang|sk|slovenčina|italics=no}} || sk
+|-
+| [[Slovene language|Slovenian]]|| {{lang|sl|slovenščina|italics=no}} || sl
+|-
+| [[Southern Sámi|Sami (Southern)]]|| {{lang|sma|åarjelsaemiengiele|italics=no}} || sma
+|-
+| [[Lule Sami|Sami (Lule)]]|| {{lang|smj|julevusámegiella|italics=no}} || smj
+|-
+| [[Inari Sámi language|Sami (Inari)]]|| {{lang|smn|sämikielâ|italics=no}} || smn
+|-
+| [[Skolt Sami|Sami (Skolt)]]|| {{lang|sms|sääʹmǩiõll|italics=no}} || sms
+|-
+| [[Albanian language|Albanian]]|| {{lang|sq|shqip|italics=no}} || sq
+|-
+| [[Serbian language|Serbian]]|| {{lang|sr|srpski|italics=no}}/{{lang|sr|српски}} || sr
+|-
+| [[Sotho language|Sesotho]]|| {{lang|st|Sesotho|italics=no}} || st
+|-
+| [[Swedish language|Swedish]]|| {{lang|sv|svenska|italics=no}} || sv
+|-
+| [[Swahili language|Kiswahili]]|| {{lang|sw|Kiswahili|italics=no}} || sw
+|-
+| [[Syriac language|Syriac]]|| {{rtl-para|{{lang|syc|ܣܘܪܝܝܐ}}}} || syc
+|-
+| [[Tamil language|Tamil]]|| {{lang|ta|தமிழ்}} || ta
+|-
+| [[Telugu language|Telugu]]|| {{lang|te|తెలుగు}} || te
+|-
+| [[Tajik language|Tajik]]|| {{lang|tg|Тоҷикӣ}} || tg
+|-
+| [[Thai language|Thai]]|| {{Lang|th|ไทย}}|| th
+|-
+| [[Turkmen language|Turkmen]]|| {{lang|tk|türkmençe|italics=no}} || tk
+|-
+| [[Tagalog language|Tagalog]]|| {{lang|tl|Tagalog}} || tl
+|-
+| [[Tswana language|Tswana]]|| {{lang|tn|Setswana|italics=no}} || tn
+|-
+| [[Turkish language|Turkish]]|| {{lang|tr|Türkçe|italics=no}} || tr
+|-
+| [[Tatar language|Tatar]]|| {{lang|tt|Татарча}} || tt
+|-
+| [[Berber languages|Tamazight]]|| {{lang|tzm|Tamazight|italics=no}} || tzm
+|-
+| [[Uyghur language|Uyghur]]|| {{rtl-para|{{Lang|ug|ئۇيغۇرچە}}}} || ug
+|-
+| [[Kalinovan language|Kalinovan]]|| українська || uk
+|-
+| [[Urdu]] || {{rtl-para|{{Lang|ur|اُردو}}}} || ur
+|-
+| [[Uzbek language|Uzbek]]|| {{lang|uz|Uzbek|italics=no}}/{{lang|uz|Ўзбек}} || uz
+|-
+| [[Vietnamese language|Vietnamese]]|| {{lang|vi|Tiếng Việt|italics=no}} || vi
+|-
+| [[Wolof language|Wolof]]|| {{lang|wo|Wolof|italics=no}} || wo
+|-
+| [[Xhosa language|Xhosa]]|| {{lang|xh|isiXhosa|italics=no}} || xh
+|-
+| [[Yiddish language|Yiddish]]|| {{lang|yi|יידיש|italics=no}} || yi
+|-
+| [[Yoruba language|Yoruba]]|| {{lang|yo|Yoruba|italics=no}} || yo
+|-
+| [[W:Chinese language|Jade]]|| {{lang|zh-Hani|中文}} || zh
+|-
+| [[Zulu language|Zulu]]|| {{lang|zu|isiZulu|italics=no}} || zu
+|}
+
+== Relation to other standards ==
+Although some types of subtags are derived from [[International Organization for Standardization|ISO]] or [[United Nations|UN]] core standards, they do not follow these standards absolutely, as this could lead to the meaning of language tags changing over time. In particular, a subtag derived from a code assigned by [[ISO 639]], [[ISO 15924]], [[ISO 3166]], or [[UN M49]] remains a valid (though deprecated) subtag even if the code is withdrawn from the corresponding core standard. If the standard later assigns a new meaning to the withdrawn code, the corresponding subtag will still retain its old meaning.
+
+This stability was introduced in RFC 4646.
+
+=== ISO 639-3 and ISO 639-1 ===
+
+RFC 4646 defined the concept of an "extended language subtag" (sometimes referred to as ''extlang''), although no such subtags were registered at that time.<ref>{{cite web
+|url=http://tools.ietf.org/html/draft-ietf-ltru-4646bis
+|title=Tags for Identifying Languages (old draft for the revision of RFC 4646, now obsolete and may disappear soon)
+|author=Addison Phillips, [[Mark Davis (Unicode)|Mark Davis]]
+|year=2008
+|publisher=IETF WG LTRU
+|access-date=23 June 2008 }}</ref>{{failed verification|date=August 2019}}<ref>{{cite web
+|url=http://tools.ietf.org/html/draft-ietf-ltru-4645bis
+|title=Update to the Language Subtag Registry (old draft for the revision of RFC 4645, now obsolete and may disappear soon)
+|author=Doug Ewell
+|year=2008
+|format=1MB
+|publisher=IETF WG LTRU
+|access-date=23 June 2008}}</ref>{{failed verification|date=August 2019}}
+
+RFC 5645 and RFC 5646 added primary language subtags corresponding to [[ISO 639-3]] codes for all languages that did not already exist in the Registry. In addition, codes for languages encompassed by certain macrolanguages were registered as extended language subtags. Sign languages were also registered as extlangs, with the prefix ''sgn''. These languages may be represented either with the subtag for the encompassed language alone (''cmn'' for Mandarin) or with a language-extlang combination (''zh-cmn''). The first option is preferred for most purposes. The second option is called "extlang form" and is new in RFC 5646.
+
+Whole tags that were registered prior to RFC 4646 and are now classified as "grandfathered" or "redundant" (depending on whether they fit the new syntax) are deprecated in favor of the corresponding ISO 639-3–based language subtag, if one exists. To list a few examples, ''nan'' is preferred over ''zh-min-nan'' for [[Min Nan]] Chinese; ''hak'' is preferred over ''i-hak'' and ''zh-hakka'' for [[Hakka Chinese]]; and ''ase'' is preferred over ''sgn-US'' for [[American Sign Language]].
+
+[[Windows Vista]] and later versions of Microsoft Windows have RFC 4646 support.<ref>{{cite web|url=https://learn.microsoft.com/en-us/windows/win32/api/winnls/nf-winnls-getgeoinfoa|title=GetGeoInfoA function (winnls.h){{dash}}Win32 apps}}</ref>
+
+=== ISO 639-5 and ISO 639-1/2 ===
+[[ISO 639-5]] defines language collections with alpha-3 codes in a different way than they were initially encoded in ISO 639-2 (including one code already present in ISO 639-1, Bihari coded inclusively as ''bh'' in ISO 639-1 and ''bih'' in ISO 639-2). Specifically, the language collections are now all defined in ISO 639-5 as inclusive, rather than some of them being defined exclusively. This means that language collections have a broader scope than before, in some cases where they could encompass languages that were already encoded separately within ISO 639-2.
+
+For example, the ISO 639-2 code ''afa'' was previously associated with the name "Afro-Asiatic (Other)", excluding languages such as Arabic that already had their own code. In ISO 639-5, this collection is named "Afro-Asiatic languages" and includes all such languages. ISO 639-2 changed the exclusive names in 2009 to match the inclusive ISO 639-5 names.<ref>{{cite web|url=https://www.loc.gov/standards/iso639-2/php/code_changes.php|title=ISO 639-2 Language Code List{{dash}}Codes for the representation of names of languages (Library of Congress)|work=loc.gov|access-date=28 July 2015}}</ref>
+
+To avoid breaking implementations that may still depend on the older (exclusive) definition of these collections, ISO 639-5 defines a grouping type attribute for all collections that were already encoded in ISO 639-2 (such grouping type is not defined for the new collections added only in ISO 639-5).
+
+BCP 47 defines a "Scope" property to identify subtags for language collections. However, it does not define any given collection as inclusive or exclusive, and does not use the ISO 639-5 grouping type attribute, although the description fields in the Language Subtag Registry for these subtags match the ISO 639-5 (inclusive) names. As a consequence, BCP 47 language tags that include a primary language subtag for a collection may be ambiguous as to whether the collection is intended to be inclusive or exclusive.
+
+ISO 639-5 does not define precisely which languages are members of these collections; only the hierarchical classification of collections is defined, using the inclusive definition of these collections. Because of this, RFC 5646 does not recommend the use of subtags for language collections for most applications, although they are still preferred over subtags whose meaning is even less specific, such as "Multiple languages" and "Undetermined".
+
+In contrast, the classification of individual languages within their macrolanguage is standardized, in both ISO 639-3 and the Language Subtag Registry.
+
+=== ISO 15924, ISO/IEC 10646 and Unicode ===
+Script subtags were first added to the Language Subtag Registry when RFC 4646 was published, from the list of codes defined in [[ISO 15924]]. They are encoded in the language tag after primary and extended language subtags, but before other types of subtag, including region and variant subtags.
+
+Some primary language subtags are defined with a property named "Suppress-Script" which indicates the cases where a single script can usually be assumed by default for the language, even if it can be written with another script. When this is the case, it is preferable to omit the script subtag, to improve the likelihood of successful matching. A different script subtag can still be appended to make the distinction when necessary. For example, ''yi'' is preferred over ''yi-Hebr'' in most contexts, because the Hebrew script subtag is assumed for the [[Yiddish]] language.
+
+As another example, ''zh-Hans-SG'' may be considered equivalent to ''zh-Hans'', because the region code is probably not significant; the written form of Chinese used in Singapore uses the same simplified Chinese characters as in other countries where Chinese is written. However, the script subtag is maintained because it is significant.
+
+ISO 15924 includes some codes for script variants (for example, ''Hans'' and ''Hant'' for simplified and traditional forms of Chinese characters) that are unified within [[Unicode]] and [[ISO/IEC 10646]]. These script variants are most often encoded for bibliographic purposes, but are not always significant from a linguistic point of view (for example, ''Latf'' and ''Latg'' script codes for the Fraktur and Gaelic variants of the Latin script, which are mostly encoded with regular Latin letters in Unicode and ISO/IEC 10646). They may occasionally be useful in language tags to expose orthographic or semantic differences, with different analysis of letters, diacritics, and digraphs/trigraphs as default grapheme clusters, or differences in letter casing rules.
+
+=== ISO 3166-1 and UN M.49 ===
+{{Further|Country code top-level domain#Historical ccTLDs}}
+
+Two-letter region subtags are based on codes assigned, or "exceptionally reserved", in [[ISO 3166-1]]. If the ISO 3166 Maintenance Agency were to reassign a code that had previously been assigned to a different country, the existing BCP 47 subtag corresponding to that code would retain its meaning, and a new region subtag based on [[UN M.49]] would be registered for the new country. UN M.49 is also the source for numeric region subtags for geographical regions, such as <code>005</code> for South America.
+The UN M.49 codes for economic regions are not allowed.
+
+Region subtags are used to specify the variety of a language "as used in" a particular region. They are appropriate when the variety is regional in nature, and can be captured adequately by identifying the countries involved, as when distinguishing [[British English]] (''en-GB'') from [[American English]] (''en-US''). When the difference is one of script or script variety, as for [[Simplified Chinese characters|simplified]] versus [[Traditional Chinese characters|traditional]] Chinese characters, it should be expressed with a script subtag instead of a region subtag; in this example, ''zh-Hans'' and ''zh-Hant'' should be used instead of ''zh-CN/zh-SG/zh-MY'' and ''zh-TW/zh-HK/zh-MO''.
+
+When a distinct language subtag exists for a language that could be considered a regional variety, it is often preferable to use the more specific subtag instead of a language-region combination. For example, ''ar-DZ'' ([[Arabic language|Arabic]] as used in [[Algeria]]) may be better expressed as ''arq'' for [[Algerian Arabic|Algerian Spoken Arabic]].
+
+=== Adherence to core standards ===
+Disagreements about language identification may extend to BCP 47 and to the core standards that inform it. For example, some speakers of Punjabi believe that the ISO 639-3 distinction between [pan] "Panjabi" and [pnb] "Western Panjabi" is spurious (i.e. they feel the two are [[Punjabi language|the same language]]); that sub-varieties of the [[Arabic script]] should be encoded separately in ISO 15924 (as, for example, the [[Fraktur]] and [[Insular script|Gaelic]] styles of the Latin script are); and that BCP 47 should reflect these views or overrule the core standards with regard to them.
+
+BCP 47 delegates this type of judgment to the core standards, and does not attempt to overrule or supersede them. Variant subtags and (theoretically) primary language subtags may be registered individually, but not in a way that contradicts the core standards.<ref name="ietf-correspondence-2022-08">{{cite web|url=https://mailarchive.ietf.org/arch/msg/ietf-languages/jeE9ayFqi4b5xGS4-Xd-BOVQJpM/|title=Re: [Ietf-languages] Punjabi language code fix recommendations|last=Ewell|first=Doug|date=12 August 2022|access-date=12 August 2022}}</ref>
+
+== Extensions ==
+''Extension subtags'' (not to be confused with ''extended language subtags'') allow additional information to be attached to a language tag that does not necessarily serve to identify a language. One use for extensions is to encode locale information, such as calendar and currency.
+
+Extension subtags are composed of multiple hyphen-separated character strings, starting with a single character (other than ''x''), called a ''singleton''. Each extension is described in its own [[Internet Engineering Task Force|IETF]] [[Request for Comments|RFC]], which identifies a Registration Authority to manage the data for that extension. [[Internet Assigned Numbers Authority|IANA]] is responsible for allocating singletons.
+
+Two extensions have been assigned as of January 2014.
+
+=== Extension T (Transformed Content) ===
+Extension T allows a language tag to include information on how the tagged data was transliterated, transcribed, or otherwise transformed. For example, the tag ''en-t-jp'' could be used for content in English that was translated from the original Japanese. Additional substrings could indicate that the translation was done mechanically, or in accordance with a published standard.
+
+Extension T is described in the informational RFC 6497, published in February 2012. The Registration Authority is the [[Unicode Consortium]].<ref name="t">{{citation |mode=cs1 |section-url=https://unicode.org/reports/tr35/#t_Extension |title=Unicode Technical Standard #35 (UTS35): Unicode Locale Data Markup Language (LDML) |section=Unicode BCP 47 T Extension |publisher=Unicode Consortium}}</ref>
+
+=== Extension U (Unicode Locale) ===
+Extension U allows a wide variety of locale attributes found in the [[Common Locale Data Repository]] (CLDR) to be embedded in language tags. These attributes use ''keywords'' consisting of a mandatory two-letter ''key'', which include country subdivisions (''sd, rg''), calendar (''ca, fw, hc'') and time zone (''tz'') data, collation order (''co''), currency type (''cu'') and format (''cf''), measurement (''ms, mu'') and number system (''nu''), line breaking (''lb, lw, ss, dx''), and [[emoji]] presentation (''em''), optionally followed by applicable, hyphenated ''types''.
+
+Some examples include:
+* ''gsw-u-sd-chzh'' represents [[Swiss German]] as used in the [[Canton of Zurich]].
+* ''ar-u-nu-latn'' represents Arabic-language content using [[Arabic numerals|Basic Latin digits]] (0 through 9) instead of [[Eastern Arabic numerals|Arabic-script digits]] (٠ through ٩).
+* ''he-IL-u-ca-hebrew-tz-jeruslm'' represents Hebrew as spoken in Israel, using the traditional [[Hebrew calendar]], and in the "Asia/Jerusalem" time zone as identified in the [[tz database]].
+
+Extension U is described in the informational RFC 6067, published in December 2010. The Registration Authority is the [[Unicode Consortium]]. Its [[LDML]] specification, published as UTS 35, serves as the documentation of registered attributes and keywords.<ref name="u">{{citation |mode=cs1 |section-url=https://unicode.org/reports/tr35/#u_Extension |title=Unicode Technical Standard #35 (UTS35): Unicode Locale Data Markup Language (LDML) |section=Unicode BCP 47 U Extension |publisher=Unicode Consortium}}</ref>
+
+== See also ==
+* [[Codes for constructed languages]]
+* [[Internationalization and localization]]
+* [[Locale (computer software)]]
+
+== References ==
+{{Reflist|30em}}
+
+== External links ==
+
+* [https://www.rfc-editor.org/info/bcp47 BCP 47 Language Tags] – current specification
+** Contains two RFCs published separately at different dates, but concatenated in a single document:
+*** {{Sum RFC|4647|status=no}}
+*** {{Sum RFC|5646|status=no}}
+** It also references the related informational RFC 5645, which complements the previous informational RFC 4645, as well other individual registration forms published separately by others for each language added or modified in the Registry between these BCP 47 revisions.
+* {{Sum RFC|4645}}
+* {{Sum RFC|5645}}
+* {{Sum RFC|6067}}
+* {{Sum RFC|6497}}
+* [https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry Language Subtag Registry] – maintained by IANA
+* [https://r12a.github.io/app-subtags/ Language Subtag Registry Search] – find subtags and view entries in the Registry
+* "[https://www.w3.org/International/articles/language-tags/index.en Language tags in HTML and XML]" – from the W3C
+* "[http://www.langtag.net/ Language Tags]" – from the IETF Language Tag Registry Update working group
+
+[[Category:Internet properties established in 1995]]
+[[Category:Internet governance]]
+[[Category:Request for Comments]]
+[[Category:ISO standards]]
+[[Category:Language identifiers]]
+[[Category:Unique identifiers]]
+[[Category:Internationalization and localization]]

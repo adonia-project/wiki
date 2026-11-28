@@ -1,0 +1,93 @@
+{{Infobox
+| child = {{{child|}}}
+| bodystyle = width:250px;
+| above = {{{name|<includeonly>{{PAGENAMEBASE}}</includeonly>}}}
+| abovestyle = background-color: #ededed; color:inherit;
+| headerstyle = background-color: #ededed; color:inherit;
+| labelstyle = {{{labelstyle|}}}
+
+| header1 = [[Adonian Assembly]]
+| data2 = {{Collapsible list
+ | titlestyle = font-weight:normal;text-align:center;
+ | title = '''{{w|Long title}}'''
+ | expand = true
+ | {{#if:{{{long_title|}}}|{{center|{{{long_title}}} }} }}
+}}
+| label3 = Sponsor&nbsp;nations
+| data3 = {{#if:{{{sponsors|}}}|{{{sponsors}}}|''None listed''[[Category:AC resolutions without sponsor nations]]}}
+| label4 = {{{date_label|Adopted}}}
+| data4 = {{{date_enacted|}}}
+| label5 = Passed
+| data5 = {{{passed|}}}
+| label6 = Voting&nbsp;summary
+| class6 = nowrap
+| data6 = {{unbulleted list
+           | {{#if:{{{passed_for|}}}|'''{{color|#090|{{#ifeq:{{{passed_for}}}|0 |None | {{{passed_for}}} }} voted for}}'''}}<!--
+        -->| {{#if:{{{passed_against|}}}|'''{{color|#900|{{#ifeq:{{{passed_against}}}|0 |None | {{{passed_against}}} }} voted against}}'''}}<!--
+        -->| {{#if:{{{passed_abstention|}}}|'''{{color|#333|{{#ifeq:{{{passed_abstention}}}|0 |None | {{{passed_abstention}}} }} abstained}}'''}}<!--
+        -->}}
+| data7 = {{#if:{{{previous|}}}{{{next|}}}|<div style="display:flex;justify-content:space-between;"><span>{{#if:{{{previous|}}}|←&nbsp;{{{previous}}}}}</span><span>{{#if:{{{next|}}}|{{{next}}}&nbsp;→}}</span></div>}}
+| rowstyle8 = background-color:{{#switch:{{lc:{{{status|}}}}}
+  |pending
+  |pending first
+  |pending second
+  |pending referendum
+  |pending assent = <nowiki>#</nowiki>FBEC5D
+  |not passed
+  |vetoed
+  |veto override failed
+  |lapsed
+  |withdrawn
+  |dismissed
+  |blocked
+  |halted = <nowiki>#</nowiki>FFCBDB
+  |not yet in force
+  |not fully in force = <nowiki>#</nowiki>FBEC5D
+  |current
+  |in force
+  |in force amended = <nowiki>#</nowiki>AAF0D1
+  |amended = <nowiki>#</nowiki>FFFFCC
+  |expired
+  |spent
+  |repealed
+  |struck down
+  |disallowed
+  |abrogated
+  |void
+  |void ab initio = <nowiki>#</nowiki>FFCCCC
+  |#default = border-top:#aaa 1px solid;
+  }};color:inherit;
+| data8 = {{#if:{{{status|}}}|'''Status:''' {{#switch:{{lc:{{{status}}}}}
+  |pending = Pending
+  |pending first = Pending — before the Adonian Assembly
+  |pending second = Pending — before the Adonian Assembly
+  |pending referendum = Pending referendum
+  |pending assent = Pending assent
+  |not passed = Not passed
+  |vetoed = Vetoed
+  |veto override failed = Veto override failed
+  |withdrawn = Withdrawn
+  |dismissed = Dismissed
+  |lapsed = Lapsed at end of {{w|Legislative session|session}}
+  |blocked = Blocked
+  |not yet in force = Not yet in force
+  |not fully in force = Not fully in force
+  |current = Current legislation
+  |in force = In force
+  |in force amended = In force (amended)
+  |amended = Amended
+  |expired = Expired
+  |spent = {{w|Spent enactment|Spent}}
+  |repealed = {{w|Repeal}}ed
+  |struck down = {{w|Judicial review|Struck down}}
+  |disallowed = Disallowed
+  |abrogated = Abrogated
+  |halted = Halted
+  |void = Void
+  |void ab initio = Void ab initio
+  |#default = Unknown
+  }} }}
+}}
+{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using AC Resolution template with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:AC Resolution]] with unknown parameter "_VALUE_"|ignoreblank=y| child | date_enacted | date_label | labelstyle | long_title | name | next | passed | passed_abstention | passed_against | passed_for | previous | sponsors | status }}<noinclude>
+{{Documentation}}
+</noinclude>

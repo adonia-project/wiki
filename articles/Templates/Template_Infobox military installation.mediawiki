@@ -1,22 +1,19 @@
 {{infobox
 | child = {{yesno|{{{embed|}}}|def=}}
+| autoheaders = yes
 | bodyclass = vcard
 | bodystyle = {{WPMILHIST Infobox style|main_box_raw|vcard}} 
 | abovestyle = {{WPMILHIST Infobox style|header_raw}}
 | labelstyle = padding-right:1em
 | headerstyle = {{WPMILHIST Infobox style|header_raw}}
 | subheaderstyle1 = {{WPMILHIST Infobox style|header_raw}}; font-weight:bold;
-| {{#ifeq:{{{embed|}}}|yes|subheader1|above}} = {{#if:{{{name|}}}|{{{name}}}|{{#ifeq:{{{embed|}}}|yes|<nowiki />|<includeonly>{{PAGENAMEBASE}}</includeonly>}}}}{{#if:{{{ensign|}}}|<div style="padding-bottom:2px">{{#invoke:InfoboxImage|InfoboxImage|image={{{ensign|}}}|size={{{ensign_size|}}}|sizedefault=90px|alt={{{ensign_alt|}}}}} {{#invoke:InfoboxImage|InfoboxImage|image={{{ensign2|}}}|size={{{ensign2_size|}}}|sizedefault=90px|alt={{{ensign2_alt|}}}}}</div>}}
+| {{#ifeq:{{{embed|}}}|yes|subheader1|above}} = {{#if:{{{name|}}}|{{{name}}}|{{#ifeq:{{{embed|}}}|yes|<nowiki />|{{PAGENAMEBASE}}}}}}<!--
+-->{{#if:{{{ensign|}}}|<div style="padding-bottom:2px">{{#invoke:InfoboxImage|InfoboxImage|image={{{ensign|}}}|size={{{ensign_size|}}}|sizedefault=90px|alt={{{ensign_alt|}}}}} {{#invoke:InfoboxImage|InfoboxImage|image={{{ensign2|}}}|size={{{ensign2_size|}}}|sizedefault=90px|alt={{{ensign2_alt|}}}}}</div>}}
 
 | subheaderstyle2 = {{WPMILHIST Infobox style|header_raw}}
-| subheader2 = {{br separated entries
-  |1 = {{#if:{{{native_name|}}}|<div style="display:inline;" class="nickname">''{{{native_name|}}}''</div>}}
-  |2 = {{#if:{{{nativename|}}}|<div style="display:inline;" class="nickname">''{{{nativename|}}}''</div>}}
-  |3 = {{#if:{{{nativename-a|}}}|<div style="display:inline;" class="nickname">{{{nativename-a}}}</div>}}
-  |4 = {{#if:{{{nativename-r|}}}|<div style="display:inline;" class="nickname">{{{nativename-r}}}</div>}}
-}}
+| subheader2 = {{#if:{{{native_name|}}}|<div style="display:inline;" class="nickname">''{{{native_name|}}}''</div>}}
 | subheaderstyle3 = {{WPMILHIST Infobox style|sub_header_raw}}
-| subheader3 = {{#if:{{{partof|}}}| Part of {{{partof}}}}}
+| subheader3 = {{#if:{{{part_of|}}}| Part of {{{part_of|}}}}}
 | subheaderstyle4 = {{WPMILHIST Infobox style|sub_header_raw}}
 | subheader4 = {{#if:{{{location|}}}{{{nearest_town|}}}{{{country|}}} 
   |<span class="label">{{br separated entries
@@ -25,151 +22,152 @@
     }} {{#if:{{{country|}}} | {{#if:{{{location|}}}{{{nearest_town|}}}|in&nbsp;}}{{{country}}}}}</span>
   }}
 
-| image = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|sizedefault=250px|alt={{{image_alt|{{{alt|}}}}}}}}
+| image = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|sizedefault=250px|alt={{{image_alt|}}}}}
 | caption = {{{caption|}}}
-| image2 = {{#invoke:InfoboxImage|InfoboxImage|image={{{image2|}}}|size={{{image2_size|}}}|sizedefault=75px|alt={{{image2_alt|{{{alt2|}}}}}}}}
+| image2 = {{#invoke:InfoboxImage|InfoboxImage|image={{{image2|}}}|size={{{image2_size|}}}|sizedefault=75px|alt={{{image2_alt|}}}}}
 | caption2 = {{{caption2|}}}
 
-| header1 ={{#if:{{{type|}}}{{{code|}}}{{{ownership|}}}{{{owner|}}}{{{operator|}}}{{{controlledby|}}}{{{controlled by|}}}{{{controlled_by|}}}{{{open_to_public|}}}{{{condition|}}}{{{status|}}}{{{site_other|}}}{{{website|}}}|Site information}}
+| header1  = Site information
 
-| label2 = Type
-| data2 = {{{type|}}}
+| label2   = Type
+| data2    = {{{type|}}}
 
-| label3 = Code
-| data3 = {{{code|}}}
+| label3   = Code
+| data3    = {{{code|}}}
 
-| label4 = Owner
-| data4 = {{if empty|{{{ownership|}}}|{{{owner|}}}}}
+| label4   = Owner
+| data4    = {{{owner|}}}
 
-| label5 = Operator
-| data5 = {{{operator|}}}
+| label5   = Operator
+| data5    = {{{operator|}}}
 
-| label6 = Controlled&nbsp;by
-| data6 = {{if empty|{{{controlledby|}}}|{{{controlled by|}}}|{{{controlled_by|}}}}}
+| label6   = Controlled&nbsp;by
+| data6    = {{{controlled_by|}}}
 
-| label7 = Open&nbsp;to<br />the&nbsp;public
-| data7 = {{{open_to_public|}}}
+| label7   = {{longitem|Open&nbsp;to the&nbsp;public}}
+| data7    = {{{open_to_public|}}}
 
-| label8 = {{#if: {{{condition|}}}|Condition|Status}}
-| data8 = {{if empty|{{{condition|}}}|{{{status|}}}}}
+| label8   = Status
+| data8    = {{{status|}}}
 
-| label9 = {{#if:{{{site_other_label|}}} | {{{site_other_label}}} | Other site<br>facilities }}
-| data9 = {{{site_other|}}}
+| label9   = Condition
+| data9    = {{{condition|}}}
 
-| label10 =  Website
-| data10 = {{{website|}}}
+| label10  = {{longitem|{{if empty|{{{site_other_label|}}}|Other site<br>facilities }}}}
+| data10   = {{{site_other|}}}
 
-| header11 = {{#if:{{{map|}}}{{{image_map|}}}{{{pushpin_map|}}}{{{map_type|}}}{{{mapframe|}}}{{{coordinates|}}}|Location}}
+| label11  = Website
+| data11   = {{{website|}}}
 
-| data12 = {{#invoke:InfoboxImage|InfoboxImage|image={{{map|{{{image_map|}}}}}}|size={{{map_size|{{{image_mapsize|}}}}}}|sizedefault=250px|alt={{{map_alt|{{{image_map_alt|}}}}}}}}
-| data13 = {{#if:{{{map|}}}{{{image_map|}}}|{{{map_caption|{{{image_map_caption|}}}}}}}}
+| header12 = Location
 
-| data14 = {{#if:{{{pushpin_map|{{{map_type|}}}}}}
-  |{{Location map|{{{pushpin_map|{{{map_type|}}}}}}
-  | label = {{#ifeq: {{lc: {{{pushpin_label_position|}}} }} | none | | {{#if:{{{pushpin_label|}}}|{{{pushpin_label}}}|{{{name|<includeonly>{{PAGENAMEBASE}}</includeonly>}}}}} }}
-  | alt = {{{pushpin_map_alt|}}}
-  | coordinates = {{{coordinates|}}}
-  | mark = {{#if: {{{pushpin_mark|}}} | {{{pushpin_mark}}} | Red_pog.svg }}
-  | marksize = {{#if: {{{pushpin_marksize|}}} | {{{pushpin_marksize}}} | 10 }}
-  | float = center
-  | caption = {{{pushpin_map_caption|{{{map_caption|}}}}}}
-  | border = infobox
-  | position = {{{pushpin_label_position|}}}
-  | width = {{#if:{{{pushpin_mapsize|{{{map_size|}}}}}}|{{{pushpin_mapsize|{{{map_size|}}}}}} | 250 }}
-  | relief = {{{pushpin_relief|{{{map_relief|}}}}}}
-  | AlternativeMap = {{{pushpin_image|}}}
-}}}}
+| data13   = {{#invoke:InfoboxImage|InfoboxImage|image={{{image_map|}}}|size={{{map_size|}}}|sizedefault=250px|alt={{{map_alt|}}}}}
+| data14   = {{{map_caption|}}}
 
-| label17 = Coordinates
-| data17 = {{#if:{{{coordinates|}}}|{{{coordinates}}} {{{coordinates_footnotes|{{{coord_footnotes|}}}}}} }}
+| data15   = {{#invoke:Location map|infobox_pushpin_map
+   | pushpin_label = {{if empty|{{{pushpin_label|}}}|{{{name|}}}|{{PAGENAMEBASE}}}}
+}}
 
-| label18 = [[Grid reference]]
-| data18 = {{{gridref|}}}
+| data16   = {{#invoke:Infobox mapframe
+ | autoWithCaption
+ | onByDefault = {{#if:{{{pushpin_map|}}}{{{image_map|}}}{{yesno|{{{embed|}}}|def=}}|no|yes}}
+ | mapframe-marker = observation-tower
+ | mapframe-stroke-width = 2
+ | mapframe-frame-width = 250
+ | mapframe-type = landmark
+ | mapframe-wikidata = yes
+}}
 
-| label19 = Area
-| data19 = {{{site_area|}}}
+| label17  = Coordinates
+| data17   = {{{coordinates|}}}{{{coordinates_footnotes|}}}
 
-| label20 = Floor area
-| data20 = {{{floor_area|}}}
+| label18  = [[Grid reference]]
+| data18   = {{{gridref|}}}
 
-| label21 = Height
-| data21 = {{{height|}}}
+| label19  = Area
+| data19   = {{{site_area|}}}
 
-| label22 = Length
-| data22 = {{{length|}}}
+| label20  = Floor area
+| data20   = {{{floor_area|}}}
 
-| header27 = {{#if:{{{built|}}}{{{built_for|}}}{{{builder|}}}{{{architect|}}}{{{used|}}}{{{dates|}}}{{{materials|}}}{{{fate|}}}{{{demolished|}}}{{{battles|}}}{{{events|}}} | Site history }}
+| label21  = Height
+| data21   = {{{height|}}}
 
-| label28 =  Built 
-| data28 = {{{built|}}}
+| label22  = Length
+| data22   = {{{length|}}}
 
-| label29 = Built&nbsp;for
-| data29 = {{{built_for|}}}
+| header23 = Site history
 
-| label30 =  Built&nbsp;by
-| data30 = {{{builder|}}}
+| label24  = Built 
+| data24   = {{{built|}}}
 
-| label31 = Architect
-| data31 = {{{architect|}}}
+| label25  = Built&nbsp;for
+| data25   = {{{built_for|}}}
 
-| label32 =  In&nbsp;use
-| data32 = {{if empty|{{{used|}}}|{{{dates|}}}}}
+| label26  = Built&nbsp;by
+| data26   = {{{builder|}}}
 
-| label33 =  Materials
-| data33 = {{{materials|}}}
+| label27  = Architect
+| data27   = {{{architect|}}}
 
-| label34 =  Fate 
-| data34 = {{{fate|}}}
+| label28  = In&nbsp;use
+| data28   = {{{in_use|}}}
 
-| label35 = Demolished
-| data35 = {{{demolished|}}}
+| label29  = Materials
+| data29   = {{{materials|}}}
 
-| label36 =  Battles/wars 
-| data36 = {{{battles|}}}
+| label30  = Fate 
+| data30   = {{{fate|}}}
 
-| label37 =  Events 
-| data37 = {{{events|}}}  
+| label31  = Demolished
+| data31   = {{{demolished|}}}
 
-| header38 = {{#if:{{{commander|}}}{{{current_commander|}}}{{{past_commanders|{{{commanders|}}}}}}{{{garrison|}}}{{{occupants|}}} |  Garrison information  }}
+| label32  = Battles/wars 
+| data32   = {{{battles|}}}
 
-| label39 =  Current<br />commander  
-| data39 = {{if empty|{{{current_commander|}}}|{{{commander|}}}}}
+| label33  = Events 
+| data33   = {{{events|}}}  
 
-| label40 =  Past<br />commanders
-| data40 = {{if empty|{{{past_commanders|}}}|{{{commanders|}}}}}
+| header34 = Garrison information
 
-| label41 =  Garrison  
-| data41 = {{{garrison|}}} 
+| label35  = {{longitem|Current commander}}  
+| data35   = {{{current_commander|}}}
 
-| label42 =  Occupants 
-| data42 = {{{occupants|}}}  
+| label36  = {{longitem|Past commanders}}
+| data36   = {{{past_commanders|}}}
 
-| label43    = Designations
-|  data43    = {{{designations|}}}
+| label37  = Garrison  
+| data37   = {{{garrison|}}} 
 
-| header44 = {{#if:{{{subcritical_tests|}}}{{{nuclear_tests|}}}{{{thermonuclear_tests|}}}{{{other_tests|}}}{{{remediation|}}} | Test information  }}
+| label38  = Occupants 
+| data38   = {{{occupants|}}}  
 
-| label45 = [[Subcritical]] tests 
-| data45 = {{{subcritical_tests|}}} 
+| label39  = Designations
+| data39   = {{{designations|}}}
+
+| header40 = Test information
+
+| label41  = {{longitem|[[Subcritical]] tests}} 
+| data41   = {{{subcritical_tests|}}} 
   
-| label46 = [[Nuclear fission|Nuclear]] tests 
-| data46 = {{{nuclear_tests|}}}  
+| label42  = {{longitem|[[Nuclear fission|Nuclear]] tests}} 
+| data42   = {{{nuclear_tests|}}}  
 
-| label47 = [[Nuclear fusion|Thermonuclear]] tests  
-| data47 = {{{thermonuclear_tests|}}} 
+| label43  = {{longitem|[[Nuclear fusion|Thermonuclear]] tests}}
+| data43   = {{{thermonuclear_tests|}}} 
 
-| label48 = {{#if:{{{other_tests_label|}}} | {{{other_tests_label}}} | Other tests }}  
-| data48 = {{{other_tests|}}}
+| label44  = {{longitem|{{if empty|{{{other_tests_label|}}}|Other tests }}}}  
+| data44   = {{{other_tests|}}}
 
-| label49 = [[Environmental remediation|Remediation]]
-| data49 = {{{remediation|}}}
+| label45  = [[Environmental remediation|Remediation]]
+| data45   = {{{remediation|}}}
 
-| data50 = {{#if:{{{image3|}}}|
-{{#invoke:InfoboxImage|InfoboxImage|image={{{image3|}}}|size={{{image3_size|}}}|sizedefault=250px|alt={{{image3_alt|{{{alt3|}}}}}}}}{{#if:{{{caption3|}}}|<div>{{{caption3|}}}</div>}}}}
-| header51 = {{#if:{{{r1-number|}}}{{{r1-length|}}}{{{r1-surface|}}}{{{h1-number|}}}{{{h1-length|}}}{{{h1-surface|}}}{{{airfield_other|}}}{{{elevation|}}}{{{IATA|}}}{{{ICAO|}}}{{{FAA|}}}{{{TC|}}}{{{LID|}}}{{{GPS|}}}{{{WMO|}}} |Airfield information}}
+| header47 = Airfield information
 
-| label52 =  Identifiers
-| data52 = {{comma separated entries
+<!-- this next bit is to display ICAO, IATA etc codes if the airfield has (any of) these -->
+
+| label48  = Identifiers
+| data48   = {{comma separated entries
  |1= {{#if:{{{IATA|}}} | [[International Air Transport Association airport code|IATA]]: {{{IATA|}}}}}
  |2= {{#if:{{{ICAO|}}} | [[International Civil Aviation Organization airport code|ICAO]]: {{{ICAO}}}}}
  |3= {{#if:{{{FAA|}}} |[[Location identifier#FAA identifier|FAA LID]]: {{{FAA}}}}}
@@ -179,10 +177,10 @@
  |7= {{#if:{{{WMO|}}}| [[Location identifier#WMO station identifiers|WMO]]: {{{WMO}}}}}
  }}
 
-| label53 =  Elevation
-| data53 = {{#if:{{{elevation|}}} |{{{elevation}}} [[Above mean sea level|AMSL]] }}
+| label49  = Elevation
+| data49   = {{#if:{{{elevation|}}} |{{{elevation}}} [[Above mean sea level|AMSL]] }}
 
-| data54 = {{#if: {{{r1-number|}}} {{{r1-length|}}} {{{r1-surface|}}}|
+| data50   = {{#if:{{{r1_number|}}} {{{r1_length|}}} {{{r1_surface|}}}|
 <table style="width:100%; margin:-2px -1px -1px -1px; border-spacing:0;">
 <tr style="background-color: #ddd; color:inherit;">
 <th colspan=2 style="font-weight:normal; border:solid 1px #fafafa; border-width:0 0 1px 0;">Runways</th>
@@ -190,43 +188,43 @@
 <th scope=col style="font-weight:normal; width: 25%; border:solid 1px #fafafa; border-width:1px 1px 0 0;padding:1px 2px;">[[Runway#Orientation and dimensions|Direction]]</th>
 <th scope=col style="font-weight:normal; width: 75%; border:solid 1px #fafafa; border-width:1px 0 0 1px;padding:1px 2px;">Length and surface</th>
 </tr><tr>
-<td style="text-align: center;">{{{r1-number|}}}</td>
-<td style="text-align: left;">{{{r1-length}}}&nbsp;{{{r1-surface}}}</td>
-</tr>{{#if:{{{r2-number|}}} {{{r2-length|}}} {{{r2-surface|}}}|
+<td style="text-align: center;">{{{r1_number|}}}</td>
+<td style="text-align: left;">{{{r1_length|}}}&nbsp;{{{r1_surface|}}}</td>
+</tr>{{#if:{{{r2_number|}}} {{{r2_length|}}} {{{r2_surface|}}}|
 <tr>
-<td style="text-align: center;">{{{r2-number|}}}</td>
-<td style="text-align: left;">{{{r2-length}}}&nbsp;{{{r2-surface}}}</td>
-</tr>}}{{#if:{{{r3-number|}}} {{{r3-length|}}} {{{r3-surface|}}}|
+<td style="text-align: center;">{{{r2_number|}}}</td>
+<td style="text-align: left;">{{{r2_length|}}}&nbsp;{{{r2_surface|}}}</td>
+</tr>}}{{#if:{{{r3_number|}}} {{{r3_length|}}} {{{r3_surface|}}}|
 <tr>
-<td style="text-align: center;">{{{r3-number|}}}</td>
-<td style="text-align: left;">{{{r3-length}}}&nbsp;{{{r3-surface}}}</td>
-</tr>}}{{#if:{{{r4-number|}}} {{{r4-length|}}} {{{r4-surface|}}}|
+<td style="text-align: center;">{{{r3_number|}}}</td>
+<td style="text-align: left;">{{{r3_length|}}}&nbsp;{{{r3_surface|}}}</td>
+</tr>}}{{#if:{{{r4_number|}}} {{{r4_length|}}} {{{r4_surface|}}}|
 <tr>
-<td style="text-align: center;">{{{r4-number|}}}</td>
-<td style="text-align: left;">{{{r4-length}}}&nbsp;{{{r4-surface}}}</td>
-</tr>}}{{#if:{{{r5-number|}}} {{{r5-length|}}} {{{r5-surface|}}}|
+<td style="text-align: center;">{{{r4_number|}}}</td>
+<td style="text-align: left;">{{{r4_length|}}}&nbsp;{{{r4_surface|}}}</td>
+</tr>}}{{#if:{{{r5_number|}}} {{{r5_length|}}} {{{r5_surface|}}}|
 <tr>
-<td style="text-align: center;">{{{r5-number|}}}</td>
-<td style="text-align: left;">{{{r5-length}}}&nbsp;{{{r5-surface}}}</td>
-</tr>}}{{#if:{{{r6-number|}}} {{{r6-length|}}} {{{r6-surface|}}}|
+<td style="text-align: center;">{{{r5_number|}}}</td>
+<td style="text-align: left;">{{{r5_length|}}}&nbsp;{{{r5_surface|}}}</td>
+</tr>}}{{#if:{{{r6_number|}}} {{{r6_length|}}} {{{r6_surface|}}}|
 <tr>
-<td style="text-align: center;">{{{r6-number|}}}</td>
-<td style="text-align: left;">{{{r6-length}}}&nbsp;{{{r6-surface}}}</td>
-</tr>}}{{#if:{{{r7-number|}}} {{{r7-length|}}} {{{r7-surface|}}}|
+<td style="text-align: center;">{{{r6_number|}}}</td>
+<td style="text-align: left;">{{{r6_length|}}}&nbsp;{{{r6_surface|}}}</td>
+</tr>}}{{#if:{{{r7_number|}}} {{{r7_length|}}} {{{r7_surface|}}}|
 <tr>
-<td style="text-align: center;">{{{r7-number|}}}</td>
-<td style="text-align: left;">{{{r7-length}}}&nbsp;{{{r7-surface}}}</td>
-</tr>}}{{#if:{{{r8-number|}}} {{{r8-length|}}} {{{r8-surface|}}}|
+<td style="text-align: center;">{{{r7_number|}}}</td>
+<td style="text-align: left;">{{{r7_length|}}}&nbsp;{{{r7_surface|}}}</td>
+</tr>}}{{#if:{{{r8_number|}}} {{{r8_length|}}} {{{r8_surface|}}}|
 <tr>
-<td style="text-align: center;">{{{r8-number|}}}</td>
-<td style="text-align: left;">{{{r8-length}}}&nbsp;{{{r8-surface}}}</td>
-</tr>}}{{#if:{{{r9-number|}}} {{{r9-length|}}} {{{r9-surface|}}}|
+<td style="text-align: center;">{{{r8_number|}}}</td>
+<td style="text-align: left;">{{{r8_length|}}}&nbsp;{{{r8_surface|}}}</td>
+</tr>}}{{#if:{{{r9_number|}}} {{{r9_length|}}} {{{r9_surface|}}}|
 <tr>
-<td style="text-align: center;">{{{r9-number|}}}</td>
-<td style="text-align: left;">{{{r9-length}}}&nbsp;{{{r9-surface}}}</td>
+<td style="text-align: center;">{{{r9_number|}}}</td>
+<td style="text-align: left;">{{{r9_length|}}}&nbsp;{{{r9_surface|}}}</td>
 </tr>}}</table>}}
 
-| data55 = {{#if: {{{h1-number|}}} {{{h1-length|}}} {{{h1-surface|}}}|
+| data51   = {{#if:{{{h1_number|}}} {{{h1_length|}}} {{{h1_surface|}}}|
 <table style="width:100%; margin:-2px -1px -1px -1px; border-spacing:0;">
 <tr style="background-color: #ddd; color:inherit;">
 <th colspan=2 style="font-weight:normal; border:solid 1px #fafafa; border-width:0 0 1px 0;">Helipads</th>
@@ -234,49 +232,48 @@
 <th scope=col style="font-weight:normal; width: 25%; border:solid 1px #fafafa; border-width:1px 1px 0 0; padding:1px 2px;">Number</th>
 <th scope=col style="font-weight:normal; width: 75%; border:solid 1px #fafafa; border-width:1px 0 0 1px; padding:1px 2px;">Length and surface</th>
 </tr>
-{{#if:{{{h1-number|}}} {{{h1-length|}}} {{{h1-surface|}}}|
+{{#if:{{{h1_number|}}} {{{h1_length|}}} {{{h1_surface|}}}|
 <tr>
-<td style="text-align: center;">{{{h1-number|}}}</td>
-<td style="text-align: left;">{{{h1-length}}}&nbsp;{{{h1-surface}}}</td>
+<td style="text-align: center;">{{{h1_number|}}}</td>
+<td style="text-align: left;">{{{h1_length|}}}&nbsp;{{{h1_surface|}}}</td>
 </tr>}}
-{{#if:{{{h2-number|}}} {{{h2-length|}}} {{{h2-surface|}}}|
+{{#if:{{{h2_number|}}} {{{h2_length|}}} {{{h2_surface|}}}|
 <tr>
-<td style="text-align: center;">{{{h2-number|}}}</td>
-<td style="text-align: left;">{{{h2-length}}}&nbsp;{{{h2-surface}}}</td>
+<td style="text-align: center;">{{{h2_number|}}}</td>
+<td style="text-align: left;">{{{h2_length|}}}&nbsp;{{{h2_surface|}}}</td>
 </tr>}}
-{{#if:{{{h3-number|}}} {{{h3-length|}}} {{{h3-surface|}}}|
+{{#if:{{{h3_number|}}} {{{h3_length|}}} {{{h3_surface|}}}|
 <tr>
-<td style="text-align: center;">{{{h3-number|}}}</td>
-<td style="text-align: left;">{{{h3-length}}}&nbsp;{{{h3-surface}}}</td>
+<td style="text-align: center;">{{{h3_number|}}}</td>
+<td style="text-align: left;">{{{h3_length|}}}&nbsp;{{{h3_surface|}}}</td>
 </tr>}}
-{{#if:{{{h4-number|}}} {{{h4-length|}}} {{{h4-surface|}}}|
+{{#if:{{{h4_number|}}} {{{h4_length|}}} {{{h4_surface|}}}|
 <tr>
-<td style="text-align: center;">{{{h4-number|}}}</td>
-<td style="text-align: left;">{{{h4-length}}}&nbsp;{{{h4-surface}}}</td>
+<td style="text-align: center;">{{{h4_number|}}}</td>
+<td style="text-align: left;">{{{h4_length|}}}&nbsp;{{{h4_surface|}}}</td>
 </tr>}}
-{{#if:{{{h5-number|}}} {{{h5-length|}}} {{{h5-surface|}}}|
+{{#if:{{{h5_number|}}} {{{h5_length|}}} {{{h5_surface|}}}|
 <tr>
-<td style="text-align: center;">{{{h5-number|}}}</td>
-<td style="text-align: left;">{{{h5-length}}}&nbsp;{{{h5-surface}}}</td>
+<td style="text-align: center;">{{{h5_number|}}}</td>
+<td style="text-align: left;">{{{h5_length|}}}&nbsp;{{{h5_surface|}}}</td>
 </tr>}}
-{{#if:{{{h6-number|}}} {{{h6-length|}}} {{{h6-surface|}}}|
+{{#if:{{{h6_number|}}} {{{h6_length|}}} {{{h6_surface|}}}|
 <tr>
-<td style="text-align: center;">{{{h6-number|}}}</td>
-<td style="text-align: left;">{{{h6-length}}}&nbsp;{{{h6-surface}}}</td>
+<td style="text-align: center;">{{{h6_number|}}}</td>
+<td style="text-align: left;">{{{h6_length|}}}&nbsp;{{{h6_surface|}}}</td>
 </tr>}}</table>}}
 
-| label56 =  {{#if:{{{airfield_other_label|}}} | {{{airfield_other_label}}} | Other airfield<br>facilities }}
-| data56 = {{{airfield_other|}}}
+| label52  = {{longitem|{{if empty|{{{airfield_other_label|}}}|Other airfield<br>facilities }}}}
+| data52   = {{{airfield_other|}}}
 
-| header57 = _BLANK_
-| data58 = {{{nrhp|{{{embedded|{{{module|}}}}}}}}}
+| header53 = _BLANK_
+| data54   = {{{embedded|}}}
+| data55   = {{{nrhp|}}}
+| data56   = {{{module|}}}
 
 | belowstyle = text-align: left; background-color: #eee; color:inherit;
 | below = {{{footnotes|}}}
-}}{{<includeonly>safesubst:</includeonly>#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox military installation with unknown parameters|_VALUE_{{PAGENAME}}]]}}|ignoreblank=y|mapframe_args=y|preview=Page using [[Template:Infobox military installation]] with unknown parameter "_VALUE_"
-| embed | name| designations| ensign| ensign_size| ensign_alt| ensign2| ensign2_size| ensign2_alt| native_name| nativename| nativename-a| nativename-r|partof| location| nearest_town| country| image| image_size| image_alt| alt| caption| image2| image2_size| image2_alt| alt2| caption2| map| image_map |map_size| image_mapsize| map_alt| image_map_alt| map_caption| image_map_caption| pushpin_map| map_type| pushpin_label_position| pushpin_label| pushpin_map_alt| pushpin_mark| pushpin_marksize| pushpin_mapsize| pushpin_relief| map_relief| pushpin_image| pushpin_map_caption| coordinates| coordinates_footnotes| gridref| type| code| site_area| height| length| ownership| owner| operator| controlledby| controlled by| controlled_by| open_to_public| condition| status| site_other| website| site_other_label| built| built_for| builder| architect| used| dates |materials| fate| demolished| battles| events| current_commander| past_commanders| garrison| occupants| subcritical_tests| nuclear_tests| thermonuclear_tests| other_tests| remediation| other_tests_label| image3| image3_size| image3_alt| alt3| caption3| r1-number| r1-length| r1-surface| h1-number| h1-length| h1-surface| airfield_other| elevation| IATA| ICAO| FAA| TC| LID| GPS| WMO| r2-number| r2-length| r2-surface| r3-number| r3-length| r3-surface| r4-number| r4-length| r4-surface| r5-number| r5-length| r5-surface| r6-number| r6-length| r6-surface| r7-number| r7-length| r7-surface| r8-number| r8-length| r8-surface| r9-number| r9-length| r9-surface| h2-number| h2-length| h2-surface| h3-number| h3-length| h3-surface| h4-number| h4-length| h4-surface| h5-number| h5-length| h5-surface| h6-number| h6-length| h6-surface| airfield_other_label| nrhp |embedded |module| footnotes }}{{#if:{{#if:{{both|{{{ownership|}}}|{{{owner|}}}}}|1}}{{#if:{{both|{{{condition|}}}|{{{status|}}}}}|1}}{{#if:{{both|{{{used|}}}|{{{dates|}}}}}|1}}|[[Category:Pages using infobox military installation with unknown parameters|Δ]]
-}}{{#ifeq:{{#invoke:string|replace|{{{name|{{PAGENAME}}}}}|.*
-.*|CHECK|plain=false}}|CHECK|[[Category:Pages using infobox military installation with unknown parameters|Ε]]
-}}<noinclude>
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox military installation with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox military installation]] with unknown parameter "_VALUE_"|ignoreblank=y|mapframe_args=y|pushpin_map_args=y| airfield_other | airfield_other_label | architect | battles | builder | built | built_for | caption | caption2 | code | condition | controlled_by | coordinates | coordinates_footnotes | country | current_commander | demolished | designations | elevation | embed | embedded | ensign | ensign_alt | ensign_size | ensign2 | ensign2_alt | ensign2_size | events | FAA | fate | floor_area | footnotes | garrison | GPS | gridref | h1_length | h1_number | h1_surface | h2_length | h2_number | h2_surface | h3_length | h3_number | h3_surface | h4_length | h4_number | h4_surface | h5_length | h5_number | h5_surface | h6_length | h6_number | h6_surface | height | IATA | ICAO | image | image_alt | image_map | image_size | image2 | image2_alt | image2_size | in_use | length | LID | location | map_alt | map_caption | map_size | materials | module | name | native_name | nearest_town | nrhp | nuclear_tests | occupants | open_to_public | operator | other_tests | other_tests_label | owner | part_of | past_commanders | r1_length | r1_number | r1_surface | r2_length | r2_number | r2_surface | r3_length | r3_number | r3_surface | r4_length | r4_number | r4_surface | r5_length | r5_number | r5_surface | r6_length | r6_number | r6_surface | r7_length | r7_number | r7_surface | r8_length | r8_number | r8_surface | r9_length | r9_number | r9_surface | remediation | site_area | site_other | site_other_label | status | subcritical_tests | TC | thermonuclear_tests | type | website | WMO }}<noinclude>
 {{documentation}}
+<!-- Please add categories to the /doc subpage, not here. -->
 </noinclude>

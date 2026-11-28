@@ -1,0 +1,58 @@
+<includeonly>{{Infobox
+| child = {{{child|}}}
+| title = {{{name|{{PAGENAME}}}}}
+| subheader = {{#if:{{{nihongo|}}}|{{nihongo|''{{{native_name|}}}''|{{{nihongo|}}}}}}}
+| image = {{#if:{{{image|}}}|{{{image}}}|{{#invoke:InfoboxImage|InfoboxImage|image={{{map|}}}|size={{{map_size|260px}}}|alt=Location of {{{name|{{PAGENAME}}}}} within Okaiken}}}}
+| caption = {{{map_caption|Location of the region within [[Okaiken]]}}}
+
+| header1 = {{#if:{{{island|}}}{{{largest_city|}}}|Geography}}
+| label2 = [[Islands of Okaiken|Principal island(s)]]
+| data2 = {{{island|}}}
+| label3 = Largest city
+| data3 = {{{largest_city|}}}
+
+| header4 = {{#if:{{{prefectures|}}}{{{seat|}}}{{{established|}}}|Administration}}
+| label5 = [[Prefectures of Okaiken|Prefectures]]
+| data5 = {{{prefectures|}}}
+| label6 = Region seat{{#if:{{{seat|}}}|s|}}
+| data6 = {{{seat|}}}
+| label7 = Adopted
+| data7 = {{{established|}}}
+
+| header8 = {{#if:{{{population|}}}{{{share|}}}{{{change|}}}|Population {{#if:{{{population|}}}|({{{pop_year|2025}}})}}}}
+| label9 = Population
+| data9 = {{{population|}}}
+| label10 = Share of national
+| data10 = {{{share|}}}
+| label11 = Change ({{#if:{{{change_period|}}}|{{{change_period}}}|2020&ndash;25}})
+| data11 = {{{change|}}}
+
+| header12 = {{#if:{{{area|}}}{{{density|}}}|Area}}
+| label13 = Total area
+| data13 = {{#if:{{{area|}}}|{{{area}}} km<sup>2</sup>}}
+| label14 = Density
+| data14 = {{#if:{{{density|}}}|{{{density}}} /km<sup>2</sup>}}}
+}}</includeonly><noinclude>
+{{Documentation|content=
+=== Usage ===
+<pre>
+{{Infobox region
+| name        = Tokami region
+| nihongo     = 都見
+| native_name = Tokami
+| map         = Location of Tokami region.png
+| island      = [[Harujima]]
+| largest_city = [[Okami]]
+| prefectures = 8
+| established = 1970 (2026 boundaries)
+| population  = 36,473,837
+| pop_year    = 2025
+| share       = 40.7%
+| change      = &minus;0.53%
+| area        = 25,676.87
+| density     = 1,420.5
+}}
+</pre>
+[[Category:Okaiken templates|Region]]
+[[Category:Region infobox templates| ]]
+}}</noinclude>

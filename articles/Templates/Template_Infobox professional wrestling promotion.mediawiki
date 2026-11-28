@@ -1,0 +1,61 @@
+{{Infobox
+|bodyclass    = vcard
+|title        = {{{name}}}
+|titleclass   = fn org
+|image        = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|200px}}}|title={{{name}}} logo}}
+|imageclass   = logo
+|caption      = {{{caption|}}}
+|headerstyle  = background:#d0d0d0;
+|labelstyle   = white-space: nowrap;
+|label1   = Acronym
+|data1    = {{{acronym|}}}
+
+|label2   = Founded
+|class2   = note
+|data2    = {{{established|}}}
+
+|label3   = Defunct
+|class3   = note
+|data3    = {{{folded|}}}
+
+|label4   = Style
+|class4   = note
+|data4    = {{{style|}}}
+
+|label5   = Headquarters
+|class5   = label
+|data5    = {{{location|}}}
+
+|label6   = Founder{{pluralize from text|{{{founder|}}}|likely=(s)|plural=s}}
+|class6   = note
+|data6    = {{{founder|}}}
+
+|label7   = Owner{{pluralize from text|{{{owner|}}}|likely=(s)|plural=s}}
+|data7    = {{{owner|}}}
+
+|label8   = [[Holding company|Parent]]
+|data8    = {{{parent|}}}
+
+|label9   = Sister 
+|data9    = {{{sister|}}}
+
+|label10  = Formerly
+|data10   = {{{formerly|}}}
+
+|label11  = Merged with
+|data11   = {{{merged|}}}
+
+|label12  = Split from
+|data12   = {{{split|}}}
+
+|label13  = Predecessor 
+|data13   = {{{predecessor|}}}
+
+|label14  = Successor 
+|data14   = {{{successor|}}}
+
+|label15  = Website
+|data15   = {{{website|}}}
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox professional wrestling promotion with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox professional wrestling promotion]] with unknown parameter "_VALUE_"|ignoreblank=y| acronym | caption | established | folded | formerly | founder | image | image_size | location | merged | name | owner | parent | predecessor | sister | split | style | successor | website }}<noinclude>
+{{documentation}}
+</noinclude>

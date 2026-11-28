@@ -1,0 +1,631 @@
+<includeonly>{{short description|Rugby player|noreplace}}{{#invoke:infobox|infoboxTemplate
+| child = {{Yesno|{{{embed|no}}}}}
+| bodyclass = vcard
+| title = {{#ifeq:{{Yesno|{{{embed|no}}}}}|yes
+ |
+ |<div class="fn">{{{name|{{PAGENAMEBASE}}}}}</div>{{#if:{{{honorific_suffix|}}}|<div class="honorific-suffix" style="font-size: 77%; font-weight: normal; display:inline;">{{{honorific_suffix|}}}</div>}}
+ }}
+| headerstyle = background-color: {{{header_color|#b0c4de}}};color:inherit;
+| labelstyle = white-space:nowrap;province
+| autoheaders = y
+
+| image = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|sizedefault=frameless|upright={{{upright|1}}}|alt={{{alt|}}}}}
+| caption = {{{caption|}}}
+
+| label1  = Full name
+| data1   = {{{full_name|{{{fullname|}}}}}}
+
+
+| label3    = Born
+| data3     = {{br separated entries
+   |1={{#if:{{{birth_name|}}}|<span class="nickname">{{{birth_name|}}}</span>}}
+   |2={{#invoke:person date|birth}}
+   |3={{#if:{{{birth_place|}}}|<div class="birthplace">{{{birth_place|}}}</div>}}
+}}
+
+| label4    = Died
+| data4     = {{br separated entries
+  |1={{#invoke:person date|death}}
+  |2={{#if:{{{death_place|}}}|<div class="deathplace">{{{death_place|}}}</div>}}
+}}
+
+| label7  = Height
+| data7   = {{#if:{{{height|}}}{{{height_cm|}}}{{{height_ft|}}}{{{height_in|}}}|{{convinfobox|{{{height_cm|}}}|cm|{{{height_ft|}}}|ft|{{{height_in|}}}|in|{{#if:{{{height_ft|}}}{{{height_in|}}}|0}}}} {{#if: {{{height|}}} | {{Infobox person/height|{{{height}}}}}}}}}
+| label8  = Weight
+| data8   = {{#if:{{{weight|}}}{{{weight_kg|}}}{{{weight_st|}}}{{{weight_lb|}}}|{{convinfobox|{{{weight_kg|}}}|kg|{{{weight_st|}}}|st|{{{weight_lb|}}}|lb|{{#if:{{{weight_kg|}}}{{{weight_lb|}}}|0}}}} {{#if: {{{weight|}}} | {{Infobox person/weight|{{{weight}}}}}}}}}
+| label9  = School
+| data9   = {{{school|}}}
+| label10 = University
+| data10  = {{{university|}}}
+| label11 = Notable relative{{pluralize from text|{{{relatives|}}}|likely=(s)|plural=s}}
+| data11  = {{{relatives|}}}
+| label14 = Occupation{{pluralize from text|{{{occupation|}}}|likely=(s)|plural=s}}
+| data14  = {{{occupation|}}}
+| data15  = {{Infobox rugby biography/correct date|{{{weight_update|}}}|pretext= Height and weight}}
+<!--
+
+
+***Rugby Union***
+
+
+-->
+| header30 = Rugby union career
+
+| data31 = {{#if:{{{ru_currentposition|{{{ru_position|{{{position|}}}}}}}}}{{{ru_currentteam|{{{currentclub|{{{ru_currentclub|}}}}}}}}}{{{youthclubs1|}}}{{{amatteam1|}}}{{{clubs1|}}}{{{ru_province1|}}}{{{super1|}}}{{{repteam1|}}}{{{ru_sevensnationalteam1|{{{repsevensteam1|}}}}}}{{{coachteams1|}}}{{{refereecomps1|}}}|{{#invoke:infobox3cols|infoboxTemplate
+	| child      = yes
+	| headerstyle = background-color: #e0ffff;color:inherit;
+	| labelstyle = white-space:nowrap; font-weight: normal;
+	| datastyle       = white-space: nowrap; vertical-align: baseline
+	| datastylea      = white-space: nowrap; vertical-align: baseline
+	| datastyleb      = white-space: nowrap; vertical-align: baseline; text-align: right
+	| datastylec      = white-space: nowrap; vertical-align: baseline; text-align: right
+
+	| label4 = '''Position{{pluralize from text|{{If empty | {{{ru_currentposition|}}} | {{{ru_position|}}} | {{{position|}}} }}|likely=(s)|plural=s}}'''
+	| class4 = role
+	| data4  = {{If empty | {{{ru_currentposition|}}} | {{{ru_position|}}} | {{{position|}}} }}
+	| label5 = '''Current team'''
+	| class5 = org
+	| data5  = {{If empty | {{{ru_currentteam|}}} | {{{currentclub|}}} | {{{ru_currentclub|}}} }}
+<!--
+
+*****RU YOUTH*****
+
+-->
+	| header10 = {{#if:{{{youthclubs1|}}}|Youth career}}
+	
+	| label11 = {{#if:{{{youthclubs1|}}}|{{{youthyears1|-}}}}}
+	| data11  = {{{youthclubs1|}}}
+	| label12 = {{#if:{{{youthclubs2|}}}|{{{youthyears2|–}}}}}
+	| data12  = {{{youthclubs2|}}}
+	| label13 = {{#if:{{{youthclubs3|}}}|{{{youthyears3|–}}}}}
+	| data13  = {{{youthclubs3|}}}
+	| label14 = {{#if:{{{youthclubs4|}}}|{{{youthyears4|–}}}}}
+	| data14  = {{{youthclubs4|}}}
+	| label15 = {{#if:{{{youthclubs5|}}}|{{{youthyears5|–}}}}}
+	| data15  = {{{youthclubs5|}}}
+<!--
+
+*****RU AMATEUR*****
+
+-->
+	| header20 = {{#if:{{{amatteam1|}}}|Amateur team(s)}}
+	
+	| label21     = {{#if:{{{amatteam1|}}}|'''Years'''}}
+	| data21a     = {{#if:{{{amatteam1|}}}|'''Team'''}}
+	| data21b     = {{#if:{{{amatteam1|}}}|'''Apps'''}}
+	| data21c     = {{#if:{{{amatteam1|}}}|'''(Points)'''}}
+	
+	| label22     = {{#if:{{{amatteam1|}}}|<nowiki />{{{amatyears1|–}}}}}
+	| data22a     = {{{amatteam1|}}}
+	| data22b     = {{{amatapps1|}}}
+	| data22c     = {{#if:{{{amatpoints1|}}}|({{{amatpoints1|}}})}}
+	| label23     = {{#if:{{{amatteam2|}}}|<nowiki />{{{amatyears2|–}}}}}
+	| data23a     = {{{amatteam2|}}}
+	| data23b     = {{{amatapps2|}}}
+	| data23c     = {{#if:{{{amatpoints2|}}}|({{{amatpoints2}}})}}
+	| label24     = {{#if:{{{amatteam3|}}}|<nowiki />{{{amatyears3|–}}}}}
+	| data24a     = {{{amatteam3|}}}
+	| data24b     = {{{amatapps3|}}}
+	| data24c     = {{#if:{{{amatpoints3|}}}|({{{amatpoints3}}})}}
+	| label25     = {{#if:{{{amatteam4|}}}|<nowiki />{{{amatyears4|–}}}}}
+	| data25a     = {{{amatteam4|}}}
+	| data25b     = {{{amatapps4|}}}
+	| data25c     = {{#if:{{{amatpoints4|}}}|({{{amatpoints4}}})}}
+	| label26     = {{#if:{{{amatteam5|}}}|<nowiki />{{{amatyears5|–}}}}}
+	| data26a     = {{{amatteam5|}}}
+	| data26b     = {{{amatapps5|}}}
+	| data26c     = {{#if:{{{amatpoints5|}}}|({{{amatpoints5}}})}}
+	| label27     = {{#if:{{{amatteam6|}}}|<nowiki />{{{amatyears6|–}}}}}
+	| data27a     = {{{amatteam6|}}}
+	| data27b     = {{{amatapps6|}}}
+	| data27c     = {{#if:{{{amatpoints6|}}}|({{{amatpoints6}}})}}
+	| label28     = {{#if:{{{amatteam7|}}}|<nowiki />{{{amatyears7|–}}}}}
+	| data28a     = {{{amatteam7|}}}
+	| data28b     = {{{amatapps7|}}}
+	| data28c     = {{#if:{{{amatpoints7|}}}|({{{amatpoints7}}})}}
+	| label29     = {{#if:{{{amatteam8|}}}|<nowiki />{{{amatyears8|–}}}}}
+	| data29a     = {{{amatteam8|}}}
+	| data29b     = {{{amatapps8|}}}
+	| data29c     = {{#if:{{{amatpoints8|}}}|({{{amatpoints8}}})}}
+	| label30     = {{#if:{{{amatteam9|}}}|<nowiki />{{{amatyears9|–}}}}}
+	| data30a     = {{{amatteam9|}}}
+	| data30b     = {{{amatapps9|}}}
+	| data30c     = {{#if:{{{amatpoints9|}}}|({{{amatpoints9}}})}}
+	| label31     = {{#if:{{{amatteam10|}}}|<nowiki />{{{amatyears10|–}}}}}
+	| data31a     = {{{amatteam10|}}}
+	| data31b     = {{{amatapps10|}}}
+	| data31c     = {{#if:{{{amatpoints10|}}}|({{{amatpoints10}}})}}
+	| label32     = {{#if:{{{amatteam11|}}}|<nowiki />{{{amatyears11|–}}}}}
+	| data32a     = {{{amatteam11|}}}
+	| data32b     = {{{amatapps11|}}}
+	| data32c     = {{#if:{{{amatpoints11|}}}|({{{amatpoints11}}})}}
+	| label33     = {{#if:{{{amatteam12|}}}|<nowiki />{{{amatyears12|–}}}}}
+	| data33a     = {{{amatteam12|}}}
+	| data33b     = {{{amatapps12|}}}
+	| data33c     = {{#if:{{{amatpoints12|}}}|({{{amatpoints12}}})}}
+	| label34     = {{#if:{{{amatteam13|}}}|<nowiki />{{{amatyears13|–}}}}}
+	| data34a     = {{{amatteam13|}}}
+	| data34b     = {{{amatapps13|}}}
+	| data34c     = {{#if:{{{amatpoints13|}}}|({{{amatpoints13}}})}}
+	| label35     = {{#if:{{{amatteam14|}}}|<nowiki />{{{amatyears14|–}}}}}
+	| data35a     = {{{amatteam14|}}}
+	| data35b     = {{{amatapps14|}}}
+	| data35c     = {{#if:{{{amatpoints14|}}}|({{{amatpoints14}}})}}
+	| label36     = {{#if:{{{amatteam15|}}}|<nowiki />{{{amatyears15|–}}}}}
+	| data36a     = {{{amatteam15|}}}
+	| data36b     = {{{amatapps15|}}}
+	| data36c     = {{#if:{{{amatpoints15|}}}|({{{amatpoints15}}})}}
+	
+	| data37      = {{#if:{{{amatupdate|{{{ru_amupdate|}}}}}}|{{Infobox rugby biography/correct date|{{{amatupdate|{{{ru_amupdate|}}}}}}}}}}
+<!--
+
+*****RU SENIOR*****
+
+-->
+	| header40    = {{#if:{{{clubs1|}}}|Senior career}}
+	
+	| label41     = {{#if:{{{clubs1|}}}|'''Years'''}}
+	| data41a     = {{#if:{{{clubs1|}}}|'''Team'''}}
+	| data41b     = {{#if:{{{clubs1|}}}|'''Apps'''}}
+	| data41c     = {{#if:{{{clubs1|}}}|'''(Points)'''}}
+	
+	| label42     = {{#if:{{{clubs1|}}}|<nowiki />{{{years1|–}}}}}
+	| data42a     = {{{clubs1|}}}
+	| data42b     = {{{apps1|}}}
+	| data42c     = {{#if:{{{points1|}}}|({{{points1|}}})}}
+	| label43     = {{#if:{{{clubs2|}}}|<nowiki />{{{years2|–}}}}}
+	| data43a     = {{{clubs2|}}}
+	| data43b     = {{{apps2|}}}
+	| data43c     = {{#if:{{{points2|}}}|({{{points2}}})}}
+	| label44     = {{#if:{{{clubs3|}}}|<nowiki />{{{years3|–}}}}}
+	| data44a     = {{{clubs3|}}}
+	| data44b     = {{{apps3|}}}
+	| data44c     = {{#if:{{{points3|}}}|({{{points3}}})}}
+	| label45     = {{#if:{{{clubs4|}}}|<nowiki />{{{years4|–}}}}}
+	| data45a     = {{{clubs4|}}}
+	| data45b     = {{{apps4|}}}
+	| data45c     = {{#if:{{{points4|}}}|({{{points4}}})}}
+	| label46     = {{#if:{{{clubs5|}}}|<nowiki />{{{years5|–}}}}}
+	| data46a     = {{{clubs5|}}}
+	| data46b     = {{{apps5|}}}
+	| data46c     = {{#if:{{{points5|}}}|({{{points5}}})}}
+	| label47     = {{#if:{{{clubs6|}}}|<nowiki />{{{years6|–}}}}}
+	| data47a     = {{{clubs6|}}}
+	| data47b     = {{{apps6|}}}
+	| data47c     = {{#if:{{{points6|}}}|({{{points6}}})}}
+	| label48     = {{#if:{{{clubs7|}}}|<nowiki />{{{years7|–}}}}}
+	| data48a     = {{{clubs7|}}}
+	| data48b     = {{{apps7|}}}
+	| data48c     = {{#if:{{{points7|}}}|({{{points7}}})}}
+	| label49     = {{#if:{{{clubs8|}}}|<nowiki />{{{years8|–}}}}}
+	| data49a     = {{{clubs8|}}}
+	| data49b     = {{{apps8|}}}
+	| data49c     = {{#if:{{{points8|}}}|({{{points8}}})}}
+	| label50     = {{#if:{{{clubs9|}}}|<nowiki />{{{years9|–}}}}}
+	| data50a     = {{{clubs9|}}}
+	| data50b     = {{{apps9|}}}
+	| data50c     = {{#if:{{{points9|}}}|({{{points9}}})}}
+	| label51     = {{#if:{{{clubs10|}}}|<nowiki />{{{years10|–}}}}}
+	| data51a     = {{{clubs10|}}}
+	| data51b     = {{{apps10|}}}
+	| data51c     = {{#if:{{{points10|}}}|({{{points10}}})}}
+	| label52     = {{#if:{{{clubs11|}}}|<nowiki />{{{years11|–}}}}}
+	| data52a     = {{{clubs11|}}}
+	| data52b     = {{{apps11|}}}
+	| data52c     = {{#if:{{{points11|}}}|({{{points11}}})}}
+	| label53     = {{#if:{{{clubs12|}}}|<nowiki />{{{years12|–}}}}}
+	| data53a     = {{{clubs12|}}}
+	| data53b     = {{{apps12|}}}
+	| data53c     = {{#if:{{{points12|}}}|({{{points12}}})}}
+	| label54     = {{#if:{{{clubs13|}}}|<nowiki />{{{years13|–}}}}}
+	| data54a     = {{{clubs13|}}}
+	| data54b     = {{{apps13|}}}
+	| data54c     = {{#if:{{{points13|}}}|({{{points13}}})}}
+	| label55     = {{#if:{{{clubs14|}}}|<nowiki />{{{years14|–}}}}}
+	| data55a     = {{{clubs14|}}}
+	| data55b     = {{{apps14|}}}
+	| data55c     = {{#if:{{{points14|}}}|({{{points14}}})}}
+	| label56     = {{#if:{{{clubs15|}}}|<nowiki />{{{years15|–}}}}}
+	| data56a     = {{{clubs15|}}}
+	| data56b     = {{{apps15|}}}
+	| data56c     = {{#if:{{{points15|}}}|({{{points15}}})}}
+	| label57     = {{#if:{{{clubs16|}}}|<nowiki />{{{years16|–}}}}}
+	| data57a     = {{{clubs16|}}}
+	| data57b     = {{{apps16|}}}
+	| data57c     = {{#if:{{{points16|}}}|({{{points16}}})}}
+	| label58     = {{#if:{{{clubs17|}}}|<nowiki />{{{years17|–}}}}}
+	| data58a     = {{{clubs17|}}}
+	| data58b     = {{{apps17|}}}
+	| data58c     = {{#if:{{{points17|}}}|({{{points17}}})}}
+	| label59     = {{#if:{{{clubs18|}}}|<nowiki />{{{years18|–}}}}}
+	| data59a     = {{{clubs18|}}}
+	| data59b     = {{{apps18|}}}
+	| data59c     = {{#if:{{{points18|}}}|({{{points18}}})}}
+	| label60     = {{#if:{{{clubs19|}}}|<nowiki />{{{years19|–}}}}}
+	| data60a     = {{{clubs19|}}}
+	| data60b     = {{{apps19|}}}
+	| data60c     = {{#if:{{{points19|}}}|({{{points19}}})}}
+	| label61     = {{#if:{{{clubs20|}}}|<nowiki />{{{years20|–}}}}}
+	| data61a     = {{{clubs20|}}}
+	| data61b     = {{{apps20|}}}
+	| data61c     = {{#if:{{{points20|}}}|({{{points20}}})}}
+	| label62     = {{#if:{{{clubs21|}}}|<nowiki />{{{years21|–}}}}}
+	| data62a     = {{{clubs21|}}}
+	| data62b     = {{{apps21|}}}
+	| data62c     = {{#if:{{{points21|}}}|({{{points21}}})}}
+	| label63     = {{#if:{{{clubs22|}}}|<nowiki />{{{years22|–}}}}}
+	| data63a     = {{{clubs22|}}}
+	| data63b     = {{{apps22|}}}
+	| data63c     = {{#if:{{{points22|}}}|({{{points22}}})}}
+	
+	| label64     = {{#if:{{{totalyears|}}}|'''{{{totalyears}}}'''|{{#if:{{{totalapps|}}}|'''Total'''}}}}
+	| data64a     = {{#if:{{{totalyears|}}}|{{#if:{{{totalapps|}}}|'''Total'''}}}}
+	| data64b     = {{#if:{{{totalapps|}}}|'''{{{totalapps|}}}'''}}
+	| data64c     = {{#if:{{{totalpoints|}}}|'''({{{totalpoints}}})'''}}
+	
+	| data65      = {{#if:{{{clubupdate|{{{ru_clubupdate|}}}}}}|{{Infobox rugby biography/correct date|{{{clubupdate|{{{ru_clubupdate|}}}}}}}}}}
+<!--
+
+*****RU PROVINCIAL*****
+
+-->
+	| header70    = {{#if:{{{province1|}}}|Provincial / State sides}}
+	
+	| label71     = {{#if:{{{province1|}}}|'''Years'''}}
+	| data71a     = {{#if:{{{province1|}}}|'''Team'''}}
+	| data71b     = {{#if:{{{province1|}}}|'''Apps'''}}
+	| data71c     = {{#if:{{{province1|}}}|'''(Points)'''}}
+	
+	| label72     = {{#if:{{{province1|}}}|<nowiki />{{{provinceyears1|–}}}}}
+	| data72a     = {{{province1|}}}
+	| data72b     = {{{provinceapps1|}}}
+	| data72c     = {{#if:{{{provincepoints1|}}}|({{{provincepoints1|}}})}}
+	| label73     = {{#if:{{{province2|}}}|<nowiki />{{{provinceyears2|-}}}}}
+	| data73a     = {{{province2|}}}
+	| data73b     = {{{provinceapps2|}}}
+	| data73c     = {{#if:{{{provincepoints2|}}}|({{{provincepoints2|}}})}}
+	| label74     = {{#if:{{{province3|}}}|<nowiki />{{{provinceyears3|-}}}}}
+	| data74a     = {{{province3|}}}
+	| data74b     = {{{provinceapps3|}}}
+	| data74c     = {{#if:{{{provincepoints3|}}}|({{{provincepoints3|}}})}}
+	| label75     = {{#if:{{{province4|}}}|<nowiki />{{{provinceyears4|–}}}}}
+	| data75a     = {{{province4|}}}
+	| data75b     = {{{provinceapps4|}}}
+	| data75c     = {{#if:{{{provincepoints4|}}}|({{{provincepoints4}}})}}
+	| label76     = {{#if:{{{province5|}}}|<nowiki />{{{provinceyears5|–}}}}}
+	| data76a     = {{{province5|}}}
+	| data76b     = {{{provinceapps5|}}}
+	| data76c     = {{#if:{{{provincepoints5|}}}|({{{provincepoints5}}})}}
+	| label77     = {{#if:{{{province6|}}}|<nowiki />{{{provinceyears6|–}}}}}
+	| data77a     = {{{province6|}}}
+	| data77b     = {{{provinceapps6|}}}
+	| data77c     = {{#if:{{{provincepoints6|}}}|({{{provincepoints6}}})}}
+	| label78     = {{#if:{{{province7|}}}|<nowiki />{{{provinceyears7|–}}}}}
+	| data78a     = {{{province7|}}}
+	| data78b     = {{{provinceapps7|}}}
+	| data78c     = {{#if:{{{provincepoints7|}}}|({{{provincepoints7}}})}}
+	| label79     = {{#if:{{{province8|}}}|<nowiki />{{{provinceyears8|–}}}}}
+	| data79a     = {{{province8|}}}
+	| data79b     = {{{provinceapps8|}}}
+	| data79c     = {{#if:{{{provincepoints8|}}}|({{{provincepoints8}}})}}
+	| label80     = {{#if:{{{province9|}}}|<nowiki />{{{provinceyears9|–}}}}}
+	| data80a     = {{{province9|}}}
+	| data80b     = {{{provinceapps9|}}}
+	| data80c     = {{#if:{{{provincepoints9|}}}|({{{provincepoints9}}})}}
+	| label81     = {{#if:{{{province10|}}}|<nowiki />{{{provinceyears10|–}}}}}
+	| data81a     = {{{province10|}}}
+	| data81b     = {{{provinceapps10|}}}
+	| data81c     = {{#if:{{{provincepoints10|}}}|({{{provincepoints10}}})}}
+		
+	| data82      = {{#if:{{{ru_provinceupdate|}}}|{{Infobox rugby biography/correct date|{{{ru_provinceupdate|}}}}}}}
+<!--
+
+*****RU SUPER RUGBY*****
+
+-->
+	| header90    = {{#if:{{{super1|}}}|Super Rugby}}
+	
+	| label91     = {{#if:{{{super1|}}}|'''Years'''}}
+	| data91a     = {{#if:{{{super1|}}}|'''Team'''}}
+	| data91b     = {{#if:{{{super1|}}}|'''Apps'''}}
+	| data91c     = {{#if:{{{super1|}}}|'''(Points)'''}}
+	
+	| label92     = {{#if:{{{super1|}}}|<nowiki />{{{superyears1|–}}}}}
+	| data92a     = {{{super1|}}}
+	| data92b     = {{{superapps1|}}}
+	| data92c     = {{#if:{{{superpoints1|}}}|({{{superpoints1|}}})}}
+	| label93     = {{#if:{{{super2|}}}|<nowiki />{{{superyears2|–}}}}}
+	| data93a     = {{{super2|}}}
+	| data93b     = {{{superapps2|}}}
+	| data93c     = {{#if:{{{superpoints2|}}}|({{{superpoints2}}})}}
+	| label94     = {{#if:{{{super3|}}}|<nowiki />{{{superyears3|–}}}}}
+	| data94a     = {{{super3|}}}
+	| data94b     = {{{superapps3|}}}
+	| data94c     = {{#if:{{{superpoints3|}}}|({{{superpoints3}}})}}
+	| label95     = {{#if:{{{super4|}}}|<nowiki />{{{superyears4|–}}}}}
+	| data95a     = {{{super4|}}}
+	| data95b     = {{{superapps4|}}}
+	| data95c     = {{#if:{{{superpoints4|}}}|({{{superpoints4}}})}}
+	| label96     = {{#if:{{{super5|}}}|<nowiki />{{{superyears5|–}}}}}
+	| data96a     = {{{super5|}}}
+	| data96b     = {{{superapps5|}}}
+	| data96c     = {{#if:{{{superpoints5|}}}|({{{superpoints5}}})}}
+	| label97     = {{#if:{{{super6|}}}|<nowiki />{{{superyears6|–}}}}}
+	| data97a     = {{{super6|}}}
+	| data97b     = {{{superapps6|}}}
+	| data97c     = {{#if:{{{superpoints6|}}}|({{{superpoints6}}})}}
+	| label98     = {{#if:{{{super7|}}}|<nowiki />{{{superyears7|–}}}}}
+	| data98a     = {{{super7|}}}
+	| data98b     = {{{superapps7|}}}
+	| data98c     = {{#if:{{{superpoints7|}}}|({{{superpoints7}}})}}
+	| label99     = {{#if:{{{super8|}}}|<nowiki />{{{superyears8|–}}}}}
+	| data99a     = {{{super8|}}}
+	| data99b     = {{{superapps8|}}}
+	| data99c     = {{#if:{{{superpoints8|}}}|({{{superpoints8}}})}}
+	| label100     = {{#if:{{{super9|}}}|<nowiki />{{{superyears9|–}}}}}
+	| data100a     = {{{super9|}}}
+	| data100b     = {{{superapps9|}}}
+	| data100c     = {{#if:{{{superpoints9|}}}|({{{superpoints9}}})}}
+	| label101     = {{#if:{{{super10|}}}|<nowiki />{{{superyears10|–}}}}}
+	| data101a     = {{{super10|}}}
+	| data101b     = {{{superapps10|}}}
+	| data101c     = {{#if:{{{superpoints10|}}}|({{{superpoints10}}})}}
+	
+	| data103      = {{#if:{{{superupdate|{{{super14update|}}}}}}|{{Infobox rugby biography/correct date|{{{superupdate|{{{super14update|}}}}}}}}}}
+<!--
+
+*****RU NATIONAL TEAM*****
+
+-->
+	| header110    = {{#if:{{{repteam1|}}}|International career}}
+	
+	| label111     = {{#if:{{{repteam1|}}}|'''Years'''}}
+	| data111a     = {{#if:{{{repteam1|}}}|'''Team'''}}
+	| data111b     = {{#if:{{{repteam1|}}}|'''Apps'''}}
+	| data111c     = {{#if:{{{repteam1|}}}|'''(Points)'''}}
+	
+	| label112     = {{#if:{{{repteam1|}}}|<nowiki />{{{repyears1|–}}}}}
+	| data112a     = {{{repteam1|}}}
+	| data112b     = {{{repcaps1|}}}
+	| data112c     = {{#if:{{{reppoints1|}}}|({{{reppoints1|}}})}}
+	| label113     = {{#if:{{{repteam2|}}}|<nowiki />{{{repyears2|–}}}}}
+	| data113a     = {{{repteam2|}}}
+	| data113b     = {{{repcaps2|}}}
+	| data113c     = {{#if:{{{reppoints2|}}}|({{{reppoints2|}}})}}
+	| label114     = {{#if:{{{repteam3|}}}|<nowiki />{{{repyears3|–}}}}}
+	| data114a     = {{{repteam3|}}}
+	| data114b     = {{{repcaps3|}}}
+	| data114c     = {{#if:{{{reppoints3|}}}|({{{reppoints3|}}})}}
+	| label115     = {{#if:{{{repteam4|}}}|<nowiki />{{{repyears4|–}}}}}
+	| data115a     = {{{repteam4|}}}
+	| data115b     = {{{repcaps4|}}}
+	| data115c     = {{#if:{{{reppoints4|}}}|({{{reppoints4|}}})}}
+	| label116     = {{#if:{{{repteam5|}}}|<nowiki />{{{repyears5|–}}}}}
+	| data116a     = {{{repteam5|}}}
+	| data116b     = {{{repcaps5|}}}
+	| data116c     = {{#if:{{{reppoints5|}}}|({{{reppoints5|}}})}}
+	| label117     = {{#if:{{{repteam6|}}}|<nowiki />{{{repyears6|–}}}}}
+	| data117a     = {{{repteam6|}}}
+	| data117b     = {{{repcaps6|}}}
+	| data117c     = {{#if:{{{reppoints6|}}}|({{{reppoints6|}}})}}
+	| label118     = {{#if:{{{repteam7|}}}|<nowiki />{{{repyears7|–}}}}}
+	| data118a     = {{{repteam7|}}}
+	| data118b     = {{{repcaps7|}}}
+	| data118c     = {{#if:{{{reppoints7|}}}|({{{reppoints7|}}})}}
+	| label119     = {{#if:{{{repteam8|}}}|<nowiki />{{{repyears8|–}}}}}
+	| data119a     = {{{repteam8|}}}
+	| data119b     = {{{repcaps8|}}}
+	| data119c     = {{#if:{{{reppoints8|}}}|({{{reppoints8|}}})}}
+	| label120     = {{#if:{{{repteam9|}}}|<nowiki />{{{repyears9|–}}}}}
+	| data120a     = {{{repteam9|}}}
+	| data120b     = {{{repcaps9|}}}
+	| data120c     = {{#if:{{{reppoints9|}}}|({{{reppoints9|}}})}}
+	| label121     = {{#if:{{{repteam10|}}}|<nowiki />{{{repyears10|–}}}}}
+	| data121a     = {{{repteam10|}}}
+	| data121b     = {{{repcaps10|}}}
+	| data121c     = {{#if:{{{reppoints10|}}}|({{{reppoints10|}}})}}
+	
+	| data122      = {{#if:{{{repupdate|{{{ru_ntupdate|}}}}}}|{{Infobox rugby biography/correct date|{{{repupdate|{{{ru_ntupdate|}}}}}}}}}}
+	
+<!--
+
+*****RU SEVENS NATIONAL TEAM*****
+
+-->
+	| header130    = {{#if:{{{repsevensteam1|}}}|National sevens team{{#if:{{{repsevensteam2|}}}|s}}}}
+	
+	| label131     = {{#if:{{{repsevensteam1|}}}|'''Years'''}}
+	| data131a     = {{#if:{{{repsevensteam1|}}}|'''Team'''}}
+	| data131c     = {{#if:{{{repsevensteam1|}}}|'''Comps'''}}
+	
+	| label132     = {{#if:{{{repsevensteam1|}}}|<nowiki />{{{repsevensyears1|–}}}}}
+	| data132a     = {{{repsevensteam1|}}}
+	| data132c     = {{{repsevenscomp1|}}}
+	| label133     = {{#if:{{{repsevensteam2|}}}|<nowiki />{{{repsevensyears2|–}}}}}
+	| data133a     = {{{repsevensteam2|}}}
+	| data133c     = {{{repsevenscomp2|}}}
+	| label134     = {{#if:{{{repsevensteam3|}}}|<nowiki />{{{repsevensyears3|–}}}}}
+	| data134a     = {{{repsevensteam3|}}}
+	| data134c     = {{{repsevenscomp3|}}}
+	| label135     = {{#if:{{{repsevensteam4|}}}|<nowiki />{{{repsevensyears4|–}}}}}
+	| data135a     = {{{repsevensteam4|}}}
+	| data135c     = {{{repsevenscomp4|}}}
+	| label136     = {{#if:{{{repsevensteam5|}}}|<nowiki />{{{repsevensyears5|–}}}}}
+	| data136a     = {{{repsevensteam5|}}}
+	| data136c     = {{{repsevenscomp5|}}}
+	| label137     = {{#if:{{{repsevensteam6|}}}|<nowiki />{{{repsevensyears6|–}}}}}
+	| data137a     = {{{repsevensteam6|}}}
+	| data137c     = {{{repsevenscomp6|}}}
+	| label138     = {{#if:{{{repsevensteam7|}}}|<nowiki />{{{repsevensyears7|–}}}}}
+	| data138a     = {{{repsevensteam7|}}}
+	| data138c     = {{{repsevenscomp7|}}}
+	| label139     = {{#if:{{{repsevensteam8|}}}|<nowiki />{{{repsevensyears8|–}}}}}
+	| data139a     = {{{repsevensteam8|}}}
+	| data139c     = {{{repsevenscomp8|}}}
+	| label140     = {{#if:{{{repsevensteam9|}}}|<nowiki />{{{repsevensyears9|–}}}}}
+	| data140a     = {{{repsevensteam9|}}}
+	| data140c     = {{{repsevenscomp9|}}}
+	| label141     = {{#if:{{{repsevensteam10|}}}|<nowiki />{{{repsevensyears10|–}}}}}
+	| data141a     = {{{repsevensteam10|}}}
+	| data141c     = {{{repsevenscomp10|}}}
+	
+	| data142      = {{#if:{{{ru_sevensupdate|}}}|{{Infobox rugby biography/correct date|{{{ru_sevensupdate|}}}}}}}
+<!--
+
+*****RU COACH*****
+
+-->
+	| header150    = {{#if:{{{coachteams1|}}}|Coaching career}}
+	
+	| label151     = {{#if:{{{coachteams1|}}}|'''Years'''}}
+	| data151      = {{#if:{{{coachteams1|}}}|'''Team'''}}
+	
+	| label152     = {{#if:{{{coachteams1|}}}|{{{coachyears1|–}}}}}
+	| data152      = {{{coachteams1|}}}
+	| label153     = {{#if:{{{coachteams2|}}}|{{{coachyears2|–}}}}}
+	| data153      = {{{coachteams2|}}}
+	| label154     = {{#if:{{{coachteams3|}}}|{{{coachyears3|–}}}}}
+	| data154      = {{{coachteams3|}}}
+	| label155     = {{#if:{{{coachteams4|}}}|{{{coachyears4|–}}}}}
+	| data155      = {{{coachteams4|}}}
+	| label156     = {{#if:{{{coachteams5|}}}|{{{coachyears5|–}}}}}
+	| data156      = {{{coachteams5|}}}
+	| label157     = {{#if:{{{coachteams6|}}}|{{{coachyears6|–}}}}}
+	| data157      = {{{coachteams6|}}}
+	| label158     = {{#if:{{{coachteams7|}}}|{{{coachyears7|–}}}}}
+	| data158      = {{{coachteams7|}}}
+	| label159     = {{#if:{{{coachteams8|}}}|{{{coachyears8|–}}}}}
+	| data159      = {{{coachteams8|}}}
+	| label160     = {{#if:{{{coachteams9|}}}|{{{coachyears9|–}}}}}
+	| data160      = {{{coachteams9|}}}
+	| label161     = {{#if:{{{coachteams10|}}}|{{{coachyears10|–}}}}}
+	| data161      = {{{coachteams10|}}}
+	| label162     = {{#if:{{{coachteams11|}}}|{{{coachyears11|–}}}}}
+	| data162      = {{{coachteams11|}}}
+	| label163     = {{#if:{{{coachteams12|}}}|{{{coachyears12|–}}}}}
+	| data163      = {{{coachteams12|}}}
+	| label164     = {{#if:{{{coachteams13|}}}|{{{coachyears13|–}}}}}
+	| data164      = {{{coachteams13|}}}
+	| label165     = {{#if:{{{coachteams14|}}}|{{{coachyears14|–}}}}}
+	| data165      = {{{coachteams14|}}}
+	| label166     = {{#if:{{{coachteams15|}}}|{{{coachyears15|–}}}}}
+	| data166      = {{{coachteams15|}}}
+	| label167     = {{#if:{{{coachteams16|}}}|{{{coachyears16|–}}}}}
+	| data167      = {{{coachteams16|}}}
+	| label168     = {{#if:{{{coachteams17|}}}|{{{coachyears17|–}}}}}
+	| data168      = {{{coachteams17|}}}
+	| label169     = {{#if:{{{coachteams18|}}}|{{{coachyears18|–}}}}}
+	| data169      = {{{coachteams18|}}}
+	| label170     = {{#if:{{{coachteams19|}}}|{{{coachyears19|–}}}}}
+	| data170      = {{{coachteams19|}}}
+	| label171     = {{#if:{{{coachteams20|}}}|{{{coachyears20|–}}}}}
+	| data171      = {{{coachteams20|}}}
+
+	| data172      = {{#if:{{{ru_coachupdate|}}}|{{Infobox rugby biography/correct date|{{{ru_coachupdate|}}}}}}}
+<!--
+
+*****RU REFEREE*****
+
+-->
+	| header180    = {{#if:{{{refereecomps1|}}}|Refereeing career}}
+	
+	| label181     = {{#if:{{{refereecomps1|}}}|'''Years'''}}
+	| data181a     = {{#if:{{{refereecomps1|}}}|'''Competition'''}}
+	| data181c     = {{#if:{{{refereecomps1|}}}|'''Apps'''}}
+	
+	| label182     = {{#if:{{{refereecomps1|}}}|<nowiki />{{{refereeyears1|-}}}}}
+	| data182a     = {{{refereecomps1|}}}
+	| data182c     = {{{refereeapps1|}}}
+	| label183     = {{#if:{{{refereecomps2|}}}|<nowiki />{{{refereeyears2|–}}}}}
+	| data183a     = {{{refereecomps2|}}}
+	| data183c     = {{{refereeapps2|}}}
+	| label184     = {{#if:{{{refereecomps3|}}}|<nowiki />{{{refereeyears3|–}}}}}
+	| data184a     = {{{refereecomps3|}}}
+	| data184c     = {{{refereeapps3|}}}
+	| label185     = {{#if:{{{refereecomps4|}}}|<nowiki />{{{refereeyears4|–}}}}}
+	| data185a     = {{{refereecomps4|}}}
+	| data185c     = {{{refereeapps4|}}}
+	| label186     = {{#if:{{{refereecomps5|}}}|<nowiki />{{{refereeyears5|–}}}}}
+	| data186a     = {{{refereecomps5|}}}
+	| data186c     = {{{refereeapps5|}}}
+	| label187     = {{#if:{{{refereecomps6|}}}|<nowiki />{{{refereeyears6|–}}}}}
+	| data187a     = {{{refereecomps6|}}}
+	| data187c     = {{{refereeapps6|}}}
+	| label188     = {{#if:{{{refereecomps7|}}}|<nowiki />{{{refereeyears7|–}}}}}
+	| data188a     = {{{refereecomps7|}}}
+	| data188c     = {{{refereeapps7|}}}
+	| label189     = {{#if:{{{refereecomps8|}}}|<nowiki />{{{refereeyears8|–}}}}}
+	| data189a     = {{{refereecomps8|}}}
+	| data189c     = {{{refereeapps8|}}}
+	| label190     = {{#if:{{{refereecomps9|}}}|<nowiki />{{{refereeyears9|–}}}}}
+	| data190a     = {{{refereecomps9|}}}
+	| data190c     = {{{refereeapps9|}}}
+	| label191     = {{#if:{{{refereecomps10|}}}|<nowiki />{{{refereeyears10|–}}}}}
+	| data191a     = {{{refereecomps10|}}}
+	| data191c     = {{{refereeapps10|}}}
+	| label192     = {{#if:{{{refereecomps11|}}}|<nowiki />{{{refereeyears11|–}}}}}
+	| data192a     = {{{refereecomps11|}}}
+	| data192c     = {{{refereeapps11|}}}
+	| label193     = {{#if:{{{refereecomps12|}}}|<nowiki />{{{refereeyears12|–}}}}}
+	| data193a     = {{{refereecomps12|}}}
+	| data193c     = {{{refereeapps12|}}}
+	| label194     = {{#if:{{{refereecomps13|}}}|<nowiki />{{{refereeyears13|–}}}}}
+	| data194a     = {{{refereecomps13|}}}
+	| data194c     = {{{refereeapps13|}}}
+	| label195     = {{#if:{{{refereecomps14|}}}|<nowiki />{{{refereeyears14|–}}}}}
+	| data195a     = {{{refereecomps14|}}}
+	| data195c     = {{{refereeapps14|}}}
+	| label196     = {{#if:{{{refereecomps15|}}}|<nowiki />{{{refereeyears15|–}}}}}
+	| data196a     = {{{refereecomps15|}}}
+	| data196c     = {{{refereeapps15|}}}
+	| label197     = {{#if:{{{refereecomps16|}}}|<nowiki />{{{refereeyears16|–}}}}}
+	| data197a     = {{{refereecomps16|}}}
+	| data197c     = {{{refereeapps16|}}}
+	| label198     = {{#if:{{{refereecomps17|}}}|<nowiki />{{{refereeyears17|–}}}}}
+	| data198a     = {{{refereecomps17|}}}
+	| data198c     = {{{refereeapps17|}}}
+	| label199     = {{#if:{{{refereecomps18|}}}|<nowiki />{{{refereeyears18|–}}}}}
+	| data199a     = {{{refereecomps18|}}}
+	| data199c     = {{{refereeapps18|}}}
+	| label200     = {{#if:{{{refereecomps19|}}}|<nowiki />{{{refereeyears19|–}}}}}
+	| data200a     = {{{refereecomps19|}}}
+	| data200c     = {{{refereeapps19|}}}
+	| label201     = {{#if:{{{refereecomps20|}}}|<nowiki />{{{refereeyears20|–}}}}}
+	| data201a     = {{{refereecomps20|}}}
+	| data201c     = {{{refereeapps20|}}}
+		
+	| data202      = {{#if:{{{ru_refereeupdate|}}}|{{Infobox rugby biography/correct date|{{{ru_refereeupdate|}}}}}}}
+}}}}
+
+| header40 = Official website
+| data41 = {{{website|{{{url|}}}}}}
+
+| header42 = _BLANK_
+| data43 = {{{module|}}}
+
+| data44 = {{Infobox medal templates
+  | medals = {{{medals|{{{medaltemplates|}}}}}}
+  | expand = {{#ifeq: {{lc:{{{medals-expand|{{{show-medals|}}}}}}}} | no | | yes }}
+  }}
+
+| data45 = {{{module2|}}}
+
+}}</includeonly>{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox rugby biography with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox rugby biography]] with unknown parameter "_VALUE_"|ignoreblank=y | embed | name | image | upright | alt | caption | birth_name | full_name | fullname | birth_date | birth_place | death_date | death_place | header_color | height | height_cm | height_ft | height_in | honorific_suffix | weight | weight_kg | weight_st | weight_lb | school | university | relatives | occupation | weight_update
+
+| ru_currentposition | ru_position | position | ru_currentteam | ru_currentclub | currentclub | regexp24 = youthyears[%d][%d]* | regexp25 = youthclubs[%d][%d]* | regexp26 = amatyears[%d][%d]* | regexp27 = amatteam[%d][%d]* | regexp28 = amatapps[%d][%d]* | regexp29 = amatpoints[%d][%d]* | amatupdate | ru_amupdate | regexp30 = years[%d][%d]* | regexp31 = clubs[%d][%d]* | regexp32 = apps[%d][%d]* | regexp33 = points[%d][%d]* | totalyears | totalapps | totalpoints | clubupdate | ru_clubupdate | regexp57 = provinceyears[%d][%d]* | regexp58 = province[%d][%d]* | regexp59 = provinceapps[%d][%d]* | regexp60 = provincepoints[%d][%d]* | ru_provinceupdate | regexp38 = superyears[%d][%d]* | regexp39 = super[%d][%d]* | regexp40 = superapps[%d][%d]* | regexp41 = superpoints[%d][%d]* | superupdate | super14update | regexp42 = repyears[%d][%d]* | regexp43 = repteam[%d][%d]* | regexp44 = repcaps[%d][%d]* | regexp45 = reppoints[%d][%d]* | repupdate | ru_ntupdate | regexp54 = repsevensyears[%d][%d]* | regexp55 = repsevensteam[%d][%d]* | regexp56 = repsevenscomp[%d][%d]* | ru_sevensupdate | regexp49 = coachyears[%d][%d]* | regexp50 = coachteams[%d][%d]* | ru_coachupdate | regexp51 = refereeyears[%d][%d]* | regexp52 = refereecomps[%d][%d]* | regexp53 = refereeapps[%d][%d]* | ru_refereeupdate
+
+| website | url | module | medals | medaltemplates | medals-expand | show-medals | module2 }}<!--
+
+Tracking categories
+
+If this template is *not* using RU params-->{{main other|1={{#if:{{{youthclubs1|}}}{{{amatteam1|}}}{{{clubs1|}}}{{{province1|}}}{{{super1|}}}{{{repteam1|}}}{{{repsevensteam1|}}}{{{coachteams1|}}}{{{refereecomps1|}}}||[[Category:Pages using infobox rugby biography with no rugby union parameters]]}}<!--
+
+If this template has too many teams of any given type-->{{#if:{{{youthclubs6|}}}{{{amatteam16|}}}{{{clubs23|}}}{{{province11|}}}{{{super11|}}}{{{repteam11|}}}{{{repsevensteam11|}}}{{{coachteams21|}}}{{{refereecomps21|}}}|[[Category:Pages using infobox rugby biography with too many parameters]]}}<!--
+
+Tracking team parameters with multiple teams  -->{{infobox rugby biography/depcheck|1={{{youthclubs1|}}}|2={{{amatteam1|}}}|3={{{clubs1|}}}|4={{{province1|}}}|5={{{super1|}}}|6={{{repteam1|}}}|7={{{repsevensteam1|}}}|8={{{coachteams1|}}}|9={{{refereecomps1|}}}}}<!--
+
+If there are non-numeric values in the numeric params (apps, points) -->{{#iferror: {{#expr:{{{amatapps1|0}}}+{{{amatapps10|0}}}+{{{amatapps2|0}}}+{{{amatapps3|0}}}+{{{amatapps4|0}}}+{{{amatapps5|0}}}+{{{amatapps6|0}}}+{{{amatapps7|0}}}+{{{amatapps8|0}}}+{{{amatapps9|0}}}+{{{amatpoints1|0}}}+{{{amatpoints10|0}}}+{{{amatpoints2|0}}}+{{{amatpoints3|0}}}+{{{amatpoints4|0}}}+{{{amatpoints5|0}}}+{{{amatpoints6|0}}}+{{{amatpoints7|0}}}+{{{amatpoints8|0}}}+{{{amatpoints9|0}}}+{{{apps1|0}}}+{{{apps10|0}}}+{{{apps11|0}}}+{{{apps12|0}}}+{{{apps13|0}}}+{{{apps14|0}}}+{{{apps15|0}}}+{{{apps16|0}}}+{{{apps17|0}}}+{{{apps18|0}}}+{{{apps19|0}}}+{{{apps2|0}}}+{{{apps20|0}}}+{{{apps21|0}}}+{{{apps22|0}}}+{{{apps3|0}}}+{{{apps4|0}}}+{{{apps5|0}}}+{{{apps6|0}}}+{{{apps7|0}}}+{{{apps8|0}}}+{{{apps9|0}}}+{{{points1|0}}}+{{{points10|0}}}+{{{points11|0}}}+{{{points12|0}}}+{{{points13|0}}}+{{{points14|0}}}+{{{points15|0}}}+{{{points16|0}}}+{{{points17|0}}}+{{{points18|0}}}+{{{points19|0}}}+{{{points2|0}}}+{{{points20|0}}}+{{{points21|0}}}+{{{points22|0}}}+{{{points3|0}}}+{{{points4|0}}}+{{{points5|0}}}+{{{points6|0}}}+{{{points7|0}}}+{{{points8|0}}}+{{{points9|0}}}+{{{provinceapps1|0}}}+{{{provinceapps10|0}}}+{{{provinceapps2|0}}}+{{{provinceapps3|0}}}+{{{provinceapps4|0}}}+{{{provinceapps5|0}}}+{{{provinceapps6|0}}}+{{{provinceapps7|0}}}+{{{provinceapps8|0}}}+{{{provinceapps9|0}}}+{{{provincepoints1|0}}}+{{{provincepoints10|0}}}+{{{provincepoints2|0}}}+{{{provincepoints3|0}}}+{{{provincepoints4|0}}}+{{{provincepoints5|0}}}+{{{provincepoints6|0}}}+{{{provincepoints7|0}}}+{{{provincepoints8|0}}}+{{{provincepoints9|0}}}+{{{refereeapps1|0}}}+{{{refereeapps10|0}}}+{{{refereeapps11|0}}}+{{{refereeapps12|0}}}+{{{refereeapps13|0}}}+{{{refereeapps14|0}}}+{{{refereeapps15|0}}}+{{{refereeapps16|0}}}+{{{refereeapps17|0}}}+{{{refereeapps18|0}}}+{{{refereeapps19|0}}}+{{{refereeapps2|0}}}+{{{refereeapps20|0}}}+{{{refereeapps3|0}}}+{{{refereeapps4|0}}}+{{{refereeapps5|0}}}+{{{refereeapps6|0}}}+{{{refereeapps7|0}}}+{{{refereeapps8|0}}}+{{{refereeapps9|0}}}+{{{repcaps1|0}}}+{{{repcaps10|0}}}+{{{repcaps2|0}}}+{{{repcaps3|0}}}+{{{repcaps4|0}}}+{{{repcaps5|0}}}+{{{repcaps6|0}}}+{{{repcaps7|0}}}+{{{repcaps8|0}}}+{{{repcaps9|0}}}+{{{reppoints1|0}}}+{{{reppoints10|0}}}+{{{reppoints2|0}}}+{{{reppoints3|0}}}+{{{reppoints4|0}}}+{{{reppoints5|0}}}+{{{reppoints6|0}}}+{{{reppoints7|0}}}+{{{reppoints8|0}}}+{{{reppoints9|0}}}+{{{repsevenscomp1|0}}}+{{{repsevenscomp10|0}}}+{{{repsevenscomp2|0}}}+{{{repsevenscomp3|0}}}+{{{repsevenscomp4|0}}}+{{{repsevenscomp5|0}}}+{{{repsevenscomp6|0}}}+{{{repsevenscomp7|0}}}+{{{repsevenscomp8|0}}}+{{{repsevenscomp9|0}}}+{{{superapps1|0}}}+{{{superapps10|0}}}+{{{superapps2|0}}}+{{{superapps3|0}}}+{{{superapps4|0}}}+{{{superapps5|0}}}+{{{superapps6|0}}}+{{{superapps7|0}}}+{{{superapps8|0}}}+{{{superapps9|0}}}+{{{superpoints1|0}}}+{{{superpoints10|0}}}+{{{superpoints2|0}}}+{{{superpoints3|0}}}+{{{superpoints4|0}}}+{{{superpoints5|0}}}+{{{superpoints6|0}}}+{{{superpoints7|0}}}+{{{superpoints8|0}}}+{{{superpoints9|0}}}}} | [[Category:Pages using infobox rugby biography with non-numeric numeric parameters]]|&#32;}}<!--
+
+If there is an image available but it's not in the infobox-->{{#ifeq:{{Yesno|{{{embed|no}}}}}|yes||{{#if:{{{image|}}}||{{#if:{{#invoke:wd|property|P18}}|[[Category:Pages using infobox rugby biography with available image]]}}}}}} }}<noinclude>
+{{documentation}}<!-- add category and language links to the /doc sub-page, not here -->
+</noinclude>

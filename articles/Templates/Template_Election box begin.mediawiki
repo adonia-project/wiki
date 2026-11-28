@@ -1,0 +1,19 @@
+<!-- Election candidates and results template (adapted for TALOD)
+     -->{| class="wikitable plainrowheaders" {{<includeonly>safesubst:</includeonly>#switch:{{{float|}}}
+ |left=style="float:left;clear:left;margin-right:1em"
+ |right=style="float:right;clear:right;margin-left:1em"
+ |center|centre=style="margin-left:auto;margin-right:auto"
+ }}
+|+ {{{title}}}
+|-
+! scope="col" colspan="2" style="width: 130px"|Party
+! scope="col" style="width: 17em"|{{{candidatetitle|Candidate}}}
+! scope="col" style="width: 5em"|Votes
+! scope="col" style="width: 3.5em"|%
+! scope="col" style="width: 3.5em"|{{Tooltip|Change in percentage since previous election|{{Tooltip|±%|Change}}}}
+|-
+<noinclude>
+|}
+{{documentation}}
+[[Category:Election templates|Election box begin]]
+</noinclude>

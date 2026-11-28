@@ -1,0 +1,13 @@
+<templatestyles src="National football squad start/styles.css"></templatestyles>
+{| class="sortable wikitable plainrowheaders {{#switch: {{{collapse}}} | collapsable = mw-collapsible | collapsed = mw-collapsible mw-collapsed}}" style="font-size:{{{fs|100}}}%; width: {{{width|98%}}}"
+{{#if:{{{caption|}}}|{{!}}+ {{{caption}}}}}
+|-
+!scope="col" style="width:4%"|{{abbr|No.|Number}}
+!scope="col" style="width:4%"|{{abbr|Pos.|Position}}
+!scope="col" style="width:30%"|Player
+!scope="col" style="width:22%"|Date of birth (age)
+!scope="col" style="width:5%"|Caps
+!scope="col" style="width:5%"|Goals
+!scope="col"|{{{clubheading|Club}}}
+<noinclude>
+|}{{documentation}}</noinclude>

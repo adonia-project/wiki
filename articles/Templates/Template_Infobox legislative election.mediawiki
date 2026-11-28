@@ -1,0 +1,1336 @@
+<includeonly>{{Infobox
+| templatestyles = Infobox_legislative_election/styles.css
+| child     = {{if empty|{{{child|}}}|{{{embed|}}}}}
+| bodyclass = ib-legis-elect {{#if:{{{election_date|}}}|vevent}}
+
+| title = {{#ifeq:{{if empty|{{{child|}}}|{{{embed|}}}}}|yes|{{#if:{{{election_name|}}}|<div class="ib-legis-elect-embed">{{{election_name}}}</div>}}|{{if empty|{{{election_name|}}}|{{PAGENAME}}}}}}
+
+| subheader1 = {{#if:{{{flag_image|}}}
+  |{{#invoke:InfoboxImage|InfoboxImage|image={{{flag_image|}}}|size=50px|alt=|link=}}<hr />
+  |{{#ifexist:Template:Country data {{#invoke:if empty|main|{{{country|}}}|¬}}|{{#invoke:flag|deco|{{{country}}}|variant={{{flag_year|}}}|size=50px|noredlink={{#ifeq:{{NAMESPACE}}|{{ns:0}}||yes}}|frameonly=true}}<hr />}}}}
+
+| subheader2 = {{#if:{{{previous_election|}}}{{{next_election|}}}
+  |{{succession links|leftstyle=width:20%;|centerstyle = width:60%;|rightstyle=width:20%;
+     | left = {{{previous_election|}}}
+     | center = {{#if:{{{election_date|}}}|<b>{{{election_date}}}</b>}}
+     | right = {{{next_election|}}}
+     }}
+  |{{#if:{{{election_date|}}}|<b>{{{election_date}}}</b>}}
+  }}
+| subheader3 = 
+{{#if:{{{outgoing_members|}}}{{{previous_mps|}}}{{{elected_members|}}}{{{elected_mps|}}}| 
+{{succession links|noarrows=yes|leftstyle=width:40%; text-align:center;|rightstyle=width:40%; text-align:center;
+ | left = {{#if:{{{outgoing_members|}}}{{{previous_mps|}}}|{{#ifexist:{{if empty|{{{outgoing_members|}}}|{{{previous_mps|}}}}}|[[{{if empty|{{{outgoing_members|}}}|{{{previous_mps|}}}}}|outgoing members]]|{{if empty|{{{outgoing_members|}}}|{{{previous_mps|}}}}}}}}}
+ | right = {{#if:{{{elected_members|}}}{{{elected_mps|}}}|{{#ifexist:{{if empty|{{{elected_members|}}}|{{{elected_mps|}}}}}|[[{{if empty|{{{elected_members|}}}|{{{elected_mps|}}}}}|elected members]]|{{if empty|{{{elected_members|}}}|{{{elected_mps|}}}}}}}|}}
+ }}
+}}
+
+| data1 = {{#if:{{{seats_for_election|}}}|<hr />{{{seats_for_election}}}{{#if:{{{majority_seats|}}}|<br />{{{majority_seats}}} seats needed for a majority}}}}
+
+| data2 = {{#if:{{{opinion_polls|}}}| [[{{{opinion_polls}}}|Opinion&nbsp;polls]] }}
+
+| label3 = Turnout
+| data3 = {{{turnout|}}}
+
+| label4 = Reporting
+| data4 = {{#if:{{{reporting|}}}|{{center|{{Percentage bar|{{{reporting}}}|{{{reporting}}}%|1BCE0E}}}}as of '''{{{last_update}}} {{{time_zone}}}''' }}
+
+| data5 = {{#if:{{{party1|}}}{{{party2|}}}{{{party3|}}}{{{party4|}}}{{{party5|}}}|<nowiki />
+{{(!}} class="wikitable ib-legis-elect-results plainrowheaders"
+{{!-}}
+!colspan=2 {{!}} {{if empty|{{{party_title|}}}|Party}}
+{{#ifeq:{{{noleader|}}}|yes||
+!{{if empty|{{{leadertitle|}}}|Leader}}}}
+{{#switch:{{{ongoing|}}}|counting|yes=
+{{#ifeq:{{{first_election|}}}|yes||! {{#ifeq:{{{ongoing|}}}|counting|Seats before|{{if empty|{{{seats_title|}}}|Current seats}}}}}}
+|#default=
+{{#ifeq:{{{nopercentage|}}}|yes||! Vote %}}
+! {{if empty|{{{seats_title|}}}|Seats }}
+{{#ifeq:{{{first_election|}}}|yes||! +/– }}
+}}
+{{!-}}
+{{#if:{{{party1|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading1|}}}
+ | party          = {{{party1|}}}
+ | party_link     = {{{party1_link|}}}
+ | party_leader   = {{If empty|{{{party_leader1|}}}|{{{leader1|}}}}}
+ | colour         = {{If empty|{{{colour1|}}}|{{{color1|}}}}}
+ | percentage     = {{{percentage1|}}}
+ | seats          = {{{seats1|}}}
+ | last_election  = {{{last_election1|}}}
+ | current_seats  = {{{current_seats1|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party2|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading2|}}}
+ | party          = {{{party2|}}}
+ | party_link     = {{{party2_link|}}}
+ | party_leader   = {{If empty|{{{party_leader2|}}}|{{{leader2|}}}}}
+ | colour         = {{If empty|{{{colour2|}}}|{{{color2|}}}}}
+ | percentage     = {{{percentage2|}}}
+ | seats          = {{{seats2|}}}
+ | last_election  = {{{last_election2|}}}
+ | current_seats  = {{{current_seats2|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party3|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading3|}}}
+ | party          = {{{party3|}}}
+ | party_link     = {{{party3_link|}}}
+ | party_leader   = {{If empty|{{{party_leader3|}}}|{{{leader3|}}}}}
+ | colour         = {{If empty|{{{colour3|}}}|{{{color3|}}}}}
+ | percentage     = {{{percentage3|}}}
+ | seats          = {{{seats3|}}}
+ | last_election  = {{{last_election3|}}}
+ | current_seats  = {{{current_seats3|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party4|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading4|}}}
+ | party          = {{{party4|}}}
+ | party_link     = {{{party4_link|}}}
+ | party_leader   = {{If empty|{{{party_leader4|}}}|{{{leader4|}}}}}
+ | colour         = {{If empty|{{{colour4|}}}|{{{color4|}}}}}
+ | percentage     = {{{percentage4|}}}
+ | seats          = {{{seats4|}}}
+ | last_election  = {{{last_election4|}}}
+ | current_seats  = {{{current_seats4|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party5|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading5|}}}
+ | party          = {{{party5|}}}
+ | party_link     = {{{party5_link|}}}
+ | party_leader   = {{If empty|{{{party_leader5|}}}|{{{leader5|}}}}}
+ | colour         = {{If empty|{{{colour5|}}}|{{{color5|}}}}}
+ | percentage     = {{{percentage5|}}}
+ | seats          = {{{seats5|}}}
+ | last_election  = {{{last_election5|}}}
+ | current_seats  = {{{current_seats5|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party6|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading6|}}}
+ | party          = {{{party6|}}}
+ | party_link     = {{{party6_link|}}}
+ | party_leader   = {{If empty|{{{party_leader6|}}}|{{{leader6|}}}}}
+ | colour         = {{If empty|{{{colour6|}}}|{{{color6|}}}}}
+ | percentage     = {{{percentage6|}}}
+ | seats          = {{{seats6|}}}
+ | last_election  = {{{last_election6|}}}
+ | current_seats  = {{{current_seats6|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party7|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading7|}}}
+ | party          = {{{party7|}}}
+ | party_link     = {{{party7_link|}}}
+ | party_leader   = {{If empty|{{{party_leader7|}}}|{{{leader7|}}}}}
+ | colour         = {{If empty|{{{colour7|}}}|{{{color7|}}}}}
+ | percentage     = {{{percentage7|}}}
+ | seats          = {{{seats7|}}}
+ | last_election  = {{{last_election7|}}}
+ | current_seats  = {{{current_seats7|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party8|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading8|}}}
+ | party          = {{{party8|}}}
+ | party_link     = {{{party8_link|}}}
+ | party_leader   = {{If empty|{{{party_leader8|}}}|{{{leader8|}}}}}
+ | colour         = {{If empty|{{{colour8|}}}|{{{color8|}}}}}
+ | percentage     = {{{percentage8|}}}
+ | seats          = {{{seats8|}}}
+ | last_election  = {{{last_election8|}}}
+ | current_seats  = {{{current_seats8|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party9|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading9|}}}
+ | party          = {{{party9|}}}
+ | party_link     = {{{party9_link|}}}
+ | party_leader   = {{If empty|{{{party_leader9|}}}|{{{leader9|}}}}}
+ | colour         = {{If empty|{{{colour9|}}}|{{{color9|}}}}}
+ | percentage     = {{{percentage9|}}}
+ | seats          = {{{seats9|}}}
+ | last_election  = {{{last_election9|}}}
+ | current_seats  = {{{current_seats9|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party10|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading10|}}}
+ | party          = {{{party10|}}}
+ | party_link     = {{{party10_link|}}}
+ | party_leader   = {{If empty|{{{party_leader10|}}}|{{{leader10|}}}}}
+ | colour         = {{If empty|{{{colour10|}}}|{{{color10|}}}}}
+ | percentage     = {{{percentage10|}}}
+ | seats          = {{{seats10|}}}
+ | last_election  = {{{last_election10|}}}
+ | current_seats  = {{{current_seats10|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party11|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading11|}}}
+ | party          = {{{party11|}}}
+ | party_link     = {{{party11_link|}}}
+ | party_leader   = {{If empty|{{{party_leader11|}}}|{{{leader11|}}}}}
+ | colour         = {{If empty|{{{colour11|}}}|{{{color11|}}}}}
+ | percentage     = {{{percentage11|}}}
+ | seats          = {{{seats11|}}}
+ | last_election  = {{{last_election11|}}}
+ | current_seats  = {{{current_seats11|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party12|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading12|}}}
+ | party          = {{{party12|}}}
+ | party_link     = {{{party12_link|}}}
+ | party_leader   = {{If empty|{{{party_leader12|}}}|{{{leader12|}}}}}
+ | colour         = {{If empty|{{{colour12|}}}|{{{color12|}}}}}
+ | percentage     = {{{percentage12|}}}
+ | seats          = {{{seats12|}}}
+ | last_election  = {{{last_election12|}}}
+ | current_seats  = {{{current_seats12|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party13|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading13|}}}
+ | party          = {{{party13|}}}
+ | party_link     = {{{party13_link|}}}
+ | party_leader   = {{If empty|{{{party_leader13|}}}|{{{leader13|}}}}}
+ | colour         = {{If empty|{{{colour13|}}}|{{{color13|}}}}}
+ | percentage     = {{{percentage13|}}}
+ | seats          = {{{seats13|}}}
+ | last_election  = {{{last_election13|}}}
+ | current_seats  = {{{current_seats13|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party14|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading14|}}}
+ | party          = {{{party14|}}}
+ | party_link     = {{{party14_link|}}}
+ | party_leader   = {{If empty|{{{party_leader14|}}}|{{{leader14|}}}}}
+ | colour         = {{If empty|{{{colour14|}}}|{{{color14|}}}}}
+ | percentage     = {{{percentage14|}}}
+ | seats          = {{{seats14|}}}
+ | last_election  = {{{last_election14|}}}
+ | current_seats  = {{{current_seats14|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party15|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading15|}}}
+ | party          = {{{party15|}}}
+ | party_link     = {{{party15_link|}}}
+ | party_leader   = {{If empty|{{{party_leader15|}}}|{{{leader15|}}}}}
+ | colour         = {{If empty|{{{colour15|}}}|{{{color15|}}}}}
+ | percentage     = {{{percentage15|}}}
+ | seats          = {{{seats15|}}}
+ | last_election  = {{{last_election15|}}}
+ | current_seats  = {{{current_seats15|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party16|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading16|}}}
+ | party          = {{{party16|}}}
+ | party_link     = {{{party16_link|}}}
+ | party_leader   = {{If empty|{{{party_leader16|}}}|{{{leader16|}}}}}
+ | colour         = {{If empty|{{{colour16|}}}|{{{color16|}}}}}
+ | percentage     = {{{percentage16|}}}
+ | seats          = {{{seats16|}}}
+ | last_election  = {{{last_election16|}}}
+ | current_seats  = {{{current_seats16|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party17|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading17|}}}
+ | party          = {{{party17|}}}
+ | party_link     = {{{party17_link|}}}
+ | party_leader   = {{If empty|{{{party_leader17|}}}|{{{leader17|}}}}}
+ | colour         = {{If empty|{{{colour17|}}}|{{{color17|}}}}}
+ | percentage     = {{{percentage17|}}}
+ | seats          = {{{seats17|}}}
+ | last_election  = {{{last_election17|}}}
+ | current_seats  = {{{current_seats17|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party18|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading18|}}}
+ | party          = {{{party18|}}}
+ | party_link     = {{{party18_link|}}}
+ | party_leader   = {{If empty|{{{party_leader18|}}}|{{{leader18|}}}}}
+ | colour         = {{If empty|{{{colour18|}}}|{{{color18|}}}}}
+ | percentage     = {{{percentage18|}}}
+ | seats          = {{{seats18|}}}
+ | last_election  = {{{last_election18|}}}
+ | current_seats  = {{{current_seats18|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party19|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading19|}}}
+ | party          = {{{party19|}}}
+ | party_link     = {{{party19_link|}}}
+ | party_leader   = {{If empty|{{{party_leader19|}}}|{{{leader19|}}}}}
+ | colour         = {{If empty|{{{colour19|}}}|{{{color19|}}}}}
+ | percentage     = {{{percentage19|}}}
+ | seats          = {{{seats19|}}}
+ | last_election  = {{{last_election19|}}}
+ | current_seats  = {{{current_seats19|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party20|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading20|}}}
+ | party          = {{{party20|}}}
+ | party_link     = {{{party20_link|}}}
+ | party_leader   = {{If empty|{{{party_leader20|}}}|{{{leader20|}}}}}
+ | colour         = {{If empty|{{{colour20|}}}|{{{color20|}}}}}
+ | percentage     = {{{percentage20|}}}
+ | seats          = {{{seats20|}}}
+ | last_election  = {{{last_election20|}}}
+ | current_seats  = {{{current_seats20|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party21|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading21|}}}
+ | party          = {{{party21|}}}
+ | party_link     = {{{party21_link|}}}
+ | party_leader   = {{If empty|{{{party_leader21|}}}|{{{leader21|}}}}}
+ | colour         = {{If empty|{{{colour21|}}}|{{{color21|}}}}}
+ | percentage     = {{{percentage21|}}}
+ | seats          = {{{seats21|}}}
+ | last_election  = {{{last_election21|}}}
+ | current_seats  = {{{current_seats21|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party22|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading22|}}}
+ | party          = {{{party22|}}}
+ | party_link     = {{{party22_link|}}}
+ | party_leader   = {{If empty|{{{party_leader22|}}}|{{{leader22|}}}}}
+ | colour         = {{If empty|{{{colour22|}}}|{{{color22|}}}}}
+ | percentage     = {{{percentage22|}}}
+ | seats          = {{{seats22|}}}
+ | last_election  = {{{last_election22|}}}
+ | current_seats  = {{{current_seats22|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party23|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading23|}}}
+ | party          = {{{party23|}}}
+ | party_link     = {{{party23_link|}}}
+ | party_leader   = {{If empty|{{{party_leader23|}}}|{{{leader23|}}}}}
+ | colour         = {{If empty|{{{colour23|}}}|{{{color23|}}}}}
+ | percentage     = {{{percentage23|}}}
+ | seats          = {{{seats23|}}}
+ | last_election  = {{{last_election23|}}}
+ | current_seats  = {{{current_seats23|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party24|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading24|}}}
+ | party          = {{{party24|}}}
+ | party_link     = {{{party24_link|}}}
+ | party_leader   = {{If empty|{{{party_leader24|}}}|{{{leader24|}}}}}
+ | colour         = {{If empty|{{{colour24|}}}|{{{color24|}}}}}
+ | percentage     = {{{percentage24|}}}
+ | seats          = {{{seats24|}}}
+ | last_election  = {{{last_election24|}}}
+ | current_seats  = {{{current_seats24|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party25|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading25|}}}
+ | party          = {{{party25|}}}
+ | party_link     = {{{party25_link|}}}
+ | party_leader   = {{If empty|{{{party_leader25|}}}|{{{leader25|}}}}}
+ | colour         = {{If empty|{{{colour25|}}}|{{{color25|}}}}}
+ | percentage     = {{{percentage25|}}}
+ | seats          = {{{seats25|}}}
+ | last_election  = {{{last_election25|}}}
+ | current_seats  = {{{current_seats25|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party26|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading26|}}}
+ | party          = {{{party26|}}}
+ | party_link     = {{{party26_link|}}}
+ | party_leader   = {{If empty|{{{party_leader26|}}}|{{{leader26|}}}}}
+ | colour         = {{If empty|{{{colour26|}}}|{{{color26|}}}}}
+ | percentage     = {{{percentage26|}}}
+ | seats          = {{{seats26|}}}
+ | last_election  = {{{last_election26|}}}
+ | current_seats  = {{{current_seats26|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party27|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading27|}}}
+ | party          = {{{party27|}}}
+ | party_link     = {{{party27_link|}}}
+ | party_leader   = {{If empty|{{{party_leader27|}}}|{{{leader27|}}}}}
+ | colour         = {{If empty|{{{colour27|}}}|{{{color27|}}}}}
+ | percentage     = {{{percentage27|}}}
+ | seats          = {{{seats27|}}}
+ | last_election  = {{{last_election27|}}}
+ | current_seats  = {{{current_seats27|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party28|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading28|}}}
+ | party          = {{{party28|}}}
+ | party_link     = {{{party28_link|}}}
+ | party_leader   = {{If empty|{{{party_leader28|}}}|{{{leader28|}}}}}
+ | colour         = {{If empty|{{{colour28|}}}|{{{color28|}}}}}
+ | percentage     = {{{percentage28|}}}
+ | seats          = {{{seats28|}}}
+ | last_election  = {{{last_election28|}}}
+ | current_seats  = {{{current_seats28|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party29|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading29|}}}
+ | party          = {{{party29|}}}
+ | party_link     = {{{party29_link|}}}
+ | party_leader   = {{If empty|{{{party_leader29|}}}|{{{leader29|}}}}}
+ | colour         = {{If empty|{{{colour29|}}}|{{{color29|}}}}}
+ | percentage     = {{{percentage29|}}}
+ | seats          = {{{seats29|}}}
+ | last_election  = {{{last_election29|}}}
+ | current_seats  = {{{current_seats29|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+ }}}}
+{{!-}}
+{{#if:{{{party30|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading30|}}}
+ | party          = {{{party30|}}}
+ | party_link     = {{{party30_link|}}}
+ | party_leader   = {{If empty|{{{party_leader30|}}}|{{{leader30|}}}}}
+ | colour         = {{If empty|{{{colour30|}}}|{{{color30|}}}}}
+ | percentage     = {{{percentage30|}}}
+ | seats          = {{{seats30|}}}
+ | last_election  = {{{last_election30|}}}
+ | current_seats  = {{{current_seats30|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party31|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading31|}}}
+ | party          = {{{party31|}}}
+ | party_link     = {{{party31_link|}}}
+ | party_leader   = {{If empty|{{{party_leader31|}}}|{{{leader31|}}}}}
+ | colour         = {{If empty|{{{colour31|}}}|{{{color31|}}}}}
+ | percentage     = {{{percentage31|}}}
+ | seats          = {{{seats31|}}}
+ | last_election  = {{{last_election31|}}}
+ | current_seats  = {{{current_seats31|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party32|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading32|}}}
+ | party          = {{{party32|}}}
+ | party_link     = {{{party32_link|}}}
+ | party_leader   = {{If empty|{{{party_leader32|}}}|{{{leader32|}}}}}
+ | colour         = {{If empty|{{{colour32|}}}|{{{color32|}}}}}
+ | percentage     = {{{percentage32|}}}
+ | seats          = {{{seats32|}}}
+ | last_election  = {{{last_election32|}}}
+ | current_seats  = {{{current_seats32|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party33|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading33|}}}
+ | party          = {{{party33|}}}
+ | party_link     = {{{party33_link|}}}
+ | party_leader   = {{If empty|{{{party_leader33|}}}|{{{leader33|}}}}}
+ | colour         = {{If empty|{{{colour33|}}}|{{{color33|}}}}}
+ | percentage     = {{{percentage33|}}}
+ | seats          = {{{seats33|}}}
+ | last_election  = {{{last_election33|}}}
+ | current_seats  = {{{current_seats33|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party34|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading34|}}}
+ | party          = {{{party34|}}}
+ | party_link     = {{{party34_link|}}}
+ | party_leader   = {{If empty|{{{party_leader34|}}}|{{{leader34|}}}}}
+ | colour         = {{If empty|{{{colour34|}}}|{{{color34|}}}}}
+ | percentage     = {{{percentage34|}}}
+ | seats          = {{{seats34|}}}
+ | last_election  = {{{last_election34|}}}
+ | current_seats  = {{{current_seats34|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party35|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading35|}}}
+ | party          = {{{party35|}}}
+ | party_link     = {{{party35_link|}}}
+ | party_leader   = {{If empty|{{{party_leader35|}}}|{{{leader35|}}}}}
+ | colour         = {{If empty|{{{colour35|}}}|{{{color35|}}}}}
+ | percentage     = {{{percentage35|}}}
+ | seats          = {{{seats35|}}}
+ | last_election  = {{{last_election35|}}}
+ | current_seats  = {{{current_seats35|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party36|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading36|}}}
+ | party          = {{{party36|}}}
+ | party_link     = {{{party36_link|}}}
+ | party_leader   = {{If empty|{{{party_leader36|}}}|{{{leader36|}}}}}
+ | colour         = {{If empty|{{{colour36|}}}|{{{color36|}}}}}
+ | percentage     = {{{percentage36|}}}
+ | seats          = {{{seats36|}}}
+ | last_election  = {{{last_election36|}}}
+ | current_seats  = {{{current_seats36|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party37|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading37|}}}
+ | party          = {{{party37|}}}
+ | party_link     = {{{party37_link|}}}
+ | party_leader   = {{If empty|{{{party_leader37|}}}|{{{leader37|}}}}}
+ | colour         = {{If empty|{{{colour37|}}}|{{{color37|}}}}}
+ | percentage     = {{{percentage37|}}}
+ | seats          = {{{seats37|}}}
+ | last_election  = {{{last_election37|}}}
+ | current_seats  = {{{current_seats37|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party38|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading38|}}}
+ | party          = {{{party38|}}}
+ | party_link     = {{{party38_link|}}}
+ | party_leader   = {{If empty|{{{party_leader38|}}}|{{{leader38|}}}}}
+ | colour         = {{If empty|{{{colour38|}}}|{{{color38|}}}}}
+ | percentage     = {{{percentage38|}}}
+ | seats          = {{{seats38|}}}
+ | last_election  = {{{last_election38|}}}
+ | current_seats  = {{{current_seats38|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party39|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading39|}}}
+ | party          = {{{party39|}}}
+ | party_link     = {{{party39_link|}}}
+ | party_leader   = {{If empty|{{{party_leader39|}}}|{{{leader39|}}}}}
+ | colour         = {{If empty|{{{colour39|}}}|{{{color39|}}}}}
+ | percentage     = {{{percentage39|}}}
+ | seats          = {{{seats39|}}}
+ | last_election  = {{{last_election39|}}}
+ | current_seats  = {{{current_seats39|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party40|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading40|}}}
+ | party          = {{{party40|}}}
+ | party_link     = {{{party40_link|}}}
+ | party_leader   = {{If empty|{{{party_leader40|}}}|{{{leader40|}}}}}
+ | colour         = {{If empty|{{{colour40|}}}|{{{color40|}}}}}
+ | percentage     = {{{percentage40|}}}
+ | seats          = {{{seats40|}}}
+ | last_election  = {{{last_election40|}}}
+ | current_seats  = {{{current_seats40|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party41|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading41|}}}
+ | party          = {{{party41|}}}
+ | party_link     = {{{party41_link|}}}
+ | party_leader   = {{If empty|{{{party_leader41|}}}|{{{leader41|}}}}}
+ | colour         = {{If empty|{{{colour41|}}}|{{{color41|}}}}}
+ | percentage     = {{{percentage41|}}}
+ | seats          = {{{seats41|}}}
+ | last_election  = {{{last_election41|}}}
+ | current_seats  = {{{current_seats41|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party42|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading42|}}}
+ | party          = {{{party42|}}}
+ | party_link     = {{{party42_link|}}}
+ | party_leader   = {{If empty|{{{party_leader42|}}}|{{{leader42|}}}}}
+ | colour         = {{If empty|{{{colour42|}}}|{{{color42|}}}}}
+ | percentage     = {{{percentage42|}}}
+ | seats          = {{{seats42|}}}
+ | last_election  = {{{last_election42|}}}
+ | current_seats  = {{{current_seats42|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party43|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading43|}}}
+ | party          = {{{party43|}}}
+ | party_link     = {{{party43_link|}}}
+ | party_leader   = {{If empty|{{{party_leader43|}}}|{{{leader43|}}}}}
+ | colour         = {{If empty|{{{colour43|}}}|{{{color43|}}}}}
+ | percentage     = {{{percentage43|}}}
+ | seats          = {{{seats43|}}}
+ | last_election  = {{{last_election43|}}}
+ | current_seats  = {{{current_seats43|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party44|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading44|}}}
+ | party          = {{{party44|}}}
+ | party_link     = {{{party44_link|}}}
+ | party_leader   = {{If empty|{{{party_leader44|}}}|{{{leader44|}}}}}
+ | colour         = {{If empty|{{{colour44|}}}|{{{color44|}}}}}
+ | percentage     = {{{percentage44|}}}
+ | seats          = {{{seats44|}}}
+ | last_election  = {{{last_election44|}}}
+ | current_seats  = {{{current_seats44|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party45|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading45|}}}
+ | party          = {{{party45|}}}
+ | party_link     = {{{party45_link|}}}
+ | party_leader   = {{If empty|{{{party_leader45|}}}|{{{leader45|}}}}}
+ | colour         = {{If empty|{{{colour45|}}}|{{{color45|}}}}}
+ | percentage     = {{{percentage45|}}}
+ | seats          = {{{seats45|}}}
+ | last_election  = {{{last_election45|}}}
+ | current_seats  = {{{current_seats45|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party46|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading46|}}}
+ | party          = {{{party46|}}}
+ | party_link     = {{{party46_link|}}}
+ | party_leader   = {{If empty|{{{party_leader46|}}}|{{{leader46|}}}}}
+ | colour         = {{If empty|{{{colour46|}}}|{{{color46|}}}}}
+ | percentage     = {{{percentage46|}}}
+ | seats          = {{{seats46|}}}
+ | last_election  = {{{last_election46|}}}
+ | current_seats  = {{{current_seats46|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party47|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading47|}}}
+ | party          = {{{party47|}}}
+ | party_link     = {{{party47_link|}}}
+ | party_leader   = {{If empty|{{{party_leader47|}}}|{{{leader47|}}}}}
+ | colour         = {{If empty|{{{colour47|}}}|{{{color47|}}}}}
+ | percentage     = {{{percentage47|}}}
+ | seats          = {{{seats47|}}}
+ | last_election  = {{{last_election47|}}}
+ | current_seats  = {{{current_seats47|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party48|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading48|}}}
+ | party          = {{{party48|}}}
+ | party_link     = {{{party48_link|}}}
+ | party_leader   = {{If empty|{{{party_leader48|}}}|{{{leader48|}}}}}
+ | colour         = {{If empty|{{{colour48|}}}|{{{color48|}}}}}
+ | percentage     = {{{percentage48|}}}
+ | seats          = {{{seats48|}}}
+ | last_election  = {{{last_election48|}}}
+ | current_seats  = {{{current_seats48|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party49|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading49|}}}
+ | party          = {{{party49|}}}
+ | party_link     = {{{party49_link|}}}
+ | party_leader   = {{If empty|{{{party_leader49|}}}|{{{leader49|}}}}}
+ | colour         = {{If empty|{{{colour49|}}}|{{{color49|}}}}}
+ | percentage     = {{{percentage49|}}}
+ | seats          = {{{seats49|}}}
+ | last_election  = {{{last_election49|}}}
+ | current_seats  = {{{current_seats49|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party50|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading50|}}}
+ | party          = {{{party50|}}}
+ | party_link     = {{{party50_link|}}}
+ | party_leader   = {{If empty|{{{party_leader50|}}}|{{{leader50|}}}}}
+ | colour         = {{If empty|{{{colour50|}}}|{{{color50|}}}}}
+ | percentage     = {{{percentage50|}}}
+ | seats          = {{{seats50|}}}
+ | last_election  = {{{last_election50|}}}
+ | current_seats  = {{{current_seats50|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party51|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading51|}}}
+ | party          = {{{party51|}}}
+ | party_link     = {{{party51_link|}}}
+ | party_leader   = {{If empty|{{{party_leader51|}}}|{{{leader51|}}}}}
+ | colour         = {{If empty|{{{colour51|}}}|{{{color51|}}}}}
+ | percentage     = {{{percentage51|}}}
+ | seats          = {{{seats51|}}}
+ | last_election  = {{{last_election51|}}}
+ | current_seats  = {{{current_seats51|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party52|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading52|}}}
+ | party          = {{{party52|}}}
+ | party_link     = {{{party52_link|}}}
+ | party_leader   = {{If empty|{{{party_leader52|}}}|{{{leader52|}}}}}
+ | colour         = {{If empty|{{{colour52|}}}|{{{color52|}}}}}
+ | percentage     = {{{percentage52|}}}
+ | seats          = {{{seats52|}}}
+ | last_election  = {{{last_election52|}}}
+ | current_seats  = {{{current_seats52|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party53|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading53|}}}
+ | party          = {{{party53|}}}
+ | party_link     = {{{party53_link|}}}
+ | party_leader   = {{If empty|{{{party_leader53|}}}|{{{leader53|}}}}}
+ | colour         = {{If empty|{{{colour53|}}}|{{{color53|}}}}}
+ | percentage     = {{{percentage53|}}}
+ | seats          = {{{seats53|}}}
+ | last_election  = {{{last_election53|}}}
+ | current_seats  = {{{current_seats53|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party54|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading54|}}}
+ | party          = {{{party54|}}}
+ | party_link     = {{{party54_link|}}}
+ | party_leader   = {{If empty|{{{party_leader54|}}}|{{{leader54|}}}}}
+ | colour         = {{If empty|{{{colour54|}}}|{{{color54|}}}}}
+ | percentage     = {{{percentage54|}}}
+ | seats          = {{{seats54|}}}
+ | last_election  = {{{last_election54|}}}
+ | current_seats  = {{{current_seats54|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party55|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading55|}}}
+ | party          = {{{party55|}}}
+ | party_link     = {{{party55_link|}}}
+ | party_leader   = {{If empty|{{{party_leader55|}}}|{{{leader55|}}}}}
+ | colour         = {{If empty|{{{colour55|}}}|{{{color55|}}}}}
+ | percentage     = {{{percentage55|}}}
+ | seats          = {{{seats55|}}}
+ | last_election  = {{{last_election55|}}}
+ | current_seats  = {{{current_seats55|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party56|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading56|}}}
+ | party          = {{{party56|}}}
+ | party_link     = {{{party56_link|}}}
+ | party_leader   = {{If empty|{{{party_leader56|}}}|{{{leader56|}}}}}
+ | colour         = {{If empty|{{{colour56|}}}|{{{color56|}}}}}
+ | percentage     = {{{percentage56|}}}
+ | seats          = {{{seats56|}}}
+ | last_election  = {{{last_election56|}}}
+ | current_seats  = {{{current_seats56|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party57|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading57|}}}
+ | party          = {{{party57|}}}
+ | party_link     = {{{party57_link|}}}
+ | party_leader   = {{If empty|{{{party_leader57|}}}|{{{leader57|}}}}}
+ | colour         = {{If empty|{{{colour57|}}}|{{{color57|}}}}}
+ | percentage     = {{{percentage57|}}}
+ | seats          = {{{seats57|}}}
+ | last_election  = {{{last_election57|}}}
+ | current_seats  = {{{current_seats57|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party58|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading58|}}}
+ | party          = {{{party58|}}}
+ | party_link     = {{{party58_link|}}}
+ | party_leader   = {{If empty|{{{party_leader58|}}}|{{{leader58|}}}}}
+ | colour         = {{If empty|{{{colour58|}}}|{{{color58|}}}}}
+ | percentage     = {{{percentage58|}}}
+ | seats          = {{{seats58|}}}
+ | last_election  = {{{last_election58|}}}
+ | current_seats  = {{{current_seats58|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party59|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading59|}}}
+ | party          = {{{party59|}}}
+ | party_link     = {{{party59_link|}}}
+ | party_leader   = {{If empty|{{{party_leader59|}}}|{{{leader59|}}}}}
+ | colour         = {{If empty|{{{colour59|}}}|{{{color59|}}}}}
+ | percentage     = {{{percentage59|}}}
+ | seats          = {{{seats59|}}}
+ | last_election  = {{{last_election59|}}}
+ | current_seats  = {{{current_seats59|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party60|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading60|}}}
+ | party          = {{{party60|}}}
+ | party_link     = {{{party60_link|}}}
+ | party_leader   = {{If empty|{{{party_leader60|}}}|{{{leader60|}}}}}
+ | colour         = {{If empty|{{{colour60|}}}|{{{color60|}}}}}
+ | percentage     = {{{percentage60|}}}
+ | seats          = {{{seats60|}}}
+ | last_election  = {{{last_election60|}}}
+ | current_seats  = {{{current_seats60|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party61|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading61|}}}
+ | party          = {{{party61|}}}
+ | party_link     = {{{party61_link|}}}
+ | party_leader   = {{If empty|{{{party_leader61|}}}|{{{leader61|}}}}}
+ | colour         = {{If empty|{{{colour61|}}}|{{{color61|}}}}}
+ | percentage     = {{{percentage61|}}}
+ | seats          = {{{seats61|}}}
+ | last_election  = {{{last_election61|}}}
+ | current_seats  = {{{current_seats61|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party62|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading62|}}}
+ | party          = {{{party62|}}}
+ | party_link     = {{{party62_link|}}}
+ | party_leader   = {{If empty|{{{party_leader62|}}}|{{{leader62|}}}}}
+ | colour         = {{If empty|{{{colour62|}}}|{{{color62|}}}}}
+ | percentage     = {{{percentage62|}}}
+ | seats          = {{{seats62|}}}
+ | last_election  = {{{last_election62|}}}
+ | current_seats  = {{{current_seats62|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party63|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading63|}}}
+ | party          = {{{party63|}}}
+ | party_link     = {{{party63_link|}}}
+ | party_leader   = {{If empty|{{{party_leader63|}}}|{{{leader63|}}}}}
+ | colour         = {{If empty|{{{colour63|}}}|{{{color63|}}}}}
+ | percentage     = {{{percentage63|}}}
+ | seats          = {{{seats63|}}}
+ | last_election  = {{{last_election63|}}}
+ | current_seats  = {{{current_seats63|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party64|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading64|}}}
+ | party          = {{{party64|}}}
+ | party_link     = {{{party64_link|}}}
+ | party_leader   = {{If empty|{{{party_leader64|}}}|{{{leader64|}}}}}
+ | colour         = {{If empty|{{{colour64|}}}|{{{color64|}}}}}
+ | percentage     = {{{percentage64|}}}
+ | seats          = {{{seats64|}}}
+ | last_election  = {{{last_election64|}}}
+ | current_seats  = {{{current_seats64|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party65|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading65|}}}
+ | party          = {{{party65|}}}
+ | party_link     = {{{party65_link|}}}
+ | party_leader   = {{If empty|{{{party_leader65|}}}|{{{leader65|}}}}}
+ | colour         = {{If empty|{{{colour65|}}}|{{{color65|}}}}}
+ | percentage     = {{{percentage65|}}}
+ | seats          = {{{seats65|}}}
+ | last_election  = {{{last_election65|}}}
+ | current_seats  = {{{current_seats65|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party66|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading66|}}}
+ | party          = {{{party66|}}}
+ | party_link     = {{{party66_link|}}}
+ | party_leader   = {{If empty|{{{party_leader66|}}}|{{{leader66|}}}}}
+ | colour         = {{If empty|{{{colour66|}}}|{{{color66|}}}}}
+ | percentage     = {{{percentage66|}}}
+ | seats          = {{{seats66|}}}
+ | last_election  = {{{last_election66|}}}
+ | current_seats  = {{{current_seats66|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party67|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading67|}}}
+ | party          = {{{party67|}}}
+ | party_link     = {{{party67_link|}}}
+ | party_leader   = {{If empty|{{{party_leader67|}}}|{{{leader67|}}}}}
+ | colour         = {{If empty|{{{colour67|}}}|{{{color67|}}}}}
+ | percentage     = {{{percentage67|}}}
+ | seats          = {{{seats67|}}}
+ | last_election  = {{{last_election67|}}}
+ | current_seats  = {{{current_seats67|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party68|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading68|}}}
+ | party          = {{{party68|}}}
+ | party_link     = {{{party68_link|}}}
+ | party_leader   = {{If empty|{{{party_leader68|}}}|{{{leader68|}}}}}
+ | colour         = {{If empty|{{{colour68|}}}|{{{color68|}}}}}
+ | percentage     = {{{percentage68|}}}
+ | seats          = {{{seats68|}}}
+ | last_election  = {{{last_election68|}}}
+ | current_seats  = {{{current_seats68|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party69|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading69|}}}
+ | party          = {{{party69|}}}
+ | party_link     = {{{party69_link|}}}
+ | party_leader   = {{If empty|{{{party_leader69|}}}|{{{leader69|}}}}}
+ | colour         = {{If empty|{{{colour69|}}}|{{{color69|}}}}}
+ | percentage     = {{{percentage69|}}}
+ | seats          = {{{seats69|}}}
+ | last_election  = {{{last_election69|}}}
+ | current_seats  = {{{current_seats69|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!-}}
+{{#if:{{{party70|}}}|{{Infobox legislative election/row
+ | heading        = {{{heading70|}}}
+ | party          = {{{party70|}}}
+ | party_link     = {{{party70_link|}}}
+ | party_leader   = {{If empty|{{{party_leader70|}}}|{{{leader70|}}}}}
+ | colour         = {{If empty|{{{colour70|}}}|{{{color70|}}}}}
+ | percentage     = {{{percentage70|}}}
+ | seats          = {{{seats70|}}}
+ | last_election  = {{{last_election70|}}}
+ | current_seats  = {{{current_seats70|}}}
+ | ongoing        = {{{ongoing|}}}
+ | first_election = {{{first_election|}}}
+ | noleader     = {{{noleader|}}}
+ | nopercentage = {{{nopercentage|}}}
+}}}}
+{{!)}} 
+<div class="ib-legis-elect-disclaimer">{{#switch:{{{ongoing|}}}|counting|yes=|#default=This lists parties that won seats. See the complete results below.}}</div>}}<!--
+ -->{{#if:{{{map|}}}{{{map_image|}}}|<table class="ib-legis-elect-map"><tr><td class="infobox-image">{{#invoke:InfoboxImage|InfoboxImage|image={{if empty|{{{map|}}}|{{{map_image|}}}}}|size={{{map_size|}}}|upright={{if empty|{{{map_upright|}}}|1.3}}|alt={{{map_alt|}}}}}{{#if:{{{map_caption|}}}|<div class="infobox-caption">{{{map_caption|}}}</div>}}</td></tr></table>
+}}{{#if:{{{before_election|}}}{{{after_election|}}}|<table class="ib-legis-elect-befaft">
+ <tr>
+  <th {{#if:{{{before_image|}}}|colspan="2"}} scope="col">{{#if:{{{before_election|}}}|{{#switch:{{{ongoing|}}}|counting|yes=Incumbent {{{title}}}|#default={{{title}}} before}}}}</th>
+  <th {{#if:{{{after_image|}}}|colspan="2"}} scope="col" class="ib-legis-elect-befaft-right">{{#switch:{{{ongoing|}}}|counting|yes=|#default={{#if:{{{after_election|}}}|{{If empty|{{{posttitle|}}}|{{Delink|1={{{title}}}}} after}}}}}}</th>
+ </tr>
+ <tr>{{#if:{{{before_image|}}}|
+  <td class="ib-legis-elect-befimg">{{#invoke:InfoboxImage|InfoboxImage|image={{{before_image|}}}|size={{{before_image_size|}}}|sizedefault=x65px}}</td>}}
+  <td class="ib-legis-elect-50">{{{before_election|}}}{{#if:{{{before_party|}}}|<br />{{Infobox election/shortname|link={{{before_party_link|}}}|name={{{before_party}}}}}}}</td>
+  <td class="ib-legis-elect-befaft-right ib-legis-elect-50">{{#switch:{{{ongoing|}}}|counting|yes=|#default={{#if:{{{after_election|}}}|{{{after_election}}}{{#if:{{{after_party|}}}|<br />{{Infobox election/shortname|link={{{after_party_link|}}}|name={{{after_party}}}}}}}}}}}</td>{{#if:{{{after_image|}}}|
+  <td class="ib-legis-elect-aftimg">{{#invoke:InfoboxImage|InfoboxImage|image={{{after_image|}}}|size={{{after_image_size|}}}|sizedefault=x65px}}</td>}}
+ </tr>
+ </table>}}
+| data6 = {{{module|}}}
+}}</includeonly>{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox legislative election with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox legislative election]] with unknown parameter "_VALUE_"|ignoreblank=y| after_election | after_image | after_image_size | after_party | after_party_link | before_election | before_image | before_image_size | before_party | before_party_link | child | color1 | color2 | color3 | color4 | color5 | color6 | color7 | color8 | color9 | color10 | color11 | color12 | color13 | color14 | color15 | color16 | color17 | color18 | color19 | color20 | color21 | color22 | color23 | color24 | color25 | color26 | color27 | color28 | color29 | color30 | color31 | color32 | color33 | color34 | color35 | color36 | color37 | color38 | color39 | color40 | color41 | color42 | color43 | color44 | color45 | color46 | color47 | color48 | color49 | color50 | color51 | color52 | color53 | color54 | color55 | color56 | color57 | color58 | color59 | color60 | color61 | color62 | color63 | color64 | color65 | color66 | color67 | color68 | color69 | color70 | colour1 | colour2 | colour3 | colour4 | colour5 | colour6 | colour7 | colour8 | colour9 | colour10 | colour11 | colour12 | colour13 | colour14 | colour15 | colour16 | colour17 | colour18 | colour19 | colour20 | colour21 | colour22 | colour23 | colour24 | colour25 | colour26 | colour27 | colour28 | colour29 | colour30 | colour31 | colour32 | colour33 | colour34 | colour35 | colour36 | colour37 | colour38 | colour39 | colour40 | colour41 | colour42 | colour43 | colour44 | colour45 | colour46 | colour47 | colour48 | colour49 | colour50 | colour51 | colour52 | colour53 | colour54 | colour55 | colour56 | colour57 | colour58 | colour59 | colour60 | colour61 | colour62 | colour63 | colour64 | colour65 | colour66 | colour67 | colour68 | colour69 | colour70 | country | current_seats1 | current_seats2 | current_seats3 | current_seats4 | current_seats5 | current_seats6 | current_seats7 | current_seats8 | current_seats9 | current_seats10 | current_seats11 | current_seats12 | current_seats13 | current_seats14 | current_seats15 | current_seats16 | current_seats17 | current_seats18 | current_seats19 | current_seats20 | current_seats21 | current_seats22 | current_seats23 | current_seats24 | current_seats25 | current_seats26 | current_seats27 | current_seats28 | current_seats29 | current_seats30 | current_seats31 | current_seats32 | current_seats33 | current_seats34 | current_seats35 | current_seats36 | current_seats37 | current_seats38 | current_seats39 | current_seats40 | current_seats41 | current_seats42 | current_seats43 | current_seats44 | current_seats45 | current_seats46 | current_seats47 | current_seats48 | current_seats49 | current_seats50 | current_seats51 | current_seats52 | current_seats53 | current_seats54 | current_seats55 | current_seats56 | current_seats57 | current_seats58 | current_seats59 | current_seats60 | current_seats61 | current_seats62 | current_seats63 | current_seats64 | current_seats65 | current_seats66 | current_seats67 | current_seats68 | current_seats69 | current_seats70 | elected_members | elected_mps | election_date | election_name | embed | first_election | flag_image | flag_year | heading1 | heading2 | heading3 | heading4 | heading5 | heading6 | heading7 | heading8 | heading9 | heading10 | heading11 | heading12 | heading13 | heading14 | heading15 | heading16 | heading17 | heading18 | heading19 | heading20 | heading21 | heading22 | heading23 | heading24 | heading25 | heading26 | heading27 | heading28 | heading29 | heading30 | heading31 | heading32 | heading33 | heading34 | heading35 | heading36 | heading37 | heading38 | heading39 | heading40 | heading41 | heading42 | heading43 | heading44 | heading45 | heading46 | heading47 | heading48 | heading49 | heading50 | heading51 | heading52 | heading53 | heading54 | heading55 | heading56 | heading57 | heading58 | heading59 | heading60 | heading61 | heading62 | heading63 | heading64 | heading65 | heading66 | heading67 | heading68 | heading69 | heading70 | last_election1 | last_election2 | last_election3 | last_election4 | last_election5 | last_election6 | last_election7 | last_election8 | last_election9 | last_election10 | last_election11 | last_election12 | last_election13 | last_election14 | last_election15 | last_election16 | last_election17 | last_election18 | last_election19 | last_election20 | last_election21 | last_election22 | last_election23 | last_election24 | last_election25 | last_election26 | last_election27 | last_election28 | last_election29 | last_election30 | last_election31 | last_election32 | last_election33 | last_election34 | last_election35 | last_election36 | last_election37 | last_election38 | last_election39 | last_election40 | last_election41 | last_election42 | last_election43 | last_election44 | last_election45 | last_election46 | last_election47 | last_election48 | last_election49 | last_election50 | last_election51 | last_election52 | last_election53 | last_election54 | last_election55 | last_election56 | last_election57 | last_election58 | last_election59 | last_election60 | last_election61 | last_election62 | last_election63 | last_election64 | last_election65 | last_election66 | last_election67 | last_election68 | last_election69 | last_election70 | last_update | leader1 | leader2 | leader3 | leader4 | leader5 | leader6 | leader7 | leader8 | leader9 | leader10 | leader11 | leader12 | leader13 | leader14 | leader15 | leader16 | leader17 | leader18 | leader19 | leader20 | leader21 | leader22 | leader23 | leader24 | leader25 | leader26 | leader27 | leader28 | leader29 | leader30 | leader31 | leader32 | leader33 | leader34 | leader35 | leader36 | leader37 | leader38 | leader39 | leader40 | leader41 | leader42 | leader43 | leader44 | leader45 | leader46 | leader47 | leader48 | leader49 | leader50 | leader51 | leader52 | leader53 | leader54 | leader55 | leader56 | leader57 | leader58 | leader59 | leader60 | leader61 | leader62 | leader63 | leader64 | leader65 | leader66 | leader67 | leader68 | leader69 | leader70 | leadertitle | majority_seats | map | map_alt | map_caption | map_image | map_size | map_upright | module | next_election | noleader | nopercentage | ongoing | opinion_polls | outgoing_members | party_leader1 | party_leader2 | party_leader3 | party_leader4 | party_leader5 | party_leader6 | party_leader7 | party_leader8 | party_leader9 | party_leader10 | party_leader11 | party_leader12 | party_leader13 | party_leader14 | party_leader15 | party_leader16 | party_leader17 | party_leader18 | party_leader19 | party_leader20 | party_leader21 | party_leader22 | party_leader23 | party_leader24 | party_leader25 | party_leader26 | party_leader27 | party_leader28 | party_leader29 | party_leader30 | party_leader31 | party_leader32 | party_leader33 | party_leader34 | party_leader35 | party_leader36 | party_leader37 | party_leader38 | party_leader39 | party_leader40 | party_leader41 | party_leader42 | party_leader43 | party_leader44 | party_leader45 | party_leader46 | party_leader47 | party_leader48 | party_leader49 | party_leader50 | party_leader51 | party_leader52 | party_leader53 | party_leader54 | party_leader55 | party_leader56 | party_leader57 | party_leader58 | party_leader59 | party_leader60 | party_leader61 | party_leader62 | party_leader63 | party_leader64 | party_leader65 | party_leader66 | party_leader67 | party_leader68 | party_leader69 | party_leader70 | party_title | party1 | party1_link | party2 | party2_link | party3 | party3_link | party4 | party4_link | party5 | party5_link | party6 | party6_link | party7 | party7_link | party8 | party8_link | party9 | party9_link | party10 | party10_link | party11 | party11_link | party12 | party12_link | party13 | party13_link | party14 | party14_link | party15 | party15_link | party16 | party16_link | party17 | party17_link | party18 | party18_link | party19 | party19_link | party20 | party20_link | party21 | party21_link | party22 | party22_link | party23 | party23_link | party24 | party24_link | party25 | party25_link | party26 | party26_link | party27 | party27_link | party28 | party28_link | party29 | party29_link | party30 | party30_link | party31 | party31_link | party32 | party32_link | party33 | party33_link | party34 | party34_link | party35 | party35_link | party36 | party36_link | party37 | party37_link | party38 | party38_link | party39 | party39_link | party40 | party40_link | party41 | party41_link | party42 | party42_link | party43 | party43_link | party44 | party44_link | party45 | party45_link | party46 | party46_link | party47 | party47_link | party48 | party48_link | party49 | party49_link | party50 | party50_link | party51 | party51_link | party52 | party52_link | party53 | party53_link | party54 | party54_link | party55 | party55_link | party56 | party56_link | party57 | party57_link | party58 | party58_link | party59 | party59_link | party60 | party60_link | party61 | party61_link | party62 | party62_link | party63 | party63_link | party64 | party64_link | party65 | party65_link | party66 | party66_link | party67 | party67_link | party68 | party68_link | party69 | party69_link | party70 | party70_link | percentage1 | percentage2 | percentage3 | percentage4 | percentage5 | percentage6 | percentage7 | percentage8 | percentage9 | percentage10 | percentage11 | percentage12 | percentage13 | percentage14 | percentage15 | percentage16 | percentage17 | percentage18 | percentage19 | percentage20 | percentage21 | percentage22 | percentage23 | percentage24 | percentage25 | percentage26 | percentage27 | percentage28 | percentage29 | percentage30 | percentage31 | percentage32 | percentage33 | percentage34 | percentage35 | percentage36 | percentage37 | percentage38 | percentage39 | percentage40 | percentage41 | percentage42 | percentage43 | percentage44 | percentage45 | percentage46 | percentage47 | percentage48 | percentage49 | percentage50 | percentage51 | percentage52 | percentage53 | percentage54 | percentage55 | percentage56 | percentage57 | percentage58 | percentage59 | percentage60 | percentage61 | percentage62 | percentage63 | percentage64 | percentage65 | percentage66 | percentage67 | percentage68 | percentage69 | percentage70 | posttitle | previous_election | previous_mps | reporting | seats_for_election | seats_title | seats1 | seats2 | seats3 | seats4 | seats5 | seats6 | seats7 | seats8 | seats9 | seats10 | seats11 | seats12 | seats13 | seats14 | seats15 | seats16 | seats17 | seats18 | seats19 | seats20 | seats21 | seats22 | seats23 | seats24 | seats25 | seats26 | seats27 | seats28 | seats29 | seats30 | seats31 | seats32 | seats33 | seats34 | seats35 | seats36 | seats37 | seats38 | seats39 | seats40 | seats41 | seats42 | seats43 | seats44 | seats45 | seats46 | seats47 | seats48 | seats49 | seats50 | seats51 | seats52 | seats53 | seats54 | seats55 | seats56 | seats57 | seats58 | seats59 | seats60 | seats61 | seats62 | seats63 | seats64 | seats65 | seats66 | seats67 | seats68 | seats69 | seats70 | time_zone | title | turnout }}{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox legislative election]]
+| cat = {{main other|Category:Pages using infobox legislative election with conflicting parameters}}
+| child; embed 
+| outgoing_members; previous_mps 
+| elected_members; elected_mps 
+| party_leader1; leader1 
+| colour1; color1 
+| party_leader2; leader2 
+| colour2; color2 
+| party_leader3; leader3 
+| colour3; color3 
+| party_leader4; leader4 
+| colour4; color4 
+| party_leader5; leader5 
+| colour5; color5 
+| party_leader6; leader6 
+| colour6; color6 
+| party_leader7; leader7 
+| colour7; color7 
+| party_leader8; leader8 
+| colour8; color8 
+| party_leader9; leader9 
+| colour9; color9 
+| party_leader10; leader10 
+| colour10; color10 
+| party_leader11; leader11 
+| colour11; color11 
+| party_leader12; leader12 
+| colour12; color12 
+| party_leader13; leader13 
+| colour13; color13 
+| party_leader14; leader14 
+| colour14; color14 
+| party_leader15; leader15 
+| colour15; color15 
+| party_leader16; leader16 
+| colour16; color16 
+| party_leader17; leader17 
+| colour17; color17 
+| party_leader18; leader18 
+| colour18; color18 
+| party_leader19; leader19 
+| colour19; color19 
+| party_leader20; leader20 
+| colour20; color20 
+| party_leader21; leader21 
+| colour21; color21 
+| party_leader22; leader22 
+| colour22; color22 
+| party_leader23; leader23 
+| colour23; color23 
+| party_leader24; leader24 
+| colour24; color24 
+| party_leader25; leader25 
+| colour25; color25 
+| party_leader26; leader26 
+| colour26; color26 
+| party_leader27; leader27 
+| colour27; color27 
+| party_leader28; leader28 
+| colour28; color28 
+| party_leader29; leader29 
+| colour29; color29 
+| party_leader30; leader30 
+| colour30; color30 
+| party_leader31; leader31 
+| colour31; color31 
+| party_leader32; leader32 
+| colour32; color32 
+| party_leader33; leader33 
+| colour33; color33 
+| party_leader34; leader34 
+| colour34; color34 
+| party_leader35; leader35 
+| colour35; color35 
+| party_leader36; leader36 
+| colour36; color36 
+| party_leader37; leader37 
+| colour37; color37 
+| party_leader38; leader38 
+| colour38; color38 
+| party_leader39; leader39 
+| colour39; color39 
+| party_leader40; leader40 
+| colour40; color40 
+| party_leader41; leader41 
+| colour41; color41 
+| party_leader42; leader42 
+| colour42; color42 
+| party_leader43; leader43 
+| colour43; color43 
+| party_leader44; leader44 
+| colour44; color44 
+| party_leader45; leader45 
+| colour45; color45 
+| party_leader46; leader46 
+| colour46; color46 
+| party_leader47; leader47 
+| colour47; color47 
+| party_leader48; leader48 
+| colour48; color48 
+| party_leader49; leader49 
+| colour49; color49 
+| party_leader50; leader50 
+| colour50; color50 
+| party_leader51; leader51 
+| colour51; color51 
+| party_leader52; leader52 
+| colour52; color52 
+| party_leader53; leader53 
+| colour53; color53 
+| party_leader54; leader54 
+| colour54; color54 
+| party_leader55; leader55 
+| colour55; color55 
+| party_leader56; leader56 
+| colour56; color56 
+| party_leader57; leader57 
+| colour57; color57 
+| party_leader58; leader58 
+| colour58; color58 
+| party_leader59; leader59 
+| colour59; color59 
+| party_leader60; leader60 
+| colour60; color60 
+| party_leader61; leader61 
+| colour61; color61 
+| party_leader62; leader62 
+| colour62; color62 
+| party_leader63; leader63 
+| colour63; color63 
+| party_leader64; leader64 
+| colour64; color64 
+| party_leader65; leader65 
+| colour65; color65 
+| party_leader66; leader66 
+| colour66; color66 
+| party_leader67; leader67 
+| colour67; color67 
+| party_leader68; leader68 
+| colour68; color68 
+| party_leader69; leader69 
+| colour69; color69 
+| party_leader70; leader70 
+| colour70; color70 
+| map; map_image 
+}}<noinclude>
+{{documentation}}
+</noinclude>

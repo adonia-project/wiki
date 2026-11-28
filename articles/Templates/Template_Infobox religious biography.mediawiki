@@ -1,0 +1,514 @@
+{{Infobox|child={{if empty|{{{child|}}}|{{{embed|}}}}}
+| bodyclass = biography vcard
+
+| abovestyle = font-size:125%;background:{{if empty|{{{background|}}}|{{Infobox religious building/color|{{{religion|}}}}}}}; color:{{Greater color contrast ratio|{{if empty|{{{background|}}}|{{Infobox religious building/color|{{{religion|}}}}}}}}};
+
+| above      = {{#if:{{{honorific prefix|}}}{{{honorific_prefix|}}}{{{honorific-prefix|}}}{{{pre-nominals|}}}|<div class="honorific-prefix" style="font-size: 77%; font-weight: normal;">{{if empty|{{{honorific prefix|}}}|{{{honorific_prefix|}}}|{{{honorific-prefix|}}}|{{{pre-nominals|}}}}}</div>}}<div class="fn">{{if empty|{{{name|}}}|{{PAGENAMEBASE}}}}</div>{{#if:{{{honorific suffix|}}}{{{honorific_suffix|}}}{{{honorific-suffix|}}}{{{post-nominals|}}}|<div class="honorific-suffix" style="font-size: 77%; font-weight: normal;">{{if empty|{{{honorific suffix|}}}|{{{honorific_suffix|}}}|{{{honorific-suffix|}}}|{{{post-nominals|}}}}}</div>}}
+
+| subheaderstyle = font-size:125%; font-weight:bold;
+| subheader = {{#if:{{{native-name|}}}{{{native_name|}}}{{{native name|}}}
+  |<div class="nickname" {{#if:{{{native-name-lang{{if empty|{{{native_name_lang|}}}|{{{native name lang|}}}}}}}}|lang="{{{native-name-lang{{if empty|{{{native_name_lang|}}}|{{{native name lang}}}}}}}}"}}>{{if empty|{{{native-name|}}}|{{{native_name|}}}|{{{native name}}}}}</div>
+  }}
+
+| image = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|sizedefault=frameless|upright={{if empty|{{{image_upright|}}}|1}}|alt={{{alt|}}}|suppressplaceholder=yes}}
+| caption = {{{caption|}}}
+
+| headerstyle = background:{{if empty|{{{background|}}}|{{Infobox religious building/color|{{{religion|}}}}}}}; color:{{Greater color contrast ratio|{{if empty|{{{background|}}}|{{Infobox religious building/color|{{{religion|}}}}}}}}};
+| data1    = {{{module0|}}}
+| data2    = {{Infobox officeholder/office|color={{if empty|{{{background|}}}|{{Infobox religious building/color|{{{religion|}}}}}}}
+| office = {{{office1|}}}
+| term = {{{term1|}}}
+| termstart = {{{term_start1|}}}
+| termend = {{{term_end1|}}}
+| predecessor = {{{predecessor1|}}}
+| successor = {{{successor1|}}}
+}}
+{{Infobox officeholder/office|color={{if empty|{{{background|}}}|{{Infobox religious building/color|{{{religion|}}}}}}}
+| office = {{{office2|}}}
+| term = {{{term2|}}}
+| termstart = {{{term_start2|}}}
+| termend = {{{term_end2|}}}
+| predecessor = {{{predecessor2|}}}
+| successor = {{{successor2|}}}
+}}
+{{Infobox officeholder/office|color={{if empty|{{{background|}}}|{{Infobox religious building/color|{{{religion|}}}}}}}
+| office = {{{office3|}}}
+| term = {{{term3|}}}
+| termstart = {{{term_start3|}}}
+| termend = {{{term_end3|}}}
+| predecessor = {{{predecessor3|}}}
+| successor = {{{successor3|}}}
+}}
+{{Infobox officeholder/office|color={{if empty|{{{background|}}}|{{Infobox religious building/color|{{{religion|}}}}}}}
+| office = {{{office4|}}}
+| term = {{{term4|}}}
+| termstart = {{{term_start4|}}}
+| termend = {{{term_end4|}}}
+| predecessor = {{{predecessor4|}}}
+| successor = {{{successor4|}}}
+}}
+
+| label3   = Title
+| data3    = {{{title|}}}
+
+| label4   = Official&nbsp;name
+| data4    = {{{official_name|}}}
+
+| header5  = {{#if:{{{birth_name|}}}{{{birthname|}}}{{{birth_date|}}}{{{birth_place|}}}{{{flourished|}}}{{{home_town|}}}{{{partner|}}}{{{spouse|}}}{{{children|}}}{{{parents|}}}{{{citizenship|}}}{{{era|}}}{{{region|}}}{{{party|}}}{{{main interests|}}}{{{notable ideas|}}}{{{notable works|}}}{{{education|}}}{{{known_for|}}}{{{alias|}}}{{{pen_name|}}}{{{posthumous_name|}}}{{{occupation|}}}{{{relations|}}} |Personal life}}
+
+| label6   = Born
+| data6    = {{br separated entries
+   |1={{#if:{{{birth_name|}}}{{{birthname|}}}|<span class="nickname">{{if empty|{{{birth_name|}}}|{{{birthname|}}}}}</span>}}
+   |2={{#invoke:person date|birth}}
+   |3={{{pronunciation|}}}
+   |4={{#if:{{{birth_place|}}}|<div class="birthplace">{{{birth_place|}}}</div>}}
+}}
+
+| label7   = Died
+| data7    = {{br separated entries
+  |1={{#invoke:person date|death}}
+  |2= {{#if:{{{death_place|}}}|<div class="deathplace">{{{death_place|}}}</div>}}
+}}
+
+| label8   = Cause&nbsp;of&nbsp;death
+| data8    = {{{death_cause|}}}
+
+| label9   = {{#if:{{{cremation_place|}}}|Cremation&nbsp;place|Resting&nbsp;place}}
+| data9    = {{#if:{{{cremation_place|}}}
+ |{{{cremation_place}}}
+ |{{br separated entries |{{{resting_place|}}} |{{{resting_place_coordinates|}}} }}
+ }}
+
+| label10  = Buried
+| data10   = {{br separated entries
+ |{{if empty|{{{buried|}}}|{{{tomb|}}}|{{{burial_place|}}}}}
+ |{{{burial_date|}}} 
+ }}
+
+| label12  = Flourished
+| data12   = {{{flourished|}}}
+
+| label13  = Home&nbsp;town
+| data13   = {{{home_town|}}}
+
+| label14  = Partner
+| data14   = {{{partner|}}}
+
+| label15  = Spouse
+| data15   = {{{spouse|}}}
+
+| label16  = Children
+| data16   = {{{children|}}}
+
+| label17  = Parent{{#if:{{{parents|}}}|{{Pluralize from text|{{{parents|}}}|likely=(s)|plural=s}}|{{#ifexpr:{{count|{{{father|}}}|{{{mother|}}}}} > 1|s}}}}
+| data17   = {{#if:{{{parents|}}}
+ |{{{parents|}}}
+ |{{#if:{{{father|}}}{{{mother|}}}
+    |{{unbulleted list|1={{#if:{{{father}}}|{{{father|}}} (father)}}|2={{#if:{{{mother|}}}|{{{mother|}}} (mother)}}}}
+  }}
+ }}
+
+| label18  = [[Citizenship]]
+| data18   = {{{citizenship|}}}
+
+| label19  = {{#if:{{{era|}}}|Era|Dynasty}}
+| data19   = {{if empty|{{{era|}}}|{{{dynasty|}}}}}
+
+| label20  = Region
+| data20   = {{{region|}}}
+
+| label21  = [[Political&nbsp;party]]
+| data21   = {{if empty|{{{political_party|}}}|{{{political party|}}}|{{{party|}}}}}
+
+| label22  = Main&nbsp;interest{{pluralize from text|{{{main_interests|}}}|likely=(s)|plural=s}}
+| data22   = {{if empty|{{{main_interests|}}}|{{{main interests|}}}}}
+
+| label23  = Notable&nbsp;idea{{pluralize from text|{{{notable_ideas|}}}|likely=(s)|plural=s}}
+| data23   = {{if empty|{{{ideas|}}}|{{{notable_ideas|}}}|{{{notable ideas|}}}}}
+
+| label24  = Notable&nbsp;work{{pluralize from text|{{{notable_works|}}}|likely=(s)|plural=s}}
+| data24   = {{if empty|{{{works|}}}|{{{notable_works|}}}|{{{notable works|}}}}}
+
+| label25  = {{#if:{{{education|}}}|Education|[[Alma mater|Alma&nbsp;mater]]}}
+| data25   = {{if empty|{{{education|}}}|{{{alma_mater|}}}}}
+
+| label26  = Known&nbsp;for
+| data26   = {{{known_for|}}}
+
+| class27  = nickname
+| label27  = Other&nbsp;name{{pluralize from text|{{{other_names|}}}|plural=s}}
+| data27   = {{if empty|{{{other_names|}}}|{{{other_name|}}}|{{{alias|}}}}}
+
+| class28  = nickname
+| label28  = Pen&nbsp;name
+| data28   = {{{pen_name|}}}
+
+| class29  = nickname
+| label29  = Posthumous&nbsp;name
+| data29   = {{{posthumous_name|}}}
+
+| label30  = Occupation
+| data30   = {{{occupation|}}}
+
+| label31  = {{#if:{{{relations|}}}|Relations|Relatives}}
+| data31   = {{if empty|{{{relations|}}}|{{{relatives|}}}}}
+
+| data32   = {{{misc|}}}
+
+| label33  = {{#if:{{{honors|}}}|Honors|Honours}}
+| data33   = {{if empty|{{{honors|}}}|{{{honours|}}}}}
+
+| label34  = Signature
+| data34   = {{#invoke:InfoboxImage|InfoboxImage|image={{{signature|}}}|class=skin-invert-image|size={{{signature_size|}}}|sizedefault=150px|alt={{if empty|{{{signature alt|}}}|{{{signature_alt|}}}}}}}
+
+| header35 = {{#if:{{{religion|}}}{{{denomination|}}}{{{temple|}}}{{{order|}}}{{{institute|}}}{{{church|}}}{{{churches|}}}{{{founder|}}}{{{philosophy|}}}|Religious life}}
+
+| class36  = category
+| label36  = Religion
+| data36   = {{{religion|}}}
+
+| class37  = category
+| label37  = Denomination
+| data37   = {{{denomination|}}}
+
+| label38  = Temple
+| data38   = {{{temple|}}}
+
+| label39  = Order
+| data39   = {{{order|}}}
+
+| label40  = Institute
+| data40   = {{{institute|}}}
+
+| label41  = Church
+| data41   = {{if empty|{{{church|}}}|{{{churches|}}}}}
+
+| label42  = Founder&nbsp;of
+| data42   = {{{founder|}}}
+
+| label43  = Philosophy
+| data43   = {{{philosophy|}}}
+
+| class44  = category
+| label44  = School
+| data44   = {{{school|}}}
+
+| label45  = Lineage
+| data45   = {{{lineage|}}}
+
+| class46  = category
+| label46  = Sect
+| data46   = {{br separated entries |{{{sect|}}} |{{{subsect|}}} }}
+
+| class47  = category
+| label47  = Jurisprudence
+| data47   = {{if empty|{{{Madh'hab|}}}|{{{Maddhab|}}}|{{{jurisprudence|}}}}}
+
+| label48  = Teachers
+| data48   = {{{teachers|}}}
+
+| label49  = [[Tariqa]]
+| data49   = {{if empty|{{{Sufi_order|}}}|{{{tariqa|}}}}}
+
+| class50  = category
+| label50  = Creed
+| data50   = {{if empty|{{{school_tradition|}}}|{{{creed|}}}}}
+
+| label51  = [[Religious movement|Movement]]
+| data51   = {{{movement|}}}
+
+| class52  = nickname
+| label52  = [[Dharma&nbsp;name]]s
+| data52   = {{if empty|{{{dharma_names|}}}|{{{dharma_name|}}}}}
+
+| class53  = nickname
+| label53  = Monastic&nbsp;name
+| data53   = {{{monastic_name|}}}
+
+| label54  = Profession
+| data54   = {{{profession|}}}
+
+| label55  = Ordination
+| data55   = {{{ordination|}}}
+
+| label56  = Consecration
+| data56   = {{{consecration|}}}
+
+| label57  = Initiation{{#if:{{{initiation_rank|}}}|&nbsp;as {{{initiation_rank|}}}}}
+| data57   = {{br separated entries|{{{initiation|}}}|{{{initiation_name|}}}|{{{initiation_date|}}}|{{{initiation_place|}}}|{{#if:{{{initiator|}}}|by {{{initiator|}}}}}}}
+
+| label58  = Initiation{{#if:{{{initiation_rank2|}}}|&nbsp;as {{{initiation_rank2|}}}}}
+| data58   = {{br separated entries|{{{initiation_name2|}}}|{{{initiation_date2|}}}|{{{initiation_place2|}}}|{{#if:{{{initiator2|}}}|by {{{initiator2|}}}}}}}
+
+| header59 = {{#if:{{{teacher|}}}{{{guru|}}}{{{location|}}}{{{period|}}}{{{Period|}}}{{{consecration|}}}{{{predecessor|}}}{{{Predecessor|}}}{{{successor|}}}{{{Successor|}}}{{{reincarnation_of|}}}{{{reincarnation of|}}}{{{reason|}}}{{{Reason|}}}{{{disciple_of|}}}
+{{{disciples|}}}{{{students|}}}{{{influences|}}}{{{influenced|}}}{{{awards|}}}{{{literary_works|}}}{{{previous_post|}}}{{{previous post|}}}{{{present_post|}}}{{{present post|}}}{{{post|}}}|{{#switch:{{{religion|}}}|[[Hinduism]]|[[Jainism]]|[[Sikhism]]=Religious career|[[Judaism]]=Jewish leader|[[Islam]]=Muslim leader|#default=Senior posting}} }}
+
+| label60  = {{#if:{{{guru|}}}|Guru|Teacher}}
+| data60   = {{if empty|{{{guru|}}}|{{{teacher|}}}}}
+
+| class61  = label
+| label61  = Based&nbsp;in
+| data61   = {{{location|}}}
+
+| label62  = Present&nbsp;post
+| data62   = {{if empty|{{{present_post|}}}|{{{present post|}}}}}
+
+| label63  = Post
+| data63   = {{{post|}}}
+
+| label64  = {{longitem|Period in&nbsp;office}}
+| data64   = {{if empty|{{{period|}}}|{{{Period|}}}}}
+
+| label65  = Predecessor
+| data65   = {{if empty|{{{predecessor|}}}|{{{Predecessor|}}}}}
+
+| label66  = Successor
+| data66   = {{if empty|{{{successor|}}}|{{{Successor|}}}}}
+
+| label67  = {{longitem|Reason for&nbsp;exit}}
+| data67   = {{if empty|{{{reason|}}}|{{{Reason|}}}}}
+
+| label68  = Previous&nbsp;post
+| data68   = {{if empty|{{{previous_post|}}}|{{{previous post|}}}}}
+
+| label69  = [[Reincarnation]]
+| data69   = {{if empty|{{{reincarnation_of|}}}|{{{reincarnation of|}}}}}
+
+| label70  = Disciple&nbsp;of
+| data70   = {{{disciple_of|}}}
+
+| data71   = {{#if:{{{disciples|}}}
+                 | {{Collapsible list
+                    | expand = {{{expand_disciples|}}}
+                    | title = Disciples
+                    | frame_style = border:none; padding:0;
+                    | list_style = text-align:center;
+                    | 1 = {{{disciples}}}
+                   }}
+                }}
+
+| data72   = {{#if:{{{students|}}}
+                 | {{Collapsible list
+                    | expand = {{{expand_students|}}}
+                    | title = Students
+                    | frame_style = border:none; padding:0;
+                    | list_style = text-align:center;
+                    | 1 = {{{students}}}
+                   }}
+                }}
+
+| label73  = {{longitem|{{if empty|{{{initiated_label|}}}|Initiated}}}}
+| data73   = {{{initiated|}}}
+
+| data74   = {{#if:{{{influences|}}}
+                 | {{Collapsible list
+                    | expand = {{{expand_influences|}}}
+                    | title = Influenced&nbsp;by
+                    | frame_style = border:none; padding:0;
+                    | list_style = text-align:center;
+                    | 1 = {{{influences}}}
+                   }}
+                }}
+
+| data75   = {{#if:{{{influenced|}}}
+                 | {{Collapsible list
+                    | expand = {{{expand_influenced|}}}
+                    | title = Influenced
+                    | frame_style = border:none; padding:0;
+                    | list_style = text-align:center;
+                    | 1 = {{{influenced}}}
+                   }}
+                }}
+
+| label76  = Awards
+| data76   = {{{awards|}}}
+
+| label77  = Position
+| data77   = {{{synagogueposition|}}}
+| class77  = org
+
+| label78  = Synagogue
+| data78   = {{{synagogue|}}}
+
+| label79  = Position
+| data79   = {{{yeshivaposition|}}}
+
+| label80  = Yeshiva
+| data80   = {{{yeshiva|}}}
+
+| label81  = Position
+| data81   = {{if empty|{{{organizationposition|}}}|{{{organisationposition|}}}|{{{position|}}}}}
+| class81  = label
+
+| label82  = {{#if:{{{organization|}}}|Organization|Organisation}}
+| data82   = {{if empty|{{{organization|}}}|{{{organisation|}}}}}
+
+| label83  = Began
+| data83   = {{{began|}}}
+
+| label84  = Ended
+| data84   = {{{ended|}}}
+
+| label85  = Main&nbsp;work
+| data85   = {{{main_work|}}}
+
+| label86  = Other
+| data86   = {{{other_post|}}}
+
+| label87  = ''[[Yahrtzeit]]''
+| data87   = {{{yahrtzeit|}}}
+
+| label88  = Residence
+| data88   = {{{residence|}}}
+| class88  = label
+
+| label89  = Dynasty
+| data89   = {{{dynasty|}}}
+
+| label90  = [[Semikhah]]
+| data90   = {{{semicha|}}}
+
+| header91 = {{#if:{{{nickname|}}}{{{allegiance|}}}{{{branch|}}}{{{serviceyears|}}}{{{rank|}}}{{{unit|}}}{{{commands|}}}{{{battles|}}}{{{mawards|}}}{{{military_blank1|}}}|Military service}}
+
+| label92  = Nickname{{pluralize from text|{{{nickname|}}}|likely=(s)|plural=s}}
+| data92   = {{{nickname|}}}
+
+| label93  = Allegiance
+| data93   = {{{allegiance|}}}
+
+| label94  = Service/branch
+| data94   = {{{branch|}}}
+
+| label95  = Years&nsbp;of&nsbp;service
+| data95   = {{if empty|{{{serviceyears|}}}|{{{service_years|}}}}}
+
+| label96  = Rank
+| data96   = {{if empty|{{{rank|}}}|{{{Rank|}}}}}
+
+| label97  = Unit
+| data97   = {{{unit|}}}
+
+| label98  = Commands
+| data98   = {{{commands|}}}
+
+| label99  = Battles/wars
+| data99   = {{{battles|}}}
+
+| label100  = {{#if:{{{awards|}}}|Military awards|Awards}}
+| data100   = {{{mawards|}}}
+
+| label101 = {{{military_blank1}}}
+| data101  = {{{military_data1|}}}
+
+| label102 = {{{military_blank2}}}
+| data102  = {{{military_data2|}}}
+
+| label103 = {{{military_blank3}}}
+| data103  = {{{military_data3|}}}
+
+| label104 = {{{military_blank4}}}
+| data104  = {{{military_data4|}}}
+
+| label105 = {{{military_blank5}}}
+| data105  = {{{military_data5|}}}
+
+| data106  = {{{module|}}}
+| data107  = {{{module1|}}}
+| data108  = {{{module2|}}}
+| data109  = {{{module3|}}}
+| data110  = {{{module4|}}}
+| data111  = {{{module5|}}}
+
+| label112 = Website
+| data112  = {{{website|}}}
+
+| belowstyle = text-align:left; border-top:1px #aaa solid;
+
+| below   = {{{footnotes|}}}
+
+}}{{#if:{{{dharma_names|}}}{{{dharma_name|}}}{{{dharma name|}}}{{{monastic_name|}}}{{{monastic name|}}}{{{posthumous_name|}}}{{{posthumous name|}}}{{{pen_name|}}}{{{pen name|}}}|[[Category:Pages using religious biography with multiple nickname parameters]]}}<includeonly>{{#ifeq:{{if empty|{{{child|}}}|{{{embed|}}}}}|yes||{{Wikidata image|1={{{image|}}}|2={{{nocat_wdimage|}}}}}}}</includeonly>{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox religious biography with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox religious biography]] with unknown parameter "_VALUE_"|ignoreblank=y| alias | allegiance | alma_mater | alt | awards | background | battles | began | birth_date | birth_name | birth_place | birthname | branch | burial_date | burial_place | buried | caption | child | children | church | churches | citizenship | commands | consecration | creed | cremation_place | death_cause | death_date | death_place | denomination | dharma name | dharma_name | dharma_names | disciple_of | disciples | dynasty | education | embed | ended | era | expand_disciples | expand_influenced | expand_influences | expand_students | father | flourished | footnotes | founder | guru | home_town | honorific prefix | honorific suffix | honorific_prefix | honorific_suffix | honorific-prefix | honorific-suffix | honors | honours | ideas | image | image_size | image_upright | influenced | influences | initiated | initiated_label | initiation | initiation_date | initiation_date2 | initiation_name | initiation_name2 | initiation_place | initiation_place2 | initiation_rank | initiation_rank2 | initiator | initiator2 | institute | jurisprudence | known_for | lineage | literary_works | location | Maddhab | Madh'hab | main interests | main_interests | main_work | mawards | military_blank1 | military_blank2 | military_blank3 | military_blank4 | military_blank5 | military_data1 | military_data2 | military_data3 | military_data4 | military_data5 | misc | module | module0 | module1 | module2 | module3 | module4 | module5 | monastic name | monastic_name | mother | movement | name | nationality | native name | native name lang | native_name | native_name_lang | native-name | native-name-lang | nickname | nocat_wdimage | notable ideas | notable works | notable_ideas | notable_works | occupation | office1 | office2 | office3 | office4 | official_name | order | ordination | organisation | organisationposition | organization | organizationposition | other_name | other_names | other_post | parents | partner | party | pen name | pen_name | Period | period | philosophy | political party | political_party | post | post-nominals | posthumous name | posthumous_name | pre-nominals | Predecessor | predecessor | predecessor1 | predecessor2 | predecessor3 | predecessor4 | present post | present_post | previous post | previous_post | profession | pronunciation | rank | Rank | Reason | reason | region | reincarnation of | reincarnation_of | relations | relatives | religion | residence | resting_place | resting_place_coordinates | school | school_tradition | sect | semicha | serviceyears | service_years | signature | signature alt | signature_alt | signature_size | spouse | students | subsect | Successor | successor | successor1 | successor2 | successor3 | successor4 | Sufi_order | synagogue | synagogueposition | tariqa | teacher | teachers | temple | term_end1 | term_end2 | term_end3 | term_end4 | term_start1 | term_start2 | term_start3 | term_start4 | term1 | term2 | term3 | term4 | title | tomb | unit | website | works | yahrtzeit | yeshiva | yeshivaposition | position}}{{#if:{{{religion|}}}||{{main other|[[Category:Pages using infobox religious biography without religion parameter]]}} }}{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox religious biography]]
+| cat = {{main other|Category:Pages using infobox religious biography with conflicting parameters}}
+| child; embed 
+| honorific prefix; honorific_prefix; honorific-prefix; pre-nominals 
+| honorific suffix; honorific_suffix; honorific-suffix; post-nominals 
+| native_name_lang; native name lang 
+| native-name; native_name; native name 
+| birth_name; birthname 
+| buried; tomb; burial_place 
+| era; dynasty 
+| political_party; political party; party 
+| main_interests; main interests 
+| ideas; notable_ideas; notable ideas 
+| works; notable_works; notable works 
+| education; alma_mater 
+| other_names; other_name; alias 
+| relations; relatives 
+| honors; honours 
+| signature alt; signature_alt 
+| church; churches 
+| Maddhab; Madh'hab; jurisprudence 
+| school_tradition; creed 
+| dharma_names; dharma_name 
+| guru; teacher 
+| present_post; present post 
+| period; Period 
+| predecessor; Predecessor 
+| successor; Successor 
+| reason; Reason 
+| previous_post; previous post 
+| reincarnation_of; reincarnation of 
+| organizationposition; organisationposition 
+| organization; organisation 
+| rank; Rank 
+}}{{#invoke:Check for deprecated parameters|check
+| _category = {{main other|[[Category:Pages using infobox religious biography with deprecated parameters|_VALUE_]]}}
+| _remove = nationality
+| honorific prefix = honorific_prefix
+| honorific-prefix = honorific_prefix
+| pre-nominals = honorific_prefix
+| honorific suffix = honorific_suffix
+| honorific-suffix = honorific_suffix
+| post-nominals = honorific_suffix
+| birthname = birth_name
+| native name lang = native_name_lang
+| native name = native_name
+| native-name = native_name
+| buried = burial_place
+| tomb = burial_place
+| party = political_party
+| political party = political_party
+| main interests = main_interests
+| ideas = notable_ideas
+| notable ideas = notable_ideas
+| works = notable_works
+| notable works = notable_works
+| alma_mater = education
+| other_name = other_names
+| alias = other_names
+| signature alt = signature_alt 
+| school_tradition = creed 
+| dharma_names = dharma_name 
+| guru = teacher 
+| teachers = teacher
+| present post = present_post
+| Period = period
+| Predecessor = predecessor 
+| Successor = successor 
+| Reason = reason 
+| previous post = previous_post
+| reincarnation of = reincarnation_of
+| Rank = rank
+| churches = church
+| Maddhab = jurisprudence
+| Madh'hab = jurisprudence
+| organizationposition = position
+| organisationposition = position
+| yeshivaposition = position
+| synagogueposition = position
+| monastic name = monastic_name
+| serviceyears = service_years
+| Sufi_order = tariqa
+}}<noinclude>
+{{Documentation}}
+</noinclude>

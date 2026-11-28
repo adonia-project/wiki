@@ -1,22 +1,21 @@
-{{Main other|{{Infobox television/Short description|released={{{released|}}}|first_aired={{{first_aired|}}}|country={{{country|}}}}}}}
+{{Main other|{{Infobox television/Short description|released={{{released|}}}|first_aired={{{first_aired|}}}|country={{#invoke:String2 |split |txt={{#invoke:Unstrip|killMarkers|{{#invoke:Delink|delink|{{{country|}}}}}}} |sep=[<{;] |plain=false}}}}}}
 {{Infobox
+| templatestyles = Infobox television/styles.css
 | italic title = {{{italic_title|<noinclude>no</noinclude>}}}
 
-| bodyclass    = vevent
+| bodyclass    = ib-tv vevent
 
-| abovestyle   = background-color: #CCCCFF; padding: 0.25em 1em; font-size: 125%;
 | aboveclass   = summary
 | above        = {{#invoke:Infobox television|above_title}}
 
 | headerclass  = summary
-| headerstyle  = background-color: #CCCCFF; padding: 0.25em 1em;
 | autoheaders  = y
 
-| image        = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|sizedefault=frameless|upright={{{image_upright|1}}}|alt={{{image_alt|{{{alt|}}}}}}|title={{{image_alt|{{{alt|}}}}}}}}
+| image        = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|upright={{If empty|{{{image_upright|}}}|1}}|alt={{If empty|{{{image_alt|}}}|{{{alt|}}}}}|title={{If empty|{{{image_alt|}}}|{{{alt|}}}}}|class={{{image_class|}}}}}
 | caption      = {{{caption|}}}
 
+| class1       = ib-tv-aka
 | label1       = Also known as
-| label1style  = font-style: italic;
 | data1        = {{{alt_name|}}}
 
 | class2       = description
@@ -35,131 +34,193 @@
 | label6       = Developed by
 | data6        = {{{developer|}}}
 
-| label7       = Written by
-| data7        = {{{writer|}}}
+| label7       = Showrunner{{Pluralize from text|{{{showrunner|}}}|plural=s}}
+| data7        = {{{showrunner|}}}
 
-| label8       = {{#if: {{{teleplay|}}} | Teleplay | Screenplay}} by
-| data8        = {{{screenplay|{{{teleplay|}}}}}}
+| label8       = Written by
+| data8        = {{{writer|}}}
 
-| label9       = Story by
-| data9        = {{{story|}}}
+| label9       = {{#if: {{{teleplay|}}} | Teleplay | Screenplay }} by
+| data9        = {{If empty |{{{screenplay|}}} |{{{teleplay|}}} }}
 
-| label10      = Directed by
-| class10      = attendee
-| data10       = {{{director|}}}
+| label10       = Story by
+| data10        = {{{story|}}}
 
-| label11      = Creative director{{Pluralize from text|{{{creative_director|}}}|plural=s}}
+| label11      = Directed by
 | class11      = attendee
-| data11       = {{{creative_director|}}}
+| data11       = {{{director|}}}
 
-| label12      = Presented by
+| label12      = Creative director{{Pluralize from text|{{{creative_director|}}}|plural=s}}
 | class12      = attendee
-| data12       = {{If empty |{{{presenter|}}} |{{{host|}}} }}
+| data12       = {{{creative_director|}}}
 
-| label13      = Starring
+| label13      = Presented by
 | class13      = attendee
-| data13       = {{{starring|}}}
+| data13       = {{If empty |{{{presenter|}}} |{{{host|}}} }}
 
-| label14      = Judges
+| label14      = Starring
 | class14      = attendee
-| data14       = {{{judges|}}}
+| data14       = {{{starring|}}}
 
-| label15      = Voices of
+| label15      = Judges
 | class15      = attendee
-| data15       = {{{voices|}}}
+| data15       = {{{judges|}}}
 
-| label16      = Narrated by
+| label16      = Voices of
 | class16      = attendee
-| data16       = {{{narrator|{{{narrated|}}}}}}
+| data16       = {{{voices|}}}
 
-| label17      = {{#if: {{{music|}}} | Music by | Theme music composer }}
-| data17       = {{If empty |{{{theme_music_composer|}}} |{{{music|}}} }}
+| label17      =  {{#if: {{{announcer|}}} | Announcer  | Narrated by }}
+| class17      = attendee
+| data17       = {{If empty |{{{narrator|}}} |{{{announcer|}}} }}
 
-| label18      = Opening theme
-| data18       = {{If empty |{{{open_theme|}}} |{{{opentheme|}}} }}
+| label18      = {{#if: {{{music|}}} | Music by | Theme music composer }}
+| data18       = {{If empty |{{{theme_music_composer|}}} |{{{music|}}} }}
 
-| label19      = Ending theme
-| data19       = {{If empty |{{{end_theme|}}} |{{{endtheme|}}} }}
+| label19      = Opening theme
+| data19       = {{{open_theme|}}}
 
-| label20      = Composer{{Pluralize from text|{{{composer|}}}|plural=s}}
-| data20       = {{{composer|}}}
+| label20      = Ending theme
+| data20       = {{{end_theme|}}}
 
-| label21      = Country of origin
-| data21       = {{{country|}}}
+| label21      = Composer{{Pluralize from text|{{{composer|}}}|plural=s}}
+| data21       = {{{composer|}}}
 
-| label22      = Original language{{Pluralize from text|{{{language|}}}|plural=s}}
-| data22       = {{{language|}}}
+| label22      = {{Pluralize from text|{{{country|}}}|singular=Country|plural=Countries}} of origin
+| data22       = {{{country|}}}
 
-| label23      = {{Abbr|No.|Number}} of {{#if: {{{num_seasons|}}} | seasons | series }}
-| data23       = {{If empty |{{{num_seasons|}}} |{{{num_series|}}} }}
+| label23      = Original language{{Pluralize from text|{{{language|}}}|plural=s}}
+| data23       = {{{language|}}}
 
-| label24      = {{#ifeq: {{PAGENAME}} | Doctor Who | {{Abbr|No.|Number}} of series }}
-| data24       = {{#ifeq: {{PAGENAME}} | Doctor Who | {{{num_series|}}} }}
+| label24      = {{Abbr|No.|Number}} of {{#if: {{{num_seasons|}}} | seasons | series }}
+| data24       = {{If empty |{{{num_seasons|}}} |{{{num_series|}}} }}
 
-| label25      = {{Abbr|No.|Number}} of {{#if: {{{num_specials|}}} | specials | episodes }}
-| data25       = {{If empty |{{{num_specials|}}} |{{{num_episodes|}}} }} {{#if: {{{list_episodes|}}} | {{Nowrap|([[{{{list_episodes}}}|list of episodes]])}} }} {{#ifeq:{{{list_episodes|}}} | #Episodes | {{Preview warning|1=Page using [[Template:Infobox television]] with "list_episodes" parameter using self-link. See [[Template:Infobox television#Usage|Infobox instructions]] and [[MOS:INFOBOXPURPOSE]].}} |}}
+| label25      = {{#ifeq: {{PAGENAME}} | Doctor Who | {{Abbr|No.|Number}} of series }}
+| data25       = {{#ifeq: {{PAGENAME}} | Doctor Who | {{{num_series|}}} }}
 
-| header26     = Production
+| label26      = {{Abbr|No.|Number}} of {{#if: {{{num_specials|}}} | specials | episodes }}
+| data26       = {{If empty |{{{num_specials|}}} |{{{num_episodes|}}} }} {{#if: {{{list_episodes|}}} | {{Nowrap|([[{{{list_episodes}}}|list of episodes]])}} }} {{#ifeq:{{{list_episodes|}}} | #Episodes | {{Preview warning|1=Page using [[Template:Infobox television]] with "list_episodes" parameter using self-link. See [[Template:Infobox television#Usage|Infobox instructions]] and [[MOS:INFOBOXPURPOSE]].}} |}}
 
-| label27      = Executive producer{{Pluralize from text|{{{executive_producer|}}}|plural=s}}
-| data27       = {{{executive_producer|}}}
+| header27     = Production
 
-| label28      = Producer{{Pluralize from text|{{{producer|}}}|plural=s}}
-| data28       = {{{producer|}}}
+| label28      = Executive producer{{Pluralize from text|{{{executive_producer|}}}|plural=s}}
+| data28       = {{{executive_producer|}}}
 
-| label29      = News editor{{Pluralize from text|{{{news_editor|}}}|plural=s}}
-| data29       = {{{news_editor|}}}
+| label29      = Producer{{Pluralize from text|{{{producer|}}}|plural=s}}
+| data29       = {{{producer|}}}
 
-| label30      = Production location{{Pluralize from text|{{{location|}}}|plural=s}}
-| data30       = {{{location|}}}
+| label30      = News editor{{Pluralize from text|{{{news_editor|}}}|plural=s}}
+| data30       = {{{news_editor|}}}
 
-| label31      = Cinematography
-| data31       = {{{cinematography|}}}
+| label31      = Production location{{Pluralize from text|{{{location|}}}|plural=s}}
+| data31       = {{{location|}}}
 
-| label32      = Animator{{Pluralize from text|{{{animator|}}}|plural=s}}
-| data32       = {{{animator|}}}
+| label32      = Cinematography
+| data32       = {{{cinematography|}}}
 
-| label33      = Editor{{Pluralize from text|{{{editor|}}}|plural=s}}
-| data33       = {{{editor|}}}
+| label33      = Animator{{Pluralize from text|{{{animator|}}}|plural=s}}
+| data33       = {{{animator|}}}
 
-| label34      = Camera setup
-| data34       = {{{camera|}}}
+| label34      = Editor{{Pluralize from text|{{{editor|}}}|plural=s}}
+| data34       = {{{editor|}}}
 
-| label35      = Running time
-| data35       = {{{runtime|}}}
+| label35      = Camera setup
+| data35       = {{{camera|}}}
 
-| label36      = Production {{Pluralize from text|{{If empty |{{{company|}}} |{{{studio|}}} }}|singular=company|plural=companies}}
-| data36       = {{If empty |{{{company|}}} |{{{studio|}}} }}
+| label36      = Running time
+| data36       = {{{runtime|}}}
+
+| label37      = Production {{Pluralize from text|{{If empty |{{{company|}}} |{{{studio|}}} }}|singular=company|plural=companies}}
+| data37       = {{If empty |{{{company|}}} |{{{studio|}}} }}
 
 | label38      = Budget
 | data38       = {{{budget|}}}
 
-| header39     = Release
+| header40     = Original release
 
-| label40      = Original network
-| data40       = {{If empty |{{{network|}}} |{{{channel|}}} }}
+| label41      = Network
+| data41       = {{If empty |{{{network|}}} |{{{channel|}}} }}
 
-| label41      = Picture format
-| data41       = {{{picture_format|}}}
+| label42      = Release
+| data42       = {{#invoke:Infobox/dates|dates|{{If empty |{{{first_aired|}}} |{{{released|}}} }}|{{{last_aired|}}}}}
 
-| label42      = Audio format
-| data42       = {{{audio_format|}}}
+| rowclass43   = ib-tv-network-release
+| label43      = Network
+| data43       = {{If empty |{{{network2|}}} |{{{channel2|}}} }}
 
-| label44      = Original release
-| data44       = {{#invoke:Infobox/dates|dates|{{If empty |{{{first_aired|}}} |{{{released|}}} }}|{{{last_aired|}}}}}
+| label44      = Release
+| data44       = {{#invoke:Infobox/dates|dates|{{If empty |{{{first_aired2|}}} |{{{released2|}}} }}|{{{last_aired2|}}}}}
 
-| header45     = Related
+| rowclass45   = ib-tv-network-release
+| label45      = Network
+| data45       = {{If empty |{{{network3|}}} |{{{channel3|}}} }}
 
-| data46       = {{{related|}}}
+| label46      = Release
+| data46       = {{#invoke:Infobox/dates|dates|{{If empty |{{{first_aired3|}}} |{{{released3|}}} }}|{{{last_aired3|}}}}}
+
+| rowclass47   = ib-tv-network-release
+| label47      = Network
+| data47       = {{If empty |{{{network4|}}} |{{{channel4|}}} }}
+
+| label48      = Release
+| data48       = {{#invoke:Infobox/dates|dates|{{If empty |{{{first_aired4|}}} |{{{released4|}}} }}|{{{last_aired4|}}}}}
+
+| rowclass49   = ib-tv-network-release
+| label49      = Network
+| data49       = {{If empty |{{{network5|}}} |{{{channel5|}}} }}
+
+| label50      = Release
+| data50       = {{#invoke:Infobox/dates|dates|{{If empty |{{{first_aired5|}}} |{{{released5|}}} }}|{{{last_aired5|}}}}}
+
+| rowclass51   = ib-tv-network-release
+| label51      = Network
+| data51       = {{If empty |{{{network6|}}} |{{{channel6|}}} }}
+
+| label52      = Release
+| data52       = {{#invoke:Infobox/dates|dates|{{If empty |{{{first_aired6|}}} |{{{released6|}}} }}|{{{last_aired6|}}}}}
+
+| rowclass53   = ib-tv-network-release
+| label53      = Network
+| data53       = {{If empty |{{{network7|}}} |{{{channel7|}}} }}
+
+| label54      = Release
+| data54       = {{#invoke:Infobox/dates|dates|{{If empty |{{{first_aired7|}}} |{{{released7|}}} }}|{{{last_aired7|}}}}}
+
+| rowclass55   = ib-tv-network-release
+| label55      = Network
+| data55       = {{If empty |{{{network8|}}} |{{{channel8|}}} }}
+
+| label56      = Release
+| data56       = {{#invoke:Infobox/dates|dates|{{If empty |{{{first_aired8|}}} |{{{released8|}}} }}|{{{last_aired8|}}}}}
+
+| header60     = Related
+
+| data61       = {{{related|}}}
 
 | below        = {{If preview|[[Template:Infobox television#Usage|Infobox instructions (only shown in preview)]]}}
 
 }}<!-- Tracking categories
--->{{#invoke:Check for unknown parameters|check|unknown={{Main other|[[Category:Pages using infobox television with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox television]] with unknown parameter "_VALUE_". See [[Template:Infobox television#Usage|Infobox instructions]].|showblankpositional=1| alt | alt_name | animator | audio_format | based_on | budget | camera | caption | channel | cinematography | company | composer | country | creative_director | creator | developer | director | editor | end_theme | endtheme | executive_producer | first_aired | genre | host | image | image_alt | image_size | image_upright | inspired_by | italic_title | judges | language | last_aired | list_episodes | location | music | name | narrated | narrator | native_name | network | news_editor | num_episodes | num_seasons | num_series | num_specials | open_theme| opentheme | picture_format | presenter | producer | related | released | runtime | screenplay | starring | story | studio | teleplay | theme_music_composer | voices | writer }}<!--
--->{{Main other|{{#if: {{{host|}}} | [[Category:Pages using infobox television with alias parameters|H]] }}}}<!--
--->{{Main other|{{#if: {{{studio|}}} | [[Category:Pages using infobox television with alias parameters|S]] }}}}<!--
+-->{{#invoke:Check for unknown parameters|check|unknown={{Main other|[[Category:Pages using infobox television with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox television]] with unknown parameter "_VALUE_". See [[Template:Infobox television#Usage|Infobox instructions]].|showblankpositional=1| alt | alt_name | animator | announcer | based_on | budget | camera | caption | channel | cinematography | company | composer | country | creative_director | creator | developer | director | editor | end_theme | executive_producer | first_aired | genre | host | image | image_alt | image_class | image_size | image_upright | inspired_by | italic_title | judges | language | last_aired | list_episodes | location | music | name | narrator | native_name | network | news_editor | num_episodes | num_seasons | num_series | num_specials | open_theme | presenter | producer | related | released | runtime | screenplay | showrunner | starring | story | studio | teleplay | theme_music_composer | voices | writer
+| regexp1 = channel[2-8]
+| regexp2 = first_aired[2-8]
+| regexp3 = last_aired[2-8]
+| regexp4 = network[2-8]
+| regexp5 = released[2-8]
+}}<!--
+-->{{Main other|{{#ifeq:{{{list_episodes|}}} | #Episodes | [[Category:Pages using infobox television with list_episodes parameter using self-link]] }}}}<!--
 -->{{Main other|{{#invoke:Infobox television|validate_values}}}}<!--
 -->{{Main other|{{#invoke:Infobox television disambiguation check|main|{{PAGENAME}}}}}}<!--
+-->{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox television]]
+| based_on; inspired_by 
+| screenplay; teleplay 
+| presenter; host 
+| narrator; announcer 
+| theme_music_composer; music 
+| num_seasons; num_series 
+| num_specials; num_episodes 
+| company; studio 
+}}<!--
 --><noinclude>
 {{Documentation}}
 </noinclude>

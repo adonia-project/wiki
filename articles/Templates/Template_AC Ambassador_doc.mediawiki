@@ -1,0 +1,19 @@
+{{Documentation subpage}}
+<!-- Place categories in the includeonly block below. -->
+
+== Usage ==
+<code><nowiki>{{AC Ambassador|COUNTRY}}</nowiki></code> returns the current [[Ambassador to the Adonian Community]] of the given member state as a wikilink. For example, <code><nowiki>{{AC Ambassador|Balisca}}</nowiki></code> &rarr; {{AC Ambassador|Balisca}}. If no ambassador is currently set for the country, the template returns ''Vacant'': <code><nowiki>{{AC Ambassador|Okaiken}}</nowiki></code> &rarr; {{AC Ambassador|Okaiken}}.
+
+<code><nowiki>{{AC Ambassador|COUNTRY|since}}</nowiki></code> returns the date the ambassador was accredited, for example <code><nowiki>{{AC Ambassador|Burawa|since}}</nowiki></code> &rarr; {{AC Ambassador|Burawa|since}}.
+
+== Adding or updating an ambassador ==
+Edit [[Module:AC Ambassador/data]] and add or change one entry:
+
+:<code><nowiki>["Country"] = { name = "Ambassador Name", since = "1 January 2026" },</nowiki></code>
+
+Every article that transcludes this template, and the table produced by {{tl|Ambassadors of the Adonian Community}}, update automatically. To mark a seat vacant again, set <code>name = ""</code> or remove the country's entry.
+
+== See also ==
+* {{tl|Ambassadors of the Adonian Community}} &mdash; renders the full table of current ambassadors from the same data.
+
+<includeonly>[[Category:Adonian Community templates]]</includeonly>

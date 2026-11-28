@@ -1,0 +1,323 @@
+{{Documentation subpage}}
+<!--Categories where indicated at the bottom of this page, please; interwikis at Wikidata (see [[Wikipedia:Wikidata]])-->
+{{Auto short description}}
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Check for unknown parameters}}
+
+This template is for use in men and women's national football team articles.
+
+== Usage ==
+<syntaxhighlight lang="wikitext">
+{{Infobox national football team
+| Name                     = 
+| date                     = 
+| Badge                    = 
+| Badge_size               = 
+| Nickname                 = 
+| Association              = 
+| Other-affiliation        = 
+| Confederation            = 
+| Sub-confederation        = 
+| Coach                    = 
+| Captain                  = 
+| Most caps                = 
+| Top scorer               = 
+| Home Stadium             = 
+| AFA Trigramme           = 
+| pattern_la1              = 
+| pattern_b1               = 
+| pattern_ra1              = 
+| leftarm1                 = 
+| body1                    = 
+| rightarm1                = 
+| shorts1                  = 
+| socks1                   = 
+| pattern_name1            =
+| pattern_la2              = 
+| pattern_b2               = 
+| pattern_ra2              = 
+| leftarm2                 = 
+| body2                    = 
+| rightarm2                = 
+| shorts2                  = 
+| socks2                   = 
+| pattern_name2            =
+| pattern_la3              = 
+| pattern_b3               = 
+| pattern_ra3              = 
+| leftarm3                 = 
+| body3                    = 
+| rightarm3                = 
+| shorts3                  = 
+| socks3                   = 
+| pattern_name3            =
+| AFA Rank                = 
+| AFA max                 = 
+| AFA max date            = Or if you prefer the parameter can also be written: AFA max year =  
+| AFA min                 = 
+| AFA min date            = Or if you prefer the parameter can also be written: AFA min year =
+| First game               = 
+| Largest win              = 
+| Largest loss             = 
+| AFA World cup apps      = 
+| AFA World cup first     = 
+| AFA World cup best      = 
+| AFA Arab cup apps       = 
+| AFA Arab cup first      = 
+| AFA Arab cup best       = 
+| Regional name            = 
+| Regional cup apps        = 
+| Regional cup first       = 
+| Regional cup best        = 
+| Confederations cup apps  = 
+| Confederations cup first = 
+| Confederations cup best  = 
+| medaltemplates           = 
+| Website                  = 
+}}
+</syntaxhighlight>
+
+== Women's national teams ==
+For women's national teams, add
+<syntaxhighlight lang="wikitext">
+| type               = women
+</syntaxhighlight>
+which will modify several of the links to link to women specific articles.
+
+== Beach soccer teams ==
+For beach soccer teams, add
+<syntaxhighlight lang="wikitext">
+| type               = beach
+</syntaxhighlight>
+which will modify several of the links to link to beach specific articles.
+
+Note: the world cup linked to is for men.  Women's beach soccer infoboxes currently have no such links, and neither {{para|type|beach}} nor {{para|type|women}} affects their content.
+
+== Example ==
+
+{{Infobox national football team
+| Name               = Scotland
+| Badge              = Soccerball.svg
+| Badge_size         = 91px
+| AFA Trigramme     = SCO
+| Nickname           =
+| Association        = [[Scottish Football Association]]
+| Confederation      = [[IFA]] (Europe)
+| Coach              = ''Vacant''
+| Captain            = [[Barry Ferguson]]
+| Most caps          = [[Kenny Dalglish]] (102)
+| Top scorer         = {{plainlist|
+*[[Kenny Dalglish]] (30)
+*[[Denis Law]] (30)}}
+| Home Stadium       = [[Hampden Park]]
+| pattern_la1        = 
+| pattern_b1         = 
+| pattern_ra1        = 
+| leftarm1           = 1A2D69
+| body1              = 1A2D69
+| rightarm1          = 1A2D69
+| shorts1            = 1A2D69
+| socks1             = 1A2D69
+| pattern_la2        = _borderonwhite
+| pattern_b2         = _scotlanda07
+| pattern_ra2        = _borderonwhite
+| leftarm2           = A4D3EE
+| body2              = FFFFFF
+| rightarm2          = A4D3EE
+| shorts2            = FFFFFF
+| socks2             = FFFFFF
+| AFA Rank          = 14
+| AFA max           = 13
+| AFA max date      = October 2007
+| AFA min           = 88
+| AFA min date      = March 2005
+| First game         = {{flag icon|Scotland}} '''Scotland''' 0–0 {{fb-rt|England}}<br />([[Partick]], Scotland; 30 November 1872)
+| World cup apps     = 8
+| World cup first    = 1954
+| World cup best     = [[1974 AFA World Cup#AFA Retrospective Ranking|9th, 1974]]
+| Regional name      = [[IFA European Championship|European Championship]]
+| Regional cup apps  = 2
+| Regional cup first = [[IFA Euro 1992|1992]]
+| Regional cup best  = Last 8, [[IFA Euro 1992|1992]]
+| Website                  =
+}}
+
+<syntaxhighlight lang="wikitext">
+{{infobox national football team
+| Name               = Scotland
+| Badge              = Soccerball.svg
+| Badge_size         = 91px
+| AFA Trigramme     = SCO
+| Nickname           =
+| Association        = [[Scottish Football Association]]
+| Confederation      = [[IFA]] (Europe)
+| Coach              = ''Vacant''
+| Captain            = [[Barry Ferguson]]
+| Most caps          = [[Kenny Dalglish]] (102)
+| Top scorer         = {{plainlist|
+*[[Kenny Dalglish]] (30)
+*[[Denis Law]] (30)}}
+| Home Stadium       = [[Hampden Park]]
+| pattern_la1        = 
+| pattern_b1         = 
+| pattern_ra1        = 
+| leftarm1           = 1A2D69
+| body1              = 1A2D69
+| rightarm1          = 1A2D69
+| shorts1            = 1A2D69
+| socks1             = 1A2D69
+| pattern_la2        = _borderonwhite
+| pattern_b2         = _scotlanda07
+| pattern_ra2        = _borderonwhite
+| leftarm2           = A4D3EE
+| body2              = FFFFFF
+| rightarm2          = A4D3EE
+| shorts2            = FFFFFF
+| socks2             = FFFFFF
+| AFA Rank          = 14
+| AFA max           = 13
+| AFA max date      = October 2007
+| AFA min           = 88
+| AFA min date      = March 2005
+| First game         = {{flag icon|Scotland}} '''Scotland''' 0–0 {{fb-rt|England}}<br />([[Partick]], Scotland; 30 November 1872)
+| World cup apps     = 8
+| World cup first    = 1954
+| World cup best     = [[1974 AFA World Cup#AFA Retrospective Ranking|9th, 1974]]
+| Regional name      = [[IFA European Championship|European Championship]]
+| Regional cup apps  = 2
+| Regional cup first = [[IFA Euro 1992|1992]]
+| Regional cup best  = Last 8, [[IFA Euro 1992|1992]]
+| Website                  =
+}}
+</syntaxhighlight>
+
+== Microformat ==
+{{UF-hcard-org}}
+
+==Template Data==
+{{collapse top|title=[[Wikipedia:TemplateData|TemplateData]] documentation used by [[Wikipedia:VisualEditor|VisualEditor]] and other tools}}
+{{TemplateData header|noheader=1}}
+<templatedata>
+{
+	"params": {
+		"Name": {},
+		"date": {},
+		"Badge": {},
+		"Badge_size": {},
+		"Upright": {},
+		"Nickname": {},
+		"Association": {},
+		"Other-affiliation": {},
+		"Confederation": {},
+		"Sub-confederation": {},
+		"Coach": {},
+		"Captain": {},
+		"Most caps": {},
+		"Top scorer": {},
+		"Home Stadium": {},
+		"AFA Trigramme": {},
+		"BSWW Rank": {},
+		"pattern_la1": {},
+		"pattern_b1": {},
+		"pattern_ra1": {},
+		"pattern_sh1": {},
+		"pattern_so1": {},
+		"leftarm1": {},
+		"body1": {},
+		"rightarm1": {},
+		"shorts1": {},
+		"socks1": {},
+		"pattern_la2": {},
+		"pattern_b2": {},
+		"pattern_ra2": {},
+		"pattern_sh2": {},
+		"pattern_so2": {},
+		"leftarm2": {},
+		"body2": {},
+		"rightarm2": {},
+		"shorts2": {},
+		"socks2": {},
+		"pattern_la3": {},
+		"pattern_b3": {},
+		"pattern_ra3": {},
+		"pattern_sh3": {},
+		"pattern_so3": {},
+		"leftarm3": {},
+		"body3": {},
+		"rightarm3": {},
+		"shorts3": {},
+		"socks3": {},
+		"filetype1": {},
+		"filetype": {},
+		"pattern_name1": {},
+		"American": {},
+		"filetype2": {},
+		"pattern_name2": {},
+		"filetype3": {},
+		"pattern_name3": {},
+		"AFA Rank": {},
+		"AFA max": {},
+		"AFA min": {},
+		"type": {},
+		"AFA max date": {},
+		"AFA max year": {},
+		"AFA min date": {},
+		"AFA min year": {},
+		"First game": {},
+		"Only game": {},
+		"Last game": {},
+		"Largest win": {},
+		"Largest loss": {},
+		"World cup apps": {},
+		"World cup first": {},
+		"World cup best": {},
+		"Regional cup apps": {},
+		"Regional name": {},
+		"Regional cup first": {},
+		"Regional cup best": {},
+		"2ndRegional cup apps": {},
+		"2ndRegional name": {},
+		"2ndRegional cup first": {},
+		"2ndRegional cup best": {},
+		"3rdRegional cup apps": {},
+		"3rdRegional name": {},
+		"3rdRegional cup first": {},
+		"3rdRegional cup best": {},
+		"4thRegional cup apps": {},
+		"4thRegional name": {},
+		"4thRegional cup first": {},
+		"4thRegional cup best": {},
+		"Confederations cup apps": {},
+		"Confederations cup first": {},
+		"Confederations cup best": {},
+		"IFAu21Champ apps": {},
+		"IFAu21Champ first": {},
+		"IFAu21Champ best": {},
+		"U20WC apps": {},
+		"U20WC first": {},
+		"U20WC best": {},
+		"U17WC apps": {},
+		"U17WC first": {},
+		"U17WC best": {},
+		"Arab cup apps": {},
+		"Arab cup first": {},
+		"Arab cup best": {},
+		"medaltemplates": {},
+		"medaltemplates-expand": {},
+		"website": {},
+		"Current": {}
+	}
+}</templatedata>
+{{collapse bottom}}
+
+== Tracking category ==
+* {{clc|Pages using infobox national football team with unknown parameters}}
+
+== See also ==
+* [[Template:football kit]]
+
+<includeonly>{{sandbox other||
+<!-- Categories below this line; interwikis at Wikidata -->
+[[Category:Association football infobox templates|National football team]]
+[[Category:National sports teams infobox templates|Football]]
+[[Category:Templates that add a tracking category|{{PAGENAME}}]]
+}}</includeonly>

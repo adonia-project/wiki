@@ -1,0 +1,19 @@
+{{#ifeq:{{{record}}}|y
+ |{{{1<noinclude>|0</noinclude>}}}–{{{2<noinclude>|0</noinclude>}}}{{#if:{{{3|}}}|–{{{3}}}}} (
+}}{{#ifexpr:{{#invoke:String|replace|{{{1<noinclude>|0</noinclude>}}}|,|}}+{{#invoke:String|replace|{{{2<noinclude>|0</noinclude>}}}|,|}}+{{if empty|{{#invoke:String|replace|{{{3|}}}|,|}}|0}} = 0
+|–
+|{{#ifexpr:{{#invoke:String|replace|{{{1<noinclude>|0</noinclude>}}}|,}} > 0 and {{#invoke:String|replace|{{{2<noinclude>|0</noinclude>}}}|,|}} = 0 {{#if:{{{3|}}}|and {{#invoke:String|replace|{{{3}}}|,|}} = 0}}
+  |1.000
+  |{{#ifeq:{{{leading_zero|}}}|y|0}}.{{padleft:{{#expr:{{#invoke:String|replace|({{{1<noinclude>|0</noinclude>}}}|,|}}{{#if:{{{3|}}}
+   |{{#ifeq:{{{ignore_ties}}}|y
+    |
+    |+{{#invoke:String|replace|({{{3}}}|,|}}/2)
+   }}
+  }})/{{#invoke:String|replace|({{{1<noinclude>|0</noinclude>}}}|,|}}+{{#invoke:String|replace|{{{2<noinclude>|0</noinclude>}}}|,|}}{{#if:{{{3|}}}|+{{#invoke:String|replace|{{{3}}}|,|}}}})*1000 round 0}}
+   |3
+   |0}}
+  }}
+ }}{{#ifeq:{{{record}}}|y|)
+}}<noinclude>
+{{Documentation}}
+</noinclude>

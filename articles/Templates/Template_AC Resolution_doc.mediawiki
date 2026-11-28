@@ -1,0 +1,111 @@
+<noinclude>{{Documentation subpage}}</noinclude>
+This template produces the standard infobox for articles on [[Adonian Community]] resolutions. It is used on all resolution articles in place of the general-purpose {{tl|Infobox legislation}}, and hardcodes the enacting body as the [[Adonian Assembly]].
+
+== Usage ==
+Copy and paste the following blank code into the top of an article and fill in the relevant details.
+
+<pre>
+{{AC Resolution
+| name = 
+| long_title = 
+| date_enacted = 
+| date_label = 
+| passed = 
+| passed_for = 
+| passed_against = 
+| passed_abstention = 
+| sponsors = 
+| status = 
+| previous = 
+| next = 
+}}
+</pre>
+
+== Parameters ==
+
+{| class="wikitable"
+! Parameter !! Description
+|-
+| <code>name</code> || Title displayed at the top of the infobox. Defaults to the page name if omitted.
+|-
+| <code>long_title</code> || The full official title of the resolution, displayed in a collapsible section beneath the "Long title" label.
+|-
+| <code>date_label</code> || Label for the date row. Defaults to <code>Adopted</code>. Use <code>Rejected</code> or <code>Failed</code> for resolutions that did not pass.
+|-
+| <code>date_enacted</code> || The date the resolution was adopted or voted on.
+|-
+| <code>passed</code> || The full voting result, e.g. <code>154–21 (18 abstentions, 193 member states)</code>.
+|-
+| <code>passed_for</code> || Number of votes in favour, shown in the voting summary.
+|-
+| <code>passed_against</code> || Number of votes against, shown in the voting summary.
+|-
+| <code>passed_abstention</code> || Number of abstentions, shown in the voting summary. Omit if there were none.
+|-
+| <code>sponsors</code> || '''Required.''' The member states that sponsored the resolution, formatted with {{tl|ubl}} and flagicons: <code><nowiki>{{ubl|{{flagicon|Balisca}} [[Balisca]]|{{flagicon|Zong}} [[Zong]]}}</nowiki></code>. If omitted, the infobox displays "None listed" and adds the page to [[:Category:AC resolutions without sponsor nations]].
+|-
+| <code>status</code> || Current status of the resolution, displayed in the final row of the infobox. See the list of recognized values below.
+|-
+| <code>previous</code> || Wikilink to the preceding resolution, e.g. <code><nowiki>[[Adonian Community Resolution 4933|4933]]</nowiki></code>.
+|-
+| <code>next</code> || Wikilink to the following resolution, e.g. <code><nowiki>[[Adonian Community Resolution 4935|4935]]</nowiki></code>.
+|}
+
+The template has a fixed width of 250px. The enacting body (the Adonian Assembly) is hardcoded and cannot be changed, and there is no parameter for territorial extent.
+
+== Status values ==
+The <code>status</code> parameter accepts the following values, which determine the colour of the final row:
+
+{| class="wikitable"
+! Value !! Displayed as !! Row colour
+|-
+| <code>in force</code> || In force || green
+|-
+| <code>current</code> || Current legislation || green
+|-
+| <code>in force amended</code> || In force (amended) || green
+|-
+| <code>not passed</code> || Not passed || pink
+|-
+| <code>vetoed</code> || Vetoed || pink
+|-
+| <code>withdrawn</code> || Withdrawn || pink
+|-
+| <code>dismissed</code> || Dismissed || pink
+|-
+| <code>pending</code> || Pending || yellow
+|-
+| <code>not yet in force</code> || Not yet in force || yellow
+|-
+| <code>expired</code> || Expired || red
+|-
+| <code>repealed</code> || Repealed || red
+|}
+
+Any other value displays as "Unknown". A complete list of accepted values is in the template source.
+
+== Example ==
+
+<pre>
+{{AC Resolution
+| name = Adonian Community Resolution 4934
+| long_title = Resolution directing the Adonian Court of Justice to issue red notices for specified officials of the Republic of Wolffrea
+| date_enacted = 25 September 2026
+| date_label = Adopted
+| passed = 154–21 (18 abstentions, 193 member states)
+| passed_for = 154
+| passed_against = 21
+| passed_abstention = 18
+| sponsors = {{ubl|{{flagicon|Alwana}} [[Alwana]]|{{flagicon|Tategazi}} [[Tategazi]]}}
+| status = In force
+| previous = [[Adonian Community Resolution 4933|4933]]
+| next = [[Adonian Community Resolution 4935|4935]]
+}}
+</pre>
+
+== Tracking category ==
+Articles that use this template without the <code>sponsors</code> parameter are added to [[:Category:AC resolutions without sponsor nations]].
+
+<includeonly>
+[[Category:Infobox documentation]]
+</includeonly>

@@ -1,0 +1,402 @@
+{{#if:{{NAMESPACE}}|{{Infobox
+| bodyclass   = vcard
+| bodystyle   = {{#if:{{{fontcolor|}}}|color: {{{fontcolor}}};}} {{#if:{{{width|}}}|width: {{{width}}};}} {{#if:{{{tablecolor|}}}|background-color: {{{tablecolor}}}}}
+| headerstyle = {{#if:{{{color|}}}|background-color: {{{color}}}}}; {{#if:{{{headerfontcolor|}}}|color: {{{headerfontcolor}}}}}
+| abovestyle  = {{#if:{{{abovecolor|}}}|background-color: {{{abovecolor}}}|}}; {{#if:{{{abovefontcolor|}}}|color: {{{abovefontcolor}}}|}}
+| autoheaders = y
+
+| title       = <includeonly>{{#if:{{{abovefontcolor|}}}||{{{title|{{BASEPAGENAME}}}}} {{#if:{{{status|}}}|<br /><small>{{{status}}}</small>}}}}</includeonly>
+| above       = {{#if:{{{abovefontcolor|}}}|{{{title|{{BASEPAGENAME}}}}} {{#if:{{{status|}}}|<br /><small>{{{status}}}</small>}}}}
+
+| subheader   = —&nbsp;<span class="role">{{#if:{{{role|}}}|{{{role}}}|[[TALOD:About|Adonian]]}}</span>&nbsp;<!--
+                -->{{#switch:{{lc:{{{gender|{{Gender:{{#titleparts:{{BASEPAGENAME}}|1}}|m|f|NONE}}}}}}}
+                        |male|m={{tooltip|&#9794;|male|class=gender|style=font-size: larger;|unicode}}&nbsp;
+                        |female|f={{tooltip|&#9792;|female|class=gender|style=font-size: larger;|unicode}}&nbsp;
+                        |other|o={{tooltip|1=<span style="line-height: 12px;">[[File:Gender sign.svg|x12px|alt=other gender|link=]]</span>|2=other gender|class=gender}}&nbsp;
+                        ||none=
+                        |#default={{tooltip|1=<span style="line-height: 12px;">[[File:Gender sign.svg|x12px|alt={{{gender}}}|link=]]</span>|2={{{gender}}}|class=gender}}&nbsp;
+                    }}—
+
+| image       = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|alt={{{image_alt|}}}|size={{{image_width|238px}}}|title={{{image_caption|}}}}}
+| caption     = {{{image_caption|}}}
+
+| label1      = Name
+| data1       = {{#if:{{{honorific prefix|{{{honorific_prefix|}}}}}}|<span class="honorific-prefix">{{{honorific prefix|{{{honorific_prefix|}}}}}}&nbsp;</span>}}{{#if:{{{name|}}}|<includeonly><span class="fn">{{{name|}}}</span></includeonly>}}{{#if:{{{honorific suffix|{{{honorific_suffix|}}}}}}|&nbsp;<span class="honorific-suffix">{{{honorific suffix|{{{honorific_suffix|}}}}}}</span>}}
+
+| label2      = Born
+| data2       = {{br separated entries|1={{#if:{{{birthname|{{{birth_name|}}}}}}|<span class="nickname">{{{birthname|{{{birth_name}}}}}}</span>}}|2={{{birthdate|{{{birth_date|}}}}}}|3={{#if:{{{birthplace|{{{birth_place|}}}}}}|<span class="birthplace">{{{birthplace|{{{birth_place}}}}}}</span>}}}}
+
+| label3      = Name in real life
+| data3       = {{{real_name|}}}
+| class3      = nickname
+
+| label4      = Gender
+| data4       = {{{custom_gender|}}}
+
+| label5      = Pronouns
+| data5       = {{{pronoun|}}}
+
+| label6      = Nationality
+| data6       = {{{nationality|}}}
+| class6      = category
+
+| label7      = Country
+| data7       = {{#ifexist:template:country data {{ucfirst:{{{country}}}}}|{{flag|{{ucfirst:{{{country}}}}}}}|{{ucfirst:{{{country|}}}}}}}
+
+| label8      = Current&nbsp;location
+| data8       = {{#if:{{{location|}}}| {{#ifeq:{{#if:{{{country|}}}|1|0}}{{#ifexist:{{{location}}}, {{{country}}}|1|0}}|11<!-- i.e. both conditions are met-->|{{W|{{{location}}}, {{{country}}}|{{{location}}}}} | {{#ifeq:{{#ifeq:{{strfind short|{{{location|}}}|,|1}}|0|0|1}}{{#ifexist:{{{location|}}}|1|0}}|11<!-- i.e. both conditions are met-->| {{W|{{{location}}}}} | {{{location}}} }} }} }}
+| class8      = label
+
+| label9      = Languages
+| data9       = {{{languages|}}}
+| class9      = category
+
+| label10     = Time&nbsp;zone
+| data10      = {{#if:{{{timezone|}}}|{{#if:{{isValidPageName|{{{timezone}}}}}|{{W|{{{timezone}}}}}|{{{timezone}}}}}}}
+
+| label11     = Current&nbsp;time
+| data11      = {{{current_time|}}}
+
+| label13     = Ethnicity
+| data13      = {{{ethnicity|}}}
+| class13     = category
+
+| label14     = Race
+| data14      = {{{race|}}}
+| class14     = category
+
+| label15     = Height
+| data15      = {{{height|}}}
+
+| label16     = Weight
+| data16      = {{{weight|}}}
+
+| label17     = Hair
+| data17      = {{{hair|}}}
+
+| label18     = Eyes
+| data18      = {{{eyes|}}}
+
+| label19     = {{W|Handedness}}
+| data19      = {{{handedness|}}}
+
+| label20     = {{W|Blood&nbsp;type}}
+| data20      = {{{blood_type|}}}
+
+| label21     = Sexuality
+| data21      = {{{sexuality|}}}
+| class21     = category
+
+| label22     = {{W|Intelligence quotient|IQ}}
+| data22      = {{{iq|}}}
+
+| label23     = {{W|Myers–Briggs Type Indicator|Personality&nbsp;type}}
+| data23      = {{{personality_type|}}}
+| class23     = category
+
+| label24     = {{#switch:{{lc:{{{alignment|}}}}}|lawful good|neutral good|chaotic good|lawful neutral|neutral|true neutral|chaotic neutral|lawful evil|neutral evil|chaotic evil={{W|Alignment (Dungeons & Dragons)|Alignment}}|light side|lightside|light|jedi|dark side|darkside|dark|sith={{W|Alignment (role-playing games)#Star Wars|Alignment}}|#default={{W|Alignment (role-playing games)|Alignment}}}}
+| data24      = {{#switch:{{lc:{{{alignment|}}}}}|lawful good|neutral good|chaotic good|lawful neutral|neutral|true neutral|chaotic neutral|lawful evil|neutral evil|chaotic evil={{W|{{{alignment|}}}}}|light side|lightside|light|jedi={{W|Force (Star Wars)|Light Side}}|dark side|darkside|dark|sith={{W|Dark side (Star Wars)|Dark Side}}|#default={{{alignment|}}}}}
+| class24     = category
+
+| header25    = Family and friends
+
+| label26     = Marital&nbsp;status
+| data26      = {{{marital status|}}}
+| class26     = category
+
+| label27     = Spouse
+| data27      = {{{spouse|{{{partner|}}}}}}
+
+| label28     = Girlfriend
+| data28      = {{{girlfriend|}}}
+
+| label29     = Boyfriend
+| data29      = {{{boyfriend|}}}
+
+| label30     = Children
+| data30      = {{{children|}}}
+
+| label31     = Siblings
+| data31      = {{{siblings|}}}
+
+| label32     = Parents
+| data32      = {{{parents|}}}
+
+| label33     = Pets
+| data33      = {{{pets|}}}
+
+| header34    = Education and employment
+
+| label35     = Occupation
+| data35      = {{{occupation|}}}
+| class35     = role
+
+| label36     = Employer
+| data36      = {{{employer|}}}
+| class36     = org
+
+| label37     = Education
+| data37      = {{{education|}}}
+
+| label38     = Primary school
+| data38      = {{{primaryschool|}}}
+
+| label39     = Intermediate school
+| data39      = {{{intschool|}}}
+
+| label40     = High school
+| data40      = {{{highschool|}}}
+
+| label41     = College
+| data41      = {{{college|}}}
+
+| label42     = University
+| data42      = {{{university|}}}
+
+| label43     = Classes
+| data43      = {{{classes|}}}
+
+| header44    = Hobbies, favourites and beliefs
+
+| label45     = Hobbies
+| data45      = {{{hobbies|}}}
+
+| label46     = Religion
+| data46      = {{{religion|}}}
+| class46     = category
+
+| label47     = Politics
+| data47      = {{{politics|}}}
+
+| label48     = {{W|Pseudonym|Aliases}}
+| data48      = {{{aliases|}}}
+| class48     = nickname
+
+| label49     = Movies
+| data49      = {{{movies|}}}
+
+| label50     = Shows
+| data50      = {{{shows|}}}
+
+| label51     = Books
+| data51      = {{{books|}}}
+
+| label52     = Music
+| data52      = {{{music|}}}
+
+| label53     = Games
+| data53      = {{{games|}}}
+
+| header62    = {{#if:{{{interests|}}}|Interests}}
+
+| data63      = {{#if:{{{interests|}}}|<div style="text-align: left">
+{{{interests|}}}
+</div>}}
+
+| header64    = Contact info
+
+| label65     = Website
+| data65      = {{{website|}}}
+
+| label66     = Blog
+| data66      = {{{blog|}}}
+
+| label67     = Email
+| data67      = {{{email|}}}
+
+| label68     = {{W|ICQ}}
+| data68      = {{#if:{{{icq|}}}|[https://people.icq.com/people/about_me.php?uin={{urlencode:{{{icq}}}}} {{{icq}}}]}}
+
+| label69     = {{W|AOL Instant Messenger|AIM}}
+| data69      = {{{aim|}}}
+
+| label70     = {{W|GTalk}}
+| data70      = {{{gtalk|}}}
+
+| label71     = {{W|Extensible Messaging and Presence Protocol|XMPP}}
+| data71      = {{{jabber|}}}
+
+| label72     = {{W|Skype}}
+| data72      = {{{skype|}}}
+
+| label73     = .Mac
+| data73      = {{{mac|}}}
+
+| label74     = IRC
+| data74      = {{{irc|}}}
+
+| label75     = [[TALOD:Discord|Discord]]
+| data75      = {{{discord|}}}
+
+| label76     = {{W|Facebook}}
+| data76      = {{#if:{{{facebook|}}}|[https://www.facebook.com/{{urlencode:{{{facebook}}}}} {{{facebook}}}]}}
+
+| label78     = {{W|Instagram}}
+| data78      = {{#if:{{{instagram|}}}|[https://www.instagram.com/{{urlencode:{{{instagram}}}}} {{{instagram}}}]}}
+
+| label79     = {{W|LinkedIn}}
+| data79      = {{#if:{{{linkedin|}}}|[https://www.linkedin.com/in/{{urlencode:{{{linkedin}}}}}/ {{{linkedin}}}]}}
+
+| label80     = {{W|Myspace}}
+| data80      = {{{myspace|}}}
+
+| label81     = {{W|Pinterest}}
+| data81      = {{{pinterest|}}}
+
+| label82     = {{W|Twitter}}
+| data82      = {{#if:{{{twitter|}}}|[https://twitter.com/{{urlencode:{{{twitter}}}}} {{{twitter}}}]}}
+
+| label83     = {{W|YouTube}}
+| data83      = {{#if:{{{youtube|}}}|[https://www.youtube.com/{{urlencode:{{{youtube}}}}} {{{youtube}}}]}}
+
+| label84     = {{W|Flickr}}
+| data84      = {{#if:{{{flickr|}}}|[https://www.flickr.com/photos/{{urlencode:{{{flickr}}}}} {{{flickr}}}]}}
+
+| label85     = {{W|GitHub}}
+| data85      = {{#if:{{{github|}}}|[https://www.github.com/{{urlencode:{{{github}}}}} {{{github}}}]}}
+
+| header86    = [[Special:Prefixindex/User:{{BASEPAGENAMEE}}/|{{BASEPAGENAME}} subpages]]
+
+| data87      = {{#if:{{{subpages|}}}|<div style="text-align: left">
+{{{subpages|}}}
+</div>}}
+
+| header88    = Account statistics
+
+| label89     = Joined
+| data89      = {{{joined_date|}}}
+
+| label90     = First edit
+| data90      = {{{first_edit|}}}
+
+| label91     = {{#if:{{{autoconfirmed|}}}|{{#if:{{{confirmed|}}}|Confirmed<br />}}Autoconfirmed|{{#if:{{{confirmed|}}}|Confirmed}}}}
+| data91      = {{#if:{{{autoconfirmed|}}}|{{#if:{{{confirmed|}}}|{{{confirmed}}}<br />}}{{{autoconfirmed}}}|{{#if:{{{confirmed|}}}|{{{confirmed}}}}}}}
+
+| label92     = Extended confirmed
+| data92      = {{{extended_confirmed|}}}
+
+| label93     = Account creator
+| data93      = {{{account_creator|}}}
+
+| label94     = Autopatrolled
+| data94      = {{{autopatrolled|}}}
+
+| label95     = File mover
+| data95      = {{{file_mover|}}}
+
+| label96     = {{Abbr|MMS|Mass message sender}}
+| data96      = {{{mass_message_sender|}}}
+
+| label97     = New page reviewer
+| data97      = {{{new_page_reviewer|}}}
+
+| label98     = Page mover
+| data98      = {{{page_mover|}}}
+
+| label99     = Pending changes reviewer
+| data99      = {{{reviewer|}}}
+
+| label100     = Rollbacker
+| data100      = {{{rollbacker|}}}
+
+| label101     = Template editor
+| data101      = {{{template_editor|}}}
+
+| label102     = Edit filter manager
+| data102      = {{{edit_filter_manager|}}}
+
+| label103     = [[TALOD:Administrators|Administrator]]
+| data103      = {{{admin|}}}
+
+| label104     = [[TALOD:Bureaucrats|Bureaucrat]]
+| data104      = {{{bureaucrat|}}}
+
+| label105     = CheckUser
+| data105      = {{{check_user|}}}
+
+| label106     = Oversighter
+| data106      = {{{overseer|}}}
+
+| data107      = {{#ifeq:{{Yesno|1={{{adminstats|no}}}}}|yes|{{Adminstats|1={{BASEPAGENAME}}|style={{#ifeq:{{Yesno|1={{{adminstats_style|no}}}}}|yes|{{{adminstats_style|{{BASEPAGENAME}}/Mystyle}}}}}}}}}
+
+| label108     = Edit count
+| data108      = {{{edit_count|}}}
+
+
+| label109     = {{#if:{{{permissions|}}}|<span class="plainlinks">[{{fullurl:Special:ListUsers|limit=1&username={{ROOTPAGENAMEE}}}} Permissions]</span>}}
+| data109      = {{{permissions|}}}
+
+| label110     = [[TALOD:Philosophies|Wiki philosophies]]
+| data110      = {{{wiki_philosophies|}}}
+
+| label111     = {{{custom_label_account_1|}}}
+| data111      = {{{custom_data_account_1|}}}
+
+| label112     = Signature
+| data112      = {{{signature|}}}
+
+| data113     = {{{module|}}}
+| data114     = {{{module2|}}}
+| data115     = {{{module3|}}}
+
+| header116    = {{#if:{{{userboxes|}}}|Userboxes}}
+
+| data117      = {{#if:{{{userboxes|}}}|
+<table style="background: transparent; vertical-align: middle !important; text-align: center; font-size: 95%; color:black; margin: auto; border-spacing: 0px; border-collapse: collapse;">
+<tr><td>
+{{{userboxes|}}}
+</td></tr>
+</table>
+}}
+
+| header118    = {{{custom_header|}}}
+
+| data119      = {{#if:{{{custom_data|}}}|<div style="text-align: left">
+{{{custom_data|}}}
+</div>}}
+| label121     = {{{custom_label1|}}}
+| data121      = {{{custom_data1|}}}
+| label122     = {{{custom_label2|}}}
+| data122      = {{{custom_data2|}}}
+| label123     = {{{custom_label3|}}}
+| data123      = {{{custom_data3|}}}
+| label124     = {{{custom_label4|}}}
+| data124      = {{{custom_data4|}}}
+| label125     = {{{custom_label5|}}}
+| data125      = {{{custom_data5|}}}
+| label126     = {{{custom_label6|}}}
+| data126      = {{{custom_data6|}}}
+| label127     = {{{custom_label7|}}}
+| data127      = {{{custom_data7|}}}
+| label128     = {{{custom_label8|}}}
+| data128      = {{{custom_data8|}}}
+| label129     = {{{custom_label9|}}}
+| data129      = {{{custom_data9|}}}
+
+}}|{{error|[[Template:Wiki user]] must not appear in articles. Try [[Template:Infobox person]] instead.}}}}{{Category handler
+|page = {{{demopage|}}}
+|nocat = {{{nocat|false}}}
+|user = {{#if:{{{location|}}}{{{country|}}}| {{#ifexist:Category:Adonians in {{{location|}}}, {{{country|}}}
+    | [[Category:{{resolve category redirect|Adonians in {{{location|}}}, {{{country|}}}}}]]
+    | {{#ifexist:Category:Adonians in {{{location}}}
+        | [[Category:{{resolve category redirect|Adonians in {{{location}}}}}]]
+            <!-- The lines below were broken for years, so for compatibility they do not now over-ride the
+                 {{{country}}} categorization. -->
+        | {{#ifexist:Category:Adonians in {{#invoke:string|replace|{{{location|}}}|.*,%s?||plain=false}}
+           | [[Category:{{resolve category redirect|Adonians in {{#invoke:string|replace|{{{location|}}}|.*,%s?||plain=false}}}}]]
+        }}{{#if:{{{country|}}}
+          | {{#ifexist:Category:Adonians in {{{country}}}
+               | [[Category:{{resolve category redirect|Adonians in {{{country}}}}}]]
+               | {{#ifexist:Category:Adonians in the {{{country|}}}
+                  | [[Category:{{resolve category redirect|Adonians in the {{{country}}}}}]]
+                  | {{#ifexist:template:country data {{{country}}}
+                     |{{#ifexist:Category:Adonians in {{getalias|{{{country|}}}}}
+                       | [[Category:{{resolve category redirect|Adonians in {{getalias|{{{country|}}}}}}}]]
+                       | {{#ifexist:Category:Adonians in the {{getalias|{{{country|}}}}}
+                          | [[Category:{{resolve category redirect|Adonians in the {{getalias|{{{country|}}}}}}}]]
+      }} }} }} }} }} }} }} }} }}<!--
+    Gender category should remain independent of location category.
+   -->{{#switch:{{lc:{{{gender|{{Gender:{{#titleparts:{{BASEPAGENAME}}|1}}|m|f|NONE}}}}}}}
+           |male|m=[[Category:Male Adonians]]
+           |female|f=[[Category:Female Adonians]]}}
+}}<noinclude>{{Documentation}}</noinclude>

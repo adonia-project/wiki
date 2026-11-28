@@ -1,0 +1,11 @@
+{{Documentation subpage}}
+<!-- Place categories in the includeonly block below. -->
+
+== Usage ==
+<code><nowiki>{{Ambassadors of the Adonian Community}}</nowiki></code> renders a table of the current [[Ambassador to the Adonian Community|ambassadors to the Adonian Community]], with member state, ambassador and date of accreditation:
+
+:{{Ambassadors of the Adonian Community}}
+
+The table is generated automatically from [[Module:AC Ambassador/data]]; to add, update or remove an ambassador, edit that data page and this table updates along with {{tl|AC Ambassador}}.
+
+<includeonly>[[Category:Adonian Community templates]]</includeonly>

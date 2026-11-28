@@ -1,0 +1,145 @@
+{{main other|{{Short description|Motor vehicle|2=noreplace}}}}
+{{Infobox
+| bodyclass  = hproduct
+| aboveclass = fn
+| above      = {{{name|<includeonly>{{PAGENAMEBASE}}</includeonly>}}}
+| abovestyle = font-size:125%; background-color:#C0C0C0;color:inherit; padding:0.25em 1em; text-align:center;
+
+| image = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|sizedefault=frameless|alt={{{alt|}}}|upright={{if empty|{{{upright|}}}|1.25}}|suppressplaceholder=yes}}
+| caption = {{{caption|}}}
+
+| headerstyle = background-color: #C0C0C0; color:inherit;
+| autoheaders = yes
+
+| header1 = Overview
+
+| label2  = Type
+| data2    = {{{type|}}}
+| class2   = category
+
+| label3   = Manufacturer
+| data3    = {{{manufacturer|}}}
+
+| label4   = [[Car model#Model code|Model code]]
+| data4    = {{{model_code|}}}
+
+| label5   = Also&nbsp;called
+| data5    = {{{aka|}}}
+
+| label6   = Production
+| data6    = {{{production|}}}
+
+| label7   = [[Model&nbsp;year]]s
+| data7    = {{{model_years|}}}
+
+| label8   = Assembly
+| data8    = {{{assembly|}}}
+
+| label9   = [[automotive design|Designer]]
+| data9    = {{{designer|}}}
+
+| header10  = Body and chassis
+
+| label11   = [[car classification|Class]]
+| data11    = {{{class|}}}
+
+| label12  = [[Car body style|Body&nbsp;style]]
+| data12   = {{{body_style|}}}
+
+| label13  = [[Powertrain layout|Layout]]
+| data13   = {{{layout|}}}
+
+| label14  = [[Car platform|Platform]]
+| data14   = {{{platform|}}}
+
+| label15  = Doors
+| data15   = {{{doors|}}}
+
+| label16  = Floor&nbsp;type
+| data16   = {{{floortype|}}}
+
+| label17  = Chassis
+| data17   = {{if empty|{{{Chassis|}}}|{{{chassis|}}}}}
+
+| label18  = Related
+| data18   = {{{related|}}}
+
+| header19 = Powertrain
+
+| label20  = [[Engine]]
+| data20   = {{{engine|}}}
+
+| label21  = [[Electric&nbsp;motor]]
+| data21   = {{{motor|}}}
+
+| label22  = Capacity
+| data22   = {{if empty|{{{Capacity|}}}|{{{capacity|}}}}}
+
+| label23  = Power&nbsp;output
+| data23   = {{if empty|{{{Power|}}}|{{{powerout|}}}}}
+
+| label24  = [[Transmission (mechanical device)|Transmission]]
+| data24   = {{{transmission|}}}
+| class24  = category
+
+| label25  = Propulsion
+| data25   = {{{propulsion|}}}
+| class25  = category
+
+| label26  = [[Hybrid vehicle drivetrain|Hybrid drivetrain]]
+| data26   = {{{drivetrain|}}}
+
+| label27  = [[Electric vehicle battery|Battery]]
+| data27   = {{{battery|}}}
+
+| label28  = Range
+| data28   = {{{range|}}}
+
+| label29  = [[All-electric range|Electric&nbsp;range]]
+| data29   = {{{electric_range|}}}
+
+| label30  = [[Charging station|Plug-in&nbsp;charging]]
+| data30   = {{{charging|}}}
+
+| header31 = Suspension
+
+| label32 = Front
+| data32 = {{{front_suspension|}}}
+
+| label33 = Rear
+| data33 = {{{rear_suspension|}}}
+
+| header34 = {{#if:{{{wheelbase|}}}{{{length|}}}{{{width|}}}{{{height|}}}{{{weight|}}}|Dimensions}}
+
+| label35  = [[Wheelbase]]
+| data35   = {{{wheelbase|}}}
+
+| label36  = Length
+| data36   = {{{length|}}}
+
+| label37  = Width
+| data37   = {{{width|}}}
+
+| label38  = Height
+| data38   = {{{height|}}}
+
+| label39  = [[{{#ifeq:{{{sp|}}}|uk|Kerb|Curb}}&nbsp;weight]]
+| data39   = {{{weight|}}}
+
+| data40   = {{{module|}}}
+
+| header41 = Chronology
+
+| label42  = Predecessor
+| data42   = {{{predecessor|}}}
+
+| label43  = Successor
+| data43   = {{{successor|}}}
+
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox automobile with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox automobile]] with unknown parameter "_VALUE_"|ignoreblank=y| aka | alt | assembly | battery | body_style | capacity | Capacity | caption | charging | chassis | Chassis | class | designer | doors | drivetrain | electric_range | engine | factory | floortype | front_suspension | height | image | image_size | layout | length | manufacturer | model_years | model_code | module | motor | name | operator | platform | Power | powerout | predecessor | production | propulsion | range | rear_suspension | related | replaced | sp | successor | transmission | type | upright | weight | wheelbase | width | yearconstruction }}{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox automobile]]
+| cat = {{main other|Category:Pages using infobox automobile with conflicting parameters}}
+| Chassis; chassis 
+| Capacity; capacity 
+| Power; powerout 
+}}<noinclude>{{documentation}}</noinclude>

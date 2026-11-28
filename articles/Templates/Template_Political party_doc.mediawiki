@@ -1,0 +1,39 @@
+{{Documentation subpage}}
+
+== Usage ==
+
+This template looks up political party information (color, shortname, abbreviation) for Okaiken parties.
+
+=== Parameters ===
+: <code>{{{1}}}</code> — Party name (e.g., <code>Liberal Democratic Party (Okaiken)</code>) or abbreviation (e.g., <code>LDP</code>)
+: <code>{{{2}}}</code> — Output type: <code>color</code>, <code>shortname</code>, or <code>abbrev</code>
+
+=== Examples ===
+
+* <code><nowiki>{{Political party|Liberal Democratic Party (Okaiken)|color}}</nowiki></code> → <code>{{Political party|Liberal Democratic Party (Okaiken)|color}}</code>
+* <code><nowiki>{{Political party|LDP|shortname}}</nowiki></code> → {{Political party|LDP|shortname}}
+* <code><nowiki>{{Political party|PPO|color}}</nowiki></code> → <code>{{Political party|PPO|color}}</code>
+* <code><nowiki>{{Political party|SCP|abbrev}}</nowiki></code> → {{Political party|SCP|abbrev}}
+
+=== Supported parties ===
+
+{| class="wikitable"
+|-
+! Party !! Abbr !! Color !! Shortname
+|-
+| Liberal Democratic Party (Okaiken) || LDP || style="background:{{Liberal Democratic Party (Okaiken)/meta/color}}; color:white" | {{Liberal Democratic Party (Okaiken)/meta/color}} || {{Liberal Democratic Party (Okaiken)/meta/shortname}}
+|-
+| Progressive Party of Okaiken || PPO || style="background:{{Progressive Party of Okaiken/meta/color}}; color:white" | {{Progressive Party of Okaiken/meta/color}} || {{Progressive Party of Okaiken/meta/shortname}}
+|-
+| Sanese Communist Party || SCP || style="background:{{Sanese Communist Party/meta/color}}; color:white" | {{Sanese Communist Party/meta/color}} || {{Sanese Communist Party/meta/shortname}}
+|-
+| Okaiken Socialist Party || OSP || style="background:{{Okaiken Socialist Party/meta/color}}; color:white" | {{Okaiken Socialist Party/meta/color}} || {{Okaiken Socialist Party/meta/shortname}}
+|-
+| Komeito || K || style="background:#FF9900; color:white" | #FF9900 || Komeito
+|-
+| Democratic Action Party || DAPO || style="background:#FFD700; color:black" | #FFD700 || Democratic Action
+|-
+| Independent || Ind || style="background:#DDDDDD; color:black" | #DDDDDD || Independent
+|}
+
+<includeonly>[[Category:Political party templates|Political party]]</includeonly>

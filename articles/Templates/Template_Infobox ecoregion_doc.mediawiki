@@ -1,0 +1,181 @@
+{{Documentation subpage}}
+<!--Categories where indicated at the bottom of this page, please; interwikis at Wikidata (see [[Wikipedia:Wikidata]])-->
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Coordinates|Module:Check for unknown parameters}}
+
+== Usage ==
+{{Parameter names example | animals | area | biogeographic_realm | biome | bird_species | caption | category | climate | conservation | coordinates | countries | ecozone | elevation | embedded | geology | global200 | habitat_loss | habitat_loss_ref | image | image_alt | image_caption | image_size | mammal_species | map | map_alt | map_caption | map_size | name | protected | protected_ref | region_type | rivers | seas | soil | surface }}
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+{{Infobox ecoregion
+|name                = 
+|category            =
+|image               = 
+|image_size          = 
+|image_alt           = 
+|caption             = 
+|map                 = 
+|map_size            = 
+|map_alt             = 
+|map_caption         = 
+|biogeographic_realm = 
+|biome               = 
+|animals             = 
+|bird_species        = 
+|mammal_species      = 
+|border              = 
+|borders             = 
+|area                = 
+|country             = 
+|countries           = 
+|state               = 
+|region_type         = 
+|elevation           = 
+|coordinates         = 
+|geology             = 
+|seas                = 
+|rivers              = 
+|climate             = 
+|soil                = 
+|conservation        = 
+|global200           = 
+|habitat_loss        = 
+|habitat_loss_ref    = 
+|protected           = 
+|protected_ref       = 
+|embedded            = 
+}}
+</syntaxhighlight>
+
+===Parameters===
+{| class="wikitable" style="text-align:left"
+|-
+!name
+|Name of the ecoregion
+|-
+!category
+|Categorization or level of ecoregion
+|-
+!colspan=2|Photo and map
+|-
+!image
+|filename for image, don't include File: (e.g., foo.jpg)
+|-
+!image_size
+|image width in pixels, defaults to 300
+|-
+!image_alt
+|alternate text for image (for accessibility)
+|-
+!image_caption
+|caption underneath image
+|-
+!map
+|filename for map, don't include File: (e.g., foo.png)
+|-
+!map_size
+|width of map image in pixels (defaults to 300)
+|-
+!map_alt
+|alternative text for map
+|-
+!map_caption
+|caption underneath map
+|-
+!colspan=2|Ecology
+|-
+!biogeographic_realm
+|[[Biogeographic realm]] that contains ecoregion
+|-
+!biome
+|[[Biome]] type for ecoregion
+|-
+!animals
+|Significant animal species
+|-
+!bird_species
+|Number of species of birds in ecoregion
+|-
+!mammal_species
+|Number of species of mammals in ecoregion
+|-
+!border
+|If ecoregion borders one other, indicate here
+|-
+!border(n)
+|If ecoregion borders more than one other, list others as border1, border2, border3, etc.
+|-
+!colspan=2|Geography
+|-
+!area
+|Area of ecoregion in square kilometers (no units, plain number)
+|-
+!country
+|If ecoregion occurs in a single country, use this field
+|-
+!country(n)
+|If ecoregion occurs in more than one country, add them as country1, country2, etc.
+|-
+!state
+|If ecoregion occurs in a single state (subnational division), use this field
+|-
+!state(n)
+|If ecoregion occurs in more than one state, add them as state1, state2, etc., 
+|-
+!region_type
+|If subnational division is not a state, then use this field to change label, e.g., "Province"
+|-
+!elevation
+|elevation range for ecoregion (use {{tl|convert}} template)
+|-
+!geology
+|general geology of ecoregion
+|-
+!seas
+|If the ecoregion is within an ocean or sea, or lies next to it, indicate that here
+|-
+!rivers
+|If the ecoregion is within a river, or contains it, indicate here.
+|-
+!climate
+|Climate type in the [[Köppen climate classification]] system
+|-
+!soil
+|Types of soils within the ecoregion
+|-
+!colspan=2|Coordinates
+|-
+!coordinates
+|Coordinates for approximate center of ecoregion (use {{tl|Coord}})
+|-
+!colspan=2|Conservation information
+|-
+!conservation
+|[[Ecoregion conservation status]]: typically "critical/endangered", "vulnerable", or "relatively stable/relatively intact".
+|-
+!global200
+|Whether this ecoregion is one of the [[Global 200]] of the World Wildlife Fund
+|-
+!habitat_loss
+|Percentage of habitat loss, expressed between 0-100, no need for %
+|-
+!habitat_loss_ref
+|Reference for habitat loss
+|-
+!protected
+|Percentage of ecoregion that is protected, expressed between 0-100, no need for %.
+|-
+!protected_ref
+|Reference for percent protected
+|-
+! embedded
+| Another Infobox to place within the ecoregion infobox. The other infobox will show up at the end of the ecoregion infobox. The other infobox needs to have its "embed" or "child" parameter set to 1 or yes, as appropriate.
+|}
+
+== Tracking category ==
+* {{clc|Pages using infobox ecoregion with unknown parameters}}
+
+<includeonly>{{Sandbox other||
+<!--Categories below this line, please; interwikis at Wikidata-->
+[[Category:Biology infobox templates|Ecoregion]]
+[[Category:Place infobox templates|Ecoregion]]
+[[Category:Templates that add a tracking category]]
+}}</includeonly>

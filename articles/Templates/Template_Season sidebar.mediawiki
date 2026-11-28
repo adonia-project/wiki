@@ -1,0 +1,11 @@
+{{Sidebar
+| image        = {{{image|}}}
+| caption      = {{{caption|}}}
+----
+| heading1     = {{{title|Seasons}}}
+| content1     = {{startflatlist|class=nowraplinks}}
+{{{list}}}
+{{endflatlist}}
+}}<noinclude>
+{{documentation}}
+</noinclude>

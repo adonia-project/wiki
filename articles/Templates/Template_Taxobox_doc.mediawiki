@@ -1,0 +1,2191 @@
+{{documentation subpage}}
+{{High-use}}
+<noinclude>{{MoS guideline|WP:TX|WP:TAXO|WP:TAXOBOX}}</noinclude>
+
+This template sets up a '''manual taxobox''', as a right-side [[wp:infobox|infobox]] table setting out the [[biological classification]] ([[taxonomy (biology)|taxonomy]]) for a group of living things. For guide to '''automated taxoboxes''', see [[WP:Automated taxobox system/intro]].
+
+Although with a choice of over 160 parameters, the implementation is complicated, it is relatively simple to use. <!--For an example in practice, look at the edit page of "[[orca]]"—[{{fullurl:orca|action=edit}}].-->  Most parameters are optional, so if a particular entry is not relevant for your case, just leave it out. See below section "[[#All parameters|All parameters]]" for a complete list.
+
+This guide has come out of [[Wikipedia:WikiProject Tree of Life|WikiProject Tree of life]].
+
+=== Usage ===
+'''''Note that parameters in this template are case-sensitive.'''''
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+{{Taxobox
+| name               = 
+| image              = 
+| image_upright      =
+| image_alt          = 
+| image_caption      = 
+| image2             = 
+| image2_upright     =
+| image2_alt         = 
+| image2_caption     = 
+| regnum             = [[Plantae]] (or...)
+| divisio            = 
+| classis            = 
+| ordo               = 
+| familia            = 
+| genus              = 
+| species            = 
+| binomial           = 
+| binomial_authority = 
+| range_map          = <!--optional map—also range map2, 3 or 4 -->
+| range_map_upright    = 
+| range map_alt      = 
+| range_map_caption  = 
+| <!--or 115 other parameters-->
+}}
+</syntaxhighlight>
+Colors are automatically assigned based on the table below.
+
+{{Taxobox colour scheme}}
+
+=== Quick start and examples ===
+
+==== Animals ====
+
+===== Animal species =====
+{{Taxobox
+| name               = Asian golden cat
+| image              = Catopuma temminckii.jpg
+| image_alt          = Orange cat sitting with head up and eyes almost closed.
+| image_upright      = 1.15
+| regnum             = [[Animalia]]
+| phylum             = [[Chordata]]
+| classis            = [[Mammalia]]
+| ordo               = [[Carnivora]]
+| familia            = [[Felidae]]
+| genus              = ''[[Catopuma]]''
+| species            = '''''C. temminckii'''''
+| binomial           = ''Catopuma temminckii''
+| binomial_authority = ([[Nicholas Aylward Vigors|Vigors]] & [[Thomas Horsfield|Horsfield]], 1827)
+}}
+
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+{{Taxobox 
+| name               = 
+| image              = 
+| image_alt          = 
+| image_caption      = 
+| regnum             = [[Animalia]]
+| phylum             = 
+| classis            = 
+| ordo               = 
+| familia            = 
+| genus              = 
+| species            = 
+| binomial           = 
+| binomial_authority = 
+}}
+</syntaxhighlight>
+{{clear}}
+
+===== Animal higher taxon =====
+{{Taxobox
+| name              = Rorquals
+| image             = Humpback Whale underwater shot.jpg
+| image_alt         = Underwater humpback whale diving, with front flipper extended.
+| image_caption     = [[Humpback whale]], ''Megaptera novaeangliae''
+| regnum            = [[Animalia]]
+| phylum            = [[Chordata]]
+| classis           = [[Mammalia]]
+| ordo              = [[Cetacea]]
+| subordo           = [[Mysticeti]]
+| familia           = '''Balaenopteridae'''
+| familia_authority = [[John Edward Gray|Gray]], 1864
+| subdivision_ranks = Genera
+| subdivision       = 
+''[[Balaenoptera]]''<br />
+''[[Megaptera]]''
+}}
+
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+{{Taxobox 
+| regnum            = [[Animalia]]
+| phylum            = 
+| classis           = 
+| ordo              = 
+| familia           = 
+| genus             = 
+| genus_authority   = 
+| subdivision_ranks = 
+| subdivision       = 
+}}
+</syntaxhighlight>
+{{clear}}
+
+==== Plants ====
+The majority of plants are angiosperms ("flowering plants").  [[Wikipedia:WikiProject Plants]] consensus is to use the Angiosperm Phylogeny Group's classification system for angiosperms, currently [[APG IV]]. The APG system does not have formally named divisions or classes, but includes several hierarchically nested, informally named clades.  The hierarchy of informally named clades is presented by using parameters such as {{para|unranked divisio}} in place of formal rank parameters.  Articles on non-flowering plants (e.g. [[conifer]]s, [[fern]]s) should continue to use formal divisions and classes in the Taxobox.
+
+===== Flowering plant species =====
+{{Taxobox
+| name               = ''Magnolia virginiana''
+| image              = Sweetbay1082.jpg
+| image_alt          = White flower surrounded by long green leaves.
+| image_caption      = ''Magnolia virginiana''
+| regnum             = [[Plantae]]
+| unranked_divisio   = [[Angiosperms]]
+| unranked_classis   = [[Magnoliids]]
+| ordo               = [[Magnoliales]]
+| familia            = [[Magnoliaceae]]
+| genus              = ''[[Magnolia]]''
+| species            = '''''M. virginiana'''''
+| binomial           = ''Magnolia virginiana''
+| binomial_authority = [[Carl Linnaeus|L.]]
+}}
+
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+{{Taxobox 
+| name               = 
+| image              = 
+| image_alt          = 
+| image_caption      = 
+| regnum             = [[Plantae]]
+| unranked_divisio   = [[Angiosperms]]
+| unranked_classis   = 
+| unranked_ordo      = 
+| ordo               = 
+| familia            = 
+| genus              = 
+| species            = 
+| binomial           = 
+| binomial_authority = 
+}}
+</syntaxhighlight>
+{{clear}}
+
+===== Flowering plant higher taxon =====
+{{Taxobox
+| name              = Oaks
+| image             = Quercus robur.jpg
+| image_alt         = Cluster of oak leaves and acorns.
+| image_caption     = Foliage and acorns of the [[pedunculate oak]], ''Quercus robur''
+| regnum            = [[Plantae]]
+| unranked_divisio  = [[Angiosperms]]
+| unranked_classis  = [[Eudicots]]
+| unranked_ordo     = [[Rosids]]
+| ordo              = [[Fagales]]
+| familia           = [[Fagaceae]]
+| genus             = '''''Quercus'''''
+| genus_authority   = [[Carl Linnaeus|L.]]
+| subdivision_ranks = [[Species]]
+| subdivision       = 
+See [[List of Quercus species|List of ''Quercus'' species]].
+}}
+
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+{{Taxobox 
+| image             = 
+| image_alt         = 
+| image_caption     = 
+| regnum            = [[Plantae]]
+| unranked_divisio  = [[Angiosperms]]
+| unranked_classis  = 
+| unranked_ordo     = 
+| ordo              = 
+| familia           = 
+| genus             = 
+| genus_authority   = 
+| subdivision_ranks = 
+| subdivision       = 
+}}
+</syntaxhighlight>
+{{clear}}
+
+==== Viruses ====
+Although for historical reasons, parameters currently exist for virus taxa, the template is not appropriate for viruses, whose classification uses different ranks, italicization and naming rules. Use the [[WP:Automated taxobox system|automated taxobox]] {{tl|Virusbox}} instead.
+
+=== Parameters ===
+
+==== Name ====
+{{See also|Wikipedia:Manual of Style#Animals, plants, and other organisms|Wikipedia:Naming conventions (flora)|Wikipedia:Naming conventions (fauna)}}
+
+Provided under this parameter should be the single most common [[vernacular name]] when one is in widespread use, or a single current scientific name otherwise.
+* Common names of higher taxa are always given in [[sentence case]] (rather than title case)  and in the plural (e.g. [[marine hatchetfish]]es).
+* Common names of species and subspecies are also to be given in sentence case but in the singular (e.g. [[black crowned crane]], [[Colorado potato beetle]]).
+
+The ''name'' parameter should not be used to incorporate more than one name. It is only a header and not meant to be an inclusive "name'''s'''" field. One will suffice.  Please assess the relevant literature in deciding which.
+
+==== Color ====
+The ''color'' is automatically assigned based on the entry for a number of ranks from {{para|phylum}} upwards (see [[Template:Taxobox]]). There is normally no need to specify it manually; {{para|color_as}} can be used when color cannot be automatically assigned (e.g. for enigmatic fossils that cannot be assigned to a kingdom).
+
+{{Taxobox colour scheme}}
+
+==== Classification ====
+As noted above, the classification section includes some or all of the following:
+
+<syntaxhighlight lang="text" style="overflow:auto">
+| regnum  = 
+| phylum  = 
+| classis = 
+| ordo    = 
+| familia = 
+| genus   = 
+| species = 
+</syntaxhighlight>
+
+Each entry corresponds to a containing group, except for the last, which should be the group under consideration. Note the entries use the ''Latin'' names for the ranks, to make porting between Wikipedias easier. Thus the above correspond to the kingdom, phylum, class, order, family, genus, and species.
+
+{{Taxobox
+| name               = Red wood ant
+| regnum             = [[Animalia]]
+| phylum             = [[Arthropoda]]
+| classis            = [[Insecta]]
+| ordo               = [[Hymenoptera]]
+| familia            = [[Formicidae]]
+| subfamilia         = [[Formicinae]]
+| tribus             = [[Formicini]]
+| genus              = ''[[Formica]]''
+| species            = '''''F. rufa'''''
+| binomial           = ''Formica rufa''
+| binomial_authority = [[Carl Linnaeus|Linnaeus]], 1761
+}}
+
+Taxoboxes should include all major ranks above the taxon described in the article, plus minor ranks that are important to understanding the classification of the taxon described in the article, or which are discussed in the article. Other minor ranks should be omitted.
+
+For example, in the taxobox for the genus ''[[Formica]]'', it's appropriate to include entries for tribe and subfamily, since those are an aid to understanding how ''Formica'' relates to other genera in the family [[Formicidae]]. But it wouldn't be appropriate to include the superorder [[Holometabola]], since all genera of ants are in that superorder; it isn't particularly interesting at this level.
+
+Another example is the subfamily [[Bambusoideae]], the bamboos. This subfamily probably should be mentioned in the taxobox of every bamboo species, since it is a major grouping in this context, despite its minor rank.
+
+Minor ranks are included in the same way as major ranks, for example:
+
+<syntaxhighlight lang="text" style="overflow:auto">
+| classis    = ...
+| subclassis = ...
+| superordo  = ...
+| ordo       = ...
+</syntaxhighlight>
+
+Note that species and subspecies should be given using the abbreviated forms of their name—e.g. ''H. sapiens'', ''H. s. sapiens''.  The epithets should not be given by themselves. The full form of the species or subspecies name is given in the binomial or trinomial section.
+
+See [[#All parameters]] for a complete list.
+
+===== Classification status =====
+With the {{para|classification_status}} parameter, it is possible to introduce extra text within parentheses after "Scientific classification". For example, {{para|classification_status|disputed}} will produce "[[Taxonomy (biology)|Scientific classification]] (disputed)". See ''[[Baranophrys]]'' for a current example where this parameter is used. This parameter should only be used when the "Scientific classification" text would be misleading without it.
+
+===== Divisions and sections =====
+These ranks have different meanings in zoology and botany. 
+
+In botany:
+* Use '''divisio''' for division (a rank above class and below kingdom)
+* Use '''sectio''' for section (a rank above species and below genus)
+
+Note: Certain very large genera, e.g. ''Rhododendron'' include subsections
+
+In zoology:
+* Use '''zoodivisio''' for division (a rank above family and below order)
+* Use '''zoosectio''' for section (a rank above family and below order)
+
+===== Unranked taxa =====
+For each major taxon from family to phylum, you can add an unranked entry to the taxobox. The entry {{mono|unranked_X}} appears above rank X, for example {{mono|unranked_superfamilia}} appears above family and superfamily and below order, suborder, infraorder, etc.:
+
+<syntaxhighlight lang="text" style="overflow:auto">
+| ordo                  = 
+| unranked_superfamilia = 
+| familia               = 
+</syntaxhighlight>
+
+For animals and non-flowering plants, use unranked taxa sparingly. The need to include unranked taxa generally indicates that you are following [[phylogenetic nomenclature]]. It is usually better to abbreviate the classification to the major ranks and then discuss the classification in more detail in the article.
+
+====== Unranked taxa of flowering plants ======
+[[Flowering plant]]s (angiosperms) make frequent use of unranked taxa. The [[APG III system]] of classification used for flowering plants on Wikipedia does not have formally named ranks above order—e.g. divisions, classes, subclasses—but includes several hierarchically nested, informally named and unranked clades. For flowering plants the taxobox should include {{para|unranked_divisio|[[Angiosperms]]}} in place of {{para|divisio}}, {{para|unranked_classis}} in place of {{para|classis}}, and possibly also {{para|unranked_subclassis}} in place of {{para|subclassis}}. Flowering plant taxoboxes may often include three to four informal hierarchical groups above the rank of order, making the use of {{para|unranked_ordo}} necessary, which sorts itself just above {{para|ordo}} where a formally named order is displayed. The unranked parameters only include ranks in their parameter names, such as "unranked '''divisio'''" to allow the editor to place content hierarchically; no approximation of rank is intended by the use of these parameter names. For flowering plant articles using the APG III system of classification, the regular parameters including {{para|divisio}}, {{para|classis}}, and {{para|subclassis}} should not be used or it will display between these unranked APG III clades.
+
+To comply with [[#Classification]] above and its advice on the inclusion of major ranks, the following are considered major ranks in APG III and currently included in the appropriate flowering plant taxoboxes:
+{{tree list}}
+*[[Angiosperms]]
+**[[Magnoliids]]
+**[[Monocots]]
+***[[Commelinids]]
+**[[Eudicots]]
+***[[Core eudicots]] (displayed as a major rank when the plant is not included further nested in rosids or asterids)
+****[[Rosids]]
+****[[Asterids]]
+{{tree list/end}}
+Note: The rosids contain two clades, the [[fabids]] (also known as [[eurosids I]]) and [[malvids]] (also known as [[eurosids II]]), and the asterids contain two further clades, the [[lamiids]] ([[euasterids I]]) and [[campanulids]] ([[euasterids II]]). These are considered to be minor ranks and are only to be displayed on the articles on orders or families they immediately contain.
+
+A taxobox for a flowering plant will thus generally include the following parameters:
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+| regnum             = [[Plantae]]
+| unranked_divisio   = [[Angiosperms]]
+| unranked_classis   =
+| unranked_ordo      =
+| ordo               = 
+</syntaxhighlight>
+
+==== Bold/italic markup ====
+Italicization must be done manually in all parameters.  If the entry for genus, species or binomial (with manually added italics) matches the page title,<ref group=note>If the page is called, for example, "Homo (genus)", then the taxobox will display "''Homo''" and the page title "''Homo'' (genus)".</ref> then the name of the taxobox ''and'' the title of the page will be italicized.  Note that if the {{para|name}} parameter is used the page title will not be automatically italicized. The taxobox's name will be set to exactly what is specified in {{para|name}}&nbsp;&ndash; italics must be specified manually in this case.
+
+Genus, species, and subspecies should be italicized whenever used, as is the biological standard.  For instance, we talk about the genus ''Homo'', the species ''Homo sapiens'', and the subspecies ''Homo sapiens sapiens''.
+* In botany, it is important to include the rank for taxa below species.  The rank is not italicized, e.g. ''Genus species'' subsp. ''subspecies'' var. ''variety''.
+* Some bacteria that have been characterized but not formally named are given ''[[Candidatus]]'' names.  These should be written in the form ''[[Candidatus]]'' Genus species, rather than italicized normally.
+Higher taxa like families may or may not be italicized in different publications.  The prevalent standard for Wikipedia is not to italicize them, except in the case of [[virus]]es and other infectious particles.
+
+Bolding is used to indicate the subject of the article.  The {{para|name}}, {{para|binomial}}, and {{para|trinomial}} parameters bold automatically.  In the placement section—{{para|regnum}} through {{para|species}}—the final taxon should be bolded, as well as any higher groups that only include the final taxon.  See [[green sulfur bacteria]] for an example.
+
+==== Subdivisions ====
+{{Taxobox
+| name              = Nettle
+| regnum            = [[Plantae]]
+| unranked_divisio  = [[Angiosperms]]
+| unranked_classis  = [[Eudicots]]
+| unranked_ordo     = [[Rosids]]
+| ordo              = [[Rosales]]
+| familia           = [[Urticaceae]]
+| genus             = '''''Urtica'''''
+| genus_authority   = [[Carolus Linnaeus|L.]]
+| subdivision_ranks = Species
+| subdivision       = {{columns-list|colwidth=30em|
+* ''U. angustifolia''
+* ''U. ardens''
+* ''U. atrichocaulis''
+* ''U. atrovirens''
+* ''U. cannabina''
+* ''U.&nbsp;chamaedryoides''
+* ''[[Urtica dioica|U. dioica]]''
+* ''U. dubia''
+* ''[[Urtica ferox|U. ferox]]''
+* ''U. fissa''
+* ''[[Urtica dioica galeopsifolia|U. galeopsifolia]]''
+* ''U. gracilenta''
+* ''U. hyperborea''
+* ''[[Urtica incisa|U. incisa]]'' 
+* ''U. kioviensis''
+* ''U. laetivirens'' 
+* ''U. linearifolia''
+* ''U. mairei''
+* ''U.&nbsp;membranacea''
+* ''U. morifolia''
+* ''U. parviflora''
+* ''U. pilulifera'' 
+* ''U. platyphylla''
+* ''U. pubescens''
+* ''U. rupestris''
+* ''U. sondenii''
+* ''U. taiwaniana''
+* ''[[Urtica thunbergiana|U. thunbergiana]]''
+* ''U. triangularisa''
+* ''[[Urtica urens|U. urens]]''
+}}
+}}
+Groups above the rank of species (and even species if there are several notable subspecies) should usually include a list of subgroups.  Use the {{para|subdivision}} parameter for the list. The list can be formatted using a number of templates, such as the specialized {{tl|linked taxon list}} and {{tl|linked species list}}, which deal with authorities as well (see the documentation at [[Template:Taxon list]] for variant templates), or using a general list template such as {{tl|columns-list}}. Use the {{para|subdivision_ranks}} parameter to say what rank the subgroups have.  For instance, for families in an order:
+
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+| subdivision_ranks = Families
+| subdivision       =
+  {{linked taxon list
+  |Family1|Authority1
+  |Family2|Authority2
+  |Family3|Authority3
+  }}
+</syntaxhighlight>
+
+For lists with more than a few subgroups, the list can be bracketed with {{tl|div col}} and {{tl|div col end}}, which will split the list into two columns (''see '''Nettle''' example at right'').  In cases where a list would make the taxobox too long, or where the classification is too variable to allow a brief summary, the list should be replaced with a comment like "See text" or the subdivision section should be omitted. As a [[rule of thumb]], when there are more than 100 subgroups the list should be in a separate article.
+
+In cases where the classification is variable, a description like "Typical orders" or "Notable orders" may be used.
+
+In cases where the ranks are uncertain, a description like "Subgroups" or "Taxa" may be preferable. Sometimes it is convenient to represent more than one level of classification in the list.  In that case the lower level groups are moved over to the right by prefixing them with &amp;nbsp; characters—usually three for the first level of indentation, and then one to three more for each subsequent level.  Major grades may also be represented by bolded headers, as on [[plant]] and [[heterokont]].  Remember, though, these should mainly be done when the intermediate rank subgroups are not worthy of separate articles; taxoboxes are too small to include too much duplicate information.
+
+==== Conservation status ====
+{{Main|Wikipedia:Conservation status}}
+[[File:Status iucn3.1.svg|thumb|[[Wikipedia:Conservation status#IUCN Red List Categories & Criteria v3.1 (since 2001)|IUCN from 2001]]  (IUCN3.1)]]
+[[File:Status iucn2.3.svg|thumb|[[Wikipedia:Conservation status#IUCN Red List Categories & Criteria v2.3 (1994-2000)|IUCN from 1994]] (IUCN2.3)]]
+[[File:Status TNC.svg|thumb|Global [[Wikipedia:Conservation status#TNC G-ranks and T-ranks|NatureServe status]] (TCN)]]
+[[File:Status ESA.svg|thumb|U.S. [[Wikipedia:Conservation status#USA: ESA|Endangered Species Act]] (ESA)]]
+[[File:Status COSEWIC.svg|thumb|Canada's [[Wikipedia:Conservation status#Canada: COSEWIC Species at Risk Act/SARA|Species at Risk/SARA]] (COSEWIC)]]
+[[File:Status EPBC.svg|thumb|Australia's [[Wikipedia:Conservation status#Australia: EPBC (national)|Environment Protection and Biodiversity Conservation]] (EPBC)]]
+[[File:Status DECF.svg|thumb|Western Australia's [[Wikipedia:Conservation status#Australia: DECF (Western Australia)|Declared Rare and Priority Flora List]] (DECF)]]
+[[File:Status 2008 NZTCS.svg|thumb|[[Wikipedia:Conservation status#New Zealand: NZTCS|New Zealand Threat Classification System]] (NZTCS)]]
+
+''Conservation status'' may optionally be included to show a graphical view of the conservation status. It is composed from a set of parameters according to the following structure:
+
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+|status = code
+|status_system = classification system <!-- required if code is set -->
+|status_ref = <ref>...</ref> <!-- optional -->
+|extinct = year of extinction <!-- optional: only use if (1)  |status=EX and year of extinction is known, or 2) a fossil species) -->
+</syntaxhighlight>
+
+Notes:
+
+# Conservation status is not appropriate for prehistoric organisms—use the {{para|fossil_range}} parameter.
+# Some automated taxoboxes also use {{para|extinct}} for a different purpose—see [[Template:Speciesbox#Extinct species]].
+
+===== Status system =====
+There are several organizations declaring conservation status, and this has led to different classification and criteria. For this reason a status level must also be specified together with the classification system used.
+
+The recommended '''status_system''' to use is ''IUCN3.1'', but if not available for the species, other systems are supported. Details and other systems are listed at [[Wikipedia:Conservation status]]. Images to the right provide examples of the available systems, both international and national. ''IUCN2.3'' is deprecated for new boxes, although some taxoboxes still exist and are supported for this version.
+
+This parameter is '''required''' in order to display the proper conservation status graphic. Failure to use this parameter will result in no graphic appearing.
+
+===== Status code =====
+Set the relevant status '''code''' from the selected system. The code should use upper and lower case as specified [[Wikipedia:Conservation status|per system documentation]]. It may also be possible to use a template instead of the code{{Citation needed|date=September 2019|reason=Is this still supported, and when is it useful?}}.
+
+You can search the [[International Union for Conservation of Nature|IUCN]]'s [http://www.iucnredlist.org/ database of threatened species] to find the conservation status of many organisms.
+
+With each system having different codes, please refer to [[Wikipedia:Conservation status|system documentation]] for the available codes.
+
+The following list is kept in the documentation for historic reasons (the third column shows the category that is automatically added to the article):
+
+:{| class="wikitable plainrowheaders"
+|+IUCN statuses in taxoboxes
+!scope="col"| Status (as shown in taxobox)
+!scope="col"| Code
+!scope="col"|Category assigned
+|-
+!scope="row"| Secure
+| secure<ref name="invalid" group="IUCN" /> ||
+|-
+!scope="row"| Domesticated
+| DOM<ref name="invalid" group="IUCN" /> || [[:Category:Domesticated animals]]
+|-
+!scope="row"| Least Concern (LC)
+| LC ||
+|-
+!scope="row"| Least Concern (LR/lc)
+| LR/lc ||
+|-
+!scope="row"| [[Near Threatened]] (NT)
+| NT ||
+|-
+!scope="row"| [[Near Threatened]] (LC/nt)
+| LR/nt ||
+|-
+!scope="row"| [[Conservation Dependent]] (LR/cd)
+| LR/cd ||
+|-
+!scope="row"| [[Vulnerable species|Vulnerable]] (VU)
+| VU ||
+|-
+!scope="row"| [[Endangered species|Endangered]] (EN)
+| EN || [[:Category:Endangered species]]
+|-
+!scope="row"| [[Critically Endangered]]
+| CR || [[:Category:Critically endangered species]]
+|-
+!scope="row"| [[Critically Endangered]] (CR), possibly extinct
+| PE || Category:Critically endangered species
+|-
+!scope="row"| Extinct&nbsp;in&nbsp;the&nbsp;wild (EW)
+| EW || [[:Category:Species extinct in the wild]]
+|-
+!scope="row"| Extinct
+| EX ||
+|-
+!scope="row"| Data deficient (DD)
+| DD ||
+|-
+!scope="row"| ''Not evaluated'' (NE)
+| NE ||
+|-
+!scope="row"| Fossil
+| fossil<ref name="invalid" group="IUCN">This is not a valid IUCN Red List category</ref><ref name="fossil" group="IUCN">{{para|status|fossil}} is deprecated in favour of {{para|fossil_range}} {{tlx|fossil range}} (see the [[#Fossil range]] section below).</ref> ||
+|-
+!scope="row"| Prehistoric
+| pre<ref name="invalid" group="IUCN" /> ||
+|-
+!scope="row"| See text
+| See text<ref name="invalid" group="IUCN" /> ||
+|-
+!scope="row"| Lower Risk
+| {{deltext|1=LR}}<ref name="invalid" group="IUCN" /><ref name="LR" group="IUCN">{{var|LR}} is deprecated; use {{var|LR/lc}} or {{var|LR/nt}} or {{var|LR/cd}} instead.</ref> ||
+|}
+
+'''Notes''':
+{{Reflist|group=IUCN|close}}
+
+===== Referencing conservation status =====
+To add a reference for the status, use:
+<syntaxhighlight lang="wikitext">
+| status_ref = <ref>{{Cite journal | author = |title = | journal = [[The IUCN Red List of Threatened Species]] | volume = | page = | publisher = [[International Union for Conservation of Nature]] | date = | url = | doi = | access-date = }}</ref>
+</syntaxhighlight>
+
+See {{tlx|Cite journal}} or {{tlx|Cite iucn}} for the parameters you need to supply to that template. And don't forget that {{xtag|ref}} requires a corresponding {{tlx|Reflist}} or {{xtag|references|s}} in the References section.
+
+==== Fossil range ====
+The stratigraphic range for groups known as fossils may also be included, using the {{para|fossil_range}} parameter.  For instance, for a group known from the [[Cambrian]] to the [[Permian]]:
+
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+ |fossil_range = [[Cambrian]]–[[Permian]]
+</syntaxhighlight>
+
+You may wish to add a diagrammatic representation of the fossil range (as shown below), which can be created using the {{tl|Fossil range}} template, for example:
+{{image frame|content={{fossil range|Cambrian|Permian}} }}
+
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+  | fossil_range = {{fossil range|Cambrian|Permian}}
+</syntaxhighlight>
+
+or
+
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+  | fossil_range = {{fossil range|542|250}} [[Cambrian]]–[[Permian]]
+</syntaxhighlight>
+
+For [[Extant taxon|extant]] taxa that continue into the present day, the ending period should be set to "Recent" or as "Holocene" for Late Quaternary extinctions such as the [[moa]], and the current status should be indicated using the {{para|status}} parameter. 
+
+For groups that only existed during a single period, simply list it without giving a range: e.g.:
+{{image frame|content={{fossil range | Silurian}} }}
+
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+ | fossil_range = {{fossil range|Silurian}} 
+</syntaxhighlight>
+
+==== Images ====
+An image can be included using the parameter {{para|image}}. It is highly recommended that an image be provided if one is available. Do ''not'' include the "File:" part of the image file name!
+
+If an image is included, [[alt text]] should be provided using parameter "{{para|image_alt}}". Alt text should not repeat the caption; instead, it should describe the image contents to someone who can't see it (see [[WP:ALT]]).
+
+A caption can be provided using parameter "{{para|image_caption}}". A caption need not be provided if it would just repeat the title of the article. It should be provided if it can convey any additional information about the image, such as the sex or life stage of the individual, the location where the picture was taken, the artist (if an engraving or other illustration), or (for higher taxa) the particular species depicted.
+<syntaxhighlight lang="wikitext" style="overflow:auto; font-size:80%">
+| image         = Sweetbay1082.jpg
+| image_alt     = White flower surrounded by long green leaves
+| image_caption = ''Magnolia virginiana''
+</syntaxhighlight>
+
+By default, the image width is determined by each user's default thumbnail size preference. In general, it is recommended that these preferences be honoured. In some cases, however, it may be desirable to overrule the default size; this can be achieved by use of the {{para|image_upright}} parameter, which scales the image. Thus {{para|image_upright|1.1}} makes the image 10% larger than the user's default thumbnail size; {{para|image_upright|0.75}} makes it 25% smaller. See [[MOS:IMGSIZE]] for more information.
+
+<syntaxhighlight lang="wikitext" style="overflow:auto; font-size:80%">
+| image         = Sweetbay1082.jpg
+| image_alt     = White flower surrounded by long green leaves
+| image_caption = ''Magnolia virginiana''
+| image_upright = 1.45
+</syntaxhighlight>
+
+Long or complex image captions, which should rarely be necessary, look better when left-aligned. This can be achieved using "{{para |image_caption_align|left}}".
+
+A second image may be added by use of the {{para|image2}}, {{para|image2_alt}}, {{para|image2_caption}} and {{para|image2_upright}} parameters. Use this sparingly, and only when the article is long enough, ''and'' when it makes sense to include the second image inside the taxobox and not later in the article. [[Camel]] is a good example (a genus with two well-known representatives). A second image may also be useful for species that display [[sexual dimorphism]] so that both a male and female representative could be shown, e.g. [[Northern cardinal]].
+
+==== Authorities ====
+Generally, an authority should be given only for the taxa covered by the article. Higher groups which only include the article subject should also list authorities unless those are the same as for the taxa in question. In the case of species (or subspecies) the authority may be given in the ''binomial'' (or ''trinomial'') section.  Otherwise authorities may be listed in the placement section.  For instance, for an order:
+
+<syntaxhighlight lang="text" style="overflow:auto">
+| ordo = 
+| ordo_authority = 
+</syntaxhighlight>
+
+The following examples illustrate the different conventions for names, dates, and punctuations in the different kingdoms.
+* Animalia
+** Original name valid: '''''Homo sapiens''''' {{small|1=[[Carl Linnaeus|Linnaeus]], 1758}}
+** Organism reclassified: '''''Panthera leo''''' {{small|1=([[Carl Linnaeus|Linnaeus]], 1758)}} (originally ''Felis leo'')
+* Plantae
+** Original name valid: '''''Magnolia virginiana''''' {{small|1=[[Carl Linnaeus|L.]]}}
+** Organism reclassified: '''''Anacamptis pyramidalis''''' {{small|1=([[Carl Linnaeus|L.]]) [[Louis Claude Richard|Rich.]]}} (originally ''Orchis pyramidalis'')
+* Bacteria
+** Original name valid: '''''Vibrio cholerae''''' {{small|1=[[Robert Koch|R. Koch]] 1883}}
+** Organism reclassified: '''''Streptococcus pneumoniae''''' {{small|1=(Klein 1884) Chester 1901}} (originally ''Micrococcus pneumoniae'')
+** Old name revived: '''''Salmonella enterica''''' {{small|1=(ex Kauffmann & Edwards 1952) Le Minor & Popoff 1987}}
+
+Authorities in scientific names are also abbreviated according to different standards for plants and animals.  To decipher standard abbreviations, see
+* [[List of botanists by author abbreviation]] or consult the [http://www.ipni.org/ International Plant Names Index].
+* [[List of zoologists by author abbreviation]]
+For more information refer to the article on [[binomial nomenclature]].
+
+==== Diversity ====
+In higher taxa, and taxa where the subdivision option does not indicate number of species, the {{para|diversity}} parameter may be used.  This needs to be accompanied by {{para|diversity_link}} which links to an appropriate page, usually a ''List of ... species'' page.  See, for example, ''[[Banksia]]'': the subdivision lists only two subgenera, so the {{para|diversity}} option is used to specify the number of species.
+
+<syntaxhighlight lang="text" style="overflow:auto; font-size:80%">
+| diversity_link = List of Quercus species
+| diversity = c. 120 species
+</syntaxhighlight>
+
+It is ''not'' a good idea to be too precise about the number of species. New species are still being regularly described in many groups. Moreover, changing systematic treatment is liable to alter the species number even in well-known genera. Rounding off the species number and denoting this as approximate value will help decreasing maintenance.
+
+Use the {{para|diversity_ref}} parameter to give references for the number of species, for example:
+<syntaxhighlight lang="wikitext" style="overflow:auto; font-size:80%">
+| diversity_ref = <ref>Hershler and Longley, 1986, p.&nbsp;127</ref>
+</syntaxhighlight>
+
+==== Range maps ====
+A range map may be included at the end of the taxobox.  This uses the {{para|range_map}}, {{para|range_map_upright}}, {{para|range_map_alt}}, and {{para|range_map_caption}} parameters, in the same manner as an image.  Specifying range map width is unnecessary in most cases.  See [[leopard]] (land animal), [[northern flicker]] (non-migratory bird), [[lesser spotted eagle]] (migratory bird) and [[orca]] (water animal) for examples.
+
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+| range_map         = Map.jpg
+| range_map_upright = 1.1
+| range_map_alt     = Map showing ...
+| range_map_caption = Range of ...
+</syntaxhighlight>
+
+Up to four range maps can be included, via additional parameters such as {{para|range_map2}}, {{para|range_map2_caption}}, etc.
+
+You can generate maps using an appropriate blank map such as [[:Image:BlankMap-World-noborders.png]]. Do not make the distribution map too large (a width of 300 to 400 should be sufficient, the purpose of the map being a rough global overview; more detailed maps can always go to the article body) and add the map to [[:Category:Habitat maps]], or, preferably, if you upload the map to Commons, to [[:commons:Category:Animal distribution maps]].
+
+==== Synonyms ====
+Where a species has synonyms, the {{para|synonyms}} parameter may be used.  The list of synonyms can be formatted using the same approach as for [[#Subdivisions|Subdivisions]], but synonyms should not normally be linked, so e.g. {{tl|Taxon list}} should be used for taxa whose names aren't italicized and {{tl|Species list}} for those whose names are.
+
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+| synonyms =
+  {{Species list
+  |Species1|Authority1
+  |Species2|Authority2
+  }}
+</syntaxhighlight>
+
+[http://ubio.org/NomenclatorZoologicus/ Nomenclator Zoologicus] has data for all but the most recently established animal [[genera]]. This may be hard to understand for non-specialists, but it is a comprehensive source for the authorship of genus names, both valid ones and junior synonyms. Sometimes one will note that a new name has been established because the older, original name was "preoccupied". This means it has already been established for another [[taxon]] of the same [[Linnaean taxonomy|rank]] in the same [[kingdom (taxonomy)|kingdom]] before—even if that name is now a synonym too. Taxa that preoccupy a name can be linked in the Synonyms section, such as ''Stenorhynchus'' [[Trembler|here]].
+
+Long lists may be folded using {{para|hidden|yes}} with any of the taxon list templates. Alternatvely, use {{tlx|collapsible list|2=bullets=true|3=...}}; this prevents the use of {{tl|Taxon list}}, so use {{tl|au}} appropriately. Heterotypic, dubious, or fungal anamorphic/teleomorphic synonyms may be listed separately if needed.
+
+Use {{para|synonyms_ref}} to give references for the synonym list, for example:
+<syntaxhighlight lang="wikitext" style="overflow:auto; font-size:80%">
+| synonyms_ref = <ref>Smith and Jones, 2009, p.&nbsp;5</ref>
+</syntaxhighlight>
+
+==== Type species ====
+When the [[type species]] of a genus (or larger grouping) is known, the {{para|type_species}} and {{para|type_species_authority}} can be used.
+
+For botanical entries, i.e. names under the [[International Code of Nomenclature for algae, fungi, and plants]] (ICNafp), the currently accepted name in the genus should be used. The term "type species" does not occur in the ICNafp, but is used here for convenience. The [http://botany.si.edu/ing/ Index Nominum Genericorum] is a useful source of information and can be used as a reference.
+
+For animal entries, i.e. names under the [[International Code of Zoological Nomenclature]] (ICZN), the type species should be the {{em|original}} binomial name of the type species, but linked to its current article, and the authority should be plain (no parentheses). See ''[[Giant mouse lemur|Mirza]]'' for a type species example.
+
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+| type_species           = <!-- the original name of the species that was initially used to describe the genus, without regard to its present-day nomenclature -->
+| type_species_authority =
+</syntaxhighlight>
+
+This follows ICZN Recommendation 67B; be aware that this means the taxon used by the genus' original author—even if it is now invalid, e.g. a [[junior synonym]]. Ideally, it should only be used if the genus' original description can be verified first-hand. As per the following example given by the ICZN:
+
+<blockquote>''Astacus marinus'' Fabricius, 1775, one of the nominal species originally included in the decapod crustacean genus ''Homarus'' Weber, 1795, was subsequently designated by Fowler (1912) as the type species of ''Homarus''. The type species is, and should be cited as, ''Astacus marinus'' Fabricius, 1775. ''Astacus marinus'' Fabricius is currently synonymized with ''Cancer gammarus'' Linnaeus, 1758, but the latter is not the type species of ''Homarus'' and should not be cited as such. If mention of the type species is required it should be made in some such manner as "Type species ''Astacus marinus'' Fabricius, 1775, a junior synonym of ''Cancer gammarus'' Linnaeus, 1758"; or "Type species ''Astacus marinus'' Fabricius, 1775, now regarded as a synonym of ''Homarus gammarus'' (Linnaeus, 1758)".</blockquote>
+
+If you do not completely understand what this all means, please ''do not use this parameter''. Instead, if possible denote the type species in the species listing, for example with a
+
+<syntaxhighlight lang="wikitext">{{small|1=([[type species]])}}</syntaxhighlight>
+
+after the species' (currently valid) name.
+
+=== Italic page titles ===
+If the value of {{para|genus}}, {{para|species}}, or {{para|binomial}} is italicized and exactly matches the title of the page, '''and''' {{para|name}} is unspecified, the taxobox '''and''' page title will be italicized automatically.<ref group=note>See note 1; the title of the page will be italicized using the <nowiki>{{DISPLAYTITLE}}</nowiki> [[mw:Help:Magic words|magic word]]. When the page name contains a disambiguator (such as "(alga)" or "(genus)"), this disambiguator will not be italicized (e.g., [[Ia (genus)|''Ia'' (genus)]]).</ref>  If necessary, you can also manually italicize the page title using the {{tl|Italic title}} template.
+
+If the {{para|name}} parameter is present, then the taxobox will display whatever is in {{para|name}}; the page title will NOT be italicized unless {{tl|italic title}} is used.
+
+=== Complete blank template ===
+This section gives all parameters in the order that they will appear in the taxobox. No taxobox should use all of these. Keep it short!
+''Note that parameters in this template are case-sensitive.''
+
+{{Taxobox
+| color_as                        = {{Taxobox colour|[[Animalia]]}}
+| name                            = name
+| fossil_range                    = {{fossil range|100|0}}fossil range
+| image                           = Panthera tigris tigris.jpg
+| image_upright                   = 0.9
+| image_alt                       = image alt
+| image_caption                   = image caption
+| image2                          = Singapore Zoo Tigers.jpg 
+| image2_upright                  = 0.9
+| image2_alt                      = image2 alt
+| image2_caption                  = image2 caption
+| status                          = EN
+| status_system                   = IUCN3.1
+| status_ref                      = <ref>IUCN reference goes here</ref>
+| classification_status           = status of classification
+| virus_group                     = virus group
+| superdomain                     = superdomain
+| unranked_superdomain            = unranked superdomain
+| unranked_superdomain_authority  = unranked superdomain authority
+| domain                          = domain
+| domain_authority                = domain authority
+| superregnum                     = superregnum
+| superregnum_authority           = superregnum authority
+| regnum                          = regnum
+| regnum_authority                = regnum authority
+| unranked_regnum                 = unranked regnum
+| unranked_regnum_authority       = unranked regnum authority
+| subregnum                       = subregnum
+| subregnum_authority             = subregnum authority
+| infraregnum                     = infraregnum
+| infraregnum_authority           = infraregnum authority
+| unranked_phylum                 = unranked phylum
+| unranked_phylum_authority       = unranked phylum authority
+| superdivisio                    = superdivisio
+| superdivisio_authority          = superdivisio authority
+| superphylum                     = superphylum
+| superphylum_authority           = superphylum authority
+| unranked_divisio                = unranked divisio
+| unranked_divisio_authority      = unranked divisio authority
+| divisio                         = divisio
+| divisio_authority               = divisio authority
+| phylum                          = phylum
+| phylum_authority                = phylum authority
+| subdivisio                      = subdivisio
+| subdivisio_authority            = subdivisio authority
+| subphylum                       = subphylum
+| subphylum_authority             = subphylum authority
+| infraphylum                     = infraphylum
+| infraphylum_authority           = infraphylum authority
+| microphylum                     = microphylum
+| microphylum_authority           = microphylum authority
+| nanophylum                      = nanophylum
+| nanophylum_authority            = nanophylum authority
+| unranked_classis                = unranked classis
+| unranked_classis_authority      = unranked classis authority
+| superclassis                    = superclassis
+| superclassis_authority          = superclassis authority
+| classis                         = classis
+| classis_authority               = classis authority
+| unranked_subclassis             = unranked subclassis
+| unranked_subclassis_authority   = unranked subclassis authority
+| subclassis                      = subclassis
+| subclassis_authority            = subclassis authority
+| unranked_infraclassis           = unranked infraclassis
+| unranked_infraclassis_authority = unranked infraclassis authority
+| infraclassis                    = infraclassis
+| infraclassis_authority          = infraclassis authority
+| unranked_ordo                   = unranked ordo
+| unranked_ordo_authority         = unranked ordo authority
+| magnordo                        = magnordo
+| magnordo_authority              = magnordo authority
+| superordo                       = superordo
+| superordo_authority             = superordo authority
+| ordo                            = ordo
+| ordo_authority                  = ordo authority
+| subordo                         = subordo
+| subordo_authority               = subordo authority
+| infraordo                       = infraordo
+| infraordo_authority             = infraordo authority
+| parvordo                        = parvordo
+| parvordo_authority              = parvordo authority
+| zoodivisio                      = zoodivisio
+| zoodivisio_authority            = zoodivisio authority
+| zoosectio                       = zoosectio
+| zoosectio_authority             = zoosectio authority
+| zoosubsectio                    = zoosubsectio
+| zoosubsectio_authority          = zoosubsectio authority
+| unranked_superfamilia           = unranked superfamilia
+| unranked_superfamilia_authority = unranked superfamilia authority
+| superfamilia                    = superfamilia
+| superfamilia_authority          = superfamilia authority
+| familia                         = familia
+| familia_authority               = familia authority
+| subfamilia                      = subfamilia
+| subfamilia_authority            = subfamilia authority
+| unranked_tribus                 = unranked tribus
+| unranked_tribus_authority       = unranked tribus authority
+| supertribus                     = supertribus
+| supertribus_authority           = supertribus authority
+| tribus                          = tribus
+| tribus_authority                = tribus authority
+| subtribus                       = subtribus
+| subtribus_authority             = subtribus authority
+| alliance                        = alliance
+| alliance_authority              = alliance authority
+| unranked_genus                  = unranked genus
+| unranked_genus_authority        = genus authority
+| genus                           = genus
+| genus_authority                 = genus authority
+| subgenus                        = subgenus
+| subgenus_authority              = subgenus authority
+| sectio                          = sectio
+| sectio_authority                = sectio authority
+| subsectio                       = subsectio
+| subsectio_authority             = subsectio authority
+| series                          = series
+| series_authority                = series authority
+| subseries                       = subseries
+| subseries_authority             = subseries authority
+| species_group                   = species group
+| species_group_authority         = species group authority
+| species_subgroup                = species subgroup
+| species_subgroup_authority      = species subgroup authority
+| species_complex                 = species complex
+| species_complex_authority       = species complex authority
+| species                         = species
+| species_authority               = species authority
+| subspecies                      = subspecies
+| subspecies_authority            = subspecies authority
+| variety                         = variety
+| variety_authority               = variety authority
+| forma                           = forma
+| forma_authority                 = forma authority
+| type_strain                     = type strain
+| diversity_ref                   = <ref>diversity ref</ref>
+| diversity                       = diversity
+| diversity_link                  = diversity link
+| binomial                        = binomial
+| binomial_authority              = binomial authority
+| trinomial                       = trinomial
+| trinomial_authority             = trinomial authority
+| type_genus                      = type genus
+| type_genus_authority            = type genus authority
+| type_species                    = type species
+| type_species_authority          = type species authority
+| subdivision                     = subdivision
+| subdivision_ranks               = subdivision ranks
+| range_map                       = Pleurodeles walti dis.png
+| range_map_upright               = 0.9
+| range_map_alt                   = range map alt
+| range_map_caption               = range map caption
+| binomial2                       = binomial2
+| binomial2_authority             = binomial2 authority
+| range_map2                      = Pleurodeles walti dis.png
+| range_map2_upright              = 0.9
+| range_map2_alt                  = range map2 alt
+| range_map2_caption              = range map2 caption
+| binomial3                       = binomial3
+| binomial3_authority             = binomial3 authority
+| range_map3                      = Pleurodeles walti dis.png
+| range_map3_upright              = 0.9
+| range_map3_alt                  = range map3 alt
+| range_map3_caption              = range map3 caption
+| binomial4                       = binomial4
+| binomial4_authority             = binomial4 authority
+| range_map4                      = Pleurodeles walti dis.png
+| range_map4_upright              = 0.9
+| range_map4_alt                  = range map4 alt
+| range_map4_caption              = range map4 caption
+| synonyms_ref                    = <ref>synonyms ref</ref>
+| synonyms                        = synonyms
+}}
+
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+{{Taxobox
+| color_as                        = 
+| name                            = 
+| fossil_range                    = 
+| image                           = 
+| image_upright                   = 
+| image_alt                       = 
+| image_caption                   = 
+| image_caption_align             =
+| image2                          = 
+| image2_upright                  = 
+| image2_alt                      = 
+| image2_caption                  = 
+| status                          = 
+| status_system                   = 
+| status_ref                      = 
+| classification_status           = 
+| virus_group                     = 
+| unranked_superdomain            = 
+| unranked_superdomain_authority  = 
+| superdomain                     = 
+| superdomain_authority           = 
+| domain                          = 
+| domain_authority                = 
+| superregnum                     = 
+| superregnum_authority           = 
+| unranked_regnum                 = 
+| unranked_regnum_authority       = 
+| regnum                          = 
+| regnum_authority                = 
+| subregnum                       = 
+| subregnum_authority             = 
+| superdivisio                    = 
+| superdivisio_authority          = 
+| superphylum                     = 
+| superphylum_authority           = 
+| unranked_divisio                = 
+| unranked_divisio_authority      =
+| divisio                         = 
+| divisio_authority               = 
+| unranked_phylum                 = 
+| unranked_phylum_authority       = 
+| phylum                          = 
+| phylum_authority                =
+| subdivisio                      = 
+| subdivisio_authority            = 
+| subphylum                       = 
+| subphylum_authority             = 
+| infraphylum                     = 
+| infraphylum_authority           = 
+| microphylum                     = 
+| microphylum_authority           = 
+| nanophylum                      = 
+| nanophylum_authority            = 
+| superclassis                    = 
+| superclassis_authority          = 
+| unranked_classis                = 
+| unranked_classis_authority      = 
+| classis                         = 
+| classis_authority               = 
+| unranked_subclassis             = 
+| unranked_subclassis_authority   = 
+| subclassis                      = 
+| subclassis_authority            = 
+| unranked_infraclassis           = 
+| unranked_infraclassis_authority = 
+| infraclassis                    = 
+| infraclassis_authority          = 
+| magnordo                        = 
+| magnordo_authority              = 
+| superordo                       = 
+| superordo_authority             = 
+| unranked_ordo                   = 
+| unranked_ordo_authority         = 
+| ordo                            = 
+| ordo_authority                  = 
+| subordo                         = 
+| subordo_authority               = 
+| infraordo                       = 
+| infraordo_authority             = 
+| parvordo                        = 
+| parvordo_authority              = 
+| zoodivisio                      = 
+| zoodivisio_authority            = 
+| zoosectio                       = 
+| zoosectio_authority             = 
+| zoosubsectio                    = 
+| zoosubsectio_authority          = 
+| unranked_superfamilia           = 
+| unranked_superfamilia_authority = 
+| superfamilia                    = 
+| superfamilia_authority          = 
+| familia                         = 
+| familia_authority               = 
+| subfamilia                      = 
+| subfamilia_authority            = 
+| supertribus                     = 
+| supertribus_authority           = 
+| unranked_tribus                 = 
+| unranked_tribus_authority       = 
+| tribus                          = 
+| tribus_authority                = 
+| subtribus                       = 
+| subtribus_authority             = 
+| alliance                        = 
+| alliance_authority              = 
+| unranked_genus                  = 
+| unranked_genus_authority        = 
+| genus                           = 
+| genus_authority                 = 
+| subgenus                        = 
+| subgenus_authority              = 
+| sectio                          = 
+| sectio_authority                = 
+| subsectio                       = 
+| subsectio_authority             = 
+| series                          = 
+| series_authority                = 
+| subseries                       = 
+| subseries_authority             = 
+| species_group                   = 
+| species_group_authority         = 
+| species_subgroup                = 
+| species_subgroup_authority      = 
+| species_complex                 = 
+| species_complex_authority       = 
+| species                         = 
+| species_authority               = 
+| subspecies                      = 
+| subspecies_authority            = 
+| variety                         = 
+| variety_authority               = 
+| forma                           = 
+| forma_authority                 = 
+| binomial                        = 
+| binomial_authority              = 
+| trinomial                       = 
+| trinomial_authority             = 
+| type_genus                      = 
+| type_genus_authority            = 
+| type_species                    = 
+| type_species_authority          = 
+| type_strain                     = 
+| subdivision                     = 
+| subdivision_ranks               = 
+| diversity_ref                   = 
+| diversity                       = 
+| diversity_link                  = 
+| range_map                       = 
+| range_map_upright               = 
+| range_map_alt                   = 
+| range_map_caption               = 
+| binomial2                       = 
+| binomial2_authority             = 
+| range_map2                      = 
+| range_map2_upright              = 
+| range_map2_alt                  = 
+| range_map2_caption              = 
+| binomial3                       = 
+| binomial3_authority             = 
+| range_map3                      = 
+| range_map3_upright              = 
+| range_map3_alt                  = 
+| range_map3_caption              = 
+| binomial4                       = 
+| binomial4_authority             = 
+| range_map4                      = 
+| range_map4_upright              = 
+| range_map4_alt                  = 
+| range_map4_caption              = 
+| synonyms_ref                    = 
+| synonyms                        = 
+}}
+</syntaxhighlight>
+
+=== All parameters ===
+The full list of parameters is illustrated inside the infobox above, in the "[[#Complete blank template|Complete blank template]]".
+
+:{| class="wikitable plainrowheaders" <!--this table uses end-of-line "<tr>" to split rows. -->
+|+Parameters for Template:Taxobox
+!scope="col"|Parameter
+!scope="col"|Usage
+|-
+!scope="row"| color_as
+| color code <tr>
+!scope="row"| name
+| name defaults to <nowiki>{{PAGENAME}}</nowiki><tr>
+!scope="row"| status
+| conservation status code <tr>
+!scope="row"| status_system
+| status-system type    <tr>
+!scope="row"| status_ref
+| status reference <tr>
+!scope="row"| regnum 
+| (standard) kingdom name <tr>
+!scope="row"| phylum 
+| (standard) phylum name <tr>
+!scope="row"| classis
+| (standard) class name <tr>
+!scope="row"| ordo   
+| (standard) order name <tr>
+!scope="row"| familia
+| (standard) family name <tr>
+!scope="row"| genus  
+| (standard) genus name <tr>
+!scope="row"| species
+| (standard) species name <tr>
+!scope="row"| fossil_range
+| (as shown at top of box) <tr> 
+!scope="row"| image           
+| (as shown in box) <tr> 
+!scope="row"| image_upright   
+| (as shown in box) <tr> 
+!scope="row"| image_alt       
+| (as shown in box) <tr> 
+!scope="row"| image_caption   
+| (as shown in box) <tr> 
+!scope="row"| image2          
+| (as shown in box) <tr> 
+!scope="row"| image2_upright  
+| (as shown in box) <tr> 
+!scope="row"| image2_alt      
+| (as shown in box) <tr> 
+!scope="row"| image2_caption  
+| (as shown in box) <tr> 
+!scope="row"| classification_status
+| (as shown in box) <tr> 
+!scope="row"| virus_group     
+| (as shown in box) <tr> 
+!scope="row"| superdomain     
+| (as shown in box) <tr> 
+!scope="row"| superdomain_authority
+| (as shown in box) <tr> 
+!scope="row"| unranked_superdomain 
+| (as shown in box) <tr> 
+!scope="row"| unranked_superdomain_ authority
+| (as shown in box) <tr> 
+!scope="row"| domain                
+| (as shown in box) <tr> 
+!scope="row"| domain_authority      
+| (as shown in box) <tr> 
+!scope="row"| unranked_regnum       
+| (as shown in box) <tr> 
+!scope="row"| unranked_regnum_authority
+| (as shown in box) <tr> 
+!scope="row"| superregnum           
+| (as shown in box) <tr> 
+!scope="row"| superregnum_authority 
+| (as shown in box) <tr> 
+!scope="row"| regnum_authority      
+| (as shown in box) <tr> 
+!scope="row"| subregnum             
+| (as shown in box) <tr> 
+!scope="row"| subregnum_authority   
+| (as shown in box) <tr> 
+!scope="row"| unranked_phylum       
+| (as shown in box) <tr> 
+!scope="row"| unranked_phylum_authority
+| (as shown in box) <tr> 
+!scope="row"| superdivisio          
+| (as shown in box) <tr> 
+!scope="row"| superdivisio_authority
+| (as shown in box) <tr> 
+!scope="row"| superphylum           
+| (as shown in box) <tr> 
+!scope="row"| superphylum_authority 
+| (as shown in box) <tr> 
+!scope="row"| divisio               
+| (as shown in box) <tr> 
+!scope="row"| divisio authority     
+| (as shown in box) <tr> 
+!scope="row"| unranked_divisio      
+| (as shown in box) <tr> 
+!scope="row"| unranked_divisio_authority 
+| (as shown in box) <tr>
+!scope="row"| phylum_authority      
+| (as shown in box) <tr>
+!scope="row"| subdivisio            
+| (as shown in box) <tr> 
+!scope="row"| subdivisio_authority  
+| (as shown in box) <tr> 
+!scope="row"| subphylum             
+| (as shown in box) <tr> 
+!scope="row"| subphylum_authority   
+| (as shown in box) <tr> 
+!scope="row"| infraphylum           
+| (as shown in box) <tr> 
+!scope="row"| infraphylum_authority 
+| (as shown in box) <tr> 
+!scope="row"| microphylum           
+| (as shown in box) <tr> 
+!scope="row"| microphylum_authority 
+| (as shown in box) <tr> 
+!scope="row"| nanophylum            
+| (as shown in box) <tr> 
+!scope="row"| nanophylum_authority  
+| (as shown in box) <tr> 
+!scope="row"| unranked_classis      
+| (as shown in box) <tr> 
+!scope="row"| unranked_classis_authority
+| (as shown in box) <tr> 
+!scope="row"| superclassis          
+| (as shown in box) <tr> 
+!scope="row"| superclassis_authority
+| (as shown in box) <tr> 
+!scope="row"| classis_authority     
+| (as shown in box) <tr> 
+!scope="row"| unranked_subclassis   
+| (as shown in box) <tr> 
+!scope="row"| unranked_subclassis_authority   
+| (as shown in box) <tr> 
+!scope="row"| subclassis            
+| (as shown in box) <tr> 
+!scope="row"| subclassis_authority  
+| (as shown in box) <tr> 
+!scope="row"| unranked_infraclassis 
+| (as shown in box) <tr> 
+!scope="row"| unranked_infraclassis_authority 
+| (as shown in box) <tr> 
+!scope="row"| infraclassis          
+| (as shown in box) <tr> 
+!scope="row"| infraclassis_authority
+| (as shown in box) <tr> 
+!scope="row"| unranked_ordo         
+| (as shown in box) <tr> 
+!scope="row"| unranked_ordo_authority
+| (as shown in box) <tr> 
+!scope="row"| magnordo              
+| (as shown in box) <tr> 
+!scope="row"| magnordo_authority    
+| (as shown in box) <tr> 
+!scope="row"| superordo             
+| (as shown in box) <tr> 
+!scope="row"| superordo_authority   
+| (as shown in box) <tr> 
+!scope="row"| ordo_authority        
+| (as shown in box) <tr> 
+!scope="row"| subordo               
+| (as shown in box) <tr> 
+!scope="row"| subordo_authority     
+| (as shown in box) <tr> 
+!scope="row"| infraordo             
+| (as shown in box) <tr> 
+!scope="row"| infraordo_authority   
+| (as shown in box) <tr> 
+!scope="row"| parvordo              
+| (as shown in box) <tr> 
+!scope="row"| parvordo_authority    
+| (as shown in box) <tr> 
+!scope="row"| zoodivisio            
+| (as shown in box) <tr> 
+!scope="row"| zoodivisio_authority  
+| (as shown in box) <tr> 
+!scope="row"| zoosectio             
+| (as shown in box) <tr> 
+!scope="row"| zoosectio_authority   
+| (as shown in box) <tr> 
+!scope="row"| zoosubsectio          
+| (as shown in box) <tr> 
+!scope="row"| zoosubsectio_authority
+| (as shown in box) <tr> 
+!scope="row"| unranked_superfamilia 
+| (as shown in box) <tr> 
+!scope="row"| unranked_superfamilia_authority 
+| (as shown in box) <tr> 
+!scope="row"| superfamilia          
+| (as shown in box) <tr> 
+!scope="row"| superfamilia_authority
+| (as shown in box) <tr> 
+!scope="row"| familia_authority     
+| (as shown in box) <tr> 
+!scope="row"| subfamilia            
+| (as shown in box) <tr> 
+!scope="row"| subfamilia_authority  
+| (as shown in box) <tr> 
+!scope="row"| unranked_tribus       
+| (as shown in box) <tr> 
+!scope="row"| unranked_tribus_authority
+| (as shown in box) <tr> 
+!scope="row"| supertribus           
+| (as shown in box) <tr> 
+!scope="row"| supertribus_authority 
+| (as shown in box) <tr> 
+!scope="row"| tribus                
+| (as shown in box) <tr> 
+!scope="row"| tribus_authority      
+| (as shown in box) <tr> 
+!scope="row"| subtribus             
+| (as shown in box) <tr> 
+!scope="row"| subtribus_authority   
+| (as shown in box) <tr> 
+!scope="row"| alliance              
+| (as shown in box) <tr> 
+!scope="row"| alliance_authority    
+| (as shown in box) <tr> 
+!scope="row"| unranked_genus        
+| (as shown in box) <tr> 
+!scope="row"| unranked_genus_authority
+| (as shown in box) <tr> 
+!scope="row"| genus_authority       
+| (as shown in box) <tr> 
+!scope="row"| subgenus              
+| (as shown in box) <tr> 
+!scope="row"| subgenus_authority    
+| (as shown in box) <tr> 
+!scope="row"| sectio                
+| (as shown in box) <tr> 
+!scope="row"| sectio_authority      
+| (as shown in box) <tr> 
+!scope="row"| subsectio             
+| (as shown in box) <tr> 
+!scope="row"| subsectio_authority   
+| (as shown in box) <tr> 
+!scope="row"| series                
+| (as shown in box) <tr> 
+!scope="row"| series_authority      
+| (as shown in box) <tr> 
+!scope="row"| subseries             
+| (as shown in box) <tr> 
+!scope="row"| subseries_authority   
+| (as shown in box) <tr> 
+!scope="row"| species_group         
+| (as shown in box) <tr> 
+!scope="row"| species_group_authority
+| (as shown in box) <tr> 
+!scope="row"| species_subgroup      
+| (as shown in box) <tr> 
+!scope="row"| species_subgroup_authority
+| (as shown in box) <tr> 
+!scope="row"| species_complex       
+| (as shown in box) <tr> 
+!scope="row"| species_complex_authority
+| (as shown in box) <tr> 
+!scope="row"| species_authority     
+| (as shown in box) <tr> 
+!scope="row"| subspecies            
+| (as shown in box) <tr> 
+!scope="row"| subspecies_authority  
+| (as shown in box) <tr> 
+!scope="row"| variety               
+| (as shown in box) <tr> 
+!scope="row"| variety_authority     
+| (as shown in box) <tr> 
+!scope="row"| forma                 
+| (as shown in box) <tr> 
+!scope="row"| forma_authority       
+| (as shown in box) <tr> 
+!scope="row"| diversity_ref         
+| (as shown in box) <tr> 
+!scope="row"| diversity             
+| (as shown in box) <tr> 
+!scope="row"| diversity_link        
+| (as shown in box) <tr> 
+!scope="row"| binomial              
+| (as shown in box) <tr> 
+!scope="row"| binomial_authority    
+| (as shown in box) <tr> 
+!scope="row"| trinomial             
+| (as shown in box) <tr> 
+!scope="row"| trinomial_authority   
+| (as shown in box) <tr> 
+!scope="row"| type_genus            
+| (as shown in box) <tr> 
+!scope="row"| type_genus_authority  
+| (as shown in box) <tr>
+!scope="row"| type_species          
+| (as shown in box) <tr> 
+!scope="row"| type_species_authority
+| (as shown in box) <tr> 
+!scope="row"| subdivision           
+| (as shown in box) <tr> 
+!scope="row"| subdivision_ranks     
+| (as shown in box) <tr> 
+!scope="row"| type_strain           
+| (as shown in box) <tr> 
+!scope="row"| range_map          
+| 1st map, bottom of box <tr> 
+!scope="row"| range_map_upright  
+| 1st map scaling = 0.9 i.e. 90% of default size<tr> 
+!scope="row"| range_map_alt      
+| 1st map ALT= text<tr> 
+!scope="row"| range_map_caption  
+| 1st caption, under picture<tr> 
+!scope="row"| binomial2          
+| (as shown in box) <tr> 
+!scope="row"| binomial2_authority
+| (as shown in box) <tr> 
+!scope="row"| range_map2         
+| 2nd map in box <tr> 
+!scope="row"| range_map2_upright 
+| 2nd map scaling = 0.9 <tr> 
+!scope="row"| range_map2_alt     
+| 2nd map ALT= text <tr> 
+!scope="row"| range_map2_caption 
+| 2nd map caption <tr> 
+!scope="row"| binomial3          
+| (as shown in box) <tr> 
+!scope="row"| binomial3_authority
+| (as shown in box) <tr> 
+!scope="row"| range_map3         
+| 3rd map in box <tr> 
+!scope="row"| range_map3_upright 
+| 3rd map scaling = 0.9 <tr> 
+!scope="row"| range_map3_alt     
+| 3rd map ALT= text <tr> 
+!scope="row"| range_map3_caption 
+| 3rd maq caption <tr> 
+!scope="row"| binomial4          
+| (as shown in box) <tr> 
+!scope="row"| binomial4_authority
+| (as shown in box) <tr> 
+!scope="row"| range_map4         
+| 4th map in box <tr> 
+!scope="row"| range_map4_upright 
+| 4th map scaling = 0.9 <tr> 
+!scope="row"| range_map4_alt     
+| 4th map ALT= text <tr> 
+!scope="row"| range_map4_caption 
+| 4th map caption <tr> 
+!scope="row"| synonyms_ref
+| reference for synonyms <tr> 
+!scope="row"| synonyms    
+| (as at bottom of box)
+|}
+
+=== Articles lacking taxoboxes ===
+For articles lacking taxoboxes, add '''[[Template:Missing-taxobox]]''' to the ''talk'' page. This may be done by typing '''<nowiki>{{Missing-taxobox}}</nowiki>''' or '''<nowiki>{{needtaxobox}}</nowiki>''' at the top of the ''talk'' page.
+
+=== Microformat ===
+{{UF-species}}
+
+===Template Data===
+{{TemplateData header}}
+<templatedata>
+{
+	"description": "An infobox for plants, animals and other biological taxa",
+	"format": "block",
+	"params": {
+		"name": {
+			"label": "Name",
+			"description": "For plants, see [[Wikipedia:Naming conventions (flora)]]. For all other living things, the name should be the most common vernacular name, when one is in widespread use, and a scientific name otherwise.",
+			"type": "string"
+		},
+		"image": {
+			"label": "Image",
+			"description": "An image to use, do not include the 'File:' part of the image file name.",
+			"type": "wiki-file-name",
+			"required": false,
+			"suggested": true
+		},
+		"image_width": {
+			"label": "Image Width",
+			"description": "(Deprecated) Width to display the image at. Should not normally be set. e.g. 320px",
+			"type": "string",
+			"required": false,
+			"deprecated": "Use image_upright"
+		},
+		"image_upright": {
+			"label": "Image Upright scale",
+			"description": "Scale to display the image at. e.g. 1.1",
+			"type": "string",
+			"required": false
+		},
+		"image_alt": {
+			"label": "Image alt text",
+			"description": "Alt text which describes the image to someone who can't see it",
+			"type": "string",
+			"required": false
+		},
+		"image_caption": {
+			"label": "Image caption",
+			"description": "Caption displayed under the image",
+			"type": "string",
+			"suggested": true
+		},
+		"image_caption_align": {
+			"label": "Image caption alignment",
+			"description": "Alignment of the caption displayed under the image, e.g. left. Should not normally be set.",
+			"type": "string",
+			"required": false,
+			"deprecated": true
+		},
+		"regnum": {
+			"label": "Kingdom",
+			"description": "Kingdom: [[Animalia]], [[Plantae]], [[Fungi]], other taxa may want to use domain or other ranks instead",
+			"type": "string",
+			"required": false
+		},
+		"divisio": {
+			"label": "Division",
+			"description": "Division in botany, e.g. [[Bryophyta]]. Not for flowering plants using the APG III system",
+			"type": "string",
+			"required": false
+		},
+		"phylum": {
+			"label": "Phylum",
+			"description": "Phylum in zoology, eg [[Chordata]] for chordates",
+			"type": "string",
+			"required": false
+		},
+		"classis": {
+			"label": "Class",
+			"description": "Class/classis taxonomic rank",
+			"type": "string",
+			"required": false
+		},
+		"ordo": {
+			"label": "Order",
+			"description": "Order/ordo taxonomic rank",
+			"type": "string",
+			"required": false
+		},
+		"familia": {
+			"label": "Family",
+			"description": "Family/familia taxonomic rank",
+			"type": "string",
+			"required": false
+		},
+		"genus": {
+			"label": "Genus",
+			"description": "Genus taxonomic rank, in italics, e.g. ''[[Homo]]''",
+			"type": "string",
+			"required": false
+		},
+		"species": {
+			"label": "Species",
+			"description": "Species taxonomic rank. Should be given in abbreviated forms and in italics, e.g. ''H. sapiens''.",
+			"type": "string",
+			"required": false
+		},
+		"binomial": {
+			"label": "Binomial",
+			"description": "Full binomial name of taxa, In full form with italics, e.g. ''Salix alba'' var. ''caerulea''",
+			"type": "string",
+			"required": false
+		},
+		"binomial_authority": {
+			"label": "Binomial authority",
+			"description": "Binomial authority using appropriate conventions, eg [[Carl Linnaeus|L.]] (for plants), [[Carl Linnaeus|Linnaeus]], 1761 (for animals)",
+			"type": "string",
+			"required": false
+		},
+		"range_map": {
+			"label": "Range map",
+			"description": "Map of range",
+			"type": "string",
+			"required": false
+		},
+		"range_map_width": {
+			"label": "Range map width",
+			"description": "Width to display range map. Should not normally be set. e.g. 320px",
+			"type": "string",
+			"required": false,
+			"deprecated": true
+		},
+		"range_map_alt": {
+			"label": "Range map alt text",
+			"description": "Alt text describing the range in words",
+			"type": "string",
+			"required": false
+		},
+		"range_map_caption": {
+			"label": "Range map caption",
+			"description": "Caption/key for the range map",
+			"type": "string",
+			"required": false
+		},
+		"status": {
+			"label": "Conservation status",
+			"description": "The conservation status code: 'secure', domesticated 'DOM', Least Concern 'LC', Lower Risk—Least Concern 'LR/lc', Near Threatened 'NT', Lower Risk—Near Threatened 'LR/nt', Lower Risk—Conservation Dependent 'LR/cd', Vulnerable 'VU', Endangered 'EN', Critically Endangered 'CR', Possibly Extinct 'PE', Extinct in the wild 'EW', Extinct 'EX', Data deficient 'DD', Not evaluated 'NE',Fossil 'fossil', Prehistoric 'pre', 'See text', Lower Risk 'LR'",
+			"type": "string",
+			"required": false
+		},
+		"status_system": {
+			"label": "Conservation status system",
+			"description": "System used for Conservation status: 'IUCN3.1', 'IUCN2.3', 'EPBC' etc. Required if status given.",
+			"type": "string",
+			"required": false
+		},
+		"status_ref": {
+			"label": "Conservation status reference",
+			"description": "Reference for status <ref>{{Cite journal|...}}</ref>",
+			"type": "string",
+			"required": false
+		},
+		"extinct": {
+			"label": "Year of extinction",
+			"description": "Year of extinction, if known",
+			"type": "string",
+			"required": false
+		},
+		"fossil_range": {
+			"label": "Fossil range",
+			"description": "The stratigraphic range for groups known as fossils. E.g. [[Cambrian]]–[[Permian]] or {{fossil range|Cambrian|Permian}} to give a chart. Use 'Recent' for extant taxa and 'Holocene' for Late Quaternary extinctions.",
+			"type": "string",
+			"required": false
+		},
+		"virus_group": {
+			"label": "Virus group",
+			"description": "Viruses not placed in taxa above the rank of order, instead a virus group is used, given by a Roman numeral from I to VII",
+			"type": "string",
+			"required": false
+		},
+		"unranked_superdomain": {
+			"label": "Unranked superdomain",
+			"description": "For each major taxon you can add an unranked entry to the taxobox. The entry unranked X appears above rank X",
+			"type": "string",
+			"required": false,
+			"deprecated": true
+		},
+		"superdomain": {
+			"label": "Superdomain",
+			"description": "This and other minor ranks should only be used when they are important to understanding the classification of the taxon described in the article",
+			"type": "string",
+			"required": false,
+			"deprecated": true
+		},
+		"superdomain_authority": {
+			"label": "Superdomain Authority",
+			"description": "The authority used for this rank. Every rank has a rank authority field which are not currently listed",
+			"type": "string",
+			"required": false,
+			"deprecated": true
+		},
+		"domain": {
+			"label": "Domain",
+			"description": "Domain for Archaea, Bacteria and Eukarya",
+			"type": "string",
+			"required": false
+		},
+		"superregnum": {
+			"label": "Superkingdom",
+			"type": "string",
+			"required": false
+		},
+		"unranked_regnum": {
+			"label": "Unranked kingdom",
+			"type": "string",
+			"required": false
+		},
+		"subregnum": {
+			"label": "Subkingdom",
+			"type": "string",
+			"required": false
+		},
+		"superdivisio": {
+			"label": "Superdivision",
+			"type": "string",
+			"required": false
+		},
+		"superphylum": {
+			"label": "Superphylum",
+			"type": "string",
+			"required": false
+		},
+		"unranked_divisio": {
+			"label": "Unranked division",
+			"description": "For flowering plants using the APG IV system this should be set to [[Angiosperms]] rather than using division/divisio",
+			"type": "string",
+			"required": false
+		},
+		"unranked_phylum": {
+			"label": "Unranked phylum",
+			"type": "string",
+			"required": false
+		},
+		"subphylum": {
+			"label": "Subphylum",
+			"type": "string",
+			"required": false
+		},
+		"infraphylum": {
+			"label": "Infraphylum",
+			"type": "string",
+			"required": false
+		},
+		"microphylum": {
+			"label": "Microphylum",
+			"type": "string",
+			"required": false
+		},
+		"nanophylum": {
+			"label": "Nanophylum",
+			"type": "string",
+			"required": false
+		},
+		"superclassis": {
+			"label": "Superclass",
+			"type": "string",
+			"required": false
+		},
+		"unranked_classis": {
+			"label": "Unranked class",
+			"description": "For flowering plants using the APG IV system this should be used rather than class/classis",
+			"type": "string",
+			"required": false
+		},
+		"unranked_subclassis": {
+			"label": "Unranked subclass",
+			"type": "string",
+			"required": false
+		},
+		"subclassis": {
+			"label": "Subclass",
+			"type": "string",
+			"required": false
+		},
+		"unranked_infraclassis": {
+			"label": "Unranked infraclass",
+			"type": "string",
+			"required": false
+		},
+		"infraclassis": {
+			"label": "Infraclass",
+			"type": "string",
+			"required": false
+		},
+		"magnordo": {
+			"label": "Magnorder",
+			"type": "string",
+			"required": false
+		},
+		"superordo": {
+			"label": "Superorder",
+			"type": "string",
+			"required": false
+		},
+		"unranked_ordo": {
+			"label": "Unranked order",
+			"description": "Generally used for flowering plants using the APG IV system",
+			"type": "string",
+			"required": false
+		},
+		"subordo": {
+			"label": "subordo",
+			"type": "string",
+			"required": false
+		},
+		"infraordo": {
+			"label": "infraordo",
+			"type": "string",
+			"required": false
+		},
+		"parvordo": {
+			"label": "parvordo",
+			"type": "string",
+			"required": false
+		},
+		"zoodivisio": {
+			"label": "zoodivision",
+			"description": "Used in zoology, a different rank to the division used in botany.",
+			"type": "string",
+			"required": false
+		},
+		"zoosectio": {
+			"label": "zoosection",
+			"description": "Used in zoology, a different rank to the section used in botany.",
+			"type": "string",
+			"required": false
+		},
+		"zoosubsectio": {
+			"label": "zoosubsection",
+			"description": "Used in zoology,  a different rank to the subsection used in botany.",
+			"type": "string",
+			"required": false
+		},
+		"unranked_superfamilia": {
+			"label": "Unranked Superfamily",
+			"type": "string",
+			"required": false
+		},
+		"superfamilia": {
+			"label": "Superfamily",
+			"type": "string",
+			"required": false
+		},
+		"subfamilia": {
+			"label": "Subfamily",
+			"type": "string",
+			"required": false
+		},
+		"supertribus": {
+			"label": "supertribus",
+			"type": "string",
+			"required": false,
+			"deprecated": true
+		},
+		"unranked_tribus": {
+			"label": "unranked tribe",
+			"type": "string",
+			"required": false
+		},
+		"tribus": {
+			"label": "Tribe",
+			"type": "string",
+			"required": false
+		},
+		"subtribus": {
+			"label": "Subtribe",
+			"type": "string",
+			"required": false
+		},
+		"alliance": {
+			"label": "alliance",
+			"type": "string",
+			"required": false,
+			"deprecated": "Displays as a rank between subtribe and genus. "
+		},
+		"unranked_genus": {
+			"label": "Unranked genus",
+			"type": "string",
+			"required": false,
+			"deprecated": true
+		},
+		"subgenus": {
+			"label": "Subgenus",
+			"type": "string",
+			"required": false
+		},
+		"sectio": {
+			"label": "Section",
+			"description": "Used in botany, use zoosectio in zoology",
+			"type": "string",
+			"required": false
+		},
+		"subsectio": {
+			"label": "Subsection",
+			"description": "Used in botany, use zoosubsectio in zoology",
+			"type": "string",
+			"required": false
+		},
+		"series": {
+			"label": "Series",
+			"type": "string",
+			"required": false
+		},
+		"subseries": {
+			"label": "Subseries",
+			"type": "string",
+			"required": false
+		},
+		"species_group": {
+			"label": "Species group",
+			"type": "string",
+			"required": false
+		},
+		"species_subgroup": {
+			"label": "species subgroup",
+			"type": "string",
+			"required": false
+		},
+		"species_complex": {
+			"label": "species complex",
+			"type": "string",
+			"required": false
+		},
+		"subspecies": {
+			"label": "subspecies",
+			"type": "string",
+			"required": false
+		},
+		"variety": {
+			"label": "variety",
+			"type": "string",
+			"required": false,
+			"deprecated": "use varietas"
+		},
+		"forma": {
+			"label": "form",
+			"description": "Used in botany, not in zoology",
+			"type": "string",
+			"required": false
+		},
+		"trinomial": {
+			"label": "trinomial",
+			"description": "The full trinomial name for subspecies, it should generally be in italics.",
+			"type": "string",
+			"required": false
+		},
+		"trinomial_authority": {
+			"label": "trinomial authority",
+			"description": "The authority for a trinomial.",
+			"type": "string",
+			"required": false
+		},
+		"synonyms": {
+			"label": "Synonyms",
+			"description": "A list of synonyms for a species, e.g. ''species1'' {{small|1=Authority1}}<br/> ''species2'' {{small|1=Authority2}}",
+			"type": "string",
+			"required": false
+		},
+		"synonyms_ref": {
+			"label": "Synonyms ref",
+			"description": "References for the synonym lists, e.g.<ref>Smith and Jones, 2009, p. 5</ref>",
+			"type": "string",
+			"required": false
+		},
+		"type_species": {
+			"label": "Type species",
+			"description": "The original name of the species that was initially used to describe the genus, without regard to its present-day nomenclature.",
+			"type": "string",
+			"required": false
+		},
+		"type_species_authority": {
+			"label": "Type species authority",
+			"description": "Authority for the type species, don't use parenthesis.",
+			"type": "string",
+			"required": false
+		},
+		"classification_status": {
+			"label": "Classification status",
+			"description": "Status of the scientific classification, e.g. disputed. Only use when the scientific classification text would be misleading without it.",
+			"type": "string",
+			"required": false
+		},
+		"subdivision_ranks": {
+			"label": "Subdivision ranks",
+			"description": "Rank used for sub-divisions of this taxa, e.g. 'Families'",
+			"type": "string",
+			"required": false
+		},
+		"subdivision": {
+			"label": "Subdivision",
+			"description": "List of sub divisions of this taxa, e.g. [[Family1]]<br/> [[Family2]]<br/> [[Family3]]",
+			"type": "string",
+			"required": false
+		},
+		"image2": {
+			"label": "Image 2",
+			"description": "A second image, only use in rare circumstances.",
+			"type": "string",
+			"required": false
+		},
+		"image2_width": {
+			"label": "Image 2 Width",
+			"description": "Deprecated. Width of the second image",
+			"type": "number",
+			"required": false,
+			"deprecated": true
+		},
+		"image2_upright": {
+			"label": "Image 2 Upright scale",
+			"description": "Scale of the second image",
+			"type": "number",
+			"required": false
+		},
+		"image2_alt": {
+			"label": "Image 2 alt text",
+			"description": "Alt text which describes the second image to someone who can't see it",
+			"type": "string",
+			"required": false
+		},
+		"image2_caption": {
+			"label": "Image 2 caption",
+			"description": "Caption to display under the second image",
+			"type": "string",
+			"required": false
+		},
+		"binomial2": {
+			"label": "Binomial2",
+			"description": "Second binomial name of taxa, only used in rare circumstances",
+			"type": "string",
+			"required": false
+		},
+		"binomial2_authority": {
+			"label": "Binomial authority 2",
+			"description": "Authority of second binomial",
+			"type": "string",
+			"required": false
+		},
+		"binomial3": {
+			"label": "Binomial3",
+			"description": "Third binomial name of taxa, only used in rare circumstances",
+			"type": "string",
+			"required": false
+		},
+		"binomial3_authority": {
+			"label": "Binomial authority 3",
+			"description": "Authority of third binomial",
+			"type": "string",
+			"required": false
+		},
+		"binomial4": {
+			"label": "Binomial4",
+			"description": "Fourth binomial name of taxa, only used in rare circumstances",
+			"type": "string",
+			"required": false
+		},
+		"binomial4_authority": {
+			"label": "Binomial authority 4",
+			"description": "Authority of fourth binomial",
+			"type": "string",
+			"required": false
+		},
+		"range_map2": {
+			"label": "Range map 2",
+			"description": "Second map of range",
+			"type": "string",
+			"required": false
+		},
+		"range_map2_width": {
+			"label": "Range map 2 width",
+			"description": "Width of second range map",
+			"type": "string",
+			"required": false,
+			"deprecated": true
+		},
+		"range_map2_alt": {
+			"label": "Range map 2 alt text",
+			"description": "Alt text describing the second range map",
+			"type": "string",
+			"required": false
+		},
+		"range_map2_caption": {
+			"label": "Range map 2 caption",
+			"description": "Caption/key for the second range map",
+			"type": "string",
+			"required": false
+		},
+		"range_map3": {
+			"label": "Range map 3",
+			"description": "Third map of range",
+			"type": "string",
+			"required": false
+		},
+		"range_map3_width": {
+			"label": "Range map 3 width",
+			"description": "Width of third range map",
+			"type": "string",
+			"required": false,
+			"deprecated": true
+		},
+		"range_map3_alt": {
+			"label": "Range map 3 alt text",
+			"description": "Alt text describing the third range map",
+			"type": "string",
+			"required": false
+		},
+		"range_map3_caption": {
+			"label": "Range map 3 caption",
+			"description": "Caption/key for the third range map",
+			"type": "string",
+			"required": false
+		},
+		"range_map4": {
+			"label": "Range map 4",
+			"description": "Forth map of range",
+			"type": "string",
+			"required": false
+		},
+		"range_map4_width": {
+			"label": "Range map 4 width",
+			"description": "Width of forth range map",
+			"type": "string",
+			"required": false,
+			"deprecated": true
+		},
+		"range_map4_alt": {
+			"label": "Range map 4 alt text",
+			"description": "Alt text describing the forth range map",
+			"type": "string",
+			"required": false
+		},
+		"range_map4_caption": {
+			"label": "Range map 4 caption",
+			"description": "Caption/key for the fourth range map",
+			"type": "string",
+			"required": false
+		},
+		"color_as": {
+			"type": "string",
+			"description": "Taxon defining the taxobox color if needed (normally not as it is set automatically)",
+			"example": "Animalia",
+			"required": false,
+			"deprecated": true
+		},
+		"genus_authority": {
+			"label": "Genus authority",
+			"type": "string"
+		},
+		"color": {
+			"deprecated": true,
+			"type": "string"
+		}
+	},
+	"paramOrder": [
+		"name",
+		"fossil_range",
+		"image",
+		"image_width",
+		"image_upright",
+		"image_alt",
+		"image_caption",
+		"image_caption_align",
+		"status",
+		"status_system",
+		"status_ref",
+		"extinct",
+		"virus_group",
+		"unranked_superdomain",
+		"superdomain",
+		"superdomain_authority",
+		"domain",
+		"superregnum",
+		"unranked_regnum",
+		"regnum",
+		"subregnum",
+		"superdivisio",
+		"unranked_divisio",
+		"divisio",
+		"superphylum",
+		"unranked_phylum",
+		"phylum",
+		"subphylum",
+		"infraphylum",
+		"microphylum",
+		"nanophylum",
+		"superclassis",
+		"unranked_classis",
+		"classis",
+		"unranked_subclassis",
+		"subclassis",
+		"unranked_infraclassis",
+		"infraclassis",
+		"superordo",
+		"unranked_ordo",
+		"ordo",
+		"subordo",
+		"infraordo",
+		"unranked_superfamilia",
+		"superfamilia",
+		"familia",
+		"subfamilia",
+		"supertribus",
+		"unranked_tribus",
+		"tribus",
+		"subtribus",
+		"unranked_genus",
+		"genus",
+		"genus_authority",
+		"subgenus",
+		"sectio",
+		"subsectio",
+		"series",
+		"subseries",
+		"species_group",
+		"species_subgroup",
+		"species_complex",
+		"species",
+		"binomial",
+		"binomial_authority",
+		"subspecies",
+		"variety",
+		"forma",
+		"trinomial",
+		"trinomial_authority",
+		"range_map",
+		"range_map_width",
+		"range_map_alt",
+		"range_map_caption",
+		"magnordo",
+		"parvordo",
+		"zoodivisio",
+		"zoosectio",
+		"zoosubsectio",
+		"alliance",
+		"synonyms",
+		"synonyms_ref",
+		"type_species",
+		"type_species_authority",
+		"classification_status",
+		"subdivision_ranks",
+		"subdivision",
+		"image2",
+		"image2_width",
+		"image2_upright",
+		"image2_alt",
+		"image2_caption",
+		"binomial2",
+		"binomial2_authority",
+		"binomial3",
+		"binomial3_authority",
+		"binomial4",
+		"binomial4_authority",
+		"range_map2",
+		"range_map2_width",
+		"range_map2_alt",
+		"range_map2_caption",
+		"range_map3",
+		"range_map3_width",
+		"range_map3_alt",
+		"range_map3_caption",
+		"range_map4",
+		"range_map4_width",
+		"range_map4_alt",
+		"range_map4_caption",
+		"color_as",
+		"color"
+	]
+}
+</templatedata>
+
+== Supporting templates ==
+* [[Template:Taxobox/core]]
+** [[Template:Taxobox/species]]
+** [[Template:Taxonomy]]
+* [[Module:Autotaxobox]]
+* [[Template:Taxobox colour]]
+** [[Template:Sets taxobox colour]]
+** [[Template:Taxobox/Error colour]]
+* [[Template:Taxobox name]]
+* [[Template:Taxonbar/candidate]]
+
+== Tracking categories ==
+Hidden category added by {{tl|Taxobox}}:
+* {{Category link with count|Taxoboxes using extinct parameters}}
+Hidden categories added by {{tl|Taxobox/core}}:
+* {{Category link with count|Articles using diversity taxobox}}
+* {{Category link with count|Articles with 'species' microformats}}
+Hidden categories added by {{tl|Taxobox/species}}:
+* {{Category link with count|Taxoboxes with an unrecognised status system}}
+* {{Category link with count|Taxoboxes needing a status system parameter}}
+* {{Category link with count|Invalid conservation status}}
+Hidden categories added by {{tl|Taxobox/Error colour}}:
+* {{Category link with count|Taxoboxes with the error color}}
+Hidden categories added by {{tl|Taxonbar/candidate}}:
+* {{Category link with count|Taxobox articles missing a taxonbar}}
+* {{Category link with count|Taxobox articles possibly missing a taxonbar}}
+
+== See also ==
+* [[Wikipedia:How to read a taxobox]]
+* [[Wikipedia:Manual of Style/Infoboxes]]
+* {{tl|Paraphyletic group}}
+* [[Wikipedia:Automated taxobox system|Automated taxobox system]]
+** {{tl|Speciesbox}}
+** {{tl|Automatic taxobox}}
+* [[meta:Global-Wiki]] templates.
+
+<div style="display: none">{{reflist}}</div>
+
+== Notes ==
+{{reflist|group=note}}
+
+<includeonly>{{Sandbox other||
+<!-- Categories below this line, please; interwikis at Wikidata -->
+[[Category:Biology infobox templates]]
+[[Category:Infobox templates|Taxobox]]
+[[Category:Taxobox templates]]
+[[Category:Wikipedia how-to|Taxobox]]
+[[Category:Templates that add a tracking category]]
+}}</includeonly> <noinclude>
+[[Category:Wikipedia Manual of Style (science)]]
+</noinclude>

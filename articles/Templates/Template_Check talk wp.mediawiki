@@ -1,0 +1,14 @@
+{{category handler
+| talk =        <!--Don't show on talk pages-->
+| wikipedia =   <!--Don't show in Wikipedia space-->
+| template =    <!--Don't show on templates-->
+| other = 
+<div style="text-align: center;">'''''This [[Help:Template|template]] is misplaced. It belongs on the [[Help:Talk page|talk page]]:'' [[{{TALKPAGENAME}}]].'''[[Category:Pages with templates in the wrong namespace]]</div>
+| nocat = {{{nocat|}}}    <!--So "nocat=true" works-->
+| category2 = {{{category|¬}}}    <!--So "category =" works-->
+| page = {{{page|}}}    <!--For testing-->
+}}<noinclude>
+
+{{documentation}}
+<!-- Add categories and interwikis to the /doc subpage, not here! -->
+</noinclude>

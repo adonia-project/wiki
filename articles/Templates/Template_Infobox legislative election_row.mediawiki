@@ -1,0 +1,22 @@
+{{#if:{{{heading|}}}
+ | ! colspan=6 {{!}} {{{heading}}}
+{{!-}} }}
+| style="width:0px !important; padding:3px !important; color:inherit; {{#if:{{{colour|}}}|background-color:{{{colour}}};|{{#ifeq: {{#invoke:Political party|fetch|{{#invoke:delink|delink|wikilinks=target|1={{#invoke:string|replace|source={{{party}}}|pattern=^(%[%[%s*[^%]%[]*%]%]).*$|replace=%1|plain=false}}}}|color|error=NOTHERE}} | NOTHERE || background-color:{{#invoke:Political party|fetch|{{#invoke:delink|delink|wikilinks=target|1={{#invoke:string|replace|source={{{party}}}|pattern=^(%[%[%s*[^%]%[]*%]%]).*$|replace=%1|plain=false}}}}|color}} !important;}}}}"|<!--END COLOR BLOCK
+
+BEGIN PARTY NAME-->
+|style="text-align: left;" | {{Infobox election/shortname|link={{{party_link}}}|name={{{party}}}}}<!-- END PARTY NAME
+
+BEGIN OPTIONAL LEADER NAME COLUMN-->
+{{#ifeq:{{{noleader|}}}|yes||{{!}} {{{party_leader|}}}
+ }}<!-- END OPTIONAL LEADER NAME
+
+BEGIN OPTIONAL PERCENT COUNTED-->{{#switch:{{{ongoing|}}}|counting|yes=|#default={{#ifeq:{{{nopercentage|}}}|yes||<nowiki></nowiki>
+{{!}} class="ib-legis-elect-percent" {{!}} {{{percentage|}}}
+ }}}}<!-- END OPTIONAL PERCENT COUNTED
+
+BEGIN SEATS COLUMN-->{{#ifeq:{{{first_election|}}}|yes|{{#switch:{{{ongoing|}}}|counting|yes=|#default=<nowiki></nowiki>
+{{!}} class="ib-legis-elect-seats" {{!}} {{{seats|}}}}}|<nowiki></nowiki>
+{{!}} class="ib-legis-elect-seats" {{!}} {{#switch:{{{ongoing|}}}|counting|yes={{{current_seats|}}}|#default={{{seats|}}}}}{{#switch:{{{ongoing|}}}|counting|yes=|#default=<nowiki></nowiki>
+{{!}} {{#if:{{Both|{{{seats|}}}|{{{last_election|}}}}}|class="nowrap ib-legis-elect-seats {{#iferror:{{#expr:{{{last_election}}}}}||{{#ifexpr:{{{seats}}}>{{{last_election}}}|ib-legis-elect-p|{{#ifexpr:{{{seats}}}<{{{last_election}}}|ib-legis-elect-m}}}}}}" {{!}} {{#ifeq:{{lc:{{{last_election}}}}}|new|New|{{PNsign|{{#expr:{{{seats}}}-{{{last_election}}}}}}}}}}}
+ }}}}<!--END SEATS COLUMN
+ --><noinclude>{{documentation}}</noinclude>

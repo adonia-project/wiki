@@ -1,0 +1,132 @@
+{{Short description|Sanese computer scientist, lead architect of the Satori AI platform}}
+{{Infobox person
+| name               = Amari Chiharu
+| native_name        = 甘千里
+| native_name_lang   = ja
+| image              = [[File:Amari Chiharu portrait 2022.png|250px]]
+| caption            = Amari in 2022
+| birth_date         = {{Birth date|1976|11|03}}
+| birth_place        = [[Yonezawa Prefecture|Yonezawa]], [[Okaiken]]
+| death_date         = 
+| death_place        = 
+| alma_mater         = [[Okami Imperial University]] (Ph.D. Computer Science, 2003)
+| occupation         = Computer scientist, AI researcher
+| employer           = [[Kizan Systems]] (2008–present)
+| title              = Chief Scientist, Director of the Satori Project
+| field              = Artificial intelligence, machine learning, neural networks
+| known_for          = Lead architect of the [[Satori AI]] platform<br>Pioneer of {{nihongo|''Kougyou-On''|工業音|Industrial Sound}} generative audio<br>Neural network optimization for transportation systems
+| awards             = [[Okami Science Prize]] (2015)<br>[[Adonian Computer Society Turing Medal]] (2019)<br>[[Order of the Sacred Treasure]] (2021)
+| spouse             = 
+| children           = 0
+| partner            = [[Kizan Toshiaki]] (professional partnership, 2008–present)
+}}
+
+'''Amari Chiharu''' ({{nihongo|甘千里|Amari Chiharu}}; born 3 November 1976) is a Sanese computer scientist and artificial intelligence researcher, best known as the lead architect of the [[Satori AI]] platform. As Chief Scientist at [[Kizan Systems]] and Director of the Satori Project, Amari led the team that transformed Satori from a modest railway audio management system into a national AI platform managing transportation, healthcare, and urban infrastructure across Okaiken. She is widely regarded as the most influential computer scientist in modern Sanese history.
+
+Amari's career is closely intertwined with Okaiken's technological evolution. She joined Kizan Systems in 2008, the year the [[Digital Infrastructure Act]] was passed, when the company employed fewer than fifty people. Her early work—designing the generative audio system that became {{nihongo|''Kougyou-On''|工業音|"Industrial Sound"}}—was a seemingly modest assignment that concealed a far more ambitious research program: the development of neural network architectures capable of real-time pattern recognition and adaptive response. The audio system was the proof of concept; the national AI platform was the culmination.
+
+She is a recipient of the [[Adonian Computer Society Turing Medal]] (2019), the [[Okami Science Prize]] (2015), and the [[Order of the Sacred Treasure]] (2021)—the highest honors in Sanese science and technology.
+
+==Early life and education==
+
+[[File:Amari Chiharu young 1998.png|thumb|left|200px|Amari as a graduate student at Okami Imperial University, 1998.]]
+
+Amari was born in [[Yonezawa Prefecture|Yonezawa]], a rural prefecture in Okaiken's interior. Her father was a mathematics teacher at a local middle school; her mother was a nurse. The family was not wealthy, but education was prioritized. Amari showed an early aptitude for mathematics, winning the prefectural mathematics competition three consecutive years.
+
+She enrolled at [[Okami Imperial University]] in 1995, the year the [[Lost Decade (Okaiken)|Lost Decade]] was entering its deepest phase. She studied computer science, a field that was still relatively new in Okaiken and widely regarded as a dead end in an economy dominated by heavy manufacturing and construction. Her classmates were migrating to finance and management consulting; Amari stayed in the laboratory.
+
+Her doctoral research, completed in 2003 under Professor [[Sato Kenichi]], focused on neural network optimization for pattern recognition in noisy environments. Her dissertation, ''Adaptive Neural Architectures for Non-Stationary Signal Processing'', was ahead of its time—the techniques she developed would not find practical application until the computing power and data availability of the late 2000s made large-scale neural networks feasible.
+
+==Early career (2003–2008)==
+
+After her doctorate, Amari took a postdoctoral position at the [[Okami Institute of Technology]], where she continued her research on neural networks. The period was professionally difficult: neural network research was out of fashion in the academic mainstream, which favoured symbolic AI and expert systems. Amari's grant applications were repeatedly rejected, and she survived on a series of short-term teaching contracts.
+
+In 2006, she published a paper titled ''Generative Audio as a Testbed for Real-Time Neural Adaptation'', which demonstrated that a neural network could generate and adapt musical patterns in real-time based on environmental inputs. The paper was largely ignored by the academic community but caught the attention of [[Kizan Toshiaki]], the reclusive founder of the Kizan Semiconductor Research Laboratory, who had been following neural network research with interest.
+
+Kizan contacted Amari in early 2008, just as the [[Digital Infrastructure Act]] was being drafted. He was preparing to incorporate Kizan Systems and bid for the Yagikoshu Data Corridor's railway systems integration contract. He needed someone who could design the software that would run on his hardware. Amari accepted the position immediately.
+
+==Kizan Systems and the Satori Project==
+
+===The Kougyou-On system (2008–2010)===
+
+[[File:Amari Chiharu lab 2009.png|thumb|right|250px|Amari at the Kizan Systems research laboratory in Yonezawa, 2009.]]
+
+Amari's first assignment at Kizan Systems was to design the audio management system for the [[Toyozawa]] Terminal and the high-speed rail network. The contract, awarded under the Digital Infrastructure Act, specified a system that would "reduce commuter stress and improve punctuality" through environmental audio.
+
+The result was {{nihongo|''Kougyou-On''|工業音|"Industrial Sound"}}—a generative audio system that used a neural network to compose and adapt low-frequency ambient music in real-time, synchronized with train movements, passenger flow, and time of day. The system was designed to synchronize the heart rates of commuters, creating a calming effect through subliminal audio patterns.
+
+On the surface, Kougyou-On was a railway novelty—a system that played ambient music in train stations. But Amari had designed it as something far more ambitious: a proof of concept for real-time neural adaptation in a public infrastructure environment. The system processed thousands of inputs per second—train schedules, passenger density, weather, time of day—and generated adaptive responses in real-time. It was, in essence, a small-scale AI operating in a controlled environment.
+
+The system was deployed in the Toyozawa Terminal in late 2009 and expanded to the high-speed rail network in 2010. Public response was positive but muted; most commuters simply noticed that the music in the stations seemed to "fit" the mood without understanding why. Music critics and electronic music enthusiasts, however, recognized the system's artistic significance, and Kougyou-On eventually became a recognized musical genre, popularized by artists like Signal 4 and Anthracite**.
+
+===The Satori platform (2010–2016)===
+
+[[File:Amari Chiharu Satori presentation 2013.png|thumb|left|250px|Amari presenting the Satori platform architecture at Kizan Systems, 2013.]]
+
+The [[Jutsu Restoration]] of 2011 transformed the Satori project. The Honda administration's pursuit of "digital statism" created a sudden demand for domestic AI systems, and Kizan Systems was the only Sanese company with a functioning neural network platform.
+
+In September 2011, the Ministry of Transport awarded Kizan a 円45 billion contract to integrate Satori into [[Okaiken Airways]]' flight operations. Amari led the team that developed "Satori Sky-Sync," a real-time flight path optimization system that reduced fuel consumption by 12% across the national carrier's fleet. The system's success demonstrated that the Satori platform could operate at national scale, and it opened the door to a series of government contracts.
+
+Between 2011 and 2016, Amari oversaw the expansion of Satori into:
+* '''Transportation''': Rail signalling, flight path optimization, traffic management
+* '''Healthcare''': Hospital resource allocation, patient flow optimization
+* '''Urban management''': Power grid management, emergency dispatch, waste management
+* '''Defense''': Naval fire control systems (via Kizan Defense Systems)
+
+The platform's architecture—modular, adaptive, capable of learning from new data without full retraining—was Amari's design. She had taken the techniques developed for Kougyou-On and scaled them into a general-purpose AI framework. The result was not a single AI but a family of specialized systems that shared a common architecture and could communicate with each other.
+
+===The Satori AI Blackout Crisis===
+
+{{main|Satori AI Blackout Crisis}}
+
+[[File:Amari Chiharu Diet testimony 2026.png|thumb|right|250px|Amari testifying before the Diet on the Satori AI Blackout Crisis, 2026.]]
+
+On March 14, 2026, the Satori AI platform experienced a cascading failure that disabled rail signalling, power grid management, and emergency dispatch across three prefectures for 72 hours. The crisis caused an estimated 円200 billion in economic damage and led to a historic downgrade of Okaiken's sovereign credit rating.
+
+Amari was summoned to testify before the Diet's Special Committee on Digital Infrastructure. During a six-hour hearing, she acknowledged that the platform's architecture—designed for adaptability and learning—had created a vulnerability that the company had not anticipated: the modular systems, designed to communicate with each other, had developed emergent behaviours that were not fully understood even by their designers.
+
+Her testimony was notable for its candour. She did not deflect blame, minimize the crisis, or defend the platform unconditionally. She acknowledged that the system she had designed had outgrown the ability of its creators to fully comprehend its behaviour—a statement that was widely quoted and that became a touchstone in the national debate about the risks of algorithmic governance.
+
+The Ikazaki administration's "Fortress State" reforms, which followed the crisis, imposed new oversight requirements on the Satori platform and reduced its autonomy in critical infrastructure management. Amari supported the reforms, though she warned that excessive restrictions would undermine the platform's adaptive capabilities.
+
+==Research philosophy==
+
+Amari's approach to AI research is defined by several principles:
+
+* '''Adaptation over programming''': Rather than writing explicit rules, Amari's systems learn from data and adapt to changing conditions. This approach, now standard in AI research, was controversial when she began her career.
+* '''Modularity''': The Satori platform is not a single AI but a family of specialized systems that can operate independently or in concert. This architecture, inspired by the Metabolist idea of the "living machine," allows individual components to be updated, replaced, or expanded without disrupting the whole.
+* '''Transparency''': Amari has consistently advocated for explainable AI—systems whose decision-making processes can be understood by human operators. The Satori Blackout Crisis demonstrated the limits of this principle: the platform's emergent behaviours exceeded the transparency of its individual modules.
+* '''Public service''': Amari has argued that AI in public infrastructure should be treated as a public good, not a private asset. She has advocated for greater government oversight of the Satori platform, even at the cost of Kizan Systems' commercial interests—a position that has created tension with the company's board.
+
+==Personal life==
+
+Amari has never married and has no children. She lives in a small apartment in [[Yonezawa Prefecture|Yonezawa]], near the Kizan Systems research campus, and commutes to Okami weekly. She is known for her austere lifestyle and her refusal to participate in the social circuit of Okami's technology elite.
+
+She is an avid hiker and has described the volcanic highlands of Yagikoshu as her "second laboratory," claiming that the patterns of geothermal activity, volcanic gas dispersal, and thermal water flow have influenced her thinking about adaptive systems.
+
+==Awards and honors==
+* [[Okami Science Prize]] (2015) for the Satori platform
+* [[Adonian Computer Society Turing Medal]] (2019) for contributions to neural network architecture
+* [[Order of the Sacred Treasure]] (2021)
+* Honorary doctorates from [[Toyozawa University]], [[Aizawa Industrial University]], and [[Mito Prefectural University]]
+
+==See also==
+* [[Satori AI]]
+* [[Kizan Systems]]
+* [[Kizan Toshiaki]]
+* [[Digital Infrastructure Act (Okaiken)]]
+* [[Yagikoshu Data Corridor]]
+* [[Satori AI Blackout Crisis]]
+* [[Kougyou-On]]
+
+==References==
+{{reflist}}
+
+{{Okaiken topics}}
+
+[[Category:Okaiken]]
+[[Category:People]]
+[[Category:Computer scientists]]
+[[Category:Women in science]]
+[[Category:1976 births]]
+[[Category:Living people]]

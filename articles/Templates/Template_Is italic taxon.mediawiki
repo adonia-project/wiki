@@ -1,0 +1,12 @@
+{{#ifeq:{{{virus|no}}}|yes|<!--
+virus -->{{#switch:{{lc:{{{1}}} }}
+|informal_group|informal group|unranked_domain|unranked domain|unranked|virus_group|virus group|virus|strain|serotype=no
+|#default=yes}}|<!--
+not virus -->{{#switch:{{lc:{{{1}}} }}
+|genus|ichnogenus|oogenus|subgenus|ichnosubgenus|oosubgenus
+|supersectio|sectio|subsectio
+|series|subseries
+|species_complex|species complex|species_group|species group|species_subgroup|species subgroup
+|species|ichnospecies|oospecies|subspecies|ichnosubspecies|oosubspecies=yes
+|#default=no}} }}<noinclude>
+{{documentation}}</noinclude>

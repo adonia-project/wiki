@@ -1,0 +1,30 @@
+<noinclude>
+This template places a location dot and optional label on the Balboa map.
+
+Usage:
+{{Balboa location
+| lat = 3.54
+| lon = -92.82
+| label = Sant Cristòfor
+| label_position = top
+}}
+
+Coordinates are in WGS84 (decimal degrees). The map image is [[Balboa location map.svg]].
+
+Geographic bounds of the map image:
+* Top: 9.5433°N
+* Bottom: 4.3921°S
+* Left: 97.4180°W
+* Right: 87.5191°W
+</noinclude><includeonly>{{Location map
+| Balboa
+| lat = {{{lat|}}}
+| long = {{{lon|}}}
+| label = {{{label|}}}
+| label_position = {{{label_position|top}}}
+| mark = Red pog.svg
+| marksize = 6
+| width = {{{width|300}}}
+| float = {{{float|center}}}
+| border = none
+| caption = }}</includeonly>

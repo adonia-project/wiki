@@ -1,0 +1,180 @@
+{{Documentation subpage}}
+{{Template:Country showdata}}
+
+== Overview ==
+This template provides flag and country data for '''[[Okaiken]]'''. It is used indirectly by templates such as {{tl|flag}}, {{tl|flag icon}}, {{tl|flag country}}, and military branch templates.
+
+=== Standard parameters ===
+{| class="wikitable"
+! Parameter !! Value !! Meaning
+|-
+| <code>alias</code> || <code>Okaiken</code> || Main article name
+|-
+| <code>flag alias</code> || <code>Flag of Okaiken.svg</code> || Current national flag
+|}
+
+=== Flag variants ===
+{| class="wikitable"
+! Label !! Flag image !! Image name !! Description
+|-
+| <code>1870</code> || [[File:Flag of Mitoyagi.svg|40px]] || <code>Flag of Mitoyagi.svg</code> || Flag of the [[Mitoyagi Empire]]
+|-
+| <code>1600</code> || [[File:Flag of the Honda Shogunate.svg|40px]] || <code>Flag of the Honda Shogunate.svg</code> || Flag of the [[Honda Shogunate]]
+|-
+| <code>1968</code> || [[File:Flag of Okaiken (1968).svg|40px]] || <code>Flag of Okaiken (1968).svg</code> || Flag of the [[Federal Republic of Okaiken]]
+|}
+
+=== Military ensigns ===
+{| class="wikitable"
+! Label !! Flag image !! Image name !! Link target
+|-
+| <code>naval</code> / <code>navy</code> || [[File:Naval Ensign of Okaiken.svg|40px]] || <code>Naval Ensign of Okaiken.svg</code> || [[Sanese Imperial Navy]]
+|-
+| <code>army</code> || [[File:Flag of the Sanese Imperial Army.svg|40px]] || <code>Flag of the Sanese Imperial Army.svg</code> || [[Sanese Imperial Army]]
+|-
+| <code>air force</code> || [[File:Flag of the Sanese Imperial Air Force.svg|40px]] || <code>Flag of the Sanese Imperial Air Force.svg</code> || [[Sanese Imperial Air Force]]
+|-
+| <code>military</code> || [[File:Flag of the Sanese Imperial Forces.svg|40px]] || <code>Flag of the Sanese Imperial Forces.svg</code> || [[Sanese Imperial Forces]]
+|-
+| <code>coast guard</code> || [[File:Ensign of the Sanese Coast Guard.svg|40px]] || <code>Ensign of the Sanese Coast Guard.svg</code> || [[Sanese Coast Guard]]
+|-
+| <code>marines</code> || [[File:Flag of the Sanese Imperial Marines.svg|40px]] || <code>Flag of the Sanese Imperial Marines.svg</code> || [[Sanese Imperial Marine Corps]]
+|}
+
+=== Example usage ===
+* <code><nowiki>{{flag|Okaiken}}</nowiki></code> &rarr; {{flag|Okaiken}}
+* <code><nowiki>{{flagicon|Okaiken}}</nowiki></code> &rarr; {{flagicon|Okaiken}}
+* <code><nowiki>{{flagcountry|Okaiken}}</nowiki></code> &rarr; {{flagcountry|Okaiken}}
+* <code><nowiki>{{flag|Okaiken|1870}}</nowiki></code> &rarr; {{flag|Okaiken|1870}}
+* <code><nowiki>{{flag|Okaiken|1600}}</nowiki></code> &rarr; {{flag|Okaiken|1600}}
+* <code><nowiki>{{flag|Okaiken|1968}}</nowiki></code> &rarr; {{flag|Okaiken|1968}}
+* <code><nowiki>{{naval|Okaiken}}</nowiki></code> &rarr; {{naval|Okaiken}}
+* <code><nowiki>{{army|Okaiken}}</nowiki></code> &rarr; {{army|Okaiken}}
+* <code><nowiki>{{air force|Okaiken}}</nowiki></code> &rarr; {{air force|Okaiken}}
+
+=== Prefectures ===
+* <code><nowiki>{{flag|Miyagi Prefecture}}</nowiki></code> &rarr; {{flag|Miyagi Prefecture}}
+* <code><nowiki>{{flag|Aizawa Prefecture}}</nowiki></code> &rarr; {{flag|Aizawa Prefecture}}
+* <code><nowiki>{{flag|Ogasawara Prefecture}}</nowiki></code> &rarr; {{flag|Ogasawara Prefecture}}
+* <code><nowiki>{{flag|Mutsu Prefecture}}</nowiki></code> &rarr; {{flag|Mutsu Prefecture}}
+
+== Prefecture flag files ==
+The following 48 flag image files are used by the [[Prefectures of Okaiken|prefecture]]-level country data templates. All use the naming convention <code>Flag of [Name] TALOD.svg</code>. The '''Rendered''' column shows the live output of <code><nowiki>{{flag|Prefecture Name}}</nowiki></code> — red links indicate flag images that still need to be uploaded.
+
+=== Harujima ===
+{| class="wikitable sortable"
+! ISO !! Prefecture !! Flag file !! Rendered !! Template
+|-
+| OK-01 || [[Okami Metropolis]] || <code>Flag of Okami TALOD.svg</code> || {{flag|Okami Metropolis}} || [[Template:Country data Okami Metropolis]]
+|-
+| OK-02 || [[Miyagi Prefecture]] || <code>Flag of Miyagi TALOD.svg</code> || {{flag|Miyagi Prefecture}} || [[Template:Country data Miyagi Prefecture]]
+|-
+| OK-03 || [[Akita Prefecture]] || <code>Flag of Akita TALOD.svg</code> || {{flag|Akita Prefecture}} || [[Template:Country data Akita Prefecture]]
+|-
+| OK-04 || [[Fukushima Prefecture]] || <code>Flag of Fukushima TALOD.svg</code> || {{flag|Fukushima Prefecture}} || [[Template:Country data Fukushima Prefecture]]
+|-
+| OK-05 || [[Hirogawa Prefecture]] || <code>Flag of Hirogawa TALOD.svg</code> || {{flag|Hirogawa Prefecture}} || [[Template:Country data Hirogawa Prefecture]]
+|-
+| OK-06 || [[Ishiwara Prefecture]] || <code>Flag of Ishiwara TALOD.svg</code> || {{flag|Ishiwara Prefecture}} || [[Template:Country data Ishiwara Prefecture]]
+|-
+| OK-07 || [[Iwate Prefecture]] || <code>Flag of Iwate TALOD.svg</code> || {{flag|Iwate Prefecture}} || [[Template:Country data Iwate Prefecture]]
+|-
+| OK-08 || [[Kofu Prefecture]] || <code>Flag of Kofu TALOD.svg</code> || {{flag|Kofu Prefecture}} || [[Template:Country data Kofu Prefecture]]
+|-
+| OK-09 || [[Okazaki Prefecture]] || <code>Flag of Okazaki TALOD.svg</code> || {{flag|Okazaki Prefecture}} || [[Template:Country data Okazaki Prefecture]]
+|-
+| OK-10 || [[Tokuyama Prefecture]] || <code>Flag of Tokuyama TALOD.svg</code> || {{flag|Tokuyama Prefecture}} || [[Template:Country data Tokuyama Prefecture]]
+|-
+| OK-11 || [[Yamagata Prefecture]] || <code>Flag of Yamagata TALOD.svg</code> || {{flag|Yamagata Prefecture}} || [[Template:Country data Yamagata Prefecture]]
+|-
+| OK-12 || [[Yonezawa Prefecture]] || <code>Flag of Yonezawa TALOD.svg</code> || {{flag|Yonezawa Prefecture}} || [[Template:Country data Yonezawa Prefecture]]
+|}
+
+=== Ishijima ===
+{| class="wikitable sortable"
+! ISO !! Prefecture !! Flag file !! Rendered !! Template
+|-
+| OK-13 || [[Aizawa Prefecture]] || <code>Flag of Aizawa TALOD.svg</code> || {{flag|Aizawa Prefecture}} || [[Template:Country data Aizawa Prefecture]]
+|-
+| OK-14 || [[Ehime Prefecture]] || <code>Flag of Ehime TALOD.svg</code> || {{flag|Ehime Prefecture}} || [[Template:Country data Ehime Prefecture]]
+|-
+| OK-15 || [[Gunma Prefecture]] || <code>Flag of Gunma TALOD.svg</code> || {{flag|Gunma Prefecture}} || [[Template:Country data Gunma Prefecture]]
+|-
+| OK-16 || [[Haruno Prefecture]] || <code>Flag of Haruno TALOD.svg</code> || {{flag|Haruno Prefecture}} || [[Template:Country data Haruno Prefecture]]
+|-
+| OK-17 || [[Ishijima Prefecture]] || <code>Flag of Ishijima TALOD.svg</code> || {{flag|Ishijima Prefecture}} || [[Template:Country data Ishijima Prefecture]]
+|-
+| OK-18 || [[Kiso Prefecture]] || <code>Flag of Kiso TALOD.svg</code> || {{flag|Kiso Prefecture}} || [[Template:Country data Kiso Prefecture]]
+|-
+| OK-19 || [[Noto Prefecture]] || <code>Flag of Noto TALOD.svg</code> || {{flag|Noto Prefecture}} || [[Template:Country data Noto Prefecture]]
+|-
+| OK-20 || [[Ogasawara Prefecture]] || <code>Flag of Ogasawara TALOD.svg</code> || {{flag|Ogasawara Prefecture}} || [[Template:Country data Ogasawara Prefecture]]
+|-
+| OK-21 || [[Shiga Prefecture]] || <code>Flag of Shiga TALOD.svg</code> || {{flag|Shiga Prefecture}} || [[Template:Country data Shiga Prefecture]]
+|-
+| OK-22 || [[Shimabara Prefecture]] || <code>Flag of Shimabara TALOD.svg</code> || {{flag|Shimabara Prefecture}} || [[Template:Country data Shimabara Prefecture]]
+|-
+| OK-23 || [[Tachibara Prefecture]] || <code>Flag of Tachibara TALOD.svg</code> || {{flag|Tachibara Prefecture}} || [[Template:Country data Tachibara Prefecture]]
+|-
+| OK-24 || [[Tochigi Prefecture]] || <code>Flag of Tochigi TALOD.svg</code> || {{flag|Tochigi Prefecture}} || [[Template:Country data Tochigi Prefecture]]
+|-
+| OK-25 || [[Toyozawa Metropolis]] || <code>Flag of Toyozawa TALOD.svg</code> || {{flag|Toyozawa Metropolis}} || [[Template:Country data Toyozawa Metropolis]]
+|}
+
+=== Yagikoshu ===
+{| class="wikitable sortable"
+! ISO !! Prefecture !! Flag file !! Rendered !! Template
+|-
+| OK-26 || [[Mito Prefecture]] || <code>Flag of Mito TALOD.svg</code> || {{flag|Mito Prefecture}} || [[Template:Country data Mito Prefecture]]
+|-
+| OK-27 || [[Seto Prefecture]] || <code>Flag of Seto TALOD.svg</code> || {{flag|Seto Prefecture}} || [[Template:Country data Seto Prefecture]]
+|-
+| OK-28 || [[Saitama Prefecture]] || <code>Flag of Saitama TALOD.svg</code> || {{flag|Saitama Prefecture}} || [[Template:Country data Saitama Prefecture]]
+|-
+| OK-29 || [[Kochi Prefecture]] || <code>Flag of Kochi TALOD.svg</code> || {{flag|Kochi Prefecture}} || [[Template:Country data Kochi Prefecture]]
+|-
+| OK-30 || [[Ise Prefecture]] || <code>Flag of Ise TALOD.svg</code> || {{flag|Ise Prefecture}} || [[Template:Country data Ise Prefecture]]
+|-
+| OK-31 || [[Okayama Prefecture]] || <code>Flag of Okayama TALOD.svg</code> || {{flag|Okayama Prefecture}} || [[Template:Country data Okayama Prefecture]]
+|-
+| OK-32 || [[Suzuka Prefecture]] || <code>Flag of Suzuka TALOD.svg</code> || {{flag|Suzuka Prefecture}} || [[Template:Country data Suzuka Prefecture]]
+|-
+| OK-33 || [[Tosa Prefecture]] || <code>Flag of Tosa TALOD.svg</code> || {{flag|Tosa Prefecture}} || [[Template:Country data Tosa Prefecture]]
+|-
+| OK-34 || [[Mie Prefecture]] || <code>Flag of Mie TALOD.svg</code> || {{flag|Mie Prefecture}} || [[Template:Country data Mie Prefecture]]
+|-
+| OK-35 || [[Kurosaki Prefecture]] || <code>Flag of Kurosaki TALOD.svg</code> || {{flag|Kurosaki Prefecture}} || [[Template:Country data Kurosaki Prefecture]]
+|-
+| OK-36 || [[Nagayama Prefecture]] || <code>Flag of Nagayama TALOD.svg</code> || {{flag|Nagayama Prefecture}} || [[Template:Country data Nagayama Prefecture]]
+|-
+| OK-37 || [[Naruto Prefecture]] || <code>Flag of Naruto TALOD.svg</code> || {{flag|Naruto Prefecture}} || [[Template:Country data Naruto Prefecture]]
+|-
+| OK-38 || [[Shiogami Prefecture]] || <code>Flag of Shiogami TALOD.svg</code> || {{flag|Shiogami Prefecture}} || [[Template:Country data Shiogami Prefecture]]
+|-
+| OK-39 || [[Nagato Prefecture]] || <code>Flag of Nagato TALOD.svg</code> || {{flag|Nagato Prefecture}} || [[Template:Country data Nagato Prefecture]]
+|-
+| OK-40 || [[Obama Prefecture]] || <code>Flag of Obama TALOD.svg</code> || {{flag|Obama Prefecture}} || [[Template:Country data Obama Prefecture]]
+|-
+| OK-41 || [[Kagami Prefecture]] || <code>Flag of Kagami TALOD.svg</code> || {{flag|Kagami Prefecture}} || [[Template:Country data Kagami Prefecture]]
+|-
+| OK-42 || [[Sakai Prefecture]] || <code>Flag of Sakai TALOD.svg</code> || {{flag|Sakai Prefecture}} || [[Template:Country data Sakai Prefecture]]
+|-
+| OK-43 || [[Mizuno Prefecture]] || <code>Flag of Mizuno TALOD.svg</code> || {{flag|Mizuno Prefecture}} || [[Template:Country data Mizuno Prefecture]]
+|-
+| OK-44 || [[Uruwa Prefecture]] || <code>Flag of Uruwa TALOD.svg</code> || {{flag|Uruwa Prefecture}} || [[Template:Country data Uruwa Prefecture]]
+|-
+| OK-45 || [[Mutsu Prefecture]] || <code>Flag of Mutsu TALOD.svg</code> || {{flag|Mutsu Prefecture}} || [[Template:Country data Mutsu Prefecture]]
+|-
+| OK-46 || [[Aomori Prefecture]] || <code>Flag of Aomori TALOD.svg</code> || {{flag|Aomori Prefecture}} || [[Template:Country data Aomori Prefecture]]
+|-
+| OK-47 || [[Oita Prefecture]] || <code>Flag of Oita TALOD.svg</code> || {{flag|Oita Prefecture}} || [[Template:Country data Oita Prefecture]]
+|-
+| OK-48 || [[Kii Prefecture]] || <code>Flag of Kii TALOD.svg</code> || {{flag|Kii Prefecture}} || [[Template:Country data Kii Prefecture]]
+|}
+== Related templates ==
+* [[Template:Country data Mitoyagi Empire]] &mdash; historical (var1 = 1870)
+* [[Template:Country data Honda Shogunate]] &mdash; historical (var2 = 1600)
+* [[Template:Country data Federal Republic of Okaiken]] &mdash; historical (var3 = 1968)
+
+<includeonly>[[Category:Country data templates of Okaiken| ]]</includeonly>
+<noinclude>[[Category:Documentation subpages|Okaiken]]</noinclude>

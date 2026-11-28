@@ -1,0 +1,603 @@
+{{documentation subpage}}<includeonly>
+{{#ifeq:{{SUBPAGENAME}}|sandbox||{{High-use}}}}
+</includeonly>
+<!--Categories where indicated at the bottom of this page, please; interwikis at Wikidata (see [[Wikipedia:Wikidata]])-->
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Coordinates|Module:Check for unknown parameters|Module:Road data/browsetable}}
+
+{{tl|Infobox street}} may be used for urban and rural thoroughfares, lanes, alleys, public highways and similar features, including squares/ piazzas (note {{para|area}}). For trunk roads, use {{tl|Infobox road}}. For green spaces, consider {{tl|Infobox park}}, which also serves for gardens and suchlike.
+
+All parameters are optional.
+
+==Usage==
+{{Parameter names example
+| name                   
+| marker_image           
+| native_name             
+| alternate_name           
+| image                   
+| image_size
+| image_alt            
+| image_map              
+| mapframe
+| caption                         
+| other_name             
+| former_names           
+| part_of                 
+| namesake                
+| type                    
+| owner                  
+| maint                 
+| length                 
+| length_m               
+| length_ft              
+| length_km              
+| length_mi               
+| length_ref             
+| length_notes           
+| width                  
+| area                                    
+| addresses               
+| location     
+| arrondissement
+| quarter         
+| postal_code   
+| metro                  
+| coordinates             
+| direction_a            
+| terminus_a              
+| direction_b            
+| terminus_b             
+| junction                
+| main_contractor         
+| cost                    
+| references              
+| commissioning_date     
+| construction_start_date 
+| completion_date         
+| inauguration_date      
+| demolition_date         
+| north                   
+| east                   
+| south                   
+| west                   
+| designer               
+| known_for              
+| status                 
+| website                
+| browse
+| embedded
+}}
+
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+{{Infobox street
+| name                    = 
+| marker_image            = 
+| native_name             = <!-- {{native name}} or {{native name list}} -->
+| alternate_name          = 
+| image                   = 
+| image_size              = 
+| image_alt               = 
+| image_map               = 
+| caption                 = 
+| map_type                = 
+| map_size                = 
+| map_caption             = 
+| map_alt                 = 
+| mapframe = <!-- yes, see other parameters below -->
+| other_name              = 
+| former_names            = 
+| part_of                 = 
+| namesake                = 
+| type                    = 
+| owner                   = 
+| maint                   = 
+| length                  = 
+| length_m                = 
+| length_ft               = 
+| length_km               = 
+| length_mi               = 
+| length_ref              = 
+| length_notes            = 
+| width                   = 
+| area                    = 
+| addresses               = 
+| location                = 
+| arrondissement          = 
+| quarter                 = 
+| postal_code             = 
+| metro                   = 
+| coordinates             = 
+| direction_a             = 
+| terminus_a              = 
+| direction_b             = 
+| terminus_b              = 
+| junction                = 
+| north                   = 
+| east                    = 
+| south                   = 
+| west                    = 
+| main_contractor         = 
+| cost                    = 
+| references              = 
+| commissioning_date      = 
+| construction_start_date = 
+| completion_date         = 
+| inauguration_date       = <!-- {{Start date|YYYY|MM|DD}} -->
+| demolition_date         = 
+| designer                = 
+| known_for               = 
+| status                  = 
+| website                 = <!-- {{URL|example.com}} -->
+| browse                  =
+| embedded                =
+}}
+</syntaxhighlight>
+
+==Parameters==
+===Route information===
+*'''name:''' street name to be displayed.
+* '''marker_image:''' shield image to be displayed. Requires full wiki markup.
+*: Note that most of such images don't comply with [[MOS:DECOR]] and should be removed at sight. A rare example of a correct usage would be [[Special:PermanentLink/410083384|this one]]: a highway sign for (in blue) the street that passes through [[Los Angeles, California|Los Angeles]], and this is consistent with the other streets that passes through the city as well.<!-- Anorter rare expample would also be this one: [[Special:PermanentLink/643785410]] -->
+* '''native_name:'''  name in that country's official language(s), if other than English, use {{tl|native name}} or {{tl|native name list}}.
+* '''alternate_name:''' Use in situations where the '''''entire route''''' has another name.
+* '''image:''' image name of a map for the route, without the <code>File:</code> [[Help:Namespace|namespace]] prefix, which the template will place into an [[Help:Image|image link]] for you. Unlike [[Template:Infobox road|Infobox road]], using content that isn't an image will render correctly without using a parameter like "image_custom".
+*: Note that most of such images don't comply with [[MOS:DECOR]] and should be removed at sight.
+** '''caption:''' an optional parameter with text to display along with the image.
+* '''other_name:'''
+* '''former_names:'''
+* '''part_of:''' the route(s) this road is a part of
+* '''namesake:''' Person, event or other entity that the feature is named after
+* '''type:'''
+* '''maint:''' the agency that maintains the street.
+* '''length_ft''' or '''length_m:''' length of the route in feet (in countries where the imperial system is used) or metres (in countries where the metric system is used). Only one can be used in an article. The value from the one defined is the one that appears first.
+* '''length_mi''' or '''length_km:''' length of the route in miles (in countries where the imperial system is used) or kilometres (in countries where the metric system is used). Only one can be used in an article instead of length_ft or length_m where the street is longer.
+** '''length_ref''', if defined, appears after the first length. Use a citation for the length or {{tl|citation needed}} here. Be sure that the first length is the one for which you have a reference.
+** '''length_notes''', if defined, appears as a note below the length. This can be used to show former length, or future length, etc.
+
+===Major intersections===
+* '''direction_a:''' the first end of the street being covered. Consult the local wikiproject for any guidance on which to use first. This could be the south or western end, but local guidance may reverse that.
+* '''terminus_a:''' this is where the route begins, see the local wikiproject for guidance.
+* '''direction_b:''' The opposite of "direction_a"
+* '''terminus_b:''' where the route ends, in accordance with the guidelines set forth with terminus_a
+* '''junction:''' a list of major junctions. Each WikiProject has different guidelines for major junctions, so consult the relevant WikiProject for more details.
+
+===Construction===
+* '''commissioning_date:''' this is the date the route was commissioned.
+* '''construction_start_date:''' this is the date that construction was started on the route.
+* '''completion_date:''' this is the date that construction was completed on the route.
+* '''inauguration_date:''' this is the date that the route was opened; use {{tl|start date}} where possible.
+* '''demolition_date:''' date the route was [[decommissioned highway|decommissioned]]
+
+===Location===
+* '''coordinates:''' use {{tl|coord}}
+* '''map_type''' - see [[:Category:Location map modules by country]] for a list of available maps
+
+===Mapframe maps===
+{{Infobox mapframe/doc/parameters
+  | onByDefault = yes, unless any of these are set: {{para|map}}, {{para|image_map}}, {{para|map_type}}
+  | mapframe-stroke-width = 1.5
+  | mapframe-type = landmark
+  | mapframe-length_km = {{para|length_km}}
+  | mapframe-length_mi = {{para|length_mi}}
+}}
+
+===Other===
+* '''known_for:''' why is the street notable?
+* '''status:''' e.g. heritage status, pedestrianised
+* '''website''' for official websites; use {{tl|URL}}
+* '''browse:''' used to add browse lines which are generated by templates like {{tl|Nearby arterials}}. See [[:Category:Browse templates]].
+* '''embedded:''' embedded child infoboxes
+
+==Microformat==
+{{UF-hcard-geo}}
+
+== Tracking categories ==
+{{Infobox tracking categories}}
+* {{clc|Pages using infobox street with Paris-specific parameters}}
+
+== TemplateData ==
+{{TemplateData header}}
+{{collapse top|title=TemplateData}}
+<templatedata>
+{
+	"description": "An infobox for a street",
+	"format": "{{_\n| ___________ = _\n}}\n",
+	"params": {
+		"embed": {},
+		"name": {
+			"label": "Name",
+			"description": "The name of the street"
+		},
+		"marker_image": {},
+		"alternate_name": {},
+		"other_name": {},
+		"image": {"type": "wiki-file-name"},
+		"image_size": {},
+		"image_alt": {},
+		"caption": {},
+		"map_type": {},
+		"coordinates": {},
+		"map_size": {},
+		"map_caption": {},
+		"image_map": {},
+		"map_alt": {},
+		"native_name": {},
+		"former_names": {},
+		"part_of": {},
+		"namesake": {},
+		"type": {},
+		"owner": {},
+		"maint": {},
+		"length": {},
+		"length_mi": {},
+		"length_km": {},
+		"length_ref": {},
+		"length_m": {},
+		"length_ft": {},
+		"length_notes": {},
+		"width": {},
+		"surface_area": {},
+		"area": {},
+		"country": {},
+		"allocation": {},
+		"tourist": {},
+		"restrictions": {},
+		"addresses": {},
+		"location": {},
+		"arrondissement": {},
+		"quarter": {},
+		"postal_code_type": {},
+		"postal_code": {},
+		"metro_system": {},
+		"metro": {},
+		"grid_name": {},
+		"grid_position": {},
+		"terminus_a": {},
+		"direction_a": {},
+		"junction": {},
+		"terminus_b": {},
+		"direction_b": {},
+		"north": {},
+		"east": {},
+		"south": {},
+		"west": {},
+		"commissioning_date": {},
+		"construction_start_date": {},
+		"completion_date": {},
+		"inauguration_date": {},
+		"demolition_date": {},
+		"main_contractor": {},
+		"cost": {},
+		"references": {},
+		"inauguration_label": {},
+		"known_for": {},
+		"status": {},
+		"designer": {},
+		"website": {},
+		"embedded": {},
+		"dot_map_base_alt": {},
+		"dot_map_marker": {},
+		"dot_map_marker_size": {},
+		"dot_mapsize": {},
+		"dot_x": {},
+		"dot_y": {},
+		"image_dot_map": {},
+		"mapframe": {
+			"label": "Show mapframe map",
+			"description": "Specify yes or no to show or hide the map, overriding the default",
+			"example": "yes",
+			"type": "string",
+			"default": "no",
+			"suggested": true
+		},
+		"mapframe-caption": {
+			"label": "Mapframe caption",
+			"description": "Caption for the map. If mapframe-geomask is set, then the default is \"Location in <<geomask's label>>\"",
+			"type": "string"
+		},
+		"mapframe-custom": {
+			"label": "Custom mapframe",
+			"description": "Use a custom map instead of the automatic mapframe. Specify either a {{maplink}} template, or another template that generates a mapframe map, or an image name. If used, other mapframe parameters will be ignored.",
+			"type": "wiki-template-name"
+		},
+		"mapframe-id": {
+			"aliases": [
+				"id",
+				"qid"
+			],
+			"label": "Mapframe Wikidata item",
+			"description": "Id (Q-number) of Wikidata item to use.",
+			"type": "string",
+			"default": "(item for current page)"
+		},
+		"mapframe-coordinates": {
+			"aliases": [
+				"mapframe-coord",
+				"coordinates",
+				"coord"
+			],
+			"label": "Mapframe coordinates ",
+			"description": "Coordinates to use, instead of any on Wikidata. Use the {{Coord}} template.",
+			"example": "{{Coord|12.34|N|56.78|E}}",
+			"type": "wiki-template-name",
+			"default": "(coordinates from Wikidata)"
+		},
+		"mapframe-wikidata": {
+			"label": "Mapframe shapes from Wikidata",
+			"description": "et to yes to show shape/line features from the wikidata item, if any, when coordinates are specified by parameter",
+			"example": "yes",
+			"type": "string"
+		},
+		"mapframe-shape": {
+			"label": "Mapframe shape feature",
+			"description": "Override display of mapframe shape feature. Turn off by setting to \"none\". Use an inverse shape (geomask) instead of a regular shape by setting to \"inverse\"",
+			"type": "string"
+		},
+		"mapframe-point": {
+			"label": "Mapframe point feature",
+			"description": "Override display of mapframe point feature. Turn off display of point feature by setting to \"none\". Force point marker to be displayed by setting to \"on\"",
+			"type": "string"
+		},
+		"mapframe-geomask": {
+			"label": "Mapframe geomask",
+			"description": "Wikidata item to use as a geomask (everything outside the boundary is shaded darker). Can either be a specific Wikidata item (Q-number), or a property that specifies the item to use (e.g. P17 for country, or P131 for located in the administrative territorial entity)",
+			"example": "Q100",
+			"type": "wiki-page-name"
+		},
+		"mapframe-switcher": {
+			"label": "Mapframe switcher",
+			"description": "Set to \"auto\" or \"geomasks\" or \"zooms\" to enable Template:Switcher-style switching between multiple mapframes. IF SET TO auto – switch geomasks found in location (P276) and located in the administrative territorial entity (P131) statements on the page's Wikidata item, searching recursively. E.g. an item's city, that city's state, and that state's country. IF SET TO geomasks – switch between the geomasks specified as a comma-separated list of Wikidata items (Q-numbers) in the mapframe-geomask parameter. IF SET TO zooms – switch between \"zoomed in\"/\"zoomed midway\"/\"zoomed out\", where \"zoomed in\" is the default zoom (with a minimum of 3), \"zoomed out\" is 1, and \"zoomed midway\" is the average.",
+			"type": "string"
+		},
+		"mapframe-frame-width": {
+			"aliases": [
+				"mapframe-width"
+			],
+			"label": "Mapframe width",
+			"description": "Frame width in pixels",
+			"type": "number",
+			"default": "270"
+		},
+		"mapframe-frame-height": {
+			"aliases": [
+				"mapframe-height"
+			],
+			"label": "Mapframe height",
+			"description": "Frame height in pixels",
+			"type": "number",
+			"default": "200"
+		},
+		"mapframe-shape-fill": {
+			"label": "Mapframe shape fill",
+			"description": "Color used to fill shape features",
+			"type": "string",
+			"default": "#606060"
+		},
+		"mapframe-shape-fill-opacity": {
+			"label": "Mapframe shape fill opacity",
+			"description": "Opacity level of shape fill, a number between 0 and 1",
+			"type": "number",
+			"default": "0.5"
+		},
+		"mapframe-stroke-color": {
+			"aliases": [
+				"mapframe-stroke-colour"
+			],
+			"label": "Mapframe stroke color",
+			"description": "Color of line features, and outlines of shape features",
+			"type": "string",
+			"default": "#ff0000"
+		},
+		"mapframe-stroke-width": {
+			"label": "Mapframe stroke width",
+			"description": "Width of line features, and outlines of shape features",
+			"type": "number",
+			"default": "5"
+		},
+		"mapframe-marker": {
+			"label": "Mapframe marker",
+			"description": "Marker symbol to use for coordinates; see [[mw:Help:Extension:Kartographer/Icons]] for options",
+			"example": "museum",
+			"type": "string"
+		},
+		"mapframe-marker-color": {
+			"aliases": [
+				"mapframe-marker-colour"
+			],
+			"label": "Mapframe marker color",
+			"description": "Background color for the marker",
+			"type": "string",
+			"default": "#5E74F3"
+		},
+		"mapframe-geomask-stroke-color": {
+			"aliases": [
+				"mapframe-geomask-stroke-colour"
+			],
+			"label": "Mapframe geomask stroke color",
+			"description": "Color of outline of geomask shape",
+			"type": "string",
+			"default": "#555555"
+		},
+		"mapframe-geomask-stroke-width": {
+			"label": "Mapframe geomask stroke width",
+			"description": "Width of outline of geomask shape",
+			"type": "number",
+			"default": "2"
+		},
+		"mapframe-geomask-fill": {
+			"label": "Mapframe geomask fill",
+			"description": "Color used to fill outside geomask features",
+			"type": "string",
+			"default": "#606060"
+		},
+		"mapframe-geomask-fill-opacity": {
+			"label": "Mapframe geomask fill opacity",
+			"description": "Opacity level of fill outside geomask features, a number between 0 and 1",
+			"type": "number",
+			"default": "0.5"
+		},
+		"mapframe-zoom": {
+			"label": "Mapframe zoom",
+			"description": "Set the zoom level, from \"1\" to \"18\", to used if the zoom level cannot be determined automatically from object length or area",
+			"example": "12",
+			"type": "number",
+			"default": "10"
+		},
+		"mapframe-length_km": {
+			"label": "Mapframe length (km)",
+			"description": "Object length in kilometres, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-length_mi": {
+			"label": "Mapframe length (mi)",
+			"description": "Object length in miles, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-area_km2": {
+			"label": "Mapframe area (km^2)",
+			"description": "Object arean square kilometres, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-area_mi2": {
+			"label": "Mapframe area (mi^2)",
+			"description": "Object area in square miles, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-frame-coordinates": {
+			"aliases": [
+				"mapframe-frame-coord"
+			],
+			"label": "Mapframe frame coordinates",
+			"description": "Alternate latitude and longitude coordinates for initial placement of map, using {{coord}}",
+			"example": "{{Coord|12.35|N|56.71|E}}",
+			"type": "wiki-template-name"
+		},
+		"mapframe-line": {},
+		"mapframe-type": {
+			"label": "Mapframe type",
+			"description": "Type of the object rendered in the mapframe, like with {{coord}}.",
+			"type": "string"
+		}
+	},
+	"paramOrder": [
+		"embed",
+		"name",
+		"marker_image",
+		"alternate_name",
+		"other_name",
+		"image",
+		"image_size",
+		"image_alt",
+		"caption",
+		"map_type",
+		"coordinates",
+		"map_size",
+		"map_caption",
+		"image_map",
+		"map_alt",
+		"native_name",
+		"former_names",
+		"part_of",
+		"namesake",
+		"type",
+		"owner",
+		"maint",
+		"length",
+		"length_mi",
+		"length_km",
+		"length_ref",
+		"length_m",
+		"length_ft",
+		"length_notes",
+		"width",
+		"surface_area",
+		"area",
+		"country",
+		"allocation",
+		"tourist",
+		"restrictions",
+		"addresses",
+		"location",
+		"arrondissement",
+		"quarter",
+		"postal_code_type",
+		"postal_code",
+		"metro_system",
+		"metro",
+		"grid_name",
+		"grid_position",
+		"terminus_a",
+		"direction_a",
+		"junction",
+		"terminus_b",
+		"direction_b",
+		"north",
+		"east",
+		"south",
+		"west",
+		"commissioning_date",
+		"construction_start_date",
+		"completion_date",
+		"inauguration_date",
+		"demolition_date",
+		"main_contractor",
+		"cost",
+		"references",
+		"inauguration_label",
+		"known_for",
+		"status",
+		"designer",
+		"website",
+		"embedded",
+		"dot_map_base_alt",
+		"dot_map_marker",
+		"dot_map_marker_size",
+		"dot_mapsize",
+		"dot_x",
+		"dot_y",
+		"image_dot_map",
+		"mapframe",
+		"mapframe-caption",
+		"mapframe-custom",
+		"mapframe-id",
+		"mapframe-coordinates",
+		"mapframe-wikidata",
+		"mapframe-point",
+		"mapframe-shape",
+		"mapframe-frame-width",
+		"mapframe-frame-height",
+		"mapframe-shape-fill",
+		"mapframe-shape-fill-opacity",
+		"mapframe-stroke-color",
+		"mapframe-stroke-width",
+		"mapframe-marker",
+		"mapframe-marker-color",
+		"mapframe-geomask",
+		"mapframe-geomask-stroke-color",
+		"mapframe-geomask-stroke-width",
+		"mapframe-geomask-fill",
+		"mapframe-geomask-fill-opacity",
+		"mapframe-zoom",
+		"mapframe-length_km",
+		"mapframe-length_mi",
+		"mapframe-area_km2",
+		"mapframe-area_mi2",
+		"mapframe-frame-coordinates",
+		"mapframe-switcher",
+        "mapframe-line",
+		"mapframe-type"
+	]
+}
+</templatedata>
+{{collapse bottom}}
+
+== See also ==
+* {{tl|Infobox road}} – An infobox for use on articles about roads.
+
+<includeonly>{{Sandbox other||
+<!--Categories below this line, please; interwikis at Wikidata-->
+[[Category:Highway infobox templates|*]]
+[[Category:Embeddable templates]]
+[[Category:Templates that add a tracking category|{{PAGENAME}}]]
+[[Category:Templates with coordinates fields]]
+}}</includeonly>

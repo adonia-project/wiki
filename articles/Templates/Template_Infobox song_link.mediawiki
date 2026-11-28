@@ -1,0 +1,14 @@
+{{#switch:{{lc:{{{1|}}}}}
+  |single|[[single (music)|single]]|[[single (music)]]|singles|[[single (music)|singles]]=[[Single (music)|Single]]
+  ||song|[[song]]=[[Song]]
+  |demo|[[demo (music)]]|[[demo (music)|demo]]=[[Demo (music)|Demo]]
+  |promo|promotional|promotional single|[[promotional single]]|[[promotional recording|promotional single]]|[[Single (music)|Promotional single]]=[[Promotional single]]
+  |remix|remix single|[[Remix]]=[[Remix]]
+  |instrumental|[[instrumental]]=[[Instrumental]]
+  |composition|[[musical composition|composition]]=[[Musical composition|Composition]]
+  |hymn|[[hymn]]=[[Hymn]]
+  |nursery|nursery rhyme|[[nursery rhyme]]=[[Nursery rhyme]]
+  |#default={{{1|}}}{{main other |[[Category:Music infoboxes with unknown value for type|S]]|}}
+}}<noinclude>
+{{Documentation}}
+</noinclude>

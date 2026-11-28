@@ -1,0 +1,18 @@
+<includeonly>{{safesubst:#invoke:user|main}}</includeonly><noinclude>
+<!-- 
+  -- Use the automatic documentation from [[Template:User-multi/template]].
+  -- Some parameters must be blank, but not absent, to work correctly.
+  --
+-->{{User-multi/template 
+ | User      = 
+ | Project   = 
+ | Lang      = 
+ | separator = 
+ | 1         = t
+ | 2         = c
+ | demo      = 
+ | span      = no
+ | doc       = yes
+}}
+<!-- Categories go on the /doc subpage, and interwikis go on Wikidata. -->
+</noinclude>

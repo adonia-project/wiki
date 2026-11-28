@@ -1,0 +1,62 @@
+{{Documentation subpage}}
+<!-- Place categories where indicated at the bottom of this page and interwikis at Wikidata (see [[Wikipedia:Wikidata]]) -->
+{{Lua|Module:Infobox|Module:Check for unknown parameters}}
+
+=== Usage ===
+<pre>
+{{Infobox place symbols 
+| embedded   = <!-- If non-empty, use inside another infobox -->
+|region = <!-- Name of the state or region -->
+|region_type= <!-- Type of state or region (default is State) -->
+| country    = <!-- e.g., India -->
+| flag       =
+| emblem     =
+| nickname   =
+| motto      =
+| anthem     =
+| song       = <!-- or | hymn = -->
+| language   = 
+| foundation_day =
+| currency   =
+| calendar   =
+| dance      =
+| instrument = 
+| mammal     = <!-- or | animal = if no other animals -->
+| bird       =
+| fish       =
+| butterfly  = <!-- or | insect = -->
+| flower     =
+| fruit      =
+| tree       =
+| plant      =
+| vegetable  =
+| food       = <!-- or | dish = -->
+| drink      =
+| sweet      = <!-- or | confectionery = -->
+| river      = <!-- or | lake = -->
+| fossil     = 
+| mineral    =
+| sport      = <!-- or | game = -->
+| costume    = <!-- or | dress = -->
+| colour     = <!-- or | color = -->
+}}
+</pre>
+
+=== Linking ===
+If the <code>country</code> parameter is set to <code>India</code>, the template will link to India specific lists of state symbols.
+
+=== Embedding ===
+When the infobox is embedded in another infobox, the default header colour will match {{tl|infobox settlement}}.  For an island using {{tl|infobox islands}}, set {{para|island|yes}}.
+
+== Tracking categories ==
+* {{clc|Pages using infobox place symbols with unknown parameters}}
+
+=== See also ===
+* {{tl|Infobox U.S. state symbols}}
+
+<includeonly>{{sandbox other||
+<!-- Categories below this line, please; interwikis at Wikidata -->
+[[Category:Place-related infobox templates|Symbols]]
+[[Category:Embeddable templates]]
+[[Category:Templates that add a tracking category]]
+}}</includeonly>

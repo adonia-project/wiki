@@ -1,0 +1,114 @@
+{{Documentation subpage}}
+{{High-use}}
+<!-- Please place categories where indicated at the bottom of this page and interwikis at Wikidata (see [[Wikipedia:Wikidata]]) -->
+This is a helper template, use by other templates.
+
+Takes a country name, and returns the name prefixed by "the" if that is required in running text.  Otherwise just returns the country name.
+
+Optionally, returns just the word "the", if applicable.
+
+In either case, the word "the" may optionally be returned in capitalised form.
+
+== Usage ==
+<code><nowiki>{{Country prefix the|Countryname}}</nowiki></code> 
+
+<code><nowiki>{{Country prefix the|Countryname|onlythe=yes}}</nowiki></code> 
+
+<code><nowiki>{{Country prefix the|Countryname|onlythe=yes}}</nowiki></code> 
+
+<code><nowiki>{{Country prefix the|Countryname|capitalised=yes}}</nowiki></code> 
+
+<code><nowiki>{{Country prefix the|Countryname|capitalised=yes|onlythe=yes}}</nowiki></code> 
+
+=== Examples ===
+
+; No parameters
+# <code><nowiki>{{Country prefix the|Kenya}}</nowiki></code> → {{Country prefix the|Kenya}}
+# <code><nowiki>{{Country prefix the|Philippines}}</nowiki></code> → {{Country prefix the|Philippines}}
+
+; with "onlythe=yes"
+# <code><nowiki>{{Country prefix the|Kenya|onlythe=yes}}</nowiki></code> → {{Country prefix the|Kenya|onlythe=yes}}
+# <code><nowiki>{{Country prefix the|Philippines|onlythe=yes}}</nowiki></code> → {{Country prefix the|Philippines|onlythe=yes}}
+
+; with "capitalised=yes"
+# <code><nowiki>{{Country prefix the|Kenya|capitalised=yes}}</nowiki></code> → {{Country prefix the|Kenya|capitalised=yes}}
+# <code><nowiki>{{Country prefix the|Philippines|capitalised=yes}}</nowiki></code> → {{Country prefix the|Philippines|capitalised=yes}}
+''Note that the alternative spelling "capitalized=yes" has the same effect''
+
+; with both "onlythe=yes" and "capitalised=yes"
+# <code><nowiki>{{Country prefix the|Kenya|onlythe=yes|capitalised=yes}}</nowiki></code> → {{Country prefix the|Kenya|onlythe=yes|capitalised=yes}}
+# <code><nowiki>{{Country prefix the|Philippines|onlythe=yes|capitalised=yes}}</nowiki></code> → {{Country prefix the|onlythe=yes|Philippines|capitalised=yes}}
+
+==== Only "the" ====
+The optional parameter "onlythe=yes" allow control of whether the countryname is included in the returned value.
+
+There are some situations where the definite article is needed alone, e.g. when the countryname is to be linked but the word "the" should not be linked.
+
+e.g.: <code><nowiki>products were exported to [[{{{country}}}]]</nowiki></code>
+
+If <code><nowiki>{{{country}}}=United States</nowiki></code>, then we get a grammatically incorrect result:
+:<code><nowiki>products were exported to [[{{{country}}}]]"</nowiki></code> → products were exported to [[United States]]
+
+Alternatively, if <code><nowiki>{{{country}}}=United States</nowiki></code> and we use {{tl|Country prefix the}}, then the word the is incorrectly part of the linked text
+:<code><nowiki>products were exported to [[{{Country prefix the|{{{country}}}}}]]</nowiki></code> → products were exported to [[the United States]]
+
+The solution is to use the <code><nowiki>onlythe=yes</nowiki></code> parameter:
+<code><nowiki>"products were exported to {{Country prefix the|{{{country}}}|onlythe=yes}} [[{{country}}]]"</nowiki></code>  → products were exported to the [[United States]]
+== Full parameter list ==
+Unnamed parameter 1= the input value to be evaluated. The other parameters (all named, all optional), set options. The value of the options is calculated by {{tl|Yesno}}, which interprets as "yes" case-insensitive forms of <code><nowiki>Yes</nowiki></code>, <code><nowiki>y</nowiki></code>, <code><nowiki>true</nowiki></code>, and <code><nowiki>1</nowiki></code>
+
+<pre>
+{{yesno
+|
+| capitalised =
+| onlythe = 
+}}
+</pre>
+
+== TemplateData ==
+{{TemplateData header}}
+<templatedata>
+{
+	"description": "This template takes a country name, and returns the name prefixed by 'the' if that is required in running text. Otherwise just returns the country name.",
+	"params": {
+		"1": {
+			"label": "Input value",
+			"description": "The value to be evaluated",
+			"type": "string",
+			"required": true
+		},
+		"onlythe": {
+			"label": "Output only the word 'the'",
+			"description": "Outputs only the word 'the' when the input value is a case-insensitive forms of 'Yes', 'Y', 'True' or '1'",
+			"type": "string",
+			"required": false
+		},
+		"capitalised": {
+			"label": "Capitalise 'the'?",
+			"description": "Capitalises the word 'the' as 'The' when the input value is a case-insensitive forms of 'Yes', 'Y', 'True' or '1'",
+			"type": "boolean",
+			"required": false,
+			"aliases": [
+				"capitalized"
+			],
+			"default": "false"
+		}
+	}
+}
+</templatedata>
+==Tracking categories==
+*{{clc|Template Year in country category with prefix available though CountryPrefixThe}}
+*{{clc|Template Year in country category with prefix parameter matching that in CountryPrefixThe}}
+*{{clc|Template Year in country category with prefix parameter NOT matching that in CountryPrefixThe}}
+
+==See also==
+* {{module link|ustring|gsub}} can be used to strip the "the" :
+** <code><nowiki>{{#invoke:ustring|gsub|the United Kingdom|^the ?|}}</nowiki></code> → {{#invoke:ustring|gsub|the United Kingdom|^the ?|}}
+** <code><nowiki>{{#invoke:ustring|gsub|France|^the ?|}}</nowiki></code> → {{#invoke:ustring|gsub|France|^the ?|}}
+* [[Module:CountryAdjectiveDemonym]]
+<includeonly>{{sandbox other||
+<!-- Categories below this line, please; interwikis at Wikidata -->
+[[Category:Wikipedia classification templates]]
+[[Category:Wikipedia formatting templates]]
+[[Category:Country templates]]
+}}</includeonly>

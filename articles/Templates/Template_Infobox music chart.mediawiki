@@ -1,0 +1,49 @@
+{{Infobox
+| above = {{{name|<includeonly>{{PAGENAMEBASE}}</includeonly>}}}
+| abovestyle = background-color: #b0c4de; font-size: 125%;
+| headerstyle = background-color: #cce0f0;
+
+| image = {{#invoke:InfoboxImage|InfoboxImage|image={{{logo|}}}|size={{{logo_size|}}}|sizedefault=frameless|alt={{{logo_alt|}}}}}
+| caption = {{{logo_caption|}}}
+
+| image2 = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|sizedefault=300px|alt={{{image_alt|}}}}}
+| caption2 = {{{caption|}}}
+
+| label1  = Country
+| data1   = {{{country|}}}
+
+| label2  = Publisher
+| data2   = {{{publisher|}}}
+
+| label3  = First issue
+| data3   = {{{first_issue|}}}
+
+| label4  = Frequency
+| data4   = {{{frequency|}}}
+
+| label5  = Based on
+| data5   = {{{based_on|}}}
+
+| label6  = Combined chart
+| data6   = {{{combined|}}}
+
+| label7  = Website
+| data7   = {{{website|}}}
+}}<noinclude>
+{{documentation|content=
+==Usage==
+<pre>
+{{Infobox music chart
+| name =
+| logo =
+| country =
+| publisher =
+| first_issue =
+| frequency =
+| based_on =
+| combined =
+| website =
+}}
+</pre>
+}}
+</noinclude>

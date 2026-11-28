@@ -1,0 +1,44 @@
+{{Documentation subpage}}
+{{used in system|in [[MediaWiki:movepage-moved]]}}
+
+This template inserts a green tick (check mark) inline in the text. It is often used as the opposite of {{tlx|Cross}}.
+
+==Usage==
+This template inserts an inline green tick or check (''&#10003;'') image, indicating agreement (or other affirmatives: acceptance, completion, etc.). {{strong|It is not for use in articles.}}
+
+The tick image defaults to 20px in size. To change the size, call with a pixel value as an argument, such as:
+: {{tnull|tick|'''30'''}}
+
+The {{para|color}} or {{para|colour}} parameter can be used to change the color of the ''&#10003;'':
+
+{| class="wikitable"
+|-
+! colspan=4 | color codes !! output !! notes
+|-
+| green      ||        || grn  || gn  || [[File:Yes check.svg|20px]] || the default
+|-
+| lightgreen || lgreen || lgrn || lgn || [[File:Light green check.svg|20px]] || 
+|-
+| red        ||        || rd   || r   || [[File:Red check.svg|20px]] || 
+|-
+| darkred    || dkred  || drd  || dr  || [[File:Check-188-25-49-red.svg|20px]] || 
+|-
+| pink       ||        || pnk  || pk  || [[File:Pink check.svg|20px]] || 
+|-
+| orange     ||        || or   || o   || [[File:Check.svg|20px]] || 
+|-
+| yellow     ||        || yel  || y   || [[File:Yellow check.svg|20px]] || 
+|-
+| blue       ||        || blu  || u   || [[File:Check-blue.svg|20px]] || 
+|-
+| lightblue  || lblue  || lblu || lb  || [[File:Cornflower blue check.svg|20px]] || 
+|-
+| cyan       ||        || cy   || c   || [[File:B-check.svg|20px]] || 
+|-
+| purple     ||        || pur  || pu  || [[File:Purple check.svg|20px]] || 
+|-
+| brown      ||        || brn  || bn  || [[File:Brown check.svg|20px]] || 
+|-
+| black      ||        || blk  || k   || [[File:Black check.svg|20px]] || 
+|-
+| grey       || gray   || gry  || gy  || [[File:SemiTransBlack v.svg|20px]] || is actually semi-transparent

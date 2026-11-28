@@ -1,1 +1,2 @@
-#redirect [[Template:Approx.]]
+{{#ifeq:{{yesno|{{{tilde|}}}}}|yes|{{#ifeq:{{yesno|{{{link|}}}}}|yes|[[Approximately|{{tooltip|~|approximately}}]]{{{1|}}}|{{tooltip|~|approximately}}{{{1|}}}}}|{{#ifeq:{{yesno|{{{link|}}}}}|yes|[[Approximately|{{tooltip|{{#if:{{{cap|}}}|Approx.|approx.}}|{{#if:{{{cap|}}}|Approximately|approximately}}}}]] {{{1|}}}|{{tooltip|{{#if:{{{cap|}}}|Approx.|approx.}}|{{#if:{{{cap|}}}|Approximately|approximately}}}} {{{1|}}}}}}}<noinclude>
+{{documentation}}</noinclude>

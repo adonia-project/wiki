@@ -1,0 +1,262 @@
+{{#invoke:navbox|navbox
+|name = {{if empty|{{{template_name|}}}| {{#if:{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}| {{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}} topics}} | {{FULLPAGENAME}} }}
+|state = {{{state|{{{1|}}}}}}
+|border = {{{border|}}}
+|bodyclass = hlist
+|basestyle = {{{basestyle|}}}
+
+ <!---------------------- Titlebar ----------------------->
+|titleclass = {{{titleclass|}}}
+|title = <includeonly>{{#ifexist:{{{country|{{{territory|{{{region|}}}}}}}}}
+     | [[{{#invoke:redirect|main|{{{country|{{{territory|{{{region}}}}}}}}}}}{{#if:{{{titlename|}}}|{{!}}{{{titlename}}}}}]]&nbsp;|{{{titlename|{{{country|{{{territory|{{{region|<span style="white-space:nowrap;color:red;">[Required parameter missing!]</span>}}}}}}}}}}}}&nbsp;<!--(space between Name and "articles" word (if not suppressed))
+ -->}}<!---- "topics" ----
+ -->{{#if:{{{_notopicsword|}}} | |{{#ifexist:Index of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}-related articles|[[{{#invoke:redirect|main|Index of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}-related articles}}|articles]]|articles}}}}</includeonly>
+
+ <!------------------ Image (optional) ------------------->
+|imagestyle = {{{imagestyle|}}}
+|image = {{{image|}}}
+
+ <!-------------- "above" line (optional) ---------------->
+|abovestyle = {{{abovestyle|}}}
+|above = {{{above|}}}{{{addtoabove|}}}
+
+|group1 = {{{custom1|}}}
+|list1 = {{{list1|}}}
+<noinclude>
+ <!--===================================================
+                          HISTORY
+     ===================================================-->
+</noinclude>
+|group2 = {{#ifexist:History of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}
+     | [[{{#invoke:redirect|main|fulltext=y|History of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}}}|History]]
+     | History
+    }}
+|list2 = {{{history|}}}
+
+|group3 = {{{custom2|}}}
+|list3 = {{{list2|}}}
+<noinclude>
+ <!--===================================================
+                  GEOGRAPHY / Subdivisions
+     ===================================================-->
+</noinclude>
+|group4 = {{#ifexist:Geography of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}
+      | [[{{#invoke:redirect|main|fulltext=y|Geography of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}}}|Geography]]
+      | Geography
+     }}
+|list4 = {{#if:{{{geography|}}}{{{subdivisions|}}}
+     | {{#invoke:navbox|navbox|child
+        |basestyle = {{{basestyle|}}}
+        |groupstyle = padding-left:0.5em;padding-right:0.5em;font-weight:normal;{{{subgroupstyle|}}}
+        |list1 = {{{geography|}}}
+        |group2 = <!--(only shown if subdivisions provided)-->
+            {{#if:{{{subdivisions_link|}}}
+             | [[{{{subdivisions_link}}}|Subdivisions]]
+             | {{#ifexist:Administrative divisions of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}
+                | [[Administrative divisions of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}|Subdivisions]]
+                | Subdivisions
+               }}
+            }}
+        |list2 = {{{subdivisions|}}}
+       }}
+    }}
+
+|group5 = {{{custom3|}}}
+|list5 = {{{list3|}}}
+<noinclude>
+ <!--===================================================
+              POLITICS / Government / Military
+     ===================================================-->
+</noinclude>
+|group6 = {{#if:{{{politics_link|}}} |[[{{{politics_link}}}|Politics]]
+      | {{#ifexist:Politics of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}
+         | [[{{#invoke:redirect|main|fulltext=y|Politics of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}}}|Politics]]
+         | Politics
+        }}
+     }}
+|list6 = {{#if:{{{politics|}}}{{{governance|}}}{{{government|}}}{{{military|}}}
+     | {{#invoke:navbox|navbox|child
+        |basestyle = {{{basestyle|}}}
+        |groupstyle = padding-left:0.5em;padding-right:0.5em;font-weight:normal;{{{subgroupstyle|}}}
+        |list1 = {{{politics|}}}
+        |group2 = <!--(only shown if governance provided)-->
+            {{#if:{{{governance_link|}}}|[[{{{governance_link}}}|Governance]]|
+            {{#ifexist:Governance of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}
+             | [[Governance of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}|Governance]]
+             | Governance
+            }} }}
+        |list2 = {{{governance|}}}
+        |group3 = <!--(only shown if government provided)-->
+            {{#if:{{{government_link|}}}|[[{{{government_link}}}|Government]]|
+            {{#ifexist:Government of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}
+             | [[Government of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}|Government]]
+             | Government
+            }} }}
+        |list3 = {{{government|}}}
+        |group4 = <!--(only shown if military provided)-->
+            {{#if:{{{military_link|}}}|[[{{{military_link}}}|Military]]|
+            {{#ifexist:Military of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}
+             | [[Military of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}|Military]]
+             | Military
+            }} }}
+        |list4 = {{{military|}}}
+       }}
+    }}
+
+|group7 = {{{custom4|}}}
+|list7 = {{{list4|}}}
+<noinclude>
+ <!--===================================================
+             ECONOMY / Infrastructure / Transport
+     ===================================================-->
+</noinclude>
+|group8 = {{#ifexist:Economy of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}
+      | [[{{#invoke:redirect|main|fulltext=y|Economy of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}}}|Economy]]
+      | Economy
+     }}
+|list8 = {{#if:{{{economy|}}}{{{infrastructure|}}}{{{transport|}}}
+     | {{#invoke:navbox|navbox|child
+        |basestyle = {{{basestyle|}}}
+        |groupstyle = padding-left:0.5em;padding-right:0.5em;font-weight:normal;{{{subgroupstyle|}}}
+        |list1 = {{{economy|}}}
+        |group2 = <!--(Only shown if infrastructure provided)-->
+            {{#ifexist:Infrastructure of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}
+             | [[Infrastructure of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}|Infrastructure]]
+             | Infrastructure
+            }}
+        |list2 = {{{infrastructure|}}}
+        |group3 = <!--(Only shown if transport provided)-->
+            {{#ifexist:Transport in {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}
+             | [[Transport in {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}|Transport]]
+             | Transport
+            }}
+        |list3 = {{{transport|}}}
+       }}
+    }}
+
+|group9 = {{{custom5|}}}
+|list9 = {{{list5|}}}
+<noinclude>
+ <!--===================================================
+     SOCIETY/CULTURE / Demographics / Religion / Symbols
+     ===================================================-->
+</noinclude>
+|group10 =
+    <!----If society provided, groupname is "Society":---->
+    {{#if:{{{society|}}}
+      <!----If society_link provided, use that to make link,---->
+     | {{#if:{{{society_link|}}}
+        | [[{{{society_link}}}|Society]]
+         <!----...else try "Category:Society of (place's name)",---->
+        | {{#ifexist:Category:Society of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}
+           | [[:Category:Society of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}|Society]]
+            <!----...else default to plain "Society":---->
+           | Society
+          }}
+       }}
+      <!----...otherwise if culture/demographics/religion/symbols provided, groupname is "Culture":---->
+     | {{#if:{{{culture|}}}{{{demographics|}}}{{{religion|}}}{{{symbols|}}}
+        | {{#ifexist:Culture of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}
+           | [[{{#invoke:redirect|main|fulltext=y|Culture of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}}}|Culture]]
+           | Culture
+          }}
+       }}
+    }}
+|list10 = {{#if:{{{society|}}}{{{culture|}}}{{{demographics|}}}{{{religion|}}}{{{symbols|}}}|
+    {{#invoke:navbox|navbox|child
+     |basestyle = {{{basestyle|}}}
+     |groupstyle = padding-left:0.5em;padding-right:0.5em;font-weight:normal;{{{subgroupstyle|}}}
+     |list1 = {{{society|}}}
+     |group2 = <!----Groupname only needed for culture if society has also been provided:---->
+         {{#if:{{{society|}}}
+          | {{#if:{{{culture|}}}
+             | [[Culture of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}|Culture]]
+             | Culture
+            }}
+         }}
+     |list2 = {{{culture|}}}
+     |group3 = <!--(only shown if demographics provided)-->
+         {{#ifexist:Demographics of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}
+          | [[Demographics of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}|Demographics]]
+          | Demographics
+         }}
+     |list3 = {{{demographics|}}}
+     |group4 = <!--(only shown if religion provided)-->
+         {{#ifexist:Religion in {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}
+          | [[Religion in {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}|Religion]]
+          | Religion
+         }}
+     |list4 = {{{religion|}}}
+     |group5 = <!--(only shown if symbols provided)-->
+         {{#if:{{{symbols_link|}}}
+          | [[{{{symbols_link}}}|Symbols]]
+          | {{#ifexist:National symbols of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}
+             | [[National symbols of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}|Symbols]]
+             | {{#ifexist:Symbols of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}
+                | [[Symbols of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}|Symbols]]
+                | Symbols
+               }}
+            }}
+         }}
+     |list5 = {{{symbols|}}}
+    }} }}
+
+|group11 = {{{custom6|}}}
+|list11 = {{{list6|}}}
+
+|group12 = {{{custom7|}}}
+|list12 = {{{list7|}}}
+
+|group13 = {{{custom8|}}}
+|list13 = {{{list8|}}}
+<noinclude>
+ <!--===================================================
+                      "below" line/s
+     ===================================================-->
+</noinclude>
+|belowstyle = {{#if:{{{below|}}} ||font-weight:bold;}} {{{belowstyle|}}}
+|below = 
+      {{#if:{{{_nobelow|}}} |<!--then this section omitted, else:-->
+       | {{#if:{{{below|}}} |<!--then use-->{{{below}}}<!--line, else:-->
+          | <!-------------------------------------
+               Outline, Index, Bibliography links
+              -------------------------------------
+   -->{{bulleted list|style=margin-bottom:-0.4em;
+ |1= {{#ifexist:Outline of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}
+   | {{nobold|[[{{#invoke:redirect|main|fulltext=y|Outline of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}}}|Outline]]}}
+}}
+ |2= {{#ifexist:Index of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}-related articles
+   | {{nobold|[[{{#invoke:redirect|main|fulltext=y|Index of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}-related articles}}|Index]]}}
+   | <!-- Else to capture instances where place is or can be "the [placename]" but its adjective is
+          "[placename]-related", i.e. with no "the" prefix.
+          First we try a hyphen-minus for single-word countries:
+      --> {{#ifexist:Index of {{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}-related articles
+            | {{nobold|[[{{#invoke:redirect|main|fulltext=y|Index of {{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}-related articles}}|Index]]}}
+            | <!-- If that doesn't exist, try an en dash (for multi-word countries):
+           --> {{#ifexist:Index of {{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}–related articles
+                 | {{nobold|[[{{#invoke:redirect|main|fulltext=y|Index of {{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}–related articles}}|Index]]}}
+               }}
+           }}
+}}
+ |3= {{#ifexist:Bibliography of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}}}
+   | {{nobold|[[{{#invoke:redirect|main|fulltext=y|Bibliography of {{Country prefix the|{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}}}|Bibliography]]}}
+}}<!--
+   -->}}<!----------------------------------------------
+               Category, Portal
+              ----------------------------------------------
+   -->
+{{#ifexist:Category:{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}
+   |* <!--{{icon|Category}}--> [[:Category:{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}|Category]]
+}}{{#ifeq: {{yesno-no|{{{noportal|}}}}}|no|<!--
+     "noportal" has not been specified
+   -->{{#ifexist:Portal:{{{country|{{{territory|{{{region|{{{titlename|}}}}}}}}}}}}<!--
+           -->|* <!--{{icon|Portal}}--> [[{{#invoke:redirect|main|fulltext=y|Portal:{{{country|{{{territory|{{{region|{{{titlename}}}}}}}}}}}}}}|Portal]]<!--
+    -->}}<!--(end #ifexist:Portal)
+-->}}<!-- (end #ifeq: {{yesno-no|{{{noportal}}}}})
+-->{{#if:{{{addtobelow|}}} |{{{addtobelow}}} }}<!--
+      -->}}<!--(end #if:below)
+   -->}}<!--(end #if:_nobelow)
+-->}}<!-- Temporary tracking category
+-->{{#invoke:Check for unknown parameters|check|unknown={{Namespace detect|main =[[Category:Pages using country topics with unknown parameters|_VALUE_{{PAGENAME}}]]||template =[[Category:Pages using country topics with unknown parameters|τ_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Country topics]] with unknown parameter "_VALUE_"|ignoreblank=y| _nobelow | _notopicsword | 1 | above | abovestyle | addtoabove | addtobelow | basestyle | below | belowstyle | border | country | culture | custom1 | custom2 | custom3 | custom4 | custom5 | custom6 | custom7 | custom8 | demographics | economy | geography | governance | governance_link | government | government_link | history | image | imagestyle | infrastructure | list1 | list2 | list3 | list4 | list5 | list6 | list7 | list8 | military | military_link | noportal | politics | politics_link | region | religion | society | society_link | state | subdivisions | subdivisions_link | subgroupstyle | symbols | symbols_link | template_name | territory | titleclass | titlename | transport }}<noinclude>
+{{documentation}}
+</noinclude>

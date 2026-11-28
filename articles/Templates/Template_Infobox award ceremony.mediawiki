@@ -1,0 +1,36 @@
+{{Infobox
+| bodyclass = ib-award-ceremony
+| title = {{#if:{{{name|}}} | {{{name}}} | <includeonly>{{PAGENAMEBASE}}</includeonly> }}
+| image = {{#invoke:InfoboxImage | InfoboxImage | image={{{image|}}} | size={{{image_size|}}} | sizedefault=frameless | alt={{{image_alt|}}} }}
+| caption = {{{caption|}}}
+
+| label1  = Date
+|  data1  = {{{date|}}}
+
+| label2  = Location
+|  data2  = {{{location|}}}
+
+| label3  = Presented by
+|  data3  = {{{presenter|}}}
+
+| label4  = Broadcast
+|  data4  = {{{broadcast|}}}
+
+| label5  = Host(s)
+|  data5  = {{{host|}}}
+
+| label6  = Grand Prize
+|  data6  = {{{grand_prize|}}}
+
+| label7  = Viewership
+|  data7  = {{{ratings|}}}
+
+| label8  = Website
+|  data8  = {{{website|}}}
+
+| label9  = Previous
+|  data9  = {{{previous|}}}
+
+| label10 = Next
+|  data10 = {{{next|}}}
+}}<noinclude>{{Documentation}}</noinclude>

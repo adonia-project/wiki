@@ -1,0 +1,18 @@
+<noinclude>{{Football squad start}}</noinclude>
+|- class="vcard agent"
+{{#if:{{{nonumber|}}}||
+{{!}} style="text-align: center" {{!}} {{#if:{{{no|}}}|{{{no}}}|&mdash;}}
+}}
+| style="text-align: center" | {{#switch:{{{pos|}}}
+| MF       = [[Midfielder|<abbr title="Midfielder">MF</abbr>]]
+| DF       = [[Defender (association football)|<abbr title="Defender">DF</abbr>]]
+| FW       = [[Forward (association football)|<abbr title="Forward">FW</abbr>]]
+| GK       = [[Goalkeeper (association football)|<abbr title="Goalkeeper">GK</abbr>]]
+| #default = {{{pos|}}}
+}}
+| style="padding-right:15px;" | <span style="white-space:nowrap">{{#invoke:flag|fba|{{{nat|}}}|variant={{{natvar|}}}|name={{{natname|code}}}|frameonly=true}}</span>
+| style="padding-right:15px;" | <span class="fn">{{{name|}}}</span>{{{ref|}}} {{#if:{{{other|}}}|''({{{other}}})''}}<noinclude>
+|}
+|}
+{{documentation}}
+</noinclude>

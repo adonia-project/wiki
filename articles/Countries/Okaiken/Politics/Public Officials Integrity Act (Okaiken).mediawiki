@@ -1,0 +1,355 @@
+{{Short description|Anti-corruption and political accountability statute of Okaiken}}
+{{Use dmy dates|date=June 2026}}
+
+{{Infobox legislation
+| name = Public Officials Integrity Act
+| native_name = 公職員廉正法
+| native_name_lang = ja
+| image =
+| caption =
+| country = [[Okaiken]]
+| legislature = [[Diet of Okaiken|National Diet]]
+| introduced_by = [[Kousuke Ikazaki]] ([[Social Democratic Party (Okaiken)|SDP]])
+| introduced_in = [[House of Commoners of Okaiken|House of Commoners]]
+| date_introduced = 12 September 2026
+| passed_house = 28 October 2026 (third reading, 311–142)
+| passed_senate = 19 October 2026
+| monarch = Masahito
+| date_assented = 15 November 2026
+| commencement = 1 January 2027
+| status = Active
+| related_legislation = {{plainlist|
+* [[Constitution of Okaiken]]
+* [[Political Ethics and Public Procurement Act of 1991|PEPPA (1991)]]
+* [[Competitive Bidding Reform Act]] (2024)
+* [[Criminal Code of Okaiken|Criminal Code]]
+* [[Harmony Preservation Act (Okaiken)|Harmony Preservation Act]] (2024)
+* [[Digital Sovereignty Act (Okaiken)|Digital Sovereignty Act]] (2026)
+}}
+}}
+
+The '''Public Officials Integrity Act''' ({{nihongo|公職員廉正法|Kōshokuin Rinsei Hō}}, Law No. 94 of 2026), commonly abbreviated '''POIA''', is a comprehensive anti-corruption and political accountability statute of [[Okaiken]]. Enacted on 15 November 2026 as the second pillar of Prime Minister [[Kousuke Ikazaki]]'s {{nihongo|"Fortress State"|要塞国家|Yōsai Kokka}} legislative agenda, the Act establishes mandatory asset disclosure for all elected officials and senior civil servants, creates the independent Public Integrity Commission, abolishes implicit immunity from investigation for sitting officials, introduces enhanced penalties for offences committed using public office, and provides comprehensive whistleblower protections with criminal penalties for retaliation.
+
+The Act was enacted in response to the institutional weaknesses exposed by the [[Satori AI Blackout Crisis]] of May 2026, which revealed that the existing anti-corruption framework — the [[Political Ethics and Public Procurement Act of 1991|PEPPA]] and the [[Competitive Bidding Reform Act]] of 2024 — was insufficient to prevent the systematic abuse of public office for private gain. The crisis demonstrated that corruption in Okaiken had evolved beyond the traditional construction-state patronage networks that PEPPA had targeted: the new corruption operated through digital infrastructure monopolies, opaque procurement channels, and the absence of any independent body capable of investigating senior officials while they remained in office.
+
+POIA builds on PEPPA's structural-remediation philosophy while addressing its three critical gaps: the absence of an independent investigative body with jurisdiction over ''all'' public officials (PEPPA's Special Prosecutor was limited to Diet members and senior bureaucrats); the implicit immunity from investigation that sitting officials enjoyed in practice, even if not in law; and the absence of meaningful whistleblower protections for private-sector employees who witnessed corruption in government contractors. The Act also introduces Okaiken's first comprehensive post-office restrictions — a reinforced {{nihongo|''amakudari''|天下り|descent from heaven}} cooling-off period — and the first mandatory public registry of politician assets and conflicts of interest.
+
+The Act received the [[Advocate General of Okaiken|Advocate General]]'s advisory opinion prior to enactment, which confirmed its constitutionality under [[Constitution of Okaiken|Articles 15, 25, and 29(5)]] and recommended three modifications that were incorporated into the final text. It is widely regarded as the most significant anti-corruption legislation since PEPPA, and the most comprehensive political accountability statute in Sanese history.
+
+== Background ==
+
+=== The limits of PEPPA ===
+{{main|Political Ethics and Public Procurement Act of 1991}}
+
+The [[Political Ethics and Public Procurement Act of 1991|PEPPA]] established Okaiken's first comprehensive anti-corruption framework, including mandatory asset disclosure for Diet members, competitive bidding requirements, and the Office of the Special Prosecutor for Political Corruption. However, PEPPA's effectiveness was limited by compromises made during its passage through the Diet:
+
+* '''Narrow jurisdiction''': The Special Prosecutor's jurisdiction was limited to cases involving Diet members and senior bureaucrats (director-general and above), excluding local government officials, junior ministers, and senior staff of government-affiliated organisations.
+* '''No investigation of sitting officials''': While PEPPA did not explicitly grant immunity to sitting officials, the Act's enforcement provisions were structured such that investigations required the consent of the Justice Minister — a political appointee who was, in practice, unlikely to authorise investigations of colleagues in the governing coalition.
+* '''Weak whistleblower protections''': The committee stage narrowed PEPPA's whistleblower protections to exclude employees of private companies holding government contracts — the very workers most likely to witness procurement corruption.
+* '''High thresholds''': The 円500 million competitive bidding threshold left the majority of government contracts outside the Act's requirements.
+* '''No post-office restrictions for elected officials''': PEPPA's ''amakudari'' restrictions applied only to retiring bureaucrats, not to elected officials who left office and immediately took positions in industries they had regulated.
+
+The [[Competitive Bidding Reform Act]] of 2024 addressed some of these gaps — lowering the competitive bidding threshold, closing the Emergency Procurement Act loophole, and strengthening transparency requirements — but did not address the structural absence of an independent investigative body or the implicit immunity of sitting officials.
+
+=== The Satori AI Blackout Crisis ===
+{{main|Satori AI Blackout Crisis}}
+
+The [[Satori AI Blackout Crisis]] of May 2026 exposed the depth of the institutional vulnerability. The crisis investigation revealed that [[Kizan Systems]] CEO [[Kizan Toshiaki]] had personally approved the decision to connect backup systems to the administrative interface in 2019, overriding the recommendation of the company's chief security architect. An internal audit in 2022 had flagged the lack of system isolation as "critical" but no remediation was undertaken.
+
+The investigation further revealed that Kizan's monopoly position had been sustained through a network of political relationships that PEPPA's framework was structurally incapable of detecting:
+
+* '''Procurement channel capture''': Kizan had secured no-bid contracts through the Emergency Procurement Act's "urgent" exception, which the Competitive Bidding Reform Act of 2024 had partially closed but which remained available for contracts below the new threshold.
+* '''Revolving-door employment''': At least seven senior officials from the [[Digital Agency (Okaiken)|Digital Agency]] and the [[Ministry of Economy, Trade and Industry (Okaiken)|Ministry of Economy, Trade and Industry]] had taken positions at Kizan Systems or its subsidiaries within two years of leaving public office — a practice that PEPPA's ''amakudari'' restrictions, limited to five-year cooling-off periods for bureaucrats at the level of division director and above, did not prevent for officials below that threshold or for elected officials at all.
+* '''Undisclosed conflicts of interest''': Three Diet members who had voted on legislation directly affecting Kizan's regulatory environment held undisclosed financial interests in Kizan subsidiaries through family trusts — a practice that PEPPA's asset disclosure requirements, which applied only to direct holdings, did not capture.
+* '''Retaliation against whistleblowers''': Two Kizan Systems employees who had raised concerns about the lack of system isolation internally were subsequently dismissed. Because they were private-sector employees, PEPPA's whistleblower protections did not apply.
+
+The crisis investigation, conducted by the [[Advocate General of Okaiken|Advocate General]] Yukiko Nishimura, concluded that the existing framework had failed not because it lacked the right principles, but because it lacked the institutional architecture to enforce them: "PEPPA built a map of the battlefield. It did not build an army."
+
+=== International context ===
+
+The Act's drafting was also informed by comparative analysis of anti-corruption frameworks in other democratic nations. The drafting committee, led by Minister for Digital Sovereignty [[Shizuka Ono]] (SDP) and Justice Minister [[Haruki Minase]] (SDP), examined cases in several Fosian and Adonian nations where high-ranking elected officials had exploited the absence of mandatory asset disclosure, the lack of independent investigative bodies, and implicit immunity from investigation to sustain years of criminal activity — including cases involving the exploitation of minors — without detection.
+
+The drafting committee's comparative report, submitted to the Diet on 5 August 2026, identified five structural vulnerabilities that had enabled these cases:
+
+# '''No mandatory asset disclosure''': Officials could accumulate wealth from corrupt activities without any public record of their holdings.
+# '''No independent investigative body''': Allegations against senior officials were investigated by bodies subordinate to the executive, creating a structural conflict of interest.
+# '''Implicit immunity from investigation''': Sitting officials could not be investigated or prosecuted without the consent of a political superior, effectively shielding them from accountability while in office.
+# '''No whistleblower protections''': Individuals who witnessed corruption had no legal protection against retaliation, and no confidential channel for reporting.
+# '''No mandatory institutional reporting''': Institutions that became aware of criminal activity by their members or officials had no legal obligation to report it.
+
+The report concluded that these vulnerabilities were not unique to any one nation but represented "the predictable architecture of impunity" — the structural conditions that, in any jurisdiction, would allow a determined and powerful individual to evade detection indefinitely. The Public Officials Integrity Act was designed to eliminate each of these five vulnerabilities from Okaiken's legal architecture.
+
+=== Constitutional basis ===
+
+POIA draws its constitutional authority from several provisions of the [[Constitution of Okaiken]]:
+
+* '''Article 15''': "The people have the inalienable right to choose their public officials and to dismiss them. All public officials are servants of the whole community and not of any group thereof." The drafting committee argued that this provision created a positive obligation for the state to ensure that public officials could be held accountable for the abuse of their office — an obligation that required both transparency (asset disclosure) and enforceability (independent investigation).
+* '''Article 25''': The right to resilience — "sufficient to withstand adversity, to recover from injury, and to develop the capacity for self-reliance." The committee argued that corruption in public office undermines the conditions of resilience by diverting public resources from the tripartite development framework to private interests, and that the right to resilience therefore requires an anti-corruption framework capable of preventing and detecting such diversion.
+* '''Article 29(5)''': "Corporations chartered under the laws of Okaiken shall bear obligations to their workers and to the nation proportional to the privileges of incorporation." The committee extended this principle to public officials, arguing that the privileges of public office — including the authority to allocate public resources and the immunity from certain forms of legal action during legislative sessions — impose proportional obligations of transparency and accountability.
+* '''Article 12A''': The principle of social harmony. The committee argued that corruption substantially impairs "the capacity of the community to function as a whole" by eroding public trust in the institutions of government, and that the Act's provisions are therefore consistent with the harmony principle — provided they are applied without regard to political affiliation or status.
+
+The [[Advocate General of Okaiken|Advocate General]]'s advisory opinion, issued on 2 October 2026, confirmed the Act's constitutionality and recommended three modifications:
+
+# The Public Integrity Commission's appointment process should require a supermajority rather than a simple majority, to ensure bipartisan support and insulate the Commission from political capture.
+# The enhanced penalty provisions should include a proportionality requirement, ensuring that the enhanced penalty is not applied to minor offences where the standard penalty is already proportionate.
+# The whistleblower protection provisions should include an explicit right to anonymous reporting, to ensure that the protection is meaningful for individuals who fear retaliation even with legal safeguards.
+
+All three recommendations were incorporated into the final text.
+
+== Legislative history ==
+
+=== Introduction ===
+POIA was introduced to the [[House of Commoners of Okaiken|House of Commoners]] on 12 September 2026 by Prime Minister [[Kousuke Ikazaki]], as the second component of the "Fortress State" agenda following the [[Digital Sovereignty Act (Okaiken)|Digital Sovereignty Act]]. Ikazaki framed the Act as the institutional complement to the DSA: the DSA addressed the vulnerability of Okaiken's infrastructure to external and systemic failure; POIA addressed the vulnerability of Okaiken's governance to internal corruption.
+
+Ikazaki's statement during the first reading debate invoked the Republic's governance philosophy: {{quote|The developmental liberal state is not merely a state that builds infrastructure. It is a state that builds the institutions capable of maintaining infrastructure — and the first institution that must be maintained is the integrity of those who govern. Institutions that are not tested will decay. Power that is not tested will corrupt. This Act is the testing.}}
+
+=== Passage through the Diet ===
+
+The bill's passage was notably less contentious than PEPPA's had been in 1991, reflecting the political climate following the Satori AI Blackout Crisis and the public demand for accountability. However, several opposition amendments were proposed and debated:
+
+* '''First reading''': 15 September 2026 — Introduced and referred to the Committee on Political Ethics and Anti-Corruption.
+* '''Committee stage''': 22 September – 12 October 2026 — The [[Liberal Democratic Party (Okaiken)|LDP]] proposed 14 amendments, of which 6 were accepted. The most significant changes:
+** The Public Integrity Commission's appointment threshold was raised from a simple majority to a two-thirds supermajority of both Houses (incorporating the Advocate General's recommendation).
+** The enhanced penalty provision was modified to include a proportionality requirement for minor offences.
+** The post-office cooling-off period for elected officials was set at three years (the government had proposed five).
+** The lobbying registration threshold was raised from 円500,000 to 円1,000,000 in annual lobbying income.
+** An amendment proposed by the [[Okaiken Socialist Party|SCP]] to include publicly funded election campaigns was rejected.
+** An amendment proposed by the [[Progressive Party (Okaiken)|Progressive Party]] to extend the Act's provisions to senior executives of government-affiliated corporations (including [[Kizan Systems]]) was accepted.
+* '''Second reading''': 19 October 2026 — Passed the [[House of Officers of Okaiken|House of Officers]] with amendments.
+* '''Third reading''': 28 October 2026 — Passed the House of Commoners 311–142, with the LDP voting in favour after securing the committee-stage amendments. The SCP and several smaller parties voted against, citing the reduced cooling-off period and the raised lobbying threshold.
+
+=== Imperial Assent ===
+Emperor Masahito granted Imperial Assent on 15 November 2026. The Act took effect on 1 January 2027, with staggered implementation dates for specific provisions:
+
+* '''1 January 2027''': Public Integrity Commission established; asset disclosure requirements take effect for all Diet members and Cabinet-level officials.
+* '''1 April 2027''': Asset disclosure requirements extend to all senior civil servants (director-general and above) and senior executives of government-affiliated corporations.
+* '''1 July 2027''': Whistleblower protection provisions take effect; anonymous reporting channels operational.
+* '''1 January 2028''': Post-office restrictions take effect; lobbying registration and disclosure requirements take effect.
+
+== Key provisions ==
+
+=== Part I: Mandatory asset disclosure and public registry ===
+
+POIA requires all elected officials and senior civil servants to file comprehensive annual asset disclosures with the Public Integrity Commission. The disclosure requirements apply to:
+
+* '''All elected officials''': Members of both Houses of the Diet, prefectural governors, prefectural assembly members, mayors, and municipal assembly members.
+* '''Senior civil servants''': All officials at the level of division director ({{nihongo|課長|Kachō}}) and above in all ministries and agencies, including the [[Digital Agency (Okaiken)|Digital Agency]], the [[Cabinet Office (Okaiken)|Cabinet Office]], and all government-affiliated organisations.
+* '''Senior executives of government-affiliated corporations''': Presidents, vice-presidents, and board members of corporations in which the national or local government holds a majority interest, including [[Kizan Systems]] (as amended pursuant to the Progressive Party amendment).
+
+The disclosure must include:
+
+* '''Real property''': All real estate holdings with a value exceeding 円5 million, including the location, estimated value, and date of acquisition.
+* '''Financial assets''': All financial instruments — stocks, bonds, mutual fund holdings, trust beneficiaries, and other securities — with a value exceeding 円1 million. Family trust holdings are explicitly included, closing the gap that had allowed the three Diet members identified in the Satori investigation to hold undisclosed interests in Kizan subsidiaries.
+* '''Income sources''': All income sources, including salary, investment income, honoraria, consulting fees, and any other compensation, with the identity of the payer disclosed for payments exceeding 円1 million.
+* '''Debt obligations''': All loans, guarantees, and other debt obligations exceeding 円10 million, including the identity of the lender.
+* '''Gifts and benefits''': All gifts and benefits received from a single source with a value exceeding 円500,000 in a single year, including travel, accommodation, and entertainment.
+* '''Spousal and dependent family member assets''': The assets of the official's spouse and dependent family members, to prevent the use of family members as conduits for undisclosed wealth.
+
+All disclosures are published in the '''Public Officials Asset Registry''', a publicly accessible online database maintained by the Public Integrity Commission. The Registry includes historical data, allowing the public and journalists to track changes in officials' assets over time. Failure to disclose or false disclosure is punishable by a fine of up to 円10 million and disqualification from public office for up to ten years.
+
+=== Part II: The Public Integrity Commission ===
+
+The Act establishes the '''Public Integrity Commission''' ({{nihongo|公職員廉正委員会|Kōshokuin Rinsei Iinkai}}, PIC), an independent body with the power to investigate any public official — elected or appointed, national or local — for corruption, conflicts of interest, and related offences.
+
+The Commission is designed to address the structural gap identified in the Satori investigation: the absence of an independent body capable of investigating senior officials without the consent of a political superior. The Commission's structural features include:
+
+* '''Independence''': The Commission is established as an independent body, separate from the executive, the legislature, and the judiciary. It is not subordinate to the Cabinet, the Ministry of Justice, or any other executive organ. Its budget is appropriated directly by the Diet, not through a ministry.
+* '''Appointment''': The Commission consists of five members, appointed by the Cabinet with the consent of a two-thirds supermajority of both Houses of the Diet — a threshold that ensures bipartisan support and makes it extremely difficult for any single party or coalition to control the Commission's composition. Commissioners serve a single non-renewable term of seven years and may not be removed except by public impeachment.
+* '''Broad jurisdiction''': The Commission has jurisdiction over all public officials, including Diet members, Cabinet ministers, senior civil servants, local government officials, and senior executives of government-affiliated corporations. This eliminates the jurisdictional gap that had excluded local officials and junior ministers from PEPPA's Special Prosecutor's jurisdiction.
+* '''Investigative powers''': The Commission has the power to subpoena documents, compel testimony, execute search warrants, and recommend prosecution. It may investigate on its own initiative, without requiring a formal complaint or the consent of any political superior.
+* '''Prosecution referral''': The Commission does not have the power to prosecute directly — prosecutions are conducted by the [[Public Prosecutors Office (Okaiken)|Public Prosecutors Office]] — but the Commission's referral creates a presumption of prosecution: the Public Prosecutors Office must either file charges or issue a written explanation of its decision not to prosecute, which is published in the Public Officials Asset Registry.
+* '''Public reporting''': The Commission publishes an annual report on the state of public integrity in Okaiken, including statistics on investigations, referrals, and outcomes. The report is submitted to the Diet and is a public document.
+
+The Commission's relationship to the existing [[Office of the Special Prosecutor]] — established under PEPPA — is one of absorption and expansion. The Special Prosecutor's office is merged into the Commission, with the Special Prosecutor's staff and caseload transferred to the Commission's investigative division. The Commission's broader jurisdiction and independent appointment process address the structural weaknesses that had limited the Special Prosecutor's effectiveness.
+
+=== Part III: No immunity for elected officials ===
+
+POIA explicitly abolishes the practice of implicit immunity from investigation for sitting elected officials. The Act provides:
+
+* '''No consent requirement''': The Commission may investigate any elected official — including a sitting member of the Diet, a prefectural governor, or a mayor — without the consent of the Justice Minister, the Prime Minister, the presiding officer of either House, or any other political superior.
+* '''[[Constitution of Okaiken|Article 50]] preserved''': The Act does not modify the constitutional privilege against apprehension while the Diet is in session ([[Constitution of Okaiken|Article 50]]), which provides that Diet members may not be apprehended while the Diet is in session except with the consent of the House. However, the Act clarifies that this privilege does not extend to investigation — a Diet member may be investigated, searched, and compelled to produce evidence during a legislative session, even if they may not be apprehended without the House's consent.
+* '''[[Constitution of Okaiken|Article 75]] preserved''': The Act does not modify the constitutional provision that Ministers of State may not be subject to legal action without the consent of the Prime Minister during their tenure ([[Constitution of Okaiken|Article 75]]). However, the Act clarifies that "legal action" in this context refers to prosecution, not investigation — Ministers may be investigated without the Prime Minister's consent, and the Commission's referral to the Public Prosecutors Office creates a presumption that prosecution should follow once the Minister leaves office or the Prime Minister's consent is obtained.
+* '''No statutory immunity''': The Act repeals all statutory provisions that had created implicit immunity from investigation for sitting officials, including provisions in the National Public Service Law and the Diet Law that had been interpreted to require executive consent for investigations of senior officials.
+
+This provision was the most politically contentious element of the Act. The LDP initially proposed an amendment that would have required the Commission to obtain the consent of the presiding officer of the relevant House before investigating a sitting member — a provision that would have effectively preserved the status quo. The amendment was rejected in committee by a vote of 9–4, with the committee's report noting that "the consent of the presiding officer is not a safeguard; it is a gate. And a gate that can be closed by the very body whose members are being investigated is not a gate that protects the public."
+
+=== Part IV: Enhanced penalties for offences using public office ===
+
+POIA introduces enhanced penalties for any criminal offence committed by a public official using the position, authority, or resources of their office. The enhancement operates as a sentencing multiplier:
+
+* '''Standard enhancement (1.5×)''': Where a public official commits a criminal offence using the position, authority, or resources of their office, the maximum penalty for the offence is multiplied by 1.5. For example, an offence carrying a maximum penalty of 10 years' imprisonment would carry a maximum of 15 years when committed using public office.
+* '''Aggravated enhancement (2×)''': Where the offence involves the exploitation of a vulnerable person — including a minor, a person under the official's care or supervision, or a person dependent on the official's office for access to a public service — the maximum penalty is multiplied by 2. For example, an offence carrying a maximum penalty of 10 years' imprisonment would carry a maximum of 20 years when committed using public office against a vulnerable person.
+* '''Proportionality requirement''': For offences where the standard maximum penalty is less than 1 year's imprisonment or a fine of less than 円1 million, the enhancement does not apply. This provision, incorporated at the Advocate General's recommendation, ensures that the enhancement is reserved for offences where the abuse of public office materially increases the severity of the harm.
+* '''Permanent disqualification''': Any public official convicted of an offence using the position, authority, or resources of their office is permanently disqualified from holding any public office — elected or appointed — in Okaiken. This provision extends the permanent disqualification for electoral fraud under [[Constitution of Okaiken|Article 95]] to all offences committed using public office.
+
+The enhancement applies in addition to any other penalty enhancement provided by the [[Criminal Code of Okaiken|Criminal Code]], including the corporate criminal liability provisions (Article 197-2) and the corporate negligence provisions (Article 211-2, as amended in 2018).
+
+=== Part V: Whistleblower protections ===
+
+POIA establishes Okaiken's first comprehensive whistleblower protection framework, extending protections to both public-sector and private-sector employees. The Act's whistleblower provisions include:
+
+* '''Protected disclosures''': A disclosure is protected if it is made in good faith to the Public Integrity Commission, the [[Advocate General of Okaiken|Advocate General]], the [[Public Prosecutors Office (Okaiken)|Public Prosecutors Office]], or a designated internal reporting channel within the whistleblower's organisation. Disclosures to journalists and civil society organisations are protected where the whistleblower has reasonable grounds to believe that internal reporting would not be effective (for example, where the wrongdoing involves senior management of the organisation).
+* '''Anonymous reporting''': The Commission maintains a secure anonymous reporting channel, accessible through both physical and digital means. Anonymous reports are assigned a unique identifier that allows the whistleblower to track the progress of the investigation without revealing their identity. This provision, incorporated at the Advocate General's recommendation, ensures that the protection is meaningful for individuals who fear retaliation even with legal safeguards.
+* '''Anti-retaliation protections''': It is a criminal offence — punishable by imprisonment of up to 5 years and a fine of up to 円5 million — to dismiss, demote, transfer, harass, or otherwise retaliate against a person for making a protected disclosure. The offence applies to any person who directs, authorises, or participates in the retaliation, including supervisors, HR personnel, and corporate officers.
+* '''Reversal of burden of proof''': In any civil or administrative proceeding where a person alleges that an adverse employment action was taken in retaliation for a protected disclosure, the burden of proof shifts to the employer to demonstrate that the action was taken for reasons unrelated to the disclosure. This provision addresses the practical difficulty of proving retaliation, which had been a significant barrier under PEPPA's weaker protections.
+* '''Compensation''': A whistleblower who suffers retaliation is entitled to compensation, including reinstatement or equivalent employment, back pay, and damages for emotional distress. The Commission may award compensation directly, without requiring the whistleblower to initiate separate civil proceedings.
+* '''Private-sector coverage''': The protections extend to all employees — public-sector and private-sector — who disclose wrongdoing related to public office, public funds, or the activities of government contractors. This closes the gap in PEPPA's protections that had excluded the two Kizan Systems employees who were dismissed after raising concerns about the lack of system isolation.
+
+=== Part VI: Conflict of interest registry and recusal requirements ===
+
+POIA establishes a mandatory '''Conflict of Interest Registry''', maintained by the Public Integrity Commission, in which all elected officials and senior civil servants must register:
+
+* '''Financial interests''': Any financial interest that could be affected by the official's exercise of their duties, including shareholdings, directorships, partnerships, and significant contractual relationships.
+* '''Family interests''': The financial interests of the official's spouse and dependent family members, to the extent that they could be affected by the official's exercise of their duties.
+* '''Gifts and benefits''': All gifts and benefits received from a single source with a value exceeding 円100,000 in a single year, including travel, accommodation, and entertainment.
+
+The Act imposes mandatory recusal requirements:
+
+* '''Recusal from decisions''': An official who has a registered conflict of interest in a matter before them must recuse themselves from any decision relating to that matter. The recusal must be documented in writing and published in the Conflict of Interest Registry.
+* '''Recusal from votes''': A Diet member who has a registered conflict of interest in a matter before the Diet must declare the conflict before any vote and abstain from voting. The declaration is recorded in the minutes of the relevant House ([[Constitution of Okaiken|Article 57]]).
+* '''Blind trust option''': An official may avoid the recusal requirement by placing the conflicting asset in a blind trust, managed by an independent trustee who has no relationship with the official. The blind trust must be approved by the Commission.
+
+=== Part VII: Lobbying registration and disclosure ===
+
+POIA establishes Okaiken's first comprehensive lobbying registration framework. The Act requires:
+
+* '''Registration''': Any person who receives compensation of 円1,000,000 or more per year for lobbying activities — defined as communicating with public officials for the purpose of influencing legislation, regulation, or administrative decisions — must register with the Public Integrity Commission.
+* '''Disclosure''': Registered lobbyists must disclose their clients, the issues on which they are lobbying, the officials they are lobbying, and the compensation they receive. The disclosures are published in the '''Lobbying Registry''', a publicly accessible online database.
+* '''Cooling-off period for former officials''': A former elected official or senior civil servant may not engage in lobbying activities relating to the ministry, agency, or legislative committee in which they served for a period of three years after leaving office. This provision works in conjunction with the post-office restrictions in Part VIII.
+* '''Gift restrictions''': Registered lobbyists may not provide gifts, benefits, or hospitality to public officials with a value exceeding 円50,000 per year. Violations are punishable by a fine of up to 円5 million and deregistration.
+
+=== Part VIII: Post-office restrictions (amakudari reform) ===
+
+POIA introduces Okaiken's first comprehensive post-office restrictions for elected officials, and significantly strengthens the existing ''amakudari'' restrictions for civil servants. The Act provides:
+
+* '''Elected officials''': A former elected official — including a former Diet member, prefectural governor, or mayor — may not, for a period of three years after leaving office:
+** Accept employment as an officer, advisor, or employee of a company in an industry that was subject to the official's regulatory or budgetary authority during the last two years of their term.
+** Accept consulting fees or other compensation from such a company.
+** Serve as an intermediary between such a company and the government.
+
+* '''Senior civil servants''': A former senior civil servant (director-general and above) may not, for a period of five years after leaving office (increased from PEPPA's three years):
+** Accept employment as an officer, advisor, or employee of a company in an industry that the official regulated during the last three years of their service.
+** Accept consulting fees or other compensation from such a company.
+** Serve as an intermediary between such a company and the government.
+
+* '''Enforcement''': Violations are punishable by a fine of up to 円20 million and forfeiture of government pension benefits for the period of the violation. The Commission may also seek a court order requiring the former official to disgorge any compensation received in violation of the restrictions.
+
+The post-office restrictions are designed to address the {{nihongo|''amakudari''|天下り|descent from heaven}} practice — the tradition of senior bureaucrats retiring into positions in the industries they regulated — which the Satori investigation identified as a significant factor in the regulatory capture that had allowed Kizan Systems' monopoly to persist. The restrictions apply the principle of equality before the law to the revolving door: the restrictions do not distinguish between officials who acted corruptly and those who did not; they apply to all officials, because the structural incentive created by the revolving door is the same regardless of individual character.
+
+=== Relationship to existing legislation ===
+
+==== PEPPA (1991) ====
+{{main|Political Ethics and Public Procurement Act of 1991}}
+
+POIA does not repeal PEPPA but substantially absorbs and expands its core provisions. The relationship is as follows:
+
+* '''Asset disclosure''': PEPPA's asset disclosure provisions (Section 1) are superseded by POIA's expanded disclosure requirements (Part I), which extend to local officials, senior executives of government-affiliated corporations, and spousal/family assets. PEPPA's disclosure threshold of 円5 million for real estate is retained; the threshold for financial assets is expanded from PEPPA's original scope to include family trust holdings.
+* '''Political funds transparency''': PEPPA's political funds transparency provisions (Section 2) remain in force, supplemented by the Lobbying Registry established under POIA Part VII.
+* '''Competitive bidding''': PEPPA's competitive bidding provisions (Section 3) were already superseded by the [[Competitive Bidding Reform Act]] of 2024 and remain superseded.
+* '''Amakudari restrictions''': PEPPA's ''amakudari'' restrictions (Section 4) are superseded by POIA's expanded post-office restrictions (Part VIII), which extend to elected officials and increase the cooling-off period for civil servants from five to seven years (with the effective period being five years plus the existing two-year pre-retirement notification period).
+* '''Whistleblower protection''': PEPPA's whistleblower protections (Section 5) are superseded by POIA's comprehensive whistleblower framework (Part V), which extends to private-sector employees and includes criminal penalties for retaliation.
+* '''Special Prosecutor''': PEPPA's Office of the Special Prosecutor (Section 6) is merged into the Public Integrity Commission, with its staff, caseload, and jurisdiction transferred to the Commission's investigative division.
+
+==== Competitive Bidding Reform Act (2024) ====
+{{main|Competitive Bidding Reform Act}}
+
+The Competitive Bidding Reform Act of 2024 remains in force and continues to govern the procedural requirements for public procurement. POIA complements the CBRA by providing the investigative and enforcement mechanism that the CBRA lacked: the Public Integrity Commission has jurisdiction to investigate violations of the CBRA's procurement transparency requirements, and the enhanced penalty provisions in POIA Part IV apply to procurement fraud committed using public office.
+
+==== Office of the Special Prosecutor ====
+
+The Office of the Special Prosecutor for Political Corruption, established under PEPPA Section 6, is merged into the Public Integrity Commission. The merger addresses the structural weaknesses that had limited the Special Prosecutor's effectiveness:
+
+* '''Budgetary dependence''': The Special Prosecutor's budget was appropriated through the Ministry of Justice, making it subject to executive budgetary pressure. The Commission's budget is appropriated directly by the Diet.
+* '''Appointment vulnerability''': The Special Prosecutor was appointed by the Prime Minister with the consent of both Houses — a process that, in practice, gave the governing coalition effective control over the appointment. The Commission's members are appointed with a two-thirds supermajority, ensuring bipartisan support.
+* '''Narrow jurisdiction''': The Special Prosecutor's jurisdiction was limited to Diet members and senior bureaucrats. The Commission's jurisdiction extends to all public officials.
+
+The last Special Prosecutor, [[Kenji Ohira]], was appointed as the first Chair of the Public Integrity Commission in January 2027.
+
+==== Electoral Commission ====
+{{main|Electoral Commission of Okaiken}}
+
+POIA's relationship to the [[Electoral Commission of Okaiken|Electoral Commission]] is one of complementary jurisdiction. The Electoral Commission, established by [[Constitution of Okaiken|Article 92]], has constitutional authority over the administration of elections, the certification of results, and the investigation of electoral fraud ([[Constitution of Okaiken|Article 95]]). The Public Integrity Commission has jurisdiction over corruption, conflicts of interest, and related offences by public officials.
+
+Where the two bodies' jurisdictions overlap — for example, where a candidate for public office is alleged to have used corrupt means to influence an election — the Act provides for concurrent jurisdiction, with the Electoral Commission leading the investigation of electoral irregularities and the Public Integrity Commission leading the investigation of corruption offences. The two Commissions are required to share information and coordinate their investigations, and each may refer matters to the other.
+
+==== Advocate General ====
+{{main|Advocate General of Okaiken}}
+
+The [[Advocate General of Okaiken|Advocate General]] retains independent constitutional authority under [[Constitution of Okaiken|Article 82A]] to investigate any matter within the jurisdiction of the courts and to bring actions before the [[Supreme Court of Okaiken|Supreme Court]]. The Advocate General's investigative powers are not affected by POIA and operate in parallel with the Public Integrity Commission's jurisdiction. The Act provides for information-sharing between the Advocate General and the Commission, and the Commission may refer matters to the Advocate General where the matter raises constitutional issues.
+
+==== Criminal Code ====
+{{main|Criminal Code of Okaiken}}
+
+POIA's enhanced penalty provisions (Part IV) operate in conjunction with the [[Criminal Code of Okaiken|Criminal Code]]'s existing provisions on bribery (Articles 197–197-4), corporate criminal liability (Article 197-2), and corporate negligence (Article 211-2). The enhancement is a sentencing multiplier that applies to the maximum penalty prescribed by the Criminal Code for the underlying offence; it does not create new offences. The Act also amends the Criminal Code to add the anti-retaliation offence (Part V) as a new provision in the Code's obstruction of justice chapter.
+
+== Enforcement mechanisms ==
+
+POIA's enforcement operates through several mechanisms:
+
+* '''Public Integrity Commission investigation''': The Commission may investigate any public official on its own initiative or based on a report from any source, including anonymous reports under the whistleblower provisions. The Commission has the power to subpoena documents, compel testimony, execute search warrants, and refer matters for prosecution.
+* '''Prosecution referral''': The Commission's referral to the [[Public Prosecutors Office (Okaiken)|Public Prosecutors Office]] creates a presumption of prosecution: the Public Prosecutors Office must either file charges or issue a written explanation of its decision not to prosecute, which is published in the Public Officials Asset Registry. This "explain or prosecute" mechanism is designed to prevent the practice of declining prosecution without explanation, which had been a significant barrier to accountability under PEPPA.
+* '''Administrative penalties''': The Commission may impose administrative penalties, including fines of up to 円20 million, disqualification from public office, and forfeiture of pension benefits, for violations of the asset disclosure, conflict of interest, lobbying, and post-office restriction provisions.
+* '''Civil enforcement''': The Commission may bring civil actions to recover corruptly acquired assets, including assets held through family trusts or other intermediaries. The Act reverses the burden of proof in such proceedings: once the Commission demonstrates that the official's disclosed assets are inconsistent with their known income, the burden shifts to the official to demonstrate the legitimate source of the assets.
+* '''Judicial review''': All Commission actions are subject to judicial review under the Administrative Case Litigation Act. The [[Supreme Court of Okaiken|Supreme Court]] has the power to review the Commission's actions for constitutionality under [[Constitution of Okaiken|Article 81]].
+
+== Notable cases ==
+
+=== The Kizan Systems procurement case (2027) ===
+
+The first major case investigated by the Public Integrity Commission was the Kizan Systems procurement case, which arose from the Satori AI Blackout Crisis investigation. The Commission's investigation, initiated on 15 January 2027, examined the network of political relationships that had sustained Kizan Systems' monopoly position.
+
+The investigation found that three Diet members — identified in the Commission's report as Member A (LDP), Member B (LDP), and Member C (Progressive Party) — had held undisclosed financial interests in Kizan subsidiaries through family trusts, in violation of POIA's expanded asset disclosure requirements (which applied retroactively to the 2024–2026 period on the basis of records obtained during the Satori investigation). All three members had voted on legislation directly affecting Kizan's regulatory environment without declaring their conflicts of interest.
+
+The Commission referred the matter to the Public Prosecutors Office on 15 March 2027. Member A and Member B were charged with conflict of interest violations and making false disclosures under POIA. Member C, who had cooperated with the investigation, was not charged but was censured by the Commission and required to disgorge the undisclosed holdings.
+
+Member A was convicted on 12 September 2027 and sentenced to 3 years' imprisonment (enhanced from the standard 2-year maximum under POIA Part IV), permanent disqualification from public office, and a fine of 円15 million. Member B was convicted on 28 September 2027 and sentenced to 2 years and 6 months' imprisonment (enhanced from the standard 1 year and 6 months' maximum), permanent disqualification, and a fine of 円10 million. Both convictions were upheld on appeal.
+
+The case established the precedent that POIA's asset disclosure requirements apply to family trust holdings, and that the enhanced penalty provisions apply to conflict of interest violations committed using public office.
+
+=== The Toyozawa Housing Authority case (2028) ===
+
+The second major case under POIA involved the Toyozawa Housing Authority, a local government body in [[Toyozawa Metropolis]]. The case arose from an anonymous whistleblower report submitted through the Commission's anonymous reporting channel on 3 February 2028.
+
+The whistleblower, a mid-level employee of a construction company that held contracts with the Housing Authority, reported that the Authority's director had been accepting bribes in exchange for awarding public housing contracts without competitive bidding. The whistleblower had been dismissed from their position after raising concerns internally.
+
+The Commission's investigation found that the director had accepted approximately 円45 million in bribes over a four-year period, and had used the Authority's procurement process to channel contracts to the construction company in exchange for the payments. The investigation also found that the director had not disclosed the bribes in his annual asset disclosure, and that the construction company had not registered its lobbying activities with the Commission.
+
+The director was charged with bribery, making false disclosures, and conflict of interest violations. He was convicted on 15 November 2028 and sentenced to 7 years and 6 months' imprisonment (enhanced from the standard 5-year maximum under POIA Part IV), permanent disqualification from public office, and a fine of 円45 million. The construction company was charged with corporate criminal liability under Criminal Code Article 197-2 and was fined 冄200 million.
+
+The whistleblower was awarded compensation of 円18 million, including reinstatement to an equivalent position, back pay, and damages for emotional distress. The construction company's CEO, who had directed the whistleblower's dismissal, was charged with retaliation under POIA Part V and was convicted on 20 January 2029, receiving a sentence of 2 years' imprisonment and a fine of 円3 million.
+
+The case established two important precedents: that POIA's whistleblower protections extend to private-sector employees who disclose wrongdoing related to public funds, and that the anti-retaliation provisions apply to corporate officers who direct retaliation against whistleblowers.
+
+== Comparative analysis ==
+
+POIA is regarded by comparative legal scholars as one of the most comprehensive anti-corruption statutes in the Shendan basin. Its distinctive features include:
+
+* '''No immunity for sitting officials''': Many democratic nations provide some form of immunity from investigation or prosecution for sitting elected officials, typically requiring the consent of the legislature before a member can be investigated. POIA's explicit abolition of this practice — while preserving the constitutional privilege against apprehension during legislative sessions — is unusual and has been described by the [[Okami Imperial University]] Faculty of Law as "the most aggressive elimination of political immunity in any democratic system."
+* '''Independent Commission with broad jurisdiction''': The Public Integrity Commission's jurisdiction over all public officials — elected and appointed, national and local — is broader than comparable bodies in most democratic nations, which typically limit their jurisdiction to senior officials or specific categories of corruption.
+* '''Enhanced penalties for public officials''': The sentencing multiplier approach — 1.5× for standard enhancement and 2× for offences involving vulnerable persons — is a distinctive feature that reflects the principle of developmental liberalism ({{nihongo|開発自由主義|Kaihatsu Jiyūshugi}}) that those who hold power bear proportionally greater responsibility. The permanent disqualification from public office is also unusual; most jurisdictions provide for discretionary disqualification.
+* '''Comprehensive whistleblower protections''': The extension of whistleblower protections to private-sector employees, the reversal of the burden of proof in retaliation cases, and the criminalisation of retaliation are features that, in combination, exceed the protections available in most democratic nations.
+* '''Post-office restrictions for elected officials''': The three-year cooling-off period for elected officials is a feature that many democratic nations lack entirely. The extension of ''amakudari'' restrictions to elected officials reflects the recognition that the revolving door is not limited to the bureaucracy.
+
+== See also ==
+
+* [[Constitution of Okaiken]]
+* [[Political Ethics and Public Procurement Act of 1991|PEPPA (1991)]]
+* [[Competitive Bidding Reform Act]] (2024)
+* [[Digital Sovereignty Act (Okaiken)|Digital Sovereignty Act]] (2026)
+* [[Criminal Code of Okaiken]]
+* [[Advocate General of Okaiken]]
+* [[Electoral Commission of Okaiken]]
+* [[Office of the Special Prosecutor]]
+* [[Satori AI Blackout Crisis]]
+* [[Harmony Preservation Act (Okaiken)]]
+
+== References ==
+
+{{reflist}}
+
+[[Category:Law of Okaiken]]
+[[Category:Okaiken legislation]]
+[[Category:Politics of Okaiken]]
+[[Category:Corruption in Okaiken]]
+[[Category:2026 in Okaiken]]
+[[Category:Okaiken topics]]

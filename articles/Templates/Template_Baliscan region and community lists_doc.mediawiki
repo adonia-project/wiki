@@ -1,0 +1,564 @@
+{{Documentation subpage}}
+
+This is a navigation box for the lists of [[Balisca|Baliscan]] [[Regions of Balisca|regions]] and [[Communities of Balisca|communities]]. It is adapted from the corresponding [[W:Template:US state and territory lists|U.S. state and territory lists]] navbox.
+
+Each group leads with its parent topic article — or, where the topic is a single measure, with the principal ranking — and carries the region rankings for that topic as sub-entries beneath it. So [[Cooperative economy]] heads the communal-economy rankings, [[Housing in Balisca|Housing]] heads tenure, price and affordability, and [[Energy in Balisca|Energy]] heads the generation and consumption rankings. Every entry is about the regions themselves: a ranking of the 52 regions by one measure, or an article or attribute the regions share.
+
+== Usage ==
+Place the navbox at the foot of a list article about Baliscan regions or communities, after the article body and above the categories:
+
+<syntaxhighlight lang="wikitext" style="overflow: auto;">
+{{Baliscan region and community lists}}
+</syntaxhighlight>
+
+The navbox collapses by default. Pass {{para|state|expanded}} (or {{para|state|uncollapsed}}) to open it, or {{para|state|autocollapse}} to open it only when the page carries no other collapsible table. It takes no other parameters.
+
+== Entries ==
+Most of the linked pages do not exist yet. They are carried here as a build map, so that the redlinks stay visible and consistent across the articles that transclude the navbox. The parent topic articles in particular are the next pages to write: [[Immigration in Balisca]], [[Poverty in Balisca]], [[Unemployment in Balisca]], [[Finance and banking in Balisca]], [[Foreign trade of Balisca]], [[Housing tenure in Balisca]], [[Recycling in Balisca]], [[Pollution in Balisca]], [[Energy in Balisca]], [[Environmental protection in Balisca]] and [[Health in Balisca]].
+
+{| class="wikitable"
+! scope="col" | Heading
+! scope="col" | Entry
+! scope="col" | Target
+! scope="col" | Status
+|-
+! scope="row" rowspan="18" | Demographics
+| Population
+| [[List of Baliscan regions by population]]
+| {{yes}}
+|-
+| &nbsp;&nbsp;&nbsp;Population density
+| [[List of Baliscan regions by population density]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Historical population
+| [[List of Baliscan regions by historical population]]
+| {{no}}
+|-
+| Immigration
+| [[Immigration in Balisca]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Net migration
+| [[List of Baliscan regions by net migration]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Immigration
+| [[List of Baliscan regions by immigration]]
+| {{no}}
+|-
+| Household income
+| [[List of Baliscan regions by household income]]
+| {{no}}
+|-
+| Educational attainment
+| [[List of Baliscan regions by educational attainment]]
+| {{no}}
+|-
+| Median age
+| [[List of Baliscan regions by median age]]
+| {{no}}
+|-
+| Literacy rate
+| [[List of Baliscan regions by literacy rate]]
+| {{no}}
+|-
+| Fertility rate
+| [[List of Baliscan regions by fertility rate]]
+| {{no}}
+|-
+| Religiosity
+| [[List of Baliscan regions by religiosity]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Race and ethnicity
+| [[List of Baliscan regions by race and ethnicity]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Language spoken
+| [[List of Baliscan regions by language spoken]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Indigenous population
+| [[List of Baliscan regions by indigenous population]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Urban population
+| [[List of Baliscan regions by urban population]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Largest city
+| [[List of Baliscan regions by largest city]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Diaspora population
+| [[List of Baliscan regions by diaspora population]]
+| {{no}}
+|-
+! scope="row" rowspan="12" | Communalism
+| Cooperative economy
+| [[Cooperative economy]]
+| {{yes}}
+|-
+| &nbsp;&nbsp;&nbsp;Cooperative share
+| [[List of Baliscan regions by cooperative share]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Cooperative participation rate
+| [[List of Baliscan regions by cooperative participation rate]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Cooperative enterprises per capita
+| [[List of Baliscan regions by cooperative enterprises per capita]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Trade union affiliation
+| [[List of Baliscan regions by trade union affiliation]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Social protection coverage
+| [[List of Baliscan regions by social protection coverage]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Social Living Index score
+| [[List of Baliscan regions by Social Living Index score]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Housing cooperative share
+| [[List of Baliscan regions by housing cooperative share]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Communal land share
+| [[List of Baliscan regions by communal land share]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Participatory budgeting participation
+| [[List of Baliscan regions by participatory budgeting participation]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Mutual aid organisations per capita
+| [[List of Baliscan regions by mutual aid organisations per capita]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Communal council participation
+| [[List of Baliscan regions by communal council participation]]
+| {{no}}
+|-
+! scope="row" rowspan="30" | Economy
+| Gross domestic product
+| [[List of Baliscan regions by GDP]]
+| {{yes}}
+|-
+| &nbsp;&nbsp;&nbsp;GDP per capita
+| [[List of Baliscan regions by GDP per capita]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Economic growth rate
+| [[List of Baliscan regions by economic growth rate]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Median income
+| [[List of Baliscan regions by median income]]
+| {{no}}
+|-
+| Poverty
+| [[Poverty in Balisca]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Gini coefficient
+| [[List of Baliscan regions by Gini coefficient]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Poverty rate
+| [[List of Baliscan regions by poverty rate]]
+| {{no}}
+|-
+| Unemployment
+| [[Unemployment in Balisca]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Unemployment rate
+| [[List of Baliscan regions by unemployment rate]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Employment rate
+| [[List of Baliscan regions by employment rate]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Minimum wage
+| [[List of Baliscan regions by minimum wage]]
+| {{no}}
+|-
+| R&D
+| [[Science and technology in Balisca]]
+| {{yes}}
+|-
+| &nbsp;&nbsp;&nbsp;Research and development spending
+| [[List of Baliscan regions by research and development spending]]
+| {{no}}
+|-
+| Savings rate
+| [[List of Baliscan regions by savings rate]]
+| {{no}}
+|-
+| Finance and banking system
+| [[Finance and banking in Balisca]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Sovereign wealth funds
+| [[List of Baliscan regions by sovereign wealth funds]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Credit rating
+| [[List of Baliscan regions by credit rating]]
+| {{no}}
+|-
+| External trade
+| [[Foreign trade of Balisca]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Exports and imports
+| [[List of Baliscan regions by exports and imports]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Tax revenue
+| [[List of Baliscan regions by tax revenue]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Vehicles per capita
+| [[List of Baliscan regions by vehicles per capita]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Agricultural output
+| [[List of Baliscan regions by agricultural output]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Mining output
+| [[List of Baliscan regions by mining output]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Petroleum production
+| [[List of Baliscan regions by petroleum production]]
+| {{no}}
+|-
+| Tourism
+| [[List of Baliscan regions by tourism]]
+| {{no}}
+|-
+| Housing
+| [[Housing in Balisca]]
+| {{yes}}
+|-
+| &nbsp;&nbsp;&nbsp;Tenure
+| [[Housing tenure in Balisca]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Median home price
+| [[List of Baliscan regions by median home price]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Housing affordability
+| [[List of Baliscan regions by housing affordability]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Housing shortage
+| [[Baliscan housing shortage]]
+| {{yes}}
+|-
+! scope="row" rowspan="20" | Environment
+| Recycling
+| [[Recycling in Balisca]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Recycling rate
+| [[List of Baliscan regions by recycling rate]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Circularity rate
+| [[List of Baliscan regions by circularity rate]]
+| {{no}}
+|-
+| Pollution
+| [[Pollution in Balisca]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Carbon dioxide emissions
+| [[List of Baliscan regions by carbon dioxide emissions]]
+| {{no}}
+|-
+| Energy
+| [[Energy in Balisca]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Electricity production
+| [[List of Baliscan regions by electricity production]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Renewable electricity production
+| [[List of Baliscan regions by renewable electricity production]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Nuclear power generation
+| [[List of Baliscan regions by nuclear power generation]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Energy consumption
+| [[List of Baliscan regions by energy consumption]]
+| {{no}}
+|-
+| Environmental protection
+| [[Environmental protection in Balisca]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Forest cover
+| [[List of Baliscan regions by forest cover]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Protected area
+| [[List of Baliscan regions by protected area]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Water use
+| [[List of Baliscan regions by water use]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Air quality
+| [[List of Baliscan regions by air quality]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Ecological footprint
+| [[List of Baliscan regions by ecological footprint]]
+| {{no}}
+|-
+| Waste
+| [[Waste in Balisca]]
+| {{yes}}
+|-
+| &nbsp;&nbsp;&nbsp;Waste generation
+| [[List of Baliscan regions by waste generation]]
+| {{no}}
+|-
+| Light pollution
+| [[Light pollution in Balisca]]
+| {{yes}}
+|-
+| &nbsp;&nbsp;&nbsp;Light pollution
+| [[List of Baliscan regions by light pollution]]
+| {{no}}
+|-
+! scope="row" rowspan="11" | Geography
+| Area
+| [[List of Baliscan regions by area]]
+| {{yes}}
+|-
+| &nbsp;&nbsp;&nbsp;Coastline
+| [[List of Baliscan regions by coastline]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Elevation
+| [[List of Baliscan regions by elevation]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Highest point
+| [[List of Baliscan regions by highest point]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Temperature extremes
+| [[List of Baliscan regions by temperature extremes]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Precipitation
+| [[List of Baliscan regions by precipitation]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Islands
+| [[List of Baliscan regions by islands]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Lakes
+| [[List of Baliscan regions by lakes]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Rivers
+| [[List of Baliscan regions by rivers]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Volcanoes
+| [[List of Baliscan regions by volcanoes]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Seismic risk
+| [[List of Baliscan regions by seismic risk]]
+| {{no}}
+|-
+! scope="row" rowspan="8" | Government
+| Commune districts
+| [[List of Baliscan regions by commune districts]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Cantons
+| [[List of Baliscan regions by cantons]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Communes
+| [[List of Baliscan regions by communes]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Capitals
+| [[List of Baliscan region capitals]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Voter turnout
+| [[List of Baliscan regions by voter turnout]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Political party strength
+| [[List of Baliscan regions by political party strength]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Representation in the Confederal Congress
+| [[List of Baliscan regions by representation in the Confederal Congress]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Indigenous electorates
+| [[Indigenous electorates]]
+| {{yes}}
+|-
+! scope="row" rowspan="11" | Health
+| Health
+| [[Health in Balisca]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Life expectancy
+| [[List of Baliscan regions by life expectancy]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Infant mortality
+| [[List of Baliscan regions by infant mortality]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Obesity rate
+| [[List of Baliscan regions by obesity rate]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Road deaths
+| [[List of Baliscan regions by road deaths]]
+| {{no}}
+|-
+| Cannabis
+| [[Cannabis in Balisca]]
+| {{yes}}
+|-
+| &nbsp;&nbsp;&nbsp;Smoking rate
+| [[List of Baliscan regions by smoking rate]]
+| {{no}}
+|-
+| Physicians per capita
+| [[List of Baliscan regions by physicians per capita]]
+| {{no}}
+|-
+| Hospital beds per capita
+| [[List of Baliscan regions by hospital beds per capita]]
+| {{no}}
+|-
+| Suicide rate
+| [[List of Baliscan regions by suicide rate]]
+| {{no}}
+|-
+| Vaccination coverage
+| [[List of Baliscan regions by vaccination coverage]]
+| {{no}}
+|-
+! scope="row" rowspan="4" | History
+| Date of demarcation
+| [[List of Baliscan regions by date of demarcation]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Name etymologies
+| [[List of Baliscan regions by name etymologies]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Founding republic
+| [[List of Baliscan regions by founding republic]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Population at the 1900 census
+| [[List of Baliscan regions by population at the 1900 census]]
+| {{no}}
+|-
+! scope="row" rowspan="6" | Law
+| Crime
+| [[Crime in Balisca]]
+| {{yes}}
+|-
+| &nbsp;&nbsp;&nbsp;Homicide rate
+| [[List of Baliscan regions by homicide rate]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Violent crime rate
+| [[List of Baliscan regions by violent crime rate]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Incarceration rate
+| [[List of Baliscan regions by incarceration rate]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Crime rate
+| [[List of Baliscan regions by crime rate]]
+| {{no}}
+|-
+| Police officers per capita
+| [[List of Baliscan regions by police officers per capita]]
+| {{no}}
+|-
+! scope="row" rowspan="8" | Miscellaneous
+| Abbreviations
+| [[List of Baliscan region abbreviations]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Flags
+| [[Flags of Baliscan regions]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Coats of arms
+| [[Coats of arms of Baliscan regions]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Mottos
+| [[List of Baliscan region mottos]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Nicknames
+| [[List of Baliscan region nicknames]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Demonyms
+| [[List of Baliscan region demonyms]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Symbols
+| [[Symbols of Baliscan regions]]
+| {{no}}
+|-
+| &nbsp;&nbsp;&nbsp;Mascots
+| [[Mascots of Baliscan regions]]
+| {{yes}}
+|}
+
+== Notes ==
+* The U.S. navbox's title links to ''Lists of U.S. state topics''. Balisca has no equivalent index page, so the title links to [[Regions of Balisca]].
+* The U.S. navbox's above-line (''List of states and territories of the United States'') is replaced by the two Baliscan tiers the lists cover: [[Communities of Balisca|communities]] and [[Regions of Balisca|regions]].
+* '''Every entry is about the regions.''' The U.S. navbox mixes three kinds of entry: rankings of states by a measure, lists of state offices and federal programmes, and lists of unrelated places (museums, airports, hotels, malls, casinos, cemeteries). Only the first kind has a Baliscan counterpart, so the other two are not carried here.
+* The '''Communalism''' group has no U.S. counterpart. It ranks the regions by the measures of Balisca's communal economy — cooperative share, cooperative participation rate, cooperative enterprises per capita, trade union affiliation, social protection coverage, Social Living Index score, housing cooperative share, communal land share, participatory budgeting participation, mutual aid organisations per capita and communal council participation — because these are first-order measures of Baliscan public life rather than subdivisions of an existing U.S.-style group.
+* Environment carries recycling and circularity rates, emissions, electricity and nuclear generation, energy consumption, forest cover, protected area, water use, air quality and ecological footprint. The U.S. entries for Superfund sites, National Wildlife Refuges and National Natural Landmarks are removed: they are federal designations, not regional measures.
+* Economy carries research and development spending and the cooperative measures, in place of the U.S. entries for federal tax revenue, federal taxation and spending, sales taxes and state income taxes, which describe a federal fiscal system Balisca does not have.
+* Government carries only region-level measures — commune districts, cantons, communes, capitals, voter turnout, political party strength, representation in the [[Confederal Congress]] and [[Indigenous electorates|indigenous electorates]]. The U.S. state-office entries (governors, lieutenant governors, attorneys general, secretaries of state, treasurers, auditors, agriculture commissioners, legislators and legislative officers, superintendents of education, supreme courts and chief justices) are removed: Balisca has no state-level equivalents, its regions being administered by [[Cantonal council (Balisca)|cantonal]] and [[Communal council (Balisca)|communal]] councils.
+* Also removed as U.S.-only and not region-focused: counties and county equivalents, congressional districts and current representatives, the Electoral College, state constitutions as separate documents, credit ratings as a federal judgement, state budgets, the National Register of Historic Places and National Historic Landmarks, state quarters, license plates, bus transit systems, hotels, malls, casinos, cemeteries, snowiest places, time zones (Balisca keeps a single [[Balisca Standard Time|standard time]]), and the U.S. ethnic sub-lists (Amish, Pacific Islander, non-Hispanic white, Hispanic and Latino, African American).
+* Miscellaneous keeps only attributes the regions hold — abbreviations, [[Flags of Baliscan regions|flags]], coats of arms, mottos, nicknames, demonyms, symbols and [[Mascots of Baliscan regions|mascots]]. The U.S. entries for airports, museums, newspapers, stadiums, universities, tallest buildings and similar are dropped because they list places rather than regions.
+* Two Baliscan-specific titles replace their U.S. analogues: regions have a **date of demarcation** rather than a date of admission to a union, and the trade article is **[[Foreign trade of Balisca]]**.
+* New list pages should be named ''List of Baliscan regions by X'' (a ranking) or ''X of Baliscan regions'' (an attribute), and should reuse the colour legends already used by [[List of Baliscan regions by population]] and [[List of Baliscan regions by area]] rather than introducing new ones.
+
+<includeonly>
+[[Category:Balisca navigational boxes]]
+[[Category:Balisca templates]]
+</includeonly>

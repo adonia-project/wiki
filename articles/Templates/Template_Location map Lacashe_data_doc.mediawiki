@@ -1,0 +1,38 @@
+{{Documentation subpage}}
+
+This template records the location-map definition for [[Lacashe]]. The live location-map module uses the matching data in [[Module:Location map/data/Lacashe]]. Both definitions use an equirectangular map based on WGS84 coordinates.
+
+== Usage ==
+
+The definition is invoked by {{tl|Location map}}, {{tl|Location map+}}, and {{tl|Location map~}} with the map name <code>Lacashe</code>.
+
+<syntaxhighlight lang="wikitext">
+{{Location map+ |Lacashe
+|width=320
+|places=
+{{Location map~ |Lacashe|lat=8.976696|long=-78.064411|label=Guledga}}
+}}
+</syntaxhighlight>
+
+== Map definition ==
+
+The base image is [[:File:Lacashe location map.svg]]. Its geographic bounds are:
+
+{| class="wikitable"
+! Edge
+! Coordinate
+|-
+| Top
+| 16.08626711352182
+|-
+| Bottom
+| 7.8813915003067105
+|-
+| Left
+| −79.81888474826881
+|-
+| Right
+| −75.59929223556259
+|}
+
+The image uses an equirectangular projection. Coordinates supplied to the location-map templates must be decimal degrees in WGS84.

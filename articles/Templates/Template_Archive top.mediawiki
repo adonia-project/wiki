@@ -1,0 +1,23 @@
+{{ safesubst:<noinclude/>ifsubst||<templatestyles src="Archive top/styles.css"/>}}<div class="boilerplate archived archive-top mw-archivedtalk {{{class|}}}" style="{{safesubst:<noinclude />#if:{{{bg|}}}|background-color: {{{bg|}}}; color:{{Greater color contrast ratio|{{{bg|}}}|#FFF|#000}}}}">{{safesubst:<noinclude />#if:{{{body|{{{outcome|{{{reason|{{{result|{{{1|}}}}}}}}}}}}}}}
+|{{Side box
+  | above = {{safesubst:<noinclude />#switch:{{safesubst:<noinclude />lc:{{{heading|{{{header|{{{head|{{{status|{{{2|}}}}}}}}}}}}}}}}}
+    |resolved=RESOLVED
+    |withdrawn=WITHDRAWN
+    |moved=MOVED
+    |none=NO ACTION
+    |{{safesubst:<noinclude />#if:{{{heading|{{{header|{{{head|{{{status|{{{2|}}}}}}}}}}}}}}}|{{safesubst:<noinclude />uc:{{{heading|{{{header|{{{head|{{{status|{{{2|}}}}}}}}}}}}}}}}} }} }}
+  | text = {{{body|{{{outcome|{{{reason|{{{result|{{{1|}}}}}}}}}}}}}}}
+  | textstyle =
+    padding: 0;
+  | textclass = <!-- remove default 'plainlist', this parameter must not be empty or it is ignored --><nowiki />
+  | style =
+    padding: 10px;
+    line-height: inherit;
+  | class=archive-top-result
+  }} }}
+<div class="boilerplate-header" style="margin-left: 1.6em; font-style: italic;">
+The following discussion is closed. <strong style="color: var(--color-error, red);">Please do not modify it.</strong> {{safesubst:<noinclude />#switch: {{safesubst:<noinclude />PAGENAME}} | Administrators&#39; noticeboard/Incidents = | Administrators&#39; noticeboard = | Subsequent comments should be made on the appropriate discussion page.}} No further edits should be made to this discussion.<!-- from Template:Archive top-->
+</div>
+----<noinclude></div>
+{{documentation}}
+</noinclude>

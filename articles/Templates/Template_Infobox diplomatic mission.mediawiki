@@ -1,0 +1,116 @@
+{{Main other|{{short description|Diplomatic mission|noreplace}}}}
+{{infobox
+|above      = {{{name|<includeonly>{{PAGENAMEBASE}}</includeonly>}}}
+|aboveclass = fn org
+|bodyclass  = vcard
+|bodystyle  = {{#if:{{{mainwidth|}}}|width: {{{mainwidth}}}}}
+|child      = {{#ifeq:{{{embed|}}}|<includeonly>yes</includeonly>}}
+
+| subheader2  = {{#switch:{{{embed|}}}|yes=<!--empty when this infobox is embedded-->|#default={{#if:{{{native_name|}}}|{{#if:{{{native_name_lang|}}}|<div class="nickname" lang="{{{native_name_lang}}}">}}{{{native_name}}}{{#if:{{{native_name_lang|}}}|</div>}} }} }}
+| subheaderstyle2 = font-size: 125%
+
+|image = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{if empty|{{{image_size|}}}|{{{imagesize|}}}}}|sizedefault=frameless|upright={{if empty|{{{image_upright|}}}|1}}|alt={{{alt|}}}|suppressplaceholder=yes}}
+|caption = {{if empty|{{{caption|}}}|{{{image_caption|}}}}}
+
+| image2     = {{#if:{{{pushpin_map|}}}{{{map_type|}}}|{{Location map|{{if empty|{{{pushpin_map|}}}|{{{map_type|}}}}}
+ |alt     = {{if empty|{{{pushpin_map_alt|}}}|{{{map_alt|}}}}}
+ |coordinates = {{if empty|{{{coord|}}}|{{{coordinates|}}}}}
+ |float   = center
+ |mark    = {{if empty|{{{map_dot_mark|}}}|Red pog.svg}}
+ |marksize= 7
+ |label   = {{if empty|{{{pushpin_label|}}}|{{{map dot label|}}}|{{{map_dot_label|}}}}}
+ |relief  = {{if empty|{{{pushpin_relief|}}}|{{{relief|}}}}}
+ |border  = infobox
+ |caption = {{{pushpin_map_caption|{{{map_caption|Location within {{#invoke:Location map|data|{{if empty|{{{pushpin_map|}}}|{{{map_type}}}}}|name}}}}}}}}
+ |width   = {{if empty|{{{pushpin_mapsize|}}}|{{{map_size|}}}}}
+}} |<!-- else if map_type is blank
+-->{{#invoke:InfoboxImage|InfoboxImage|image={{{image_map|}}}|size={{{map_size|}}}|sizedefault=frameless|alt={{{map_alt|}}}}}<!-- end if map_type
+-->}}
+| caption2   = {{#if:{{{pushpin_map|}}}{{{map_type|}}} |<!-- leave blank -->| {{{map_caption|}}} }}
+
+| image3    = {{#invoke:Infobox mapframe
+ | autoWithCaption
+ | onByDefault = {{#if:{{{pushpin_map|}}}{{{map_type|}}}{{{image_map|}}}|no|yes}}
+ | mapframe-type = landmark
+ | mapframe-marker = embassy
+}}
+
+|label1 = Location
+| data1 = {{{location|}}}
+|class1 = label
+
+|label2 = Address
+| data2 = {{{address|}}}
+
+|label3 = Coordinates
+| data3 = {{if empty|{{{coord|}}}|{{{coordinates|}}}}}
+
+|label4 = {{#if:{{{opened|}}}{{{opened_date|}}}|Opened|Opening}}
+| data4 = {{if empty|{{{opened|}}}|{{{opened_date|}}}|{{{opening|}}}|{{{opening_date|}}}}}
+
+|label5 = Inaugurated
+| data5 = {{if empty|{{{inauguration|}}}|{{{inauguration_date|}}}}}
+
+|label6 = Relocated
+| data6 = {{if empty|{{{relocation|}}}|{{{relocation_date|}}}}}
+
+|label7 = Renovated
+| data7 = {{if empty|{{{renovation|}}}|{{{renovation_date|}}}}}
+
+|label8 = Closed
+| data8 = {{if empty|{{{closing|}}}|{{{closing_date|}}}}}
+
+|label9 = [[Ambassador]]
+| data9 = {{{ambassador|}}}
+|class9 = agent
+
+|label10 = Jurisdiction
+| data10 = {{{jurisdiction|}}}
+
+|label11 = {{nowrap|[[Permanent representative]]}}
+| data11 = {{{permanent_representative|}}}
+|class11 = agent
+
+|label12 = Deputy Permanent Representative
+| data12 = {{{deputy_pr|}}}
+|class12 = agent
+
+|label13 = {{nowrap|[[Apostolic nunciature|Apostolic Nuncio]]}}
+| data13 = {{if empty|{{{nuncio|}}}|{{{apostolic_nuncio|}}}}}
+|class13 = agent
+
+|label14 = [[Consul General]]
+| data14 = {{if empty|{{{consul|}}}|{{{consul_general|}}}}}
+|class14 = agent
+
+|label15 = {{nowrap|[[High Commissioner]]}}
+| data15 = {{if empty|{{{commissioner|}}}|{{{high_commissioner|}}}}}
+|class15 = agent
+
+|label16 = {{nowrap|[[High Commissioner (Commonwealth)|High Commissioner]]}}
+| data16 = {{if empty|{{{commissioner|}}}|{{{high_commissioner_commonwealth|}}}}}
+|class16 = agent
+
+|label17 = Deputy High Commissioner
+| data17 = {{if empty|{{{deputy|}}}|{{{deputy_high_commissioner|}}}}}
+|class17 = agent
+
+|label18 = {{nowrap|''[[Chargé d'affaires]]''}}
+| data18 = {{if empty|{{{charge|}}}|{{{chargé_d'affaires|}}}}}
+|class18 = agent
+
+|label19 = [[Special Envoy]]
+| data19 = {{if empty|{{{special_envoy|}}}|{{{special_envoy|}}}}}
+|class19 = agent
+
+|label20 = Website
+| data20 = {{if empty|{{{website|}}}|{{{URL|}}}|{{{url|}}}}}
+
+| data21 = {{{module|}}}
+| data22 = {{{module2|}}}
+| data23 = {{{module3|}}}
+
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox diplomatic mission with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox diplomatic mission]] with unknown parameter "_VALUE_"|ignoreblank=y | mapframe_args = y | address | alt | ambassador | apostolic_nuncio | caption | charge | chargé_d'affaires | closing | closing_date | commissioner | consul | consul_general | coord | coordinates | deputy | deputy_high_commissioner | deputy_pr | embed | high_commissioner | high_commissioner_commonwealth | image | image_caption | image_map | image_size | image_upright | imagesize | inauguration | inauguration_date | jurisdiction | location | mainwidth | map dot label | map_alt | map_caption | map_dot_label | map_dot_mark | map_size | map_type
+| module | module2 | module3 | name | native_name | native_name_lang | nuncio | opened | opened_date | opening | opening_date | permanent_representative | pushpin_label | pushpin_map | pushpin_map_alt | pushpin_map_caption | pushpin_mapsize | pushpin_relief | qid | relief | relocation | relocation_date | renovation | renovation_date | special_envoy | URL | url | website }}<noinclude>
+{{documentation}}<!-- Add categories to the /doc subpage, interwikis to Wikidata, not here -->
+</noinclude>

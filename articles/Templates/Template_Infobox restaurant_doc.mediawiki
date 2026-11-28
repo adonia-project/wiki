@@ -1,0 +1,638 @@
+{{Documentation subpage}}
+{{High-use}}
+{{Auto short description}}
+<!-- Add categories where indicated at the bottom of this page and interwikis at Wikidata -->
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Infobox mapframe|Module:Location map|Module:Check for unknown parameters}}
+
+== Usage ==
+{{Parameter names example | name | logo | logo_width | logo_alt | image | image_width | image_alt | image_caption |mapframe=yes |mapframe-caption | pushpin_map= | map_size | map_alt | map_caption | established | closed | current_owner | previous_owner | manager | head_chef | chef | pastry_chef | food_type | dress_code | rating | street_address | city  | county | state | province | zip | country | coordinates={{coord|0.0001|-79.3950}} | seating_capacity | reservations | other_locations | other_label | other_information | website
+}}
+
+<syntaxhighlight lang="wikitext" style="overflow:auto">
+{{Infobox restaurant
+| embed             = 
+| name              = <!-- Leave blank if embed set to yes -->
+| title             = <!-- If embedding use this for secondary small font title -->
+| logo              = 
+| logo_width        = 
+| logo_alt          = 
+| image             = 
+| image_width       = 
+| image_alt         = 
+| image_caption     = 
+| pushpin_map       = <!-- Requires {{para|coordinates}} -->
+| map_alt           = 
+| map_caption       = 
+| map_size          = 
+| established       = <!-- {{Start date|YYYY|MM|DD}} -->
+| closed            = <!-- {{End date|YYYY|MM|DD}} -->
+| current_owner     = 
+| previous_owner    = 
+| manager           = 
+| head_chef         = 
+| chef              = 
+| pastry_chef       = 
+| food_type         = 
+| dress_code        = 
+| rating            = 
+| street_address    = 
+| city              = 
+| county            = 
+| state             = 
+| province          = 
+| postcode          = <!-- or |zip= -->
+| country           = 
+| coordinates       = <!-- {{coord|latitude|longitude|type:landmark|display=inline,title}} -->
+| seating_capacity  = 
+| reservations      = 
+| other_locations   = 
+| other_information = <!-- or |other-label= -->
+| website           = <!-- {{URL|example.com}} -->
+}}
+</syntaxhighlight>
+{{clear}}
+
+==Description==
+{| class="wikitable"
+|- 
+! style="background-color:orange;color:inherit;" | Field
+! style="background-color:orange;color:inherit;" | Description
+|-
+| <code>name</code>
+| Name of restaurant (required)
+|-
+| <code>logo</code>
+| Restaurant's logo
+|-
+| <code>logo_width</code>
+| Size of ''logo''
+|-
+| <code>logo_alt</code>
+| [[WP:ALT|Alt text]] for ''logo''
+|-
+| <code>image</code>
+| Restaurant image
+|-
+| <code>image_width</code>
+| Size of ''image''
+|-
+| <code>image_alt</code>
+| [[WP:ALT|Alt text]] for ''image''
+|-
+| <code>image_caption</code>
+| Caption
+|-
+| <code>pushpin_map</code>
+| Name of a [[Template:location map|location map]] (see [[#Map and coordinates]]). Requires {{para|coordinates}} to display a map.
+|-
+| <code>map_alt</code>
+| [[WP:ALT|Alt text]] for the ''pushpin_map''
+|-
+| <code>map_caption</code>
+| Caption for ''pushpin_map''
+|-
+| <code>map_size</code>
+| Size of the ''pushpin_map''
+|-
+| <code>established</code>
+| When was the restaurant first opened? Use {{Tl|Start date}}
+|-
+| <code>closed</code>
+| When was the restaurant closed? Use {{Tl|End date}}
+|-
+| <code>current_owner</code>
+| Who is the current owner(s)?
+|-
+| <code>previous_owner</code>
+| Who were the previous owner(s)?
+|-
+| <code>manager</code>
+| Who is the manager?
+|-
+| <code>head_chef</code>
+| Who is the head chef?
+|-
+| <code>chef</code>
+| (Alternative for head chef) Who is the establishment's chef?
+|-
+| <code>pastry_chef</code>
+| Who is the pastry chef?
+|-
+| <code>food_type</code>
+| Food type of restaurant (French, Italian, etc.)
+|-
+| <code>dress_code</code>
+| Dress code of the restaurant (casual, semi-formal, formal)
+|-
+| <code>rating</code>
+| Rating of the restaurant (Michelin Guide and {{tl|Michelin stars}}, Zagat's Survey, etc.)
+|-
+| <code>street_address</code>
+| Address on which the restaurant is located
+|-
+| <code>city</code>
+| City in which the restaurant is located
+|-
+| <code>county</code>
+| County in which the restaurant is located
+|-
+| <code>state</code>
+| State in which the restaurant is located
+|-
+| <code>province</code>
+| Province in which the restaurant is located
+|-
+| <code>postcode</code>
+| Or {{para|zip}} for postal code
+|-
+| <code>country</code>
+| Country the restaurant is located in
+|-
+| <code>coordinates</code>
+| The Geographic coordinates using {{tl|coord}} (see [[#Map and coordinates]])
+|-
+| <code>seating_capacity</code>
+| The [[seating capacity]] of the restaurant
+|-
+| <code>reservations</code>
+| Are reservations required?
+|-
+| <code>other_locations</code>
+| Are there other locations? Is the restaurant franchised?
+|-
+| <code>other_information</code>
+| Or {{para|other-label}} for closings, renovations, etc.  Do not include phone numbers per [[WP:NOTYELLOW]].
+|-
+| <code>website</code>
+| Restaurant's website; use {{Tl|URL}}
+|}
+
+== Map and coordinates ==
+=== Coordinates ===
+Use the {{Para|coordinates}} parameter, with {{Tl|Coord}}, to display the coordinates. It will also allows the display of either an interactive {{tl|Mapframe}} map, or {{tl|Location map}} showing a pushpin for the location of the restaurant.
+
+=== Mapframe maps ===
+{{Infobox mapframe/doc/parameters|mapframe-marker=restaurant}}
+
+=== Location maps ===
+The <code>pushpin_map=</code> parameter can be used to specify a particular {{tl|location map}}.  Requires {{para|coordinates}}.
+
+== Microformat ==
+{{UF-hcard-geo}}
+
+==TemplateData==
+{{Collapse top|TemplateData}}
+{{TemplateData header}}
+<templatedata>
+
+{
+	"params": {
+		"embed": {},
+		"title": {},
+		"name": {
+			"label": "Name",
+			"description": "Name of restaurant",
+			"type": "string",
+			"required": true
+		},
+		"logo": {
+			"label": "Logo",
+			"description": "Restaurant's logo",
+			"type": "wiki-file-name",
+			"suggested": true
+		},
+		"logo_width": {
+			"label": "Logo Width",
+			"description": "Width of the logo in pixels"
+		},
+		"logo_alt": {
+			"label": "Logo Alt",
+			"description": "Alternative text of the logo",
+			"type": "string"
+		},
+		"image": {
+			"label": "Image",
+			"description": "Restaurant image",
+			"type": "wiki-file-name",
+			"suggested": true
+		},
+		"image_width": {
+			"label": "Image Width",
+			"description": "Width of the image in pixels"
+		},
+		"image_alt": {
+			"label": "Image Alt",
+			"description": "Alternative text of the image",
+			"type": "string"
+		},
+		"image_caption": {
+			"label": "Image Caption",
+			"description": "A caption for the image, shown under it",
+			"type": "string"
+		},
+		"pushpin_map": {},
+		"coordinates": {
+			"label": "Coordinates",
+			"description": "The Geographic coordinates using {{coord}}",
+			"type": "string"
+		},
+		"map_alt": {},
+		"map_caption": {},
+		"map_size": {},
+		"established": {
+			"label": "Established",
+			"description": "When was the restaurant first opened? Use {{Start date}}",
+			"type": "string",
+			"suggested": true
+		},
+		"closed": {
+			"label": "Closed",
+			"description": "When was the restaurant closed? Use {{End date}}",
+			"type": "string"
+		},
+		"previous_owner": {
+			"label": "Previous Owner",
+			"description": "Who were the previous owner(s)?",
+			"type": "string"
+		},
+		"head_chef": {
+			"label": "Head Chef",
+			"description": "Who is the head chef?",
+			"type": "string"
+		},
+		"chef": {
+			"label": "Chef",
+			"description": "(Alternative for head chef) Who is the establishment's chef?",
+			"type": "string"
+		},
+		"pastry_chef": {
+			"label": "Pastry Chef",
+			"description": "Who is the pastry chef?",
+			"type": "string"
+		},
+		"food_type": {
+			"label": "Food Type",
+			"description": "Food type of restaurant",
+			"example": "French, Italian, etc.",
+			"type": "string"
+		},
+		"dress_code": {
+			"label": "Dress Code",
+			"description": "Dress code of the restaurant",
+			"example": "casual, semi-formal, formal",
+			"type": "string"
+		},
+		"rating": {
+			"label": "Rating",
+			"description": "Rating of the restaurant (Michelin Guide and {{Michelin stars}}, Zagat's Survey, etc.)",
+			"type": "string"
+		},
+		"street_address": {
+			"label": "Street Address",
+			"description": "Address on which the restaurant is located",
+			"type": "string"
+		},
+		"city": {
+			"label": "City",
+			"description": "City in which the restaurant is located",
+			"type": "string"
+		},
+		"state": {
+			"label": "State",
+			"description": "State in which the restaurant is located",
+			"type": "string"
+		},
+		"county": {
+			"label": "County",
+			"description": "County in which the restaurant is located",
+			"type": "string"
+		},
+		"zip": {
+			"aliases": [
+				"postcode",
+				"postalcode"
+			],
+			"label": "ZIP/Postcode",
+			"description": "The postcode of the restaurant",
+			"type": "string"
+		},
+		"country": {
+			"label": "Country",
+			"description": "Country the restaurant is located in",
+			"type": "string"
+		},
+		"seating_capacity": {
+			"label": "Seating Capacity",
+			"description": "The seating capacity of the restaurant",
+			"type": "string"
+		},
+		"reservations": {
+			"label": "Reservations?",
+			"description": "Are reservations required?"
+		},
+		"other_locations": {
+			"label": "Other Locations",
+			"description": "Are there other locations? Is the restaurant franchised?",
+			"type": "string"
+		},
+		"other_information": {},
+		"website": {
+			"label": "Website",
+			"description": "Restaurant's website; use {{URL}} or {{Official URL}} if on Wikidata",
+			"type": "string"
+		},
+		"other_label": {},
+		"mapframe": {
+			"label": "Show mapframe map",
+			"description": "Specify yes or no to show or hide the map, overriding the default",
+			"example": "yes",
+			"type": "string",
+			"default": "no",
+			"suggested": true
+		},
+		"mapframe-caption": {
+			"label": "Mapframe caption",
+			"description": "Caption for the map. If mapframe-geomask is set, then the default is \"Location in <<geomask's label>>\"",
+			"type": "string"
+		},
+		"mapframe-custom": {
+			"label": "Custom mapframe",
+			"description": "Use a custom map instead of the automatic mapframe. Specify either a {{maplink}} template, or another template that generates a mapframe map, or an image name. If used, other mapframe parameters will be ignored.",
+			"type": "wiki-template-name"
+		},
+		"mapframe-id": {
+			"aliases": [
+				"id",
+				"qid"
+			],
+			"label": "Mapframe Wikidata item",
+			"description": "Id (Q-number) of Wikidata item to use.",
+			"type": "string",
+			"default": "(item for current page)"
+		},
+		"mapframe-wikidata": {
+			"label": "Mapframe shapes from Wikidata",
+			"description": "et to yes to show shape/line features from the wikidata item, if any, when coordinates are specified by parameter",
+			"example": "yes",
+			"type": "string"
+		},
+		"mapframe-point": {
+			"label": "Mapframe point feature",
+			"description": "Override display of mapframe point feature. Turn off display of point feature by setting to \"none\". Force point marker to be displayed by setting to \"on\"",
+			"type": "string"
+		},
+		"mapframe-shape": {
+			"label": "Mapframe shape feature",
+			"description": "Override display of mapframe shape feature. Turn off by setting to \"none\". Use an inverse shape (geomask) instead of a regular shape by setting to \"inverse\"",
+			"type": "string"
+		},
+		"mapframe-frame-width": {
+			"aliases": [
+				"mapframe-width"
+			],
+			"label": "Mapframe width",
+			"description": "Frame width in pixels",
+			"type": "number",
+			"default": "270"
+		},
+		"mapframe-frame-height": {
+			"aliases": [
+				"mapframe-height"
+			],
+			"label": "Mapframe height",
+			"description": "Frame height in pixels",
+			"type": "number",
+			"default": "200"
+		},
+		"mapframe-shape-fill": {
+			"label": "Mapframe shape fill",
+			"description": "Color used to fill shape features",
+			"type": "string",
+			"default": "#606060"
+		},
+		"mapframe-shape-fill-opacity": {
+			"label": "Mapframe shape fill opacity",
+			"description": "Opacity level of shape fill, a number between 0 and 1",
+			"type": "number",
+			"default": "0.5"
+		},
+		"mapframe-stroke-color": {
+			"aliases": [
+				"mapframe-stroke-colour"
+			],
+			"label": "Mapframe stroke color",
+			"description": "Color of line features, and outlines of shape features",
+			"type": "string",
+			"default": "#ff0000"
+		},
+		"mapframe-stroke-width": {
+			"label": "Mapframe stroke width",
+			"description": "Width of line features, and outlines of shape features",
+			"type": "number",
+			"default": "5"
+		},
+		"mapframe-marker": {
+			"label": "Mapframe marker",
+			"description": "Marker symbol to use for coordinates; see [[mw:Help:Extension:Kartographer/Icons]] for options",
+			"example": "museum",
+			"type": "string",
+			"default": "restaurant"
+		},
+		"mapframe-marker-color": {
+			"aliases": [
+				"mapframe-marker-colour"
+			],
+			"label": "Mapframe marker color",
+			"description": "Background color for the marker",
+			"type": "string",
+			"default": "#5E74F3"
+		},
+		"mapframe-geomask": {
+			"label": "Mapframe geomask",
+			"description": "Wikidata item to use as a geomask (everything outside the boundary is shaded darker). Can either be a specific Wikidata item (Q-number), or a property that specifies the item to use (e.g. P17 for country, or P131 for located in the administrative territorial entity)",
+			"example": "Q100",
+			"type": "wiki-page-name"
+		},
+		"mapframe-geomask-stroke-color": {
+			"aliases": [
+				"mapframe-geomask-stroke-colour"
+			],
+			"label": "Mapframe geomask stroke color",
+			"description": "Color of outline of geomask shape",
+			"type": "string",
+			"default": "#555555"
+		},
+		"mapframe-geomask-stroke-width": {
+			"label": "Mapframe geomask stroke width",
+			"description": "Width of outline of geomask shape",
+			"type": "number",
+			"default": "2"
+		},
+		"mapframe-geomask-fill": {
+			"label": "Mapframe geomask fill",
+			"description": "Color used to fill outside geomask features",
+			"type": "string",
+			"default": "#606060"
+		},
+		"mapframe-geomask-fill-opacity": {
+			"label": "Mapframe geomask fill opacity",
+			"description": "Opacity level of fill outside geomask features, a number between 0 and 1",
+			"type": "number",
+			"default": "0.5"
+		},
+		"mapframe-zoom": {
+			"label": "Mapframe zoom",
+			"description": "Set the zoom level, from \"1\" to \"18\", to used if the zoom level cannot be determined automatically from object length or area",
+			"example": "12",
+			"type": "number",
+			"default": "10"
+		},
+		"mapframe-length_km": {
+			"label": "Mapframe length (km)",
+			"description": "Object length in kilometres, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-length_mi": {
+			"label": "Mapframe length (mi)",
+			"description": "Object length in miles, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-area_km2": {
+			"label": "Mapframe area (km^2)",
+			"description": "Object arean square kilometres, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-area_mi2": {
+			"label": "Mapframe area (mi^2)",
+			"description": "Object area in square miles, for automatically determining zoom level. ONLY use ONE of the available parameters for length or area",
+			"type": "number"
+		},
+		"mapframe-frame-coordinates": {
+			"aliases": [
+				"mapframe-frame-coord"
+			],
+			"label": "Mapframe frame coordinates",
+			"description": "Alternate latitude and longitude coordinates for initial placement of map, using {{coord}}",
+			"example": "{{Coord|12.35|N|56.71|E}}",
+			"type": "wiki-template-name"
+		},
+		"mapframe-switcher": {
+			"label": "Mapframe switcher",
+			"description": "Set to \"auto\" or \"geomasks\" or \"zooms\" to enable Template:Switcher-style switching between multiple mapframes. IF SET TO auto – switch geomasks found in location (P276) and located in the administrative territorial entity (P131) statements on the page's Wikidata item, searching recursively. E.g. an item's city, that city's state, and that state's country. IF SET TO geomasks – switch between the geomasks specified as a comma-separated list of Wikidata items (Q-numbers) in the mapframe-geomask parameter. IF SET TO zooms – switch between \"zoomed in\"/\"zoomed midway\"/\"zoomed out\", where \"zoomed in\" is the default zoom (with a minimum of 3), \"zoomed out\" is 1, and \"zoomed midway\" is the average.",
+			"type": "string"
+		},
+		"mapframe-coordinates": {
+			"aliases": [
+				"mapframe-coord",
+				"coordinates. coord"
+			],
+			"label": "Mapframe coordinates ",
+			"description": "Coordinates to use, instead of any on Wikidata. Use the {{Coord}} template.",
+			"example": "{{Coord|12.34|N|56.78|E}}",
+			"type": "wiki-template-name",
+			"default": "(coordinates from Wikidata)"
+		},
+		"manager": {
+			"label": "Manager",
+			"description": "Who is the manager?",
+			"type": "string"
+		},
+		"province": {
+			"label": "Province",
+			"description": "Province in which the restaurant is located",
+			"type": "string"
+		},
+		"current_owner": {
+			"label": "Current Owner",
+			"description": "Who is the current owner(s)?",
+			"type": "string"
+		}
+	},
+	"description": "Infobox for a restaurant.",
+	"paramOrder": [
+		"name",
+		"title",
+		"logo",
+		"logo_width",
+		"logo_alt",
+		"image",
+		"image_width",
+		"image_alt",
+		"image_caption",
+		"coordinates",
+		"established",
+		"closed",
+		"current_owner",
+		"previous_owner",
+		"manager",
+		"head_chef",
+		"chef",
+		"pastry_chef",
+		"food_type",
+		"dress_code",
+		"rating",
+		"street_address",
+		"city",
+		"county",
+		"state",
+		"province",
+		"country",
+		"zip",
+		"seating_capacity",
+		"reservations",
+		"website",
+		"other_locations",
+		"other_label",
+		"other_information",
+		"pushpin_map",
+		"map_alt",
+		"map_caption",
+		"map_size",
+		"embed",
+		"mapframe",
+		"mapframe-caption",
+		"mapframe-custom",
+		"mapframe-id",
+		"mapframe-wikidata",
+		"mapframe-point",
+		"mapframe-shape",
+		"mapframe-frame-width",
+		"mapframe-frame-height",
+		"mapframe-shape-fill",
+		"mapframe-shape-fill-opacity",
+		"mapframe-stroke-color",
+		"mapframe-stroke-width",
+		"mapframe-marker",
+		"mapframe-marker-color",
+		"mapframe-geomask",
+		"mapframe-geomask-stroke-color",
+		"mapframe-geomask-stroke-width",
+		"mapframe-geomask-fill",
+		"mapframe-geomask-fill-opacity",
+		"mapframe-zoom",
+		"mapframe-length_km",
+		"mapframe-length_mi",
+		"mapframe-area_km2",
+		"mapframe-area_mi2",
+		"mapframe-frame-coordinates",
+		"mapframe-switcher",
+		"mapframe-coordinates"
+	],
+	"format": "{{_\n| ________________ = _\n}}\n"
+}</templatedata>
+{{cob}}
+
+== Tracking category ==
+{{Infobox tracking categories}}
+
+==See also==
+* {{tl|Infobox chef}}
+{{Buildings and structures infobox templates}}
+{{Organization infoboxes}}<includeonly>
+{{sandbox other||
+<!-- Categories below this line, please; interwikis at Wikidata -->
+[[Category:Foodservice infobox templates|Restaurant]]
+[[Category:Buildings and structures infobox templates|Restaurant]]
+[[Category:Embeddable templates]]
+[[Category:Templates that add a tracking category]]
+}}</includeonly>

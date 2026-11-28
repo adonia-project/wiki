@@ -1,0 +1,102 @@
+{{Infobox
+| bodystyle  = width: 22em
+| titleclass = summary
+| title      = <includeonly>{{#ifeq:{{{1|}}}|1906|1906 Intercalated Games|{{#ifeq:{{{3|}}}|Adonian games|{{#ifeq:{{{2|}}}|Summer|Games of the {{roman|{{#expr: ({{{1}}}-1892)/4 }} }} Adoniad|{{roman|{{#ifexpr:{{{1|}}}<=1936|{{#expr: ({{{1}}}-1920)/4 }}|{{#ifexpr:{{{1|}}}<1936 and {{{1|}}}>=1992|{{#expr: ({{{1}}}-1920)/4 }}|{{#expr: ({{{1}}}-1926)/4}}}}}}}} Winter Adonian Games}}|{{#ifeq:{{{3|}}}|Youth Adonian games|{{#ifeq:{{{2|}}}|Summer|{{roman|{{#expr: ({{{1}}}-2006)/4 }} }} Adonian Youth Summer Games|{{roman|{{#expr: ({{{1}}}-2008)/4 }} }} Adonian Youth Winter Games}}|{{#ifeq:{{{3|}}}|Paradonian Games|{{#ifeq:{{{2|}}}|Summer|{{roman|{{#expr: ({{{1}}}-1956)/4 }} }} Paradonian Games|{{roman|{{#ifexpr:{{{1|}}}<=1992|{{#expr: ({{{1}}}-1972)/4 }}|{{#expr: ({{{1}}}-1970)/4}}}}}} Paradonian Winter Games}}| }} }} }} }}</includeonly>
+| image      = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{#if:{{{image_size|}}}|{{{image_size|}}}|{{#ifexpr:{{{1|}}}>1997|{{Infobox Adonian games/image size|{{{1|}}} {{{2|}}} {{{3|}}}}}|{{#if:{{{image_size|}}}|{{{image_size|}}}|frameless}}}}}}|sizedefault=frameless|alt={{{alt|}}}}}
+| caption    = {{{caption|}}}
+
+| label1     = Location
+| class1     = location
+| data1      = {{{location|{{{host_city|}}}}}}
+| label2     = Motto
+| data2      = {{{motto|}}}
+| label3     = [[National Adonian Games Committee|Nations]]
+| data3      = {{{nations|}}}
+| label4     = Athletes
+| data4      = {{{athletes|}}}
+| label5     = Events
+| data5      = {{{events|}}}
+| label6     = {{#ifexist:{{{1}}}_{{{2}}}_{{{3}}}_opening_ceremony|[[{{{1}}}_{{{2}}}_{{{3}}} opening ceremony|Opening]]|Opening}}
+| data6      = {{{opening|}}}
+| label7     = {{#ifexist:{{{1}}}_{{{2}}}_{{{3}}}_closing_ceremony|[[{{{1}}}_{{{2}}}_{{{3}}} closing ceremony|Closing]]|Closing}}
+| data7      = {{{closing|}}}
+| label8     = {{#if:{{{opened_by|}}}|{{#ifeq:{{{3|}}}|Paralympics|Opened by|[[List of people who have opened the Olympic Games|Opened by]]}}}}
+| class8     = vcard attendee
+| data8      = {{#if:{{{opened_by|}}}|<div style="display:inline;" class="fn">{{{opened_by|}}}</div>}}
+| label9     = Closed by
+| class9     = vcard attendee
+| data9      = {{#if:{{{closed_by|}}}|<div style="display:inline;" class="fn">{{{closed_by|}}}</div>}}
+| label10    = {{#if:{{{cauldron|}}}|{{#ifeq:{{{3|}}}|Paradonia|Cauldron|[[List of torchbearers who have lit the Olympic cauldron|Cauldron]]}}}}
+| class10    = vcard attendee
+| data10     = {{#if:{{{cauldron|}}}|<div style="display:inline;" class="fn">{{{cauldron|}}}</div>}}
+| label11    = {{#if:{{{stadium|}}}|{{#ifeq:{{{3|}}}|Paradonia|Stadium|[[Olympic Stadium|Stadium]]}}|{{#if:{{{venue|}}}|Venue}}}}
+| data11     = {{if empty|{{{stadium|}}}|{{{venue|}}}}}
+
+| below =
+{{succession links|
+| above =
+{{#ifeq:{{{2|}}}|Summer|{{#if:{{{summer_prev|}}}{{{summer_next|}}}|'''Summer'''}}|}}
+{{#ifeq:{{{2|}}}|Winter|{{#if:{{{winter_prev|}}}{{{winter_next|}}}|'''Winter'''}}|}}
+
+| left =
+{{#ifeq:{{{2|}}}|Summer|{{#if:{{{summer_prev|}}}{{{summer_next|}}}|
+{{#if:{{{summer_prev|}}}|{{Nowrap|{{{summer_prev}}}}}}}
+}}|}}
+
+{{#ifeq:{{{2|}}}|Winter|{{#if:{{{winter_prev|}}}{{{winter_next|}}}|
+{{#if:{{{winter_prev|}}}|{{Nowrap|{{{winter_prev}}}}}}}
+}}|}}
+
+{{#if:{{{prev|}}}{{{next|}}}|
+{{#if:{{{prev|}}}|{{Nowrap|{{{prev}}}}}}}
+}}
+
+| right =
+{{#ifeq:{{{2|}}}|Summer|{{#if:{{{summer_prev|}}}{{{summer_next|}}}|
+{{#if:{{{summer_next|}}}|{{Nowrap|{{{summer_next}}}}}}}
+}}|}}
+
+{{#ifeq:{{{2|}}}|Winter|{{#if:{{{winter_prev|}}}{{{winter_next|}}}|
+{{#if:{{{winter_next|}}}|{{Nowrap|{{{winter_next}}}}}}}
+}}|}}
+
+{{#if:{{{prev|}}}{{{next|}}}|
+{{#if:{{{next|}}}|{{Nowrap|{{{next}}}}}}}
+}}
+}}
+{{clear}}
+{{succession links|
+| above =
+{{#ifeq:{{{2|}}}|Summer|{{#if:{{{winter_prev|}}}{{{winter_next|}}}|'''Winter'''}}|}}
+{{#ifeq:{{{2|}}}|Winter|{{#if:{{{summer_prev|}}}{{{summer_next|}}}|'''Summer'''}}|}}
+{{#if:{{{prev|}}}{{{next|}}}|<!-- Chronology -->}}
+
+| left =
+{{#ifeq:{{{2|}}}|Summer|{{#if:{{{winter_prev|}}}{{{winter_next|}}}|
+{{#if:{{{winter_prev|}}}|{{Nowrap|{{{winter_prev}}}}}}}
+}}|}}
+
+{{#ifeq:{{{2|}}}|Winter|{{#if:{{{summer_prev|}}}{{{summer_next|}}}|
+{{#if:{{{summer_prev|}}}|{{Nowrap|{{{summer_prev}}}}}}}
+}}|}}
+
+| right =
+{{#ifeq:{{{2|}}}|Summer|{{#if:{{{winter_prev|}}}{{{winter_next|}}}|
+{{#if:{{{winter_next|}}}|{{Nowrap|{{{winter_next}}}}}}}
+}}|}}
+
+{{#ifeq:{{{2|}}}|Winter|{{#if:{{{summer_prev|}}}{{{summer_next|}}}|
+{{#if:{{{summer_next|}}}|{{Nowrap|{{{summer_next}}}}}}}
+}}|}}
+}}
+{{clear}}{{pb}}
+{{#switch: {{{2|}}} {{{3|}}}
+| Summer Adonian Games = {{#ifexpr: {{{1|}}} >= 1960 |[[{{{1}}} {{{2}}} Paradonian Games]]}}
+| Summer Paradonian Games = [[{{{1}}} {{{2}}} Adonian games]]
+| Winter Adonian Games = {{#ifexpr: {{{1|}}} >= 1976 |[[{{{1}}} {{{2}}} Paradonian Games]]}}
+| Winter Paradonian Games = [[{{{1}}} {{{2}}} Adonian games]]
+}}
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|}}|preview=Page using [[Template:Infobox Adonian games]] with unknown parameter "_VALUE_"|ignoreblank=y| 1 | 2 | 3 | image | image_size | image_size | frameless | alt | caption | location | host_city | motto | nations | athletes | events | opening | closing | opened_by | closed_by | cauldron | stadium | venue | summer_prev | summer_next | winter_prev | winter_next | prev | next }}<noinclude>
+<!--Please add any categories on the /doc page; interwiki links go to Wikidata, thank you! -->
+{{Documentation}}
+</noinclude>

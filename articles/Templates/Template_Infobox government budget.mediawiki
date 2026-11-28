@@ -1,0 +1,73 @@
+{{Infobox
+| bodyclass = vevent
+| titleclass = summary
+| title     = {{{year|}}} {{{title|<includeonly>{{PAGENAMEBASE}}</includeonly>}}}
+| above     = {{#if:{{{bill_link|}}}|[{{{bill_link}}} {{{bill}}}]|{{{bill|}}} }}
+| subheader = {{{subheader|}}}
+| image     = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{imagesize|}}}|sizedefault=170px|alt={{{alt|}}}}}
+| caption   = {{{caption|}}}
+
+| label1    = Submitted
+| data1     = {{{date_submitted|}}}
+| label2    = Submitted by
+| data2     = {{{submitter|}}}
+| label3    = Submitted to
+| data3     = {{{submitted_to|}}}
+| label4    = Presented
+| data4     = {{{presented|}}}
+| label5    = Passed
+| data5     = {{{passed|}}}
+
+| label6    = Country
+| data6     = {{{country|}}}
+
+| label7    = Parliament
+| data7     = {{{parliament|}}}
+| class7    = location
+
+| label8    = Government
+| data8     = {{{government|}}}
+| label9    = Party
+| data9     = {{{party|}}}
+| label10    = {{#if:{{{finance_minister_title|}}}|{{{finance_minister_title}}}|[[Finance minister]]}}
+| data10     = {{{minister|}}}
+| class10    = attendee
+| label11   = {{#if:{{{other_minister_title|}}}|{{{other_minister_title}}}|Other minister}}
+| data11    = {{{otherminister|}}}
+| class11   = attendee
+| label12   = Treasurer
+| data12    = {{{treasurer|}}}
+| class12   = attendee
+| label13   = [[Chancellor of the Exchequer|Chancellor]]
+| data13    = {{{chancellor|}}}
+| class13   = attendee
+| label14   = Total revenue
+| data14    = {{{Total_Revenue|{{{total_revenue|}}}}}}
+| label15   = Total expenditures
+| data15    = {{{Total_Expenditures|{{{total_expenditures|}}}}}}
+| label16   = Program spending
+| data16    = {{{spending|}}}
+| label17   = [[Tax cut]]s
+| data17    = {{{tax_cut|}}}
+| label18   = [[Government debt|Debt]] payment
+| data18    = {{{debt_payment|}}}
+| label19   = Surplus
+| data19    = {{{surplus|}}}
+| label20   = [[Government budget deficit|Deficit]]
+| data20    = {{{deficit|}}}
+| label21   = Debt
+| data21    = {{{debt|}}}
+| label22   = [[Gross domestic product|GDP]]
+| data22    = {{{gdp|}}}
+| label23   = Legislation
+| data23    = {{{legislation|}}}
+| label24   = Website
+| data24    = {{{url|}}}
+| below     = <span style="display: block">{{{below|}}}</span>
+
+{{#if:{{{previous_budget|}}}
+ | {{align|left|‹ [[{{{previous_budget}}}|{{{previous_year}}}]]}}
+ }}{{#if:{{{next_budget|}}}
+ | {{align|right|{{#ifexist: {{{next_budget|}}} | [[{{{next_budget}}}|{{{next_year}}}]] | {{{next_year|}}} }}›}}
+ }}
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox government budget with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox government budget]] with unknown parameter "_VALUE_"|ignoreblank=y| alt | below | bill | bill_link | caption | chancellor | country | date_submitted | debt | debt_payment | deficit | finance_minister_title | gdp | government | image | imagesize | legislation | minister | next_budget | next_year | other_minister_title | otherminister | parliament | party | passed | presented | previous_budget | previous_year | spending | subheader | submitted_to | submitter | surplus | tax_cut | title | Total_Expenditures | total_expenditures | Total_Revenue | total_revenue | treasurer | url | year }}<noinclude>{{documentation}}<!-- PLEASE ADD CATEGORIES TO THE /doc SUBPAGE, THANKS --></noinclude>

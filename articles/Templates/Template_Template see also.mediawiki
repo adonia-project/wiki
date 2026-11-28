@@ -1,0 +1,17 @@
+{{Hatnote|{{{altphrase|See also}}}: {{#if:{{{1|}}}
+  |<!--then:-->{{tl|{{{1}}}}}
+  |<!--else:--><includeonly>{{Error|{{tl|Template see also}} requires at least one template name}}</includeonly>
+  }}{{#if: {{{2|}}}
+  |{{#if:{{{3|}}}|,|&nbsp;and}} {{tl|{{{2}}}}}
+  }}{{#if: {{{3|}}}
+  |{{#if:{{{4|}}}|,|, and}} {{tl|{{{3}}}}}
+  }}{{#if: {{{4|}}}
+  |{{#if:{{{5|}}}|,|, and}} {{tl|{{{4}}}}}
+  }}{{#if: {{{5|}}}
+  |, and {{tl|{{{5}}}}}
+  }} {{#if: {{{6|}}}
+  |{{Error|{{tl|Template see also}} has too many links specified (maximum is 5)}}
+  }}
+}}<noinclude>
+{{documentation}}
+</noinclude>

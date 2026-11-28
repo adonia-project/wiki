@@ -1,0 +1,95 @@
+{{#if:{{{2|}}}|
+! colspan = 2 {{!}} <div style = "text-align: center">[[Conservation status]]</div>
+{{!}}-
+{{!}} colspan = 2 {{!}} <div style = "text-align: center">{{#if:{{{1|}}}|{{#switch:{{{1}}}<!--
+*************
+* IUCN2.3   *
+*************
+--> | iucn2.3 | IUCN2.3 = {{#invoke:Conservation status|status|{{{1}}}|{{{2}}}|{{{3|}}}}}<!--
+*************
+* IUCN3.1   *
+*************
+-->| iucn | IUCN | iucn3.1 | IUCN3.1 = {{#invoke:Conservation status|status|{{{1}}}|{{{2}}}|{{{3|}}}}}<!--
+*************
+* EPBC      *
+*************
+-->| epbc | EPBC = {{#invoke:Conservation status|status|{{{1}}}|{{{2}}}|{{{3|}}}}}<!--
+*************
+* TNC       *
+*************
+-->| tnc | TNC | natureserve | NatureServe ={{#invoke:Conservation status|status|{{{1}}}|{{{2}}}|{{{3|}}}}}<!--
+*************
+* ESA       *
+*************
+-->| esa | ESA ={{#invoke:Conservation status|status|{{{1}}}|{{{2}}}|{{{3|}}}}} <!--
+*************
+* COSEWIC   *
+*************
+-->| cosewic | COSEWIC = {{#invoke:Conservation status|status|{{{1}}}|{{{2}}}|{{{3|}}}}} <!--
+*************
+* DECF      *
+*************
+-->| decf | DECF = {{#invoke:Conservation status|status|{{{1}}}|{{{2}}}|{{{3|}}}}} <!--
+*************
+* CITES     *
+*************
+-->| CITES | cites =  {{#invoke:Conservation status|status|{{{1}}}|{{{2}}}|{{{3}}}|{{{colour|}}}}}<!--
+*************
+* NZTCS     *
+*************
+-->| nztcs | NZTCS = {{#invoke:Conservation status|status|{{{1}}}|{{{2}}}|{{{3}}}|{{{colour|}}}}}<!--
+*****************************************************************************
+* adding support for other conservation systems using developmental module  *
+*    - handling of existing systems are not changed for now                  *
+*    - the module handles all the above but needs more testing              *
+*****************************************************************************
+-->| CNCFLORA | cncflora |CNCFlora = {{#invoke:Conservation status|status|{{{1}}}|{{{2}}}|{{{3}}}}}
+| NSWBCA = {{#invoke:Conservation status|status|{{{1}}}|{{{2}}}|{{{3}}}}}
+| qldnca | QLDNCA = {{#invoke:Conservation status|status|{{{1}}}|{{{2}}}|{{{3}}}}}
+| rlsap | RLSAP |sanbi |SANBI = {{#invoke:Conservation status|status|{{{1}}}|{{{2}}}|{{{3}}}}}
+|TPWCA |tpwca = {{#invoke:Conservation status|status|{{{1}}}|{{{2}}}|{{{3}}}}}<!--
+********************
+* No status system *
+********************
+-->|{{#invoke:Conservation status|status|{{{1}}}|{{{2}}}|{{{3}}}}}<!-- {{#switch:{{{2}}} 
+ | EX
+ | ex = [[Extinction|Extinct]]{{#switch:{{{extinction_date|}}}|y|yes|true|=|&nbsp;({{{extinction_date}}})}}
+ | CR
+ | cr = [[Critically endangered species|Critically Endangered]]
+ | EN
+ | en = [[Endangered species|Endangered]]
+ | {{{2}}}
+}}<small>&nbsp;({{#if:{{{status_text|}}}|[[{{{status_text|#Conservation status}}}|See text]]|{{{1}}}}}){{{3|}}}</small> {{#ifeq: {{NAMESPACEE}} | {{ns: 0}} | [[Category:Taxoboxes with an unrecognised status system]]|}}-->
+}}
+| {{#switch:{{{2}}}
+ | EX
+ | ex = [[Extinction|Extinct]]{{#switch:{{{extinction_date|}}}|y|yes|true|=|&nbsp;({{{extinction_date}}})}}
+ | EW
+ | ew = [[Extinction|Extinct]]&nbsp;in&nbsp;the&nbsp;wild {{#ifeq: {{NAMESPACEE}} | {{ns: 0}} | [[Category:Species extinct in the wild]][[Category:Taxoboxes needing a status system parameter]]|}}
+ | CR
+ | cr = [[Critically endangered species|Critically endangered]] {{#ifeq: {{NAMESPACEE}} | {{ns: 0}} | [[Category:Critically endangered species]][[Category:Taxoboxes needing a status system parameter]]|}}
+ | EN
+ | en = [[Endangered species|Endangered]] {{#ifeq: {{NAMESPACEE}} | {{ns: 0}} | [[Category:Endangered species]][[Category:Taxoboxes needing a status system parameter]]|}}
+ | VU
+ | vu = [[Vulnerable species|Vulnerable]] {{#ifeq: {{NAMESPACEE}} | {{ns: 0}} | [[Category:Vulnerable species]][[Category:Taxoboxes needing a status system parameter]]|}}
+ | NT
+ | nt = [[Near Threatened]] {{#ifeq: {{NAMESPACEE}} | {{ns: 0}} | [[Category:Near threatened species]][[Category:Taxoboxes needing a status system parameter]]|}}
+ | LC
+ | lc = [[Least Concern]] {{#ifeq: {{NAMESPACEE}} | {{ns: 0}} | [[Category:Least concern species]][[Category:Taxoboxes needing a status system parameter]]|}}
+ | SE
+ | se
+ | SECURE
+ | Secure
+ | secure = Secure {{#ifeq: {{NAMESPACEE}} | {{ns: 0}} | [[Category:Taxoboxes needing a status system parameter]]|}}
+ | DD
+ | dd = [[Data deficient|Data Deficient]] {{#ifeq: {{NAMESPACEE}} | {{ns: 0}} | [[Category:Taxoboxes needing a status system parameter]]|}}
+ | DOM
+ | dom
+ | DOMESTICATED
+ | Domesticated
+ | domesticated = Domesticated {{#ifeq: {{NAMESPACEE}} | {{ns: 0}} | [[Category:Domesticated animals]]|}}
+ 
+ | {{{2}}} {{#ifeq: {{NAMESPACEE}} | {{ns: 0}} |[[Category:Invalid conservation status]]|}}
+}}<small>{{{3|}}}</small>
+}}</div>
+}}<noinclude>{{documentation}}</noinclude>

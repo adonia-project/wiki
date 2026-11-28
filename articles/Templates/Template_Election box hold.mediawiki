@@ -1,0 +1,10 @@
+<noinclude><!-- Election box hold (adapted for TALOD)
+     -->{{Election box begin}}
+</noinclude>|-
+| colspan="6" | '''Hold'''{{#if:{{{swing|}}}|: Swing {{{swing}}}|}}
+|-
+<noinclude>
+{{Election box end}}
+{{documentation}}
+[[Category:Election templates|Election box hold]]
+</noinclude>

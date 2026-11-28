@@ -1,0 +1,17 @@
+<noinclude>{| class="wikitable" </noinclude>
+|-
+| style="color:inherit; background-color: {{if empty|{{{colour|}}}|{{{color|}}}|{{#if:{{{party|}}}|{{#invoke:Political party|fetch|{{{party}}}|color}}}}}}; width: 3px;" | &nbsp;
+!scope=row style="color:inherit; background:inherit; width: 130px;{{#if:{{{government|}}}|font-weight:bold|font-weight:normal}}" |{{#if:{{{other|}}}|{{{other|}}}|{{#if:{{{party|}}}|[[{{#ifeq:{{{party}}}|Independent|Independent politician|{{{party}}}}}|{{#invoke:Political party|fetch|{{{party}}}|shortname}}]]}}}}
+| style="text-align:right; {{#if:{{{government|}}}|font-weight:bold;|}}" | {{{seats}}}
+| style="text-align:right; {{#if:{{{government|}}}|font-weight:bold;|}}" | {{{gain}}}
+| style="text-align:right; {{#if:{{{government|}}}|font-weight:bold;|}}" | {{{loss}}}
+| style="text-align:right; {{#if:{{{government|}}}|font-weight:bold;|}}" | {{{net}}}
+| style="text-align:right; {{#if:{{{government|}}}|font-weight:bold;|}}" | {{{seats %}}}
+| style="text-align:right; {{#if:{{{government|}}}|font-weight:bold;|}}" | {{{votes %}}}
+| style="text-align:right; {{#if:{{{government|}}}|font-weight:bold;|}}" | {{{votes}}}
+| style="text-align:right; {{#if:{{{government|}}}|font-weight:bold;|}}" | {{{plus/minus}}}
+|-
+<noinclude>
+|}
+{{documentation}}
+</noinclude>

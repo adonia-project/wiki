@@ -1,15 +1,16 @@
+<!-- WIKI_TITLE: Template:Infobox Sanese clan -->
 {{Infobox
 | bodystyle = border: 1px solid #aaa; border-collapse: collapse;
 | abovestyle = color: #ffffff; background-color: darkblue;
-| above = '''{{{surname|<includeonly>{{PAGENAME}}</includeonly>}}}'''{{#if:{{{surname nihongo|}}}|<br />{{{surname nihongo|}}}}}<br>'''{{lang|ja|{{{sanese name|}}}}}'''
-| image = [[File:{{{image}}}|{{{image size|}}}]]
+| above = '''{{{surname|{{{name|<includeonly>{{PAGENAME}}</includeonly>}}}}}}'''{{#if:{{{surname nihongo|}}}|<br />{{{surname nihongo|}}}}}{{#if:{{{sanese name|{{{native_name|}}}}}}|<br>'''{{lang|ja|{{{sanese name|{{{native_name}}}}}}}}'''}}
+| image = {{#if:{{{image|}}}|[[File:{{{image}}}|{{{image size|{{{image_size|150px}}}}}}]]}}
 | caption = {{{image caption|{{{caption|}}}}}}
 
 | label1 = Home province
-| data1 = {{{home province|{{{province of origin|}}}}}}
+| data1 = {{{home province|{{{home_province|{{{province of origin|{{{headquarters|}}}}}}}}}}}}
 
 | label2 = Parent house
-| data2 = {{{parent house|}}}
+| data2 = {{{parent house|{{{parent_house|{{{parent_family|{{{parent family|}}}}}}}}}}}}
 
 | label3 = Titles
 | data3 = {{{titles|}}}
@@ -18,23 +19,23 @@
 | data4 = {{{founder|}}}
 
 | label5 = Final ruler
-| data5 = {{{final ruler|}}}
+| data5 = {{{final ruler|{{{final_ruler|}}}}}}
 
 | label6 = Current head
-| data6 = {{{current head|}}}
+| data6 = {{{current head|{{{current_head|}}}}}}
 
 | label7 = Founding year 
-| data7 = {{{founding year|}}}
+| data7 = {{{founding year|{{{founding_year|{{{founding|}}}}}}}}}
 
 | label8 = Dissolution
 | data8 = {{{dissolution|}}}
 
 | label9 = Ruled until 
-| data9 = {{{ruled until|}}}
+| data9 = {{{ruled until|{{{ruled_until|}}}}}}
 
 | label10 = Cadet branches 
-| data10 = {{{cadet branches|}}}
-}}{{main other|[[Category:Sanese clans]][[Category:{{{surname|<includeonly>{{PAGENAME}}</includeonly>}}}]]
+| data10 = {{{cadet branches|{{{cadet_branches|}}}}}}
+}}{{main other|[[Category:Sanese clans]][[Category:{{{surname|{{{name|<includeonly>{{PAGENAME}}</includeonly>}}}}}}]]
 }}<noinclude>
 {{Documentation}}
 </noinclude>

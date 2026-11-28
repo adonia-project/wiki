@@ -1,0 +1,355 @@
+{{Short description|Rapid transit line in Okami, Okaiken}}
+{{Infobox rail line
+| name              = Imaichi Line
+| native_name       = 今市線
+| native_name_lang  = ja
+| color             = {{rcr|Okami Metro|I}}
+| type              = [[w:Rapid transit|Rapid transit]]
+| system            = [[Okami Metro]]
+| status            = Operational
+| locale            = [[Okami]], [[Okaiken]]
+| start             = ''Unknown''
+| end               = ''Unknown''
+| stations          = ''Incomplete''
+| open              = {{start date and age|2006|12|24|df=y}}
+| owner             = [[Okami Metro]]
+| linelength        = {{cvt|18.07|km|mi|abbr=on}}
+| gauge             = {{RailGauge|sg|allk=on}}
+| electrification   = {{1500 V DC|conductor=overhead}} (Overhead catenary)
+}}
+
+The {{nihongo|'''Imaichi Line'''|今市線|Imaichi-sen}} is a rapid transit line in [[Okami]], [[Okaiken]], operated by [[Okami Metro]]. On maps, diagrams, and signage, the line is identified by the color Light Brown and the letter I. The line has a GIS-calculated length of approximately 18.07 kilometers. The Imaichi Line is known to connect with the [[Miyoshi Line]] and [[Nanboku Line (Okami)|Nanboku Line]] at Otemachi.
+
+{{Stub|date=July 2026}}
+
+==History==
+The Imaichi Line is one of the newer additions to the Okami Metro network, opening on December 24, 2006. It was designed to address the railway vacuum in the eastern wards and serves as a strategic connector line. Further details about the line's construction history are pending.
+
+==Station List==
+
+'''GIS station data for the Imaichi Line is currently incomplete.''''' Only one station has been catalogued in the geographic information system. Additional stations, including the known transfer station at Otemachi, have not yet been digitised.
+
+All stations are located in [[Okami Metropolis]].
+
+{| class="wikitable" style="text-align:center; font-size:95%;"
+! rowspan="2" style="border-bottom:3px solid #{{Okami Metro color|S}};" | No.
+! rowspan="2" style="border-bottom:3px solid #{{Okami Metro color|S}};" | Station Name
+! rowspan="2" style="border-bottom:3px solid #{{Okami Metro color|S}};" | Sanese
+! colspan="2" style="border-bottom:3px solid #{{Okami Metro color|S}};" | Distance (km)
+! rowspan="2" style="border-bottom:3px solid #{{Okami Metro color|S}};" | Transfers
+! rowspan="2" style="border-bottom:3px solid #{{Okami Metro color|S}};" | Location
+! rowspan="2" style="border-bottom:3px solid #{{Okami Metro color|S}};" | Coordinates
+|-
+! style="border-bottom:3px solid #{{Okami Metro color|S}};" | Between
+! style="border-bottom:3px solid #{{Okami Metro color|S}};" | Total
+|-
+| {{OMSN|S|01}}
+| [[Kita Station|Kita]]
+| 北
+| -
+| 0.0
+| 
+| rowspan="3" style="vertical-align:top;" | [[Kita Ward, Okami|Kita]]
+| {{coord|-16.66401|158.13399|display=inline}}
+|-
+| {{OMSN|S|02}}
+| [[Konishi Station|Konishi]]
+| 小西
+| 1.2
+| 1.2
+| 
+| {{coord|-16.66864|158.14396|display=inline}}
+|-
+| {{OMSN|S|03}}
+| [[Nakamizu Station|Nakamizu]]
+| 中瑞
+| 1.3
+| 2.5
+| 
+| {{coord|-16.67407|158.15436|display=inline}}
+|-
+| {{OMSN|S|04}}
+| [[Kita-Tatara Station|Kita-Tatara]]
+| 北多羅
+| 1.5
+| 4.0
+| 
+| [[Tatara Ward, Okami|Tatara]]
+| {{coord|-16.68587|158.16175|display=inline}}
+|-
+| {{OMSN|S|05}}
+| [[Sogo-taiikukan-mae Station|Sogo-taiikukan-mae]]
+| 総合体育館前
+| 1.9
+| 5.9
+| {{rint|private|SM}} [[Sanshi Main Line]]
+| rowspan="2" style="vertical-align:top;" | [[Nishi Ward, Okami|Nishi]]
+| {{coord|-16.69156|158.17868|display=inline}}
+|-
+| {{OMSN|S|06}}
+| [[Imaichi-Nishi Station|Imaichi-Nishi]]
+| 今市西
+| 1.1
+| 7.0
+| {{rint|private|SM}} [[Sanshi Main Line]]
+| {{coord|-16.69389|158.18879|display=inline}}
+|-
+| {{OMSN|S|07}}
+| [[Imaichi-Meimon Station|Imaichi-Meimon]]
+| 今市名門
+| 1.0
+| 8.0
+| 
+| [[Tatara Ward, Okami|Tatara]]
+| {{coord|-16.69522|158.19846|display=inline}}
+|-
+| {{OMSN|S|08}}
+| [[Shikimi Station|Shikimi]]
+| 樒
+| 1.7
+| 9.7
+| 
+| rowspan="5" style="vertical-align:top;" | [[Sugamo Ward, Okami|Sugamo]]
+| {{coord|-16.69702|158.21425|display=inline}}
+|-
+| {{OMSN|S|09}}
+| [[Amadera-machi Station|Amadera-machi]]
+| 天寺町
+| 1.0
+| 10.7
+| {{rint|okami|H}} [[Shitayanagi Line (Okami)|Shitayanagi Line]]
+| {{coord|-16.69804|158.22358|display=inline}}
+|-
+| {{OMSN|S|10}}
+| [[Kurama-machi Station|Kurama-machi]]
+| 鞍馬町
+| 1.2
+| 11.9
+| {{rint|okami|I}} [[Hitotsubashi Line (Okami)|Hitotsubashi Line]]
+| {{coord|-16.69919|158.23481|display=inline}}
+|-
+| {{OMSN|S|11}}
+| [[Kashi Station|Kashi]]
+| 樫
+| 0.7
+| 12.6
+| {{rint|okami|N}} [[Nagata Line (Okami)|Nagata Line]]
+| {{coord|-16.69939|158.24161|display=inline}}
+|-
+| {{OMSN|S|12}}
+| [[Tenmaya Station|Tenmaya]]
+| 天満屋
+| 1.3
+| 13.9
+| 
+| {{coord|-16.70946|158.24715|display=inline}}
+|-
+| {{OMSN|S|13}}
+| [[Yamabe Station|Yamabe]]
+| 山邉
+| 2.2
+| 16.1
+| {{rint|okami|G}} [[Tokushige Line (Okami)|Tokushige Line]]<br>{{rint|okami|K}} [[Tedorigawa Line (Okami)|Tedorigawa Line]]
+| rowspan="3" style="vertical-align:top;" | [[Chiyoda Ward, Okami|Chiyoda]]
+| {{coord|-16.72880|158.24420|display=inline}}
+|-
+| {{OMSN|S|14}}
+| [[Aoyama Yagura Station|Aoyama Yagura]]
+| 青山櫓
+| 0.6
+| 16.7
+| {{rint|okami|B}} [[Chuo Line (Okami)|Chuo Line]]
+| {{coord|-16.73433|158.24400|display=inline}}
+|-
+| {{OMSN|S|15}}
+| [[Okami Chuo Station|Okami Chuo]]
+| 大紙中央
+| 1.0
+| 17.7
+| {{rint|okami|C}} [[Nanboku Line (Okami)|Nanboku Line]]<br>{{rint|okami|M}} [[Miyoshi Line]]
+| {{coord|-16.74219|158.23994|display=inline}}
+|-
+| {{OMSN|S|16}}
+| [[Nagashima-Honcho Station|Nagashima-Honcho]]
+| 長嶋本町
+| 1.5
+| 19.2
+| {{rint|okami|A}} [[Asahi Line (Okami)|Asahi Line]]
+| [[Chuo Ward, Okami|Chuo]]
+| {{coord|-16.75107|158.25031|display=inline}}
+|-
+| {{OMSN|S|17}}
+| [[Tamashima Kitaguchi Station|Tamashima Kitaguchi]]
+| 玉島北口
+| 0.6
+| 19.8
+| {{rint|okami|A}} [[Asahi Line (Okami)|Asahi Line]]
+| rowspan="4" style="vertical-align:top;" | [[Tama Ward, Okami|Tama]]
+| {{coord|-16.75231|158.25535|display=inline}}
+|-
+| {{OMSN|S|18}}
+| [[Omi Station|Omi]]
+| 林城町
+| 0.5
+| 20.3
+| {{rint|okami|T}} [[Tozai Line (Okami)|Tozai Line]]
+| {{coord|-16.75543|158.25930|display=inline}}
+|-
+| {{OMSN|S|19}}
+| [[Kachidoki Station|Kachidoki]]
+| 重忠
+| 0.3
+| 20.6
+| {{rint|okami|D}} [[Tokuyama Line (Okami)|Tokuyama Line]]<br>{{rint|okami|I}} [[Hitotsubashi Line (Okami)|Hitotsubashi Line]]
+| {{coord|-16.75849|158.25972|display=inline}}
+|-
+| {{OMSN|S|20}}
+| [[Tama-Byakudou Station|Tama-Byakudou]]
+| 百道町
+| 0.4
+| 21.0
+| {{rint|okami|D}} [[Tokuyama Line (Okami)|Tokuyama Line]]<br>{{rint|okami|N}} [[Nagata Line (Okami)|Nagata Line]]
+| {{coord|-16.76224|158.26087|display=inline}}
+|-
+| {{OMSN|S|21}}
+| [[Shou Station|Shou]]
+| 庄
+| 0.8
+| 21.8
+| {{rint|okami|N}} [[Nagata Line (Okami)|Nagata Line]]
+| [[Minami Ward, Okami|Minami]]
+| {{coord|-16.76308|158.26825|display=inline}}
+|-
+| {{OMSN|S|22}}
+| [[Zenrin Station|Zenrin]]
+| 禅林
+| 1.4
+| 23.2
+| 
+| [[Tama Ward, Okami|Tama]]
+| {{coord|-16.76617|158.28127|display=inline}}
+|-
+| {{OMSN|S|23}}
+| [[Nakamori Station|Nakamori]]
+| 中森
+| 1.5
+| 24.7
+| {{rint|private|OT}} [[Okaden Toyohama Line]]
+| rowspan="3" style="vertical-align:top;" | [[Minami Ward, Okami|Minami]]
+| {{coord|-16.76870|158.29512|display=inline}}
+|-
+| {{OMSN|S|24}}
+| [[Katsura Station|Katsura]]
+| 桂
+| 1.5
+| 26.2
+| 
+| {{coord|-16.77615|158.30640|display=inline}}
+|-
+| {{OMSN|S|25}}
+| [[Shimo Station|Shimo]]
+| 下
+| 2.9
+| 29.1
+| {{rint|or|L}} [[OR Okami Loop Line]]
+| {{coord|-16.79964|158.31768|display=inline}}
+|-
+| {{OMSN|S|26}}
+| [[Dai Station|Dai]]
+| 大
+| 2.2
+| 31.3
+| 
+| rowspan="5" style="vertical-align:top;" | [[Terao Ward, Okami|Terao]]
+| {{coord|-16.81432|158.33202|display=inline}}
+|-
+| {{OMSN|S|27}}
+| [[Kitano Station|Kitano]]
+| 北野
+| 2.3
+| 33.6
+| {{rint|or|Q}} [[OR Okazaki Line]]
+| {{coord|-16.83399|158.33983|display=inline}}
+|-
+| {{OMSN|S|28}}
+| [[Terao Station|Terao]]
+| 寺尾
+| 1.8
+| 35.4
+| 
+| {{coord|-16.84739|158.32996|display=inline}}
+|-
+| {{OMSN|S|29}}
+| [[Terao Tabata Station|Terao Tabata]]
+| 百道町
+| 2.2
+| 37.6
+| {{rint|okami|H}} [[Shitayanagi Line (Okami)|Shitayanagi Line]]
+| {{coord|-16.86509|158.32138|display=inline}}
+|-
+| {{OMSN|S|30}}
+| [[Noto Station|Noto]]
+| 能登
+| 1.1
+| 38.7
+| 
+| {{coord|-16.87252|158.31448|display=inline}}
+|-
+| {{OMSN|S|31}}
+| [[Mito Station|Mito]]
+| 水戸
+| 1.7
+| 40.4
+| 
+| [[Hineno Ward, Okami|Hineno]]
+| {{coord|-16.88135|158.30122|display=inline}}
+|-
+| {{OMSN|S|32}}
+| [[Kawauchi Station|Kawauchi]]
+| 川内
+| 2.1
+| 42.5
+| 
+| rowspan="4" style="vertical-align:top;" | [[Kawauchi Ward, Okami|Kawauchi]]
+| {{coord|-16.89986|158.29925|display=inline}}
+|-
+| {{OMSN|S|33}}
+| [[Koe-machi Station|Koe-machi]]
+| 声町
+| 1.5
+| 44.0
+| 
+| {{coord|-16.91291|158.30243|display=inline}}
+|-
+| {{OMSN|S|34}}
+| [[Seidou-machi Station|Seidou-machi]]
+| 清澄町
+| 1.7
+| 45.7
+| 
+| {{coord|-16.92552|158.31162|display=inline}}
+|-
+| {{OMSN|S|35}}
+| [[Kaido-cho Station|Kaido-cho]]
+| 街道町
+| 1.8
+| 47.5
+| {{rint|or|E}} [[OR Ishite Line]]
+| {{coord|-16.94140|158.31212|display=inline}}
+|-
+|}
+
+''Note: Only one station is currently recorded in the GIS database. The line is known to include a transfer station at Otemachi ({{rint|okami|M}} [[Miyoshi Line]] M19, {{rint|okami|B}} [[Nanboku Line (Okami)|Nanboku Line]] B15), but this and other intermediate stations have not yet been digitised. Distances are calculated as straight-line (Haversine) distances between consecutive station coordinates.''
+
+==See also==
+
+* [[Okami Metro]]
+* [[List of Okami Metro stations]]
+* [[Transport in Okaiken]]
+
+{{Metro systems in Okaiken}}
+
+[[Category:Rapid transit lines in Okaiken]]
+[[Category:Okami Metro lines]]
+[[Category:Okaiken topics]]
+[[Category:Okaiken]]

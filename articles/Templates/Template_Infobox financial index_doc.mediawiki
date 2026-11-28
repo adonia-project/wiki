@@ -1,0 +1,146 @@
+{{Documentation subpage}}
+<!-- Please place categories where indicated at the bottom of this page and interwikis at Wikidata (see [[Wikipedia:Wikidata]]) -->
+{{tlr|Infobox index}}
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Wikidata}}
+
+== Usage ==
+{{Parameter names example | name | logo | logo_upright | image | image_upright | alt | caption | foundation | operator | exchanges | symbol | constituents | cap_level | mcap | weighting | related | homepage | isin | reuters | bloomberg}}
+
+<syntaxhighlight lang="wikitext" style="overflow: auto;">
+{{Infobox financial index
+| name          =
+| logo          =
+| logo_upright  =
+| image         =
+| image_upright =
+| alt           =
+| caption       =
+| foundation    =
+| operator      =
+| exchanges     =
+| symbol        =
+| constituents  =
+| cap_level     =
+| mcap          =
+| weighting     =
+| related       =
+| homepage      =
+| isin          =
+| reuters       =
+| bloomberg     =
+}}
+</syntaxhighlight>
+
+=== Parameters ===
+Parameter names with asterisks (*) are required.
+; name * : The name of the index.
+; logo : The official logo of the index, if it has one, in the format: <code><nowiki>Imagename.png</nowiki></code>, without the "File:"
+; image : Any image which may be related to the index, in the format: <code><nowiki>Imagename.png</nowiki></code>, without the "File:"
+; alt : Alt description
+; caption : Any caption which may be appropriate for the above image.
+; foundation : Date of foundation of the index.
+; operator * : The company or organization which administers the index.
+; exchanges * : The stock exchange(s) from which the index constituents are drawn.
+; symbol : The trading symbol listed for the exchange(s).
+; constituents * : The number of constituent listings which make up the index.
+; cap_level : The [[market capitalization]] level of the index constituents (e.g. large cap, mid cap, etc.)
+; mcap : The total market capitalization of the index as of the year-end of the previous year.
+; weighting : The weighting method employed by the index (chiefly either [[market value-weighted index|market value-weighted]] or [[price-weighted]]).
+; related : Any other indices belonging to the same family.
+; homepage : Official website of the index, if it has one.
+; isin : The International Securities Identifier Number, if it has one.
+; reuters : The Reuters Instrument Code, if it has one.
+; bloomberg : The Bloomberg ticker, if it has one.
+
+== Example ==
+{{Infobox financial index
+|name         = IBEX 35 
+|logo         = Ibex35 logo.svg
+|image        = IBEX 35 performance August 2009.png
+|alt          = Graph of performance over time
+|caption      = Performance of the IBEX 35 index between January 1992 and August 2009
+|foundation   = {{start date|1992|01|14}}
+|operator     = [[Bolsas y Mercados Españoles]]
+|exchanges    = [[Bolsa de Madrid]]
+|symbol       = ^IBEX
+|constituents = 35
+|cap_level    = Large cap
+|mcap         = {{euro|35,154}} billion <small>(March 2021)</small>
+|weighting    = [[Capitalization-weighted index|Capitalization-weighted]]
+|related      = [[Madrid Stock Exchange General Index]]
+|homepage     = {{URL|1=https://www.bolsamadrid.es/ing/aspx/Mercados/Precios.aspx?indice=ES0SI0000005|2=official website}}
+}}
+
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+{{Infobox financial index
+|name         = IBEX 35 
+|logo         = Ibex35 logo.svg
+|image        = IBEX 35 performance August 2009.png
+|alt          = Graph of performance over time
+|caption      = Performance of the IBEX 35 index between January 1992 and August 2009
+|foundation   = {{start date|1992|01|14}}
+|operator     = [[Bolsas y Mercados Españoles]]
+|exchanges    = [[Bolsa de Madrid]]
+|symbol       = ^IBEX
+|constituents = 35
+|cap_level    = Large cap
+|mcap         = {{euro|35,154}} billion <small>(March 2021)</small>
+|weighting    = [[Capitalization-weighted index|Capitalization-weighted]]
+|related      = [[Madrid Stock Exchange General Index]]
+|homepage     = {{URL|1=https://www.bolsamadrid.es/ing/aspx/Mercados/Precios.aspx?indice=ES0SI0000005|2=official website}}
+}}
+</syntaxhighlight>
+
+<includeonly>{{sandbox other||
+<!-- Categories below this line; interwikis at Wikidata -->
+[[Category:Business infobox templates|Financial Index]]
+[[Category:Stock market index templates| ]]
+}}</includeonly>
+<templatedata>
+{
+	"params": {
+		"name": {},
+		"logo": {},
+		"logo_upright": {},
+		"image": {},
+		"image_upright": {},
+		"alt": {},
+		"caption": {},
+		"foundation": {},
+		"operator": {},
+		"exchanges": {},
+		"symbol": {},
+		"constituents": {},
+		"cap_level": {},
+		"mcap": {},
+		"weighting": {},
+		"related": {},
+		"homepage": {},
+		"isin": {},
+		"reuters": {},
+		"bloomberg": {}
+	},
+	"paramOrder": [
+		"name",
+		"logo",
+		"logo_upright",
+		"image",
+		"image_upright",
+		"alt",
+		"caption",
+		"foundation",
+		"operator",
+		"exchanges",
+		"symbol",
+		"constituents",
+		"cap_level",
+		"mcap",
+		"weighting",
+		"related",
+		"homepage",
+		"isin",
+		"reuters",
+		"bloomberg"
+	]
+}
+</templatedata>

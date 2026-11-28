@@ -1,0 +1,24 @@
+{{SAFESUBST:<noinclude />#invoke:Unsubst||$B={{#ifexist:Template:db-{{lc:{{{1}}}}}|{{db-{{lc:{{{1}}}}}|1={{{2|}}}|bot={{{bot|}}}|raw={{{raw|}}}|help={{{help|}}}|nocat={{{nocat|}}}|category={{{category|¬}}}}}|
+{{db-meta
+ |bot={{{bot|}}}
+ |criterion=NA
+ |1={{#if:{{{1|}}}
+  |&#32;because: {{{1}}}
+  |, but {{red|no reason has been given}} for why it qualifies
+ }}
+ |2={{#if:{{{1|}}}
+  |&#32;For valid criteria, see [[Wikipedia:Criteria for speedy deletion|CSD]]| Please ensure that your reason is based on one of the [[Wikipedia:Criteria for speedy deletion|speedy deletion criteria]]. Replace this tag with <code><nowiki>{{db|</nowiki>1=''some reason''<nowiki>}}</nowiki></code>
+ }}
+ |note=If no reason for ''speedy'' deletion exists, consider nominating this material through one of the [[Wikipedia:Deletion policy|other deletion processes]].
+ |temp=db-reason-notice
+ |temp2={{!}}{{{1|no reason given}}}
+ |summary={{#if:{{{1|}}}|{{{1}}}|}}
+ |help={{{help|}}}
+}}<includeonly>{{category handler
+ | all = [[Category:Candidates for speedy deletion|{{PAGENAME}}]][[Category:Candidates for speedy deletion for unspecified reason]]
+ | nocat = {{{nocat|}}}
+ | category2 = {{{category|¬}}}
+ | page  = Foo <!--CIRCUMVENT BLACKLIST-->
+}}</includeonly>}}}}<noinclude>
+{{documentation}} 
+</noinclude>

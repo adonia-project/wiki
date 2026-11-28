@@ -5,7 +5,7 @@
 
 == Usage ==
 {{Generic template demo
- |country |image |image_size |caption |currency |fiscal_year |trade_orgs |social_foundation_score |healthcare_access |education_access |housing_adequacy |food_security |income_security |social_equity |democratic_participation |ecological_ceiling_score |carbon_intensity |resource_footprint |biodiversity_index |air_quality |water_sustainability |land_use_sustainability |circularity_rate |resource_recovery |material_productivity |waste_per_capita |recycling_rate |product_longevity_index |happiness_index |life_satisfaction |work_life_balance |community_cohesion |mental_wellbeing |purpose_index |cooperative_employment |worker_ownership |social_ownership |economic_democracy_index |cooperative_gdp_share |wealth_distribution |gdp_growth |resource_productivity_growth |wellbeing_per_gdp |degrowth_trajectory |steady_state_indicator |avg_workweek |leisure_hours |automation_rate |labor_participation |job_satisfaction |universal_basic_services |gdp_ppp |gdp_nominal |gdp_per_capita_ppp |gdp_per_capita_nominal |unemployment |inflation |hdi |ihdi |footnotes
+ |country |image |image_size |caption |currency |fiscal_year |trade_orgs |social_foundation_score |healthcare_access |education_access |housing_adequacy |food_security |income_security |social_equity |democratic_participation |ecological_ceiling_score |carbon_intensity |resource_footprint |biodiversity_index |air_quality |water_sustainability |land_use_sustainability |circularity_rate |resource_recovery |material_productivity |waste_per_capita |recycling_rate |product_longevity_index |happiness_index |life_satisfaction |work_life_balance |community_cohesion |mental_wellbeing |purpose_index |cooperative_employment |worker_ownership |social_ownership |economic_democracy_index |cooperative_gdp_share |wealth_distribution |gdp_growth |resource_productivity_growth |wellbeing_per_gdp |degrowth_trajectory |steady_state_indicator |avg_workweek |leisure_hours |automation_rate |labor_participation |job_satisfaction |universal_basic_services |gdp_ppp |gdp_nominal |gdp_per_capita_ppp |gdp_per_capita_nominal |unemployment |inflation |hdi |ihdi |average gross salary |average net salary |consumption |gfcf |savings |yield curve |pmi |industries |exports |export-goods |export-partners |imports |import-goods |import-partners |FDI |current account |gross external debt |NIIP |debt |reserves |balance |revenue |expenses |aid |footnotes
 }}
 
 <syntaxhighlight lang="wikitext" style="overflow:auto;">
@@ -83,6 +83,30 @@
 | inflation = 
 | hdi = 
 | ihdi = 
+| average gross salary = 
+| average net salary = 
+| consumption = 
+| gfcf       = 
+| savings    = 
+| yield curve = 
+| pmi        = 
+| industries = 
+| exports    = 
+| export-goods = 
+| export-partners = 
+| imports    = 
+| import-goods = 
+| import-partners = 
+| FDI        = 
+| current account = 
+| gross external debt = 
+| NIIP       = 
+| debt       = 
+| reserves   = 
+| balance    = 
+| revenue    = 
+| expenses   = 
+| aid        = 
 
 | footnotes = 
 }}
@@ -238,6 +262,54 @@ Based on [[Kate Raworth|Raworth's]] framework, measuring whether the economy ope
 | hdi || Human Development Index || 0–1 scale
 |-
 | ihdi || Inequality-adjusted HDI || 0–1 scale
+|-
+| average gross salary || Average gross salary || Value with currency
+|-
+| average net salary || Average net salary || Value with currency
+|-
+| consumption || Final consumption expenditure || Value with currency
+|-
+| gfcf || Gross fixed capital formation || Value with currency
+|-
+| savings || Gross savings || Value with currency
+|-
+| yield curve || Yield curve || Description or value
+|-
+| pmi || Purchasing Managers' Index || Value
+|-
+| industries || Main industries || Description
+|-
+| exports || Export value || Value with currency
+|-
+| export-goods || Main export goods || Description
+|-
+| export-partners || Main export partners || Description with percentages
+|-
+| imports || Import value || Value with currency
+|-
+| import-goods || Main import goods || Description
+|-
+| import-partners || Main import partners || Description with percentages
+|-
+| FDI || Foreign direct investment stock || Value with currency
+|-
+| current account || Current account balance || Value with currency
+|-
+| gross external debt || Gross external debt || Value with currency
+|-
+| NIIP || Net international investment position || Value with currency
+|-
+| debt || Government debt || Value with currency
+|-
+| reserves || Foreign exchange reserves || Value with currency
+|-
+| balance || Government budget balance || Value with currency
+|-
+| revenue || Government revenues || Value with currency
+|-
+| expenses || Government expenses || Value with currency
+|-
+| aid || Economic aid || Value with currency
 |}
 
 ==See also==
@@ -301,6 +373,51 @@ Based on [[Kate Raworth|Raworth's]] framework, measuring whether the economy ope
 		"gdp_ppp": {
 			"label": "GDP (PPP)",
 			"description": "Gross domestic product at purchasing power parity (for comparison purposes)",
+			"type": "string"
+		},
+		"average gross salary": {
+			"label": "Average gross salary",
+			"description": "Average gross salary",
+			"type": "string"
+		},
+		"average net salary": {
+			"label": "Average net salary",
+			"description": "Average net salary",
+			"type": "string"
+		},
+		"exports": {
+			"label": "Exports",
+			"description": "Export value",
+			"type": "string"
+		},
+		"imports": {
+			"label": "Imports",
+			"description": "Import value",
+			"type": "string"
+		},
+		"FDI": {
+			"label": "FDI",
+			"description": "Foreign direct investment stock",
+			"type": "string"
+		},
+		"debt": {
+			"label": "Government debt",
+			"description": "Government debt",
+			"type": "string"
+		},
+		"revenue": {
+			"label": "Revenues",
+			"description": "Government revenues",
+			"type": "string"
+		},
+		"expenses": {
+			"label": "Expenses",
+			"description": "Government expenses",
+			"type": "string"
+		},
+		"aid": {
+			"label": "Economic aid",
+			"description": "Economic aid",
 			"type": "string"
 		}
 	},

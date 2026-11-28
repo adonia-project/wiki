@@ -1,0 +1,12 @@
+<includeonly>{{#if:{{{1|}}}|<table class="ambox ambox-caution" style="border: 1px solid #fc3; border-left: 10px solid #fc3; background: #fef6e7; margin: 0 auto 10px; width: 80%; box-sizing: border-box;"><tr><td class="mbox-image" style="padding: 8px 7px 8px 10px; width: 40px; text-align: center; vertical-align: middle;">[[File:Ambox_warning_yellow.svg|40px|link=|alt=Caution]]</td><td class="mbox-text" style="padding: 8px 10px; vertical-align: middle;">{{{1}}}</td>{{#if:{{{image|}}}|<td class="mbox-image" style="padding: 8px 7px 8px 10px; width: 40px; text-align: center; vertical-align: middle;">[[File:{{{image}}}|40px|link=|alt=Caution]]</td>}}</tr></table>}}</includeonly><noinclude>
+{{Documentation|content=
+== Usage ==
+<code><nowiki>{{caution|Include text here.}}</nowiki></code>
+
+== Example ==
+<code><nowiki>{{caution|This is a caution message.}}</nowiki></code>
+
+Produces a yellow warning box similar to Wikipedia's Template:Caution.
+
+[[Category:Notice and warning templates]]
+}}</noinclude>

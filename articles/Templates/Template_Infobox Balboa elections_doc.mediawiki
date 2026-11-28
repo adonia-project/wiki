@@ -1,0 +1,74 @@
+{{Documentation subpage}}
+
+'''Infobox Balboa elections''' summarises elections held in Balboa in a given year. It follows the structure of an annual elections infobox, with optional sections for the National Assembly, presidency, provincial administrations, municipal elections, comarca elections, and referendums. Blank sections do not appear. It does not imply that every office is contested in every year.
+
+== Usage ==
+
+<pre>
+{{Infobox Balboa elections
+| year                = 2026
+| title               = 2026 Balboan Assembly election
+| type                = Class B election
+| previous            = 2024 Balboan Assembly election
+| previous_label      = 2024
+| next                = 2028 Balboan Assembly election
+| next_label          = 2028
+| election_day        = 7 November 2026
+| incumbent_president = [[Lim Hui-jin]] ([[Balboan People's Party|BPP]])
+| turnout             = 77.43%
+| assembly_seats      = 60 of 120 seats
+| assembly_class      = B
+| assembly_system     = [[Single transferable vote|STV]] in five provinces
+| assembly_balance    = BPP–FSB–PVB coalition: 61 of 120
+}}
+</pre>
+
+The example includes only the national Assembly contest. Omit the optional presidential, provincial, municipal, comarca and referendum parameters unless those elections or votes are established for the year. The template does not itself generate totals or calculate seats.
+
+To show separately elected comarca commissioners and assemblies in the same annual infobox, add the comarca fields. A commissioner map should depict commissioner winners; an assembly map must identify whether its colours represent vote leaders or seat leaders.
+
+<pre>
+| commissioner_contests = 106
+| comarca_assembly_seats = 1,227
+| comarca_commissioner_map = [[File:2026 Balboan comarca commissioner election by comarca.svg|320px]]
+| comarca_commissioner_map_caption = Commissioner winners by comarca. Add party legend here.
+| comarca_assembly_map = [[File:2026 Balboan comarca assembly first preferences by comarca.svg|320px]]
+| comarca_assembly_map_caption = Assembly first-preference leaders by comarca. Add party legend here.
+</pre>
+
+== Parameters ==
+
+{| class="wikitable"
+|-
+! Parameter !! Use
+|-
+| <code>year</code>, <code>title</code>, <code>type</code> || Election year, optional displayed title (defaults to “YEAR Balboan elections”), and descriptive type such as “Class B election”.
+|-
+| <code>previous</code>, <code>next</code> || Exact page titles for the navigation links. Optional <code>previous_label</code> and <code>next_label</code> set their displayed text.
+|-
+| <code>election_day</code>, <code>incumbent_president</code>, <code>turnout</code> || Common summary fields. If multiple votes occurred on different dates, supply the national date here and dates in the individual sections.
+|-
+| <code>assembly_seats</code>, <code>assembly_class</code>, <code>assembly_system</code>, <code>assembly_balance</code> || National Assembly contest. Specify Class A or B where applicable and distinguish the contested 60 seats from the full 120-seat chamber.
+|-
+| <code>assembly_map</code>, <code>assembly_map_caption</code> || Optional map markup and caption, after the Assembly results.
+|-
+| <code>presidential_date</code>, <code>presidential_winner</code>, <code>presidential_system</code>, <code>presidential_map</code>, <code>presidential_map_caption</code> || Optional presidential contest; Balboan presidential elections use a two-round popular vote, not an electoral college.
+|-
+| <code>governor_contests</code>, <code>provincial_assembly_seats</code>, <code>provincial_map</code>, <code>provincial_map_caption</code> || Optional provincial election fields. All five provincial assemblies are fully renewed every two years (424 seats from 2026); governors have separate four-year terms. Leave the governor field blank if the article covers only assembly results.
+|-
+| <code>mayoral_contests</code>, <code>municipal_assembly_seats</code>, <code>local_map</code>, <code>local_map_caption</code> || Optional municipal contests and municipal election map.
+|-
+| <code>commissioner_contests</code>, <code>comarca_assembly_seats</code> || Number of directly elected comarca commissioners and total comarca assembly seats contested. Separate local ballots need not use the national Assembly's electoral system.
+|-
+| <code>comarca_commissioner_map</code>, <code>comarca_commissioner_map_caption</code> || Map of elected commissioner parties and optional caption/legend outside the SVG.
+|-
+| <code>comarca_assembly_map</code>, <code>comarca_assembly_map_caption</code> || Map of comarca assembly voting and optional caption/legend. Label whether it shows first-preference leaders or seat pluralities; these can differ.
+|-
+| <code>referenda</code>, <code>note</code> || Optional referendum summary and explanatory note.
+|}
+
+== Adding or updating entries ==
+
+Set only fields supported by the election article. For a newly created annual page, provide <code>year</code> and the sections for elections that actually occurred. Link the appropriate earlier and later election articles with the navigation parameters; there is no automatic assumption about their dates or types. Keep party colours, vote totals and seat figures in the article's sourced results tables or a separately reviewed map rather than assigning them to all Balboan elections by default.
+
+<includeonly>[[Category:Balboa election templates]]</includeonly>

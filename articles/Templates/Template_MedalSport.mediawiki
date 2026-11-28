@@ -1,0 +1,7 @@
+<noinclude>{|
+</noinclude>
+|-
+! colspan="3" style="text-align:center;vertical-align:middle;background-color:#eeeeee;color:inherit;" | {{{1}}}{{Main other | {{#ifeq: {{#property:P21}} | male | {{#ifeq: {{str left|{{{1}}}|5}} | Women | [[Category:Articles about men with MedalSport template for women's sport]]}}}}{{#ifeq: {{#property:P21}} | female | {{#ifeq: {{str left|{{{1}}}|3}} | Men | [[Category:Articles about women with MedalSport template for men's sport]]}}}}}}<noinclude>
+|}
+{{documentation}}
+</noinclude>

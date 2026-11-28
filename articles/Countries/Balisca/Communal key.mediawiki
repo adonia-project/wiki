@@ -1,39 +1,107 @@
-{{Infobox identity document|document_name=|image=ClaveComunalCard.png|image_size=220px|image_width=|image_alt=|image_caption=Physical-digital composite credential issued as part of the [[Carta Social]]|image2=|image2_size=|image_width2=|image2_alt=|image_caption2=|date_first_issued=2022|using_jurisdiction={{flag|Balisca}}|valid_jurisdictions=All Baliscan [[cantons of Balisca|cantons]] and [[communes of Balisca|communes]]|document_type={{W|Digital identity}} and civic credential|purpose={{W|Proof of personhood}}, {{W|digital governance}}, access to cooperative services|eligibility=[[Baliscan citizenship]] or permanent residency under the Carta Social|expiration=Renewable every 3 years or upon request|cost=Free (publicly funded under the social protection system)|name=Communal key <br> {{native name|bl|Clave communal}}}}
+{{Infobox identity document|document_name=|image=ClauComunalCard.png|image_size=220px|image_width=|image_alt=|image_caption=Physical-digital composite credential issued as part of the [[Carta Social]]|image2=|image2_size=|image_width2=|image2_alt=|image_caption2=|date_first_issued=2022|using_jurisdiction={{flag|Balisca}}|valid_jurisdictions=All Baliscan [[cantons of Balisca|cantons]] and [[communes of Balisca|communes]]|document_type=[[w:Digital identity|Digital identity]] and civic credential|purpose=[[w:Proof of personhood|Proof of personhood]], [[w:e-government|digital governance]], access to cooperative services|eligibility=[[Baliscan citizenship]] or permanent residency under the Carta Social|expiration=Renewable every 3 years or upon request|cost=Free (publicly funded under the social protection system)|name=Communal key <br> {{native name|bl|Clau communal}}}}
 
 {{Politics of Balisca}}
 
-The '''communal key''' ({{langx|bl|clave communal}}) is the decentralized, [[W:Federated identity|federated]] [[W:Digital identity|digital identity]] system used across the [[Balisca|Baliscan Confederation]] to authenticate residents for civic participation, public service access, and membership to cooperatives. Established in 2016 as a cornerstone of the advancement of Balisca [[W:e-democracy|e-democracy]] and digital governance, it is embedded within the [[Carta Social]], a comprehensive [[Social protection in Balisca|social protection]] and civic access credential issued to all eligible residents, and is used to enable participation in the [[Open Cabildo]].
+The '''communal key''' ({{langx|bl|clau communal}}) is the decentralized, [[w:Federated identity|federated]] [[w:Digital identity|digital identity]] system used across the [[Balisca|Baliscan Confederation]] to authenticate residents for civic participation, public service access, and membership to cooperatives. First piloted in 2016 and officially launched in 2022 alongside the [[Open Cabildo]], it is a cornerstone of Baliscan [[w:e-democracy|e-democracy]] and digital governance. It is embedded within the [[Carta Social]], a comprehensive [[Social protection in Balisca|social protection]] and civic access credential issued to all eligible residents, and is used to enable participation in the [[Open Cabildo]].
 
-The system is designed according to principles of [[W:data sovereignty|data sovereignty]], [[W:federated identity|federated identity]], [[W:data minimization|minimal data use]], and [[W:privacy by design|privacy by design]], ensuring that residents can interact with administrative institutions and communal systems without compromising [[W:Personal privacy|personal privacy]] or subjecting themselves to [[W:State surveillance|centralized surveillance]] in accordance with [[Basic Law: Protection of Privacy|Article XIII]]. The communal key serves as both a civic passport and a personal encryption token, anchoring each user’s identity in local communal databases while enabling confederal, cantonal, and cross-communal interoperability .
+The system is designed according to principles of [[w:Data sovereignty|data sovereignty]], [[w:Federated identity|federated identity]], [[w:Data minimization|minimal data use]], and [[w:Privacy by design|privacy by design]], ensuring that residents can interact with administrative institutions and communal systems without compromising [[w:Privacy|personal privacy]] or subjecting themselves to [[w:Mass surveillance|centralized surveillance]] in accordance with [[Basic Law: Protection of Privacy|Article XIII]]. The communal key serves as both a civic passport and a personal encryption token, anchoring each user's identity in local communal databases while enabling confederal, cantonal, and cross-communal interoperability.
 
-Unlike traditional [[W:national identification number|national ID systems]] that rely on maintaining a centralized database, the communal key's architecture relies on distributed communal servers that independently verify identity and authorize services. Data is only accessed under explicit, context-based consent—such as for participating in digital voting, signing a public petition, or accessing health subsidies.
+Unlike traditional [[w:National identification number|national ID systems]] that rely on maintaining a centralized database, the communal key's architecture relies on distributed communal servers that independently verify identity and authorize services. Data is only accessed under explicit, context-based consent—such as for participating in digital voting, signing a public petition, or accessing health subsidies.
 
-== Structure and Function ==
-The communal key operates as a verifiable but decentralized [[W:Digital identity|digital identity]], anchored in several federated data sources: 
+== Architecture ==
 
-# '''Communal Registry''': Verifies an individual’s [[W:residency|residency]], voting district, and affiliation with local institutions, such as neighborhood assemblies or [[W:municipal council|municipal councils]].
-# '''[[W:Biometric|Biometric]] or Cryptographic Verification''': Each identity is secured through user-controlled cryptographic methods, including passphrase authentication, local biometric hashing, or public/private [[W:cryptographic key|keypairs]]. These credentials are generated and stored locally on the user's device or within secure cooperative hardware networks.
-# '''Syndical Affiliations''': The system integrates with a user's [[W:Syndicalism|syndical network]] memberships—including labor cooperatives, mutual aid groups, educational associations, and healthcare syndicates. This federation allows seamless access to cooperative services across domains without replicating data.
+The communal key operates across the confederation's existing administrative hierarchy — [[communes of Balisca|communes]] (57,681), [[cantons of Balisca|cantons]] (3,904), [[Regions of Balisca|regions]] (52), and the confederal level — with each tier providing a distinct coordination function without concentrating authority at any single point. Identity data is owned and maintained at the communal level; higher tiers provide routing, deduplication, backup, and protocol governance, but cannot issue, revoke, or inspect individual keys.
+
+=== Communal tier ===
+
+Each of the confederation's 57,681 communes maintains a '''communal registry''' — a local server that stores the identity records, residency status, voting district, and syndical affiliations of its residents. The communal registry is the sole authority that can issue or revoke a communal key for its residents. No higher tier can override a communal registry's issuance or revocation decisions.
+
+Each identity is secured through user-controlled cryptographic methods, including passphrase authentication, local biometric hashing, or public/private [[w:Public-key cryptography|keypairs]]. These credentials are generated and stored locally on the user's device or within secure cooperative hardware networks, ensuring that raw biometric data and private keys never leave the user's control.
+
+The communal registry also integrates with a user's [[w:Syndicalism|syndical network]] memberships — including labor cooperatives, mutual aid groups, educational associations, and healthcare syndicates — allowing seamless access to cooperative services across domains without replicating data.
+
+=== Cantonal aggregation tier ===
+
+Direct federation across 57,681 communal nodes would present an intractable communication problem, with each node potentially needing to verify assertions from every other. To resolve this, each of the 3,904 cantons operates a '''cantonal aggregation node''' that serves as a routing and caching layer for its constituent communes.
+
+The cantonal node does not hold identity data. It routes verification requests between communes within the canton, caches signed identity assertions for a limited time, and facilitates cross-communal verification within the canton. When a resident of one commune needs to be verified by another commune in the same canton, the cantonal node relays the request and returns the signed assertion — the verifying commune never needs to contact the issuing commune directly.
+
+For cross-cantonal verification, cantonal nodes federate with each other through inter-cantonal protocols, relaying requests across cantonal boundaries. This hierarchical routing reduces the communication complexity from pairwise relationships among 57,681 nodes to coordination among 3,904 cantonal nodes, with communal nodes only communicating within their canton.
+
+=== Threshold verification ===
+
+To provide [[w:Byzantine fault tolerance|Byzantine fault tolerance]] against compromised or malfunctioning communal nodes, the communal key employs '''threshold signatures'''. A communal key is considered valid across the confederation if it is signed by ''k''-of-''n'' communal nodes within the holder's canton, rather than by their home commune alone. The threshold ''k'' is set by each cantonal council and may vary between cantons based on local conditions.
+
+This ensures that a single compromised communal node — for example, a small commune of 132 residents with limited technical capacity — cannot issue fraudulent keys that would be recognized across the confederation. As long as the number of compromised nodes within a canton remains below the threshold, the system maintains its integrity. The threshold mechanism also provides resilience against node failures: if a communal node goes offline, other nodes in the canton can still validate its residents' credentials through the threshold signature.
+
+=== Sybil resistance ===
+
+A key challenge in a federated system with no central authority is preventing a single individual from obtaining multiple communal keys by registering in different communes. The communal key addresses this through '''cantonal-level deduplication'''.
+
+Each cantonal aggregation node maintains a registry of cryptographic hashes — not personal data — corresponding to all keys issued by its constituent communes. When a commune issues a new key, it submits a hash to the cantonal node, which checks for duplicates within the canton. If a duplicate is detected, the issuance is flagged for human review by [[Cosmo]] engineers.
+
+For cross-cantonal duplicates, a lightweight '''confederal bloom filter''' — a probabilistic data structure that can test for membership without storing the underlying data — is maintained at the confederal level. The bloom filter does not store personal information; it stores only cryptographic hashes and can only indicate whether a hash ''might'' have been seen before. Potential duplicates flagged by the bloom filter are referred to Cosmo engineers for manual investigation through an appeal process.
+
+=== Offline resilience ===
+
+To ensure that residents of communes experiencing infrastructure failures, natural disasters, or connectivity issues can continue to access services and participate in civic life, the communal key employs '''cached credentials with time-limited validity'''.
+
+When a communal key is issued or renewed, the user's device receives a cryptographically signed credential valid for a defined period — typically 90 days. This cached credential allows the user to authenticate to [[Cosmo]] services, vote in [[Open Cabildo]] assemblies, and access cooperative benefits even when their communal registry is unreachable. The credential is automatically renewed when the communal node comes back online.
+
+For extended outages, each of the 52 regions maintains a '''regional backup registry''' — a mirror of its cantonal aggregation nodes that can serve as a fallback routing layer. The regional backup can relay verification requests and accept credential renewals, but it cannot issue new keys or revoke existing ones. Authority over issuance and revocation remains exclusively at the communal level.
+
+=== Revocation propagation ===
+
+When a key is revoked — whether at the user's request, through a democratic communal process, or due to a security concern — the revocation is propagated through the cantonal aggregation node to all communes within the canton in near real time. Cross-cantonal propagation occurs through inter-cantonal federation with a target latency of under 24 hours.
+
+During the propagation window, a revoked key may still be accepted by communes that have not yet received the revocation notice. To mitigate this, high-priority revocations — such as those involving confirmed fraud or security breaches — are pushed through a fast-track inter-cantonal channel with a target latency of under one hour. The fast-track channel is monitored by Cosmo engineers, who can manually escalate propagation for urgent cases.
+
+== Protocol governance ==
+
+The communal key protocol — including cryptographic standards, threshold parameters, routing algorithms, and data formats — is governed through the same consensus-based processes that govern the broader Baliscan digital infrastructure.
+
+Proposed changes to the protocol are submitted through the [[Open Cabildo]], where they are debated in communal assemblies, reviewed by cantonal councils, and ratified at the confederal level. This process is deliberately slow, ensuring that protocol changes receive thorough democratic scrutiny before implementation.
+
+For urgent security patches — such as a discovered vulnerability in the cryptographic scheme — a '''fast-track process''' allows cantonal councils to approve emergency updates with confederal ratification within 72 hours. The fast-track process requires a supermajority of cantonal councils to concur, and any update adopted through this process is subject to retrospective review at the next Confederal Congress session.
+
+The [[Cosmo]] cooperative, which maintains the communal key software, is responsible for implementing and deploying approved protocol changes across the federation. Deployment is staged: changes are first rolled out to volunteer communes for testing, then to cantons that have ratified the change, and finally to the entire confederation once a ratification threshold is met.
 
 == Integration and Use ==
+
 The communal key is '''required''' for:
 
 # Secure login to the national [[Open Cabildo]] platform
 # Participation in [[Confederal Congress]] elections and communal referenda
-# Access to [[Cosmo Network]] services including housing co-ops, labor exchanges, and education collectives
+# Access to [[Cosmo]] services including housing co-ops, labor exchanges, and education collectives
 # Verification for universal social benefits distributed through the [[Carta Social]]
 
 Designed to be interoperable across all cantons and communes, it remains under the control of each user and their local registry, and can be temporarily suspended or revoked by the individual through democratic mechanisms.
 
+== History ==
+
+=== Development and pilot (2016–2022) ===
+
+The communal key was first conceptualized in the early 2010s by a coalition of digital rights activists, cooperative network engineers, and syndicalist organizers across the confederation. The initial pilot, launched in 2016, tested decentralized identity verification in a small number of communes across [[Castejón]] and [[Hesperia]]. The pilot demonstrated the feasibility of communal-level identity issuance with federated cross-communal verification, but also revealed the scaling challenges of direct peer-to-peer federation across a large number of nodes — challenges that informed the development of the cantonal aggregation tier and threshold signature scheme.
+
+The pilot gained significant traction during the [[2021 Baliscan civil unrest]], when digital forums were needed for rapid consensus building and the limitations of existing identity verification methods became apparent. The success of the pilot during this period built support for confederal-level integration.
+
+=== Official launch (2022–present) ===
+
+Following the official endorsement of the [[Open Cabildo]] by the [[Confederal Congress]] in 2022, the communal key was formally launched as the confederal digital identity standard. The launch coincided with the rollout of the [[Carta Social]], which embeds the communal key as its identity verification component. The cantonal aggregation tier was deployed concurrently, providing the routing infrastructure necessary for confederation-wide operation.
+
+Under the [[Bilal II Council]], the communal key's adoption was expanded to include integration with [[Cosmo]] cooperative services, providing authenticated access to housing cooperatives, labor exchanges, and education collectives through the federated identity infrastructure.
+
 == See also ==
 
 * [[Carta Social]]
-
 * [[Open Cabildo]]
-
-* [[W:Federated identity|Federated identity]]
-
+* [[Cosmo]]
+* [[w:Federated identity|Federated identity]]
 * [[Digital privacy in Balisca]]
+
+== References ==
+{{Reflist}}
+
 {{Balisca articles}}
 [[Category:Balisca]]
 [[Category:Open Cabildo]]

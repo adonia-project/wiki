@@ -1,0 +1,166 @@
+{{Short description|Frontier multimodal artificial intelligence model developed by Kizan Systems}}
+{{Use dmy dates}}
+{{Infobox software
+| name                 = Satori 5 Hydrogen<br>{{small|悟り5 水素}}
+| developer            = [[Kizan Systems]] ([[Satori Technologies]] & [[Heiji AI Research Park|Heiji AI Laboratories]])
+| released             = {{Start date and age|2026|11|10}}
+| replaces             = [[Satori AI|Satori 4.5]]<br>Satori 5.0 Preview
+| service_name         = Kizan Cloud / Satori Developer Platform
+| engine               = Sparse Hybrid Attention–Recurrent (SHAR-5)
+| operating_system     = [[Okami OS]], [[Kiryū]] compute hypervisor, cryptographically partitioned enclave kernels
+| platform             = [[Kizan T-9]] and ''Tensei'' tensor processing units, [[Kiryū|Kiryū-X]] clusters
+| programming_language = Proprietary tensor kernels, memory-safe systems runtimes
+| standard             = [[Critical Infrastructure Resilience Act (Okaiken)|CIRA Open Interface Standard]] (v1.2), [[Digital Sovereignty Act (Okaiken)|DSA Hardware Isolation Profile]]
+| language             = Sanese, [[Zong|Zongese]], [[Volisanian language|Volisanian]], [[Mercian language|Mercian]], [[Dagiti language|Dagiti]], and 38 additional languages
+| genre                = Frontier [[artificial intelligence]] model, [[multimodal]] reasoning system, agentic execution platform
+| license              = Proprietary (Commercial)<br>Escrowed Interface Edition (Regulated Infrastructure)
+| website              = {{URL|satori.kizansystems.ok/hydrogen}}
+| AsOf                 = November 2026
+}}
+
+'''Satori 5 Hydrogen''' ({{nihongo|悟り5 水素|Satori Go Suiso}}, commonly referred to as '''Satori Hydrogen''' or '''Satori-5H''') is a proprietary [[frontier AI model|frontier]] [[multimodal]] [[artificial intelligence]] model developed by [[Kizan Systems]] as the inaugural commercial workhorse release of the fifth-generation '''Satori 5 Element Series''' ({{nihongo|元素シリーズ|Genso Shirīzu}}). Released on 10 November 2026, Satori 5 Hydrogen succeeds [[Satori AI|Satori 4.5]] and replaces the cancelled monolithic '''Satori 5.0''' architecture that was suspended following the [[Satori AI Blackout Crisis]] of May 2026.<ref name="ofc-launch">{{cite news |title=Kizan Systems Launches Satori 5 Hydrogen in Strategic Pivot to Commercial AI |work=[[Okami Financial Chronicle]] |date=10 November 2026}}</ref>
+
+Engineered specifically for rapid inference, repository-scale software engineering, and multi-step agentic tool execution, Satori 5 Hydrogen introduces a unified one-million-token multimodal context window, four user-selectable inference-time reasoning depths, and strict cryptographic enclave isolation. Within the Satori 5 family, Hydrogen serves as the high-velocity execution tier alongside the heavy research model '''Satori 5 Carbon''' ({{nihongo|炭素|Tanso}}) and the balanced enterprise tier '''Satori 5 Argon''' ({{nihongo|アルゴン|Arugon}}), with workloads dynamically routed across tiers by Kizan's automated '''Kakehashi''' ({{nihongo|架け橋|Kakehashi|lit. "Bridge"}}) orchestrator.<ref name="kizan-tech">{{cite web |url=https://satori.kizansystems.ok/hydrogen/technical-report |title=Satori 5 Element Series: Hydrogen Architecture and Isolation Report |publisher=Kizan Systems Corporation |date=November 2026}}</ref>
+
+Because the [[Digital Sovereignty Act (Okaiken)|Digital Sovereignty Act of 2026]] (DSA) caps any single AI system at 40% operational control within [[Okaiken]]'s essential service grids while leaving consumer, research, and commercial software outside the [[Digital Agency (Okaiken)|Digital Agency]]'s statutory control cap, Satori 5 Hydrogen represents Kizan Systems' decisive pivot away from domestic public-infrastructure monopoly toward competitive commercial developer platforms and international enterprise markets.<ref name="dsa-scope">{{cite report |author=Digital Agency Resilience Bureau |title=Implementation Guidance on Essential Grid Control Caps and Exempt Commercial AI |location=Okami |date=July 2026}}</ref> Upon release, independent evaluations by the [[Toyozawa Institute of Technology]] and the Adonian Foundation Model Evaluation Consortium (AFMEC) recorded that Satori 5 Hydrogen surpassed legacy Satori generations by a wide margin, closing Okaiken's longstanding capability gap with leading [[Illypnia|Illypnian]] and [[Zong]] frontier systems.<ref name="tit-bench">{{cite journal |title=Evaluation of Post-Blackout Sanese Frontier Models on Agentic and Reasoning Suites |journal=Toyozawa Journal of Computing Systems |date=November 2026}}</ref>
+
+== Background ==
+
+=== Pre-blackout Satori 5.0 program ===
+Prior to 2026, [[Satori AI]] was widely criticized by international analysts and Sanese academics for prioritizing domestic infrastructure lock-in over frontier research capability. A 2024 benchmark study by the [[Toyozawa Institute of Technology]] found that Satori 4.0 performed roughly on par with 2021-era [[Illypnia|Illypnian]] systems and struggled on complex reasoning and non-Sanese languages—prompting the ''[[Okami Financial Chronicle]]'' to characterize Okaiken's digital backbone as "a national dependency on second-tier technology."<ref name="ofc-2023">{{cite news |title=A National Dependency on Second-Tier Technology |work=[[Okami Financial Chronicle]] |date=14 November 2023}}</ref>
+
+To close this gap, Kizan Systems CTO Matsumura Yuki initiated a major architectural overhaul across the '''Kizan Triangle'''—combining tensor chip fabrication in [[Toyozawa]], compute clusters in the [[Toyozawa Data Corridor]], and algorithmic research at the [[Heiji AI Research Park]] in [[Mito Prefecture]] and the Yagikoshu Data Corridor Research Center at [[Okami Imperial University]]. On 8 February 2026, Kizan unveiled '''Satori 5.0 Preview''', a monolithic flagship model originally scheduled for nationwide infrastructure deployment in late 2026.<ref name="satori-preview">{{cite web |url=https://satori.kizansystems.ok/news/2026-02-08 |title=Kizan Systems Announces Satori 5.0 Preview |publisher=Kizan Systems |date=8 February 2026}}</ref>
+
+=== Blackout crisis and architectural reset ===
+On 1 May 2026, routine database maintenance—deferred in part to protect Satori 5.0 release schedules—triggered a catastrophic cascade failure across Kizan's primary data centers in [[Yonezawa Prefecture|Yonezawa]], [[Aizawa Prefecture|Aizawa]], and [[Seto Prefecture|Seto]], paralyzing Okaiken's rail, aviation, healthcare, and defense logistics for 72 hours and resulting in 23 indirect fatalities.<ref name="blackout-report">{{cite report |author=Special Commission on Digital Infrastructure Accountability |title=Phase 1 Technical Findings on the May 2026 Satori Collapse |location=Okami |date=June 2026}}</ref>
+
+The ensuing political and legal reckoning reshaped Kizan's model roadmap:
+* '''Judicial and regulatory restructuring''': Following the 5 July 2026 [[Okami District Court]] ruling under the Institutional Accountability Act—which imposed a 円2.8 billion fine and three years of biannual audits by the Okami Digital Audit Group, Toyozawa Systems Verification, and PRTA—Kizan was compelled to dismantle shared administrative interfaces across its software stack.<ref name="kizan-court">{{cite news |title=Okami District Court Fines Kizan Systems 円2.8 Billion Under Accountability Ruling |work=[[Okami Financial Chronicle]] |date=5 July 2026}}</ref>
+* '''40% control cap and divestment''': Under the [[Digital Sovereignty Act (Okaiken)|Digital Sovereignty Act]] (effective 8 July 2026), Kizan was required to divest operational control across 38% of its transportation grid contracts, 12% of healthcare contracts, and 21% of defense contracts, permanently capping Satori's share of any critical service grid.<ref name="dsa-cap">{{cite web |url=https://www.digital.go.ok/legislation/dsa-2026 |title=Digital Sovereignty Act of 2026 (Statute Text) |publisher=Diet of Okaiken / Digital Agency |date=8 July 2026}}</ref>
+* '''Open standards and source code escrow''': Enacted on 10 August 2026, the [[Critical Infrastructure Resilience Act (Okaiken)|Critical Infrastructure Resilience Act]] (CIRA) prohibited proprietary interface lock-in in critical government functions and mandated source code and interface escrow at the Ministry of Economy, Trade and Industry's Source Code Escrow Center.<ref name="cira-act">{{cite web |url=https://www.meti.go.ok/escrow/cira-2026 |title=Critical Infrastructure Resilience Act of 2026 (CIRA) |publisher=Ministry of Economy, Trade and Industry (Okaiken) |date=10 August 2026}}</ref>
+
+Recognizing that monolithic deployment of Satori 5.0 across public infrastructure was now legally barred and commercially untenable, Matsumura Yuki's research division scrapped the unified 5.0 design in July 2026. In its place, Kizan bifurcated its fifth-generation platform into a modular, sandboxed '''Element Series''' built around strict privilege isolation—releasing '''Satori 5 Hydrogen''' first to target unregulated commercial coding, developer APIs, scientific computation, and overseas enterprise clients.<ref name="str-reset">{{cite news |title=Inside Kizan's Summer Reset: How the Element Series Salvaged Satori 5 |work=Sanese Tech Review |date=November 2026}}</ref>
+
+== Architecture and capabilities ==
+
+=== Sparse Hybrid Attention–Recurrent design ===
+Satori 5 Hydrogen replaces Satori 4.x's dense hybrid architecture with '''SHAR-5''' (Sparse Hybrid Attention–Recurrent, 5th generation), a sparse mixture-of-experts topology that pairs selective linear-recurrent state layers—preserving Satori's historical strength in high-frequency time-series telemetry—with grouped-query transformer attention blocks.<ref name="kizan-tech" /> Only a fraction of total network parameters are activated per token during inference, enabling Satori 5 Hydrogen to execute complex reasoning and code-generation chains approximately 2.5 times faster than the Satori 4.5 baseline while operating at substantially lower per-token power draw.<ref name="str-reset" />
+
+=== Unified multimodal context window ===
+Unlike earlier Satori versions that relied on bolted-on modality adapters for [[Satori AI#Satori Sky-Sync|Sky-Sync]] radar telemetry or [[Satori AI#Satori Health|Satori Health]] imaging, Satori 5 Hydrogen is natively multimodal from pre-training. It processes text, software repositories, high-resolution engineering schematics, audio streams, video feeds, and multi-hundred-page technical documents within a single unified '''1,048,576-token (1 million-token) context window'''.<ref name="kizan-tech" />
+
+Through Kizan's iterative continuation decoder, the model also supports sustained long-horizon outputs of up to one million tokens in a single managed session, allowing enterprise engineering teams to synthesize whole-repository migrations, automated test suites, and comprehensive regulatory compliance audits without context fragmentation.<ref name="kizan-tech" />
+
+=== Configurable reasoning depths ===
+A defining feature of Satori 5 Hydrogen is user- and API-controllable inference-time compute allocation. Rather than applying a fixed reasoning budget to every prompt, developers can specify one of four discrete thinking tiers:<ref name="kizan-docs">{{cite web |url=https://satori.kizansystems.ok/docs/reasoning-tiers |title=Kizan Cloud Developer Documentation: Reasoning Depth Tiers |publisher=Kizan Systems Corporation |date=November 2026}}</ref>
+
+{| class="wikitable"
+|+ Satori 5 Hydrogen Reasoning Tiers
+|-
+! Tier !! Sanese Designation !! Intended Workload Profile !! Latency / Compute Profile
+|-
+| '''Low''' || {{nihongo|低|Tei}} || Instant code completion, log triage, rapid classification, conversational assistance || Ultra-low latency; minimal internal verification tokens
+|-
+| '''Medium''' || {{nihongo|中|Chū}} || Standard enterprise automation, multilingual translation, routine tool invocation || Balanced speed and structured accuracy
+|-
+| '''High''' (default) || {{nihongo|高|Kō}} || Multi-file software engineering, debugging, web and interface synthesis, complex tool chains || Deep multi-step planning; default developer configuration
+|-
+| '''Ultra-High''' (''xhigh'') || {{nihongo|超高|Chōkō}} || Formal code verification, intricate root-cause analysis, mathematical proving, hard research bottlenecks || Maximum test-time search and self-critique budget
+|}
+
+Kizan engineering guidance recommends '''High''' as the standard baseline for production software development, reserving '''Ultra-High''' (''xhigh'') for intractable multi-step debugging and formal verification tasks where maximum accuracy outweighs turnaround speed.<ref name="kizan-docs" />
+
+=== Agentic execution and ''Kakehashi'' orchestration ===
+Satori 5 Hydrogen is purpose-built for long-horizon '''agentic workflows'''—operating interactively inside terminal shells, version-control environments, automated test runners, and browser-based inspection harnesses. Compared to Satori 4.5, Kizan reports sharply tighter instruction adherence and lower tool-argument hallucination rates during multi-turn execution.<ref name="kizan-tech" />
+
+Within Kizan's enterprise developer suite, Hydrogen operates alongside the '''Kakehashi''' ({{nihongo|架け橋|Kakehashi}}) multi-model orchestrator. Kakehashi automatically profiles incoming tasks and routes high-frequency coding, search, file inspection, and verification loops to Satori 5 Hydrogen while escalating cross-domain strategic synthesis and heavy theoretical modeling to '''Satori 5 Carbon''' when a higher-capacity frontier tier is warranted.<ref name="str-reset" />
+
+=== Cryptographic Sandbox Isolation ===
+In direct response to the root-cause findings of the [[Special Commission on Digital Infrastructure Accountability|Kizan Commission]]—which identified shared administrative interfaces, root-level permissions, and circular logging dependencies as the proximate cause of the May 2026 blackout—all agentic tool execution in Satori 5 Hydrogen runs under '''Cryptographic Sandbox Isolation''' (CSI):<ref name="kizan-tech" /><ref name="tsv-audit">{{cite report |author=Toyozawa Systems Verification |title=Post-Settlement Isolation Verification Report: Kizan Element Runtime |date=October 2026}}</ref>
+* '''Air-gapped administrative planes''': Production inference enclaves, staging sandboxes, and archival state backups operate on physically and cryptographically separated control fabrics with zero shared administrative consoles.
+* '''Scoped capability tokens''': Autonomous procedures cannot hold standing root privileges; every file write, command execution, or external call requires a time-bounded, least-privilege token explicitly granted by the host harness or human operator.
+* '''Immutable external audit logs''': All tool invocations and state transitions stream to append-only verification logs stored outside the model's execution boundary, eliminating the circular-dependency trap that blocked the May 1 emergency halt.<ref name="tsv-audit" />
+
+For deployments adjacent to regulated sectors covered by the Digital Sovereignty Act, an '''Escrowed Interface Edition''' locks tool execution behind mandatory human-in-the-loop confirmation gates, ensuring compliance with the 40% autonomous control ceiling and physical analogue override mandates.<ref name="dsa-scope" />
+
+== Infrastructure and deployment ==
+
+=== Silicon and packaging ===
+Satori 5 Hydrogen was trained and is served primarily on [[Kizan T-9]] and flagship '''''Tensei''''' tensor processing accelerators fabricated at the [[Kizan Systems Toyozawa Fabrication Plant]] in [[Kadoma]], [[Toyozawa]], complemented by cryptographically partitioned '''Kiryū-X''' orchestration processors.<ref name="econ-okaiken">{{cite report |title=National Industrial Sovereignty Strategy: Post-Crisis Compute Infrastructure Review |publisher=Ministry of Economy, Trade and Industry (Okaiken) |date=September 2026}}</ref> Because [[Breisland]] export restrictions on extreme ultraviolet (EUV) lithography systems from VoxelTech continued to constrain sub-five-nanometer domestic scaling, Kizan engineered its Hydrogen training clusters using multi-die 2.5D/3D interposer chiplets and direct wafer-to-wafer hybrid bonding—techniques co-developed with the [[Okaiken Urban Mining Corporation]] (OUMC) and domestic materials laboratories.<ref name="kizan-tech" />
+
+=== Data centers and abyssal compute ===
+Domestic inference and training for Satori 5 Hydrogen rely on three interconnected infrastructure pillars:
+* '''[[Yagikoshu Data Corridor]]''': Geothermal-powered volcanic highland complexes in Yonezawa, Aizawa, and Seto, retrofitted between June and October 2026 with physically isolated control networks.
+* '''[[Toyozawa Data Corridor]]''': A 15-kilometre high-density server strip extending from [[Jurakutei]] artificial island to [[Neyagawa]] ward, supplying 2.4 gigawatts of IT load capacity adjacent to the Toyozawa foundries.
+* '''[[Shendan Trench]] abyssal pods''': Sealed, nitrogen-filled titanium compute vaults submerged at depths of 4,000 metres off [[Ishijima]] and [[Yagikoshu]], leveraging 1–2 °C abyssal conductive cooling to achieve a power usage effectiveness (PUE) of 1.04 while insulating core enterprise clusters from terrestrial grid disruptions and typhoons.<ref name="econ-okaiken" />
+
+Internationally, Kizan serves low-latency Hydrogen inference to southern [[Abyala]] via tensor accelerator clusters hosted at [[Noves Tecnologies d'Empreses]] (NTE) facilities in [[Balboa]]—including the nuclear-powered '''Sant Feliu Data Center''' in [[Jala Province]] and the '''Portblanc Data Center''' in [[Tramuntana Province]]—marketed commercially through [[Kizan Systems Abyala]].<ref name="nte-balboa">{{cite news |title=Kizan Deploys Fifth-Generation Inference Nodes Across Balboan Hosting Corridors |work=Diari Financer de Sant Cristòfor |date=11 November 2026}}</ref>
+
+=== Commercial availability and pricing ===
+Available immediately through '''Kizan Cloud''' (<code>cloud.kizansystems.ok</code>) and regional Abyalan endpoints, Satori 5 Hydrogen introduced flat context-window commercial pricing to counter aggressive low-cost competitors. Input processing is billed uniformly across the entire one-million-token context window at '''円225''' (approximately '''1.50 Sents''' internationally) per million input tokens, and outputs at '''円1,125''' ('''7.50 Sents''') per million output tokens, with discounted batch rates available for ''Tei'' and ''Chū'' reasoning tiers.<ref name="ofc-launch" /> Analysts noted that eliminating long-context tier surcharges directly targeted enterprise software teams weighing migration to [[Sistemes OrSolar]]'s low-cost '''[[XatXat]]''' platform.<ref name="nte-balboa" />
+
+== Benchmarks and performance ==
+
+Independent testing published in November 2026 by the [[Toyozawa Institute of Technology]] and the Adonian Foundation Model Evaluation Consortium (AFMEC) documented a generational leap over Satori 4.0 and 4.5, particularly in autonomous coding, command-line system repair, and cross-lingual comprehension:<ref name="tit-bench" />
+
+{| class="wikitable"
+|+ Comparative Benchmark Performance (November 2026)
+|-
+! Model !! AFMEC Intelligence Index !! TTAES 4.1 (Agentic Terminal) !! Non-Sanese Multilingual Parity !! Context Window
+|-
+| '''Satori 4.0''' (2023) || 24 || 14% || Low (Sanese-centric) || 32,768 tokens
+|-
+| '''Satori 4.5''' (2025) || 33 || 23% || Moderate || 128,000 tokens
+|-
+| '''Satori 5 Argon''' (Enterprise Preview) || 50 || 49% || High || 512,000 tokens
+|-
+| '''Satori 5 Hydrogen''' (''Kō'' / High, default) || '''51''' || '''57%''' || '''High (43 languages)''' || '''1,048,576 tokens'''
+|-
+| '''Satori 5 Hydrogen''' (''Chōkō'' / Ultra-High) || '''54''' || — || '''High (43 languages)''' || '''1,048,576 tokens'''
+|}
+
+Notably, Satori 5 Hydrogen at its default ''High'' setting outscored its sibling tier Satori 5 Argon (51 vs. 50 on the AFMEC Index) while running at roughly 2.5 times the throughput of prior-generation models.<ref name="tit-bench" /> Its 57% pass rate on the Toyozawa Terminal and Agentic Execution Suite (TTAES 4.1)—measuring autonomous bug reproduction, repository patching, and command-line diagnostics—placed an Okaiken-developed model within the top tier of [[Illypnia|Illypnian]] and [[Zong]] frontier models for the first time in Satori's 16-year history.<ref name="tit-bench" />
+
+== Reception and controversies ==
+
+=== Industry and political response ===
+Sanese software firms and technology commentators welcomed Hydrogen's agentic speed and multilingual fluency as a long-overdue modernization of domestic computing, with the ''[[Okami Financial Chronicle]]'' describing the launch as "Kizan's clearest admission that survival requires competing on engineering merit rather than captive ministry contracts."<ref name="ofc-launch" />
+
+However, political reaction from the governing [[Ikazaki Cabinet]] remained cautious. Minister for Digital Sovereignty [[Shizuka Ono]] welcomed Kizan's adherence to sandbox isolation on commercial clouds while reiterating that "brilliant software benchmarks do not alter statutory math"—confirming that Kizan remains strictly bound to its July 2027 divestment schedule under the 40% essential-grid cap regardless of Hydrogen's capabilities.<ref name="dsa-scope" />
+
+=== CIRA escrow friction and open-source rivalry ===
+The release underscored unresolved tension between Kizan Systems' proprietary intellectual property model and the [[Critical Infrastructure Resilience Act (Okaiken)|Critical Infrastructure Resilience Act]] (CIRA), which enters full force on 1 January 2027. Under Section 9 of CIRA, software deployed inside designated critical infrastructure must maintain updated source code and interface definitions inside the government's Source Code Escrow Center.<ref name="cira-act" /> To shield Hydrogen's core neural weights and training pipelines from escrow exposure, Kizan restricted the frontier commercial release to non-critical sectors while offering a separate, open-interface '''Escrowed Infrastructure Edition''' for residual public contracts—a split that [[Koishi System]] founder Toshiaki Komeiji criticized in [[Nakamizu]] as "preserving black-box opacity wherever the statute permits."<ref name="str-reset" />
+
+=== Distillation defenses and Abyalan competition ===
+Satori 5 Hydrogen debuted ten weeks after [[Sistemes OrSolar]] launched [[XatXat]] 1.0 in [[Balboa]] on 31 August 2026—a release shadowed by industry allegations that OrSolar founders [[Abe Zayna]] and [[Ryuko Vidal]], both former Satori researchers, had used knowledge distillation from Satori outputs.<ref name="orsolar-distill">{{cite news |title=Kizan Builds Anti-Distillation Telemetry Into Satori Hydrogen Amid XatXat Rivalry |work=Diari Financer de Sant Cristòfor |date=11 November 2026}}</ref> Although Kizan did not initiate litigation against OrSolar, Satori 5 Hydrogen incorporates cryptographic output watermarking, query-pattern anomaly throttling, and reasoning-trace redaction on public API tiers to prevent unauthorized model extraction.<ref name="kizan-docs" />
+
+=== Dual-use scrutiny during the Wolffrean War ===
+The model's November 2026 launch coincided with Kizan Systems' industrial mobilization for the [[Wolffrean War]], during which the company accelerated deliveries of radiation-hardened '''Kiryū-D''' revision four silicon and counter-battery radar modules for the [[Sanese Imperial Forces]] Escort Flotilla operating in the [[Pfein Sea]].<ref name="wolffrea-mob">{{cite news |title=Diet Questioning Targets Dual-Use Boundaries of Kizan's New AI Suite |work=[[Okami Shimbun]] |date=12 November 2026}}</ref> Opposition and coalition backbenchers from the [[Sanese Communist Party]] and [[Social Democratic Party (Okaiken)|Social Democratic Party]] questioned whether Hydrogen's agentic coding and multimodal telemetry pipelines were crossing into [[Satori AI#Satori Defense|Satori Defense]] mission planning. Kizan CEO [[Kizan Toshiaki]] maintained in a public filing that defense deployments remain restricted to air-gapped Kiryū-D units fitted with physical analogue mechanical bypass switches in accordance with the Digital Sovereignty Act.<ref name="wolffrea-mob" />
+
+=== Energy and data center protests ===
+Training Satori 5 Hydrogen and supporting ''Ultra-High'' inference workloads significantly intensified electricity demand across Kizan's domestic and overseas data center footprints. While Kizan highlighted the efficiency of its [[Shendan Trench]] abyssal pods and [[Yagikoshu]] geothermal facilities, environmental and labor groups—including the [[Socialist Front of Balboa]]—renewed criticism of Kizan's anchor-tenant compute leases with [[Noves Tecnologies d'Empreses]] following the August 2026 indigenous protests in Balboa's [[Tramuntana Province|Tramuntana]] highlands.<ref name="nte-balboa" />
+
+== See also ==
+* [[Satori AI]]
+* [[Kizan Systems]]
+* [[Kizan Systems Abyala]]
+* [[Satori AI Blackout Crisis]]
+* [[Digital Sovereignty Act (Okaiken)]]
+* [[Critical Infrastructure Resilience Act (Okaiken)]]
+* [[Koishi System]]
+* [[Sistemes OrSolar]]
+* [[Noves Tecnologies d'Empreses]]
+* [[Economy of Okaiken]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|satori.kizansystems.ok/hydrogen}}
+* [https://www.digital.go.ok/resilience Digital Agency Resilience Bureau Compliance Portal]
+
+[[Category:Artificial intelligence]]
+[[Category:2026 software]]
+[[Category:Kizan Systems]]
+[[Category:Okaiken]]
+[[Category:Okaiken topics]]

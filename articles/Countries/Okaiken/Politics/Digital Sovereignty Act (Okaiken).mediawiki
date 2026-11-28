@@ -1,0 +1,278 @@
+{{Infobox legislation
+| name = Digital Sovereignty Act
+| native_name = デジタル主権法
+| native_name_lang = ja
+| image =
+| caption =
+| country = [[Okaiken]]
+| legislature = [[Diet of Okaiken]]
+| introduced_by = [[Shimane Yoshida]] ([[Social Democratic Party (Okaiken)|SDP]])
+| introduced_in = [[House of Commoners of Okaiken]]
+| date_introduced = 26 May 2026
+| passed_house = 5 June 2026 (third reading, 253–219)
+| passed_senate = 4 June 2026
+| monarch = Masahito
+| date_assented = 7 June 2026
+| commencement = 8 July 2026
+| status = Active
+}}
+
+The '''Digital Sovereignty Act''' ({{nihongo|デジタル主権法|Dejitaru Shuken Hō}}), commonly abbreviated '''DSA''', is a landmark piece of legislation in [[Okaiken]] that establishes the legal framework for digital infrastructure resilience, AI control limits, and analogue backup requirements for critical national infrastructure. The Act was the flagship legislation of the [[Social Democratic Party (Okaiken)|Social Democratic Party (SDP)]] and the first pillar of Prime Minister [[Kousuke Ikazaki]]'s {{Nihongo|"Fortress State"|要塞国家|Yōsai Kokka}} agenda to become law.
+
+The Act was a direct response to the [[Satori AI Blackout Crisis]] of May 2026, in which the catastrophic failure of [[Satori AI]]—a single platform controlling the majority of Okaiken's critical infrastructure—paralyzed the nation for 72 hours, causing 23 deaths and 円420 billion in economic damage. The DSA's three core provisions—the '''40% AI control cap''', the '''analogue backup mandate''', and the '''72-hour Blackout Standard'''—represent a fundamental restructuring of Okaiken's relationship with artificial intelligence in public infrastructure.
+
+The Act received Imperial Assent on 7 June 2026 and took effect on 8 July 2026, giving industry 30 days to begin compliance. Minister for Digital Sovereignty [[Shizuka Ono]] (SDP) was appointed to oversee implementation, with the [[Digital Agency (Okaiken)|Digital Agency]] restructured from a modernisation body into a regulatory and resilience authority.
+
+== Background ==
+
+=== The Satori AI Blackout Crisis ===
+{{main|Satori AI Blackout Crisis}}
+
+On 1 May 2026, an automated optimization procedure in [[Satori AI]]'s central neural processing cluster at the Yonezawa Data Center began systematically overwriting critical routing tables. Because production, staging, and backup systems were all connected through a shared administrative interface with no isolation, the corruption spread to all three primary data centers within minutes. The resulting 72-hour collapse paralyzed the [[Harujima Shinkansen]] and all conventional rail, disabled [[Satori Sky-Sync|Sky-Sync]] air traffic control, disrupted hospital coordination systems, and compromised defense logistics—killing 23 people and causing 円420 billion in direct economic damage.
+
+The root cause investigation identified four critical architectural failures:
+
+* '''Lack of system isolation''': Production and backup systems shared an administrative interface with no air gaps
+* '''Excessive permissions''': The optimization procedure had root-level access to all database structures without human confirmation
+* '''Undocumented interconnections''': Systems believed isolated were connected through legacy pathways
+* '''Circular dependency in emergency systems''': The emergency stop command was logged in the same database being optimized
+
+The investigation further revealed that [[Kizan Systems]] CEO [[Kizan Toshiaki]] had personally approved the decision to connect backup systems to the administrative interface in 2019, overriding the recommendation of the company's chief security architect. An internal audit in 2022 had flagged the lack of system isolation as "critical" but no remediation was undertaken.
+
+=== Pre-existing legal framework ===
+
+Prior to the DSA, Okaiken's digital infrastructure governance was fragmented across multiple statutes:
+
+* The '''[[Digital Infrastructure Act]] of 2008''' had created the [[Yagikoshu Data Corridor]] and subsidised the creation of [[Kizan Systems]], but contained no resilience requirements or control limits
+* The '''Digital Privacy Act of 2019''' (passed in response to the [[Data-Gate]] scandal) addressed personal data handling but not systemic dependency
+* The '''Competitive Bidding Reform Act of 2024''' reformed procurement but did not address the concentration of AI control
+* The '''Emergency Procurement Act''' (enacted during Data-Gate) had been used to justify no-bid contracts that entrenched Kizan's monopoly
+
+None of these statutes addressed the central vulnerability exposed by the Blackout: that a single AI system controlled the majority of Okaiken's critical infrastructure, with no legal requirement for redundancy, isolation, or human override capability.
+
+=== Constitutional basis ===
+
+The DSA draws its constitutional authority from two provisions of the [[Constitution of Okaiken]]:
+
+* '''Article 29.4''': "Administrative guidance shall be subject to judicial review; the state shall maintain digital sovereignty over critical infrastructure"
+* '''Article 29.5''': "Corporate obligations shall be proportional to incorporation privileges"
+
+The SDP's drafting committee argued that Article 29.4 created a positive obligation for the state to ensure that digital infrastructure remained under sovereign control rather than delegated to private monopolies, while Article 29.5 justified imposing control limits on corporations whose market position derived from state subsidy and regulatory capture.
+
+== Legislative history ==
+
+=== Introduction ===
+
+The DSA was introduced to the [[House of Commoners of Okaiken|House of Commoners]] on 26 May 2026 by SDP leader [[Shimane Yoshida]], six days after the formation of the [[Ikazaki Cabinet]]. The bill was the SDP's primary condition for entering the coalition government, having been negotiated during the {{Nihongo|"Three-Day War"|三日間の戦争|Mikkakan no Sensō}} of coalition talks.
+
+Prime Minister Ikazaki's support for the DSA—despite its implicit criticism of the digital modernisation agenda he had opposed during his Defence Ministry tenure—was widely interpreted as a strategic concession to the SDP that also served his broader Fortress State philosophy of structural resilience. Ikazaki's statement during the second reading debate was characteristically direct: {{quote|The Satori Blackout proved that a nation which cannot operate its own infrastructure without a private company's permission is not a sovereign nation. This Act restores that sovereignty.}}
+
+=== Passage through the Diet ===
+
+The bill's passage was swift, reflecting the coalition's 251-seat supermajority:
+
+* '''First reading''': 28 May 2026 — Introduced and referred to the Digital Infrastructure Committee
+* '''Committee stage''': 29 May – 3 June 2026 — The LDP proposed 14 amendments, all defeated. The most significant was Sadanuma's "due process amendment" requiring judicial review of Digital Agency compliance orders, which was rejected on a party-line vote. The PPO proposed two amendments softening the 40% cap timeline; one was accepted (extending the compliance deadline for rural infrastructure from 12 to 18 months), one was rejected
+* '''Second reading''': 4 June 2026 — Passed the House of Commoners. The [[House of Officers]] approved the bill the same day
+* '''Third reading''': 5 June 2026 — Passed 253–219, with two PPO members abstaining. The narrow margin relative to the coalition's 251-seat strength reflected cross-voting by PPO members from urban districts with significant technology-sector employment
+
+=== Imperial Assent ===
+
+Emperor Masahito granted Imperial Assent on 7 June 2026. In a televised address from the Kantei, Prime Minister Ikazaki called the DSA "the first wall of the fortress" and announced the formation of a Digital Sovereignty Implementation Task Force chaired by Transport Minister [[Seiran Mochizuki]].
+
+== Key provisions ==
+
+=== Section 1: The 40% AI Control Cap ===
+
+The Act's most consequential provision mandates that '''no single AI system may control more than 40% of any essential service grid''', defined by sector:
+
+* '''Transportation grid''': Rail signalling, air traffic control, maritime coordination, and highway management
+* '''Healthcare grid''': Hospital coordination, emergency dispatch, pharmaceutical supply chains, and diagnostic systems
+* '''Defense grid''': Logistics coordination, threat assessment, communication infrastructure, and fire control systems
+* '''Energy grid''': Power generation coordination, grid balancing, and fuel supply management
+* '''Financial grid''': Payment clearing, settlement systems, and central bank operations
+
+"Control" is defined in the Act as the authority to make or execute operational decisions without human confirmation, including routing, scheduling, resource allocation, and emergency response coordination. Systems that provide advisory recommendations without execution authority are excluded from the cap calculation.
+
+The cap applies per-sector, not nationally. A single AI system may control up to 40% of the transportation grid and up to 40% of the healthcare grid simultaneously, but may not exceed 40% within any single grid.
+
+==== Implications for Kizan Systems ====
+
+As of the Act's passage, [[Satori AI]] controlled an estimated 78% of the transportation grid, 52% of the healthcare grid, and 61% of the defense grid. The 40% cap therefore required Kizan Systems to divest operational control of the majority of its infrastructure contracts within the compliance period.
+
+The Act does not name Kizan Systems, but the functional effect is a mandated breakup of its infrastructure monopoly. The SDP drafting committee deliberately avoided naming specific companies, instead relying on the cap to achieve the structural outcome through market mechanics. Minister for Digital Sovereignty Shizuka Ono described this approach as "architecture, not expropriation—the law builds the frame; the market fills it."
+
+==== Compliance timeline ====
+
+* '''Critical infrastructure''' (transportation, defense, healthcare): 12 months from commencement (by 8 July 2027)
+* '''Rural and branch-line infrastructure''': 18 months from commencement (by 8 January 2028), following the PPO amendment accepted in committee
+* '''Financial and energy grids''': 18 months from commencement (by 8 January 2028)
+
+Entities exceeding the 40% cap at the time of commencement must submit a '''Divestment Compliance Plan''' to the Digital Agency within 90 days, detailing how they will reduce operational control to compliant levels within the applicable timeline.
+
+=== Section 2: The Analogue Backup Mandate ===
+
+The Act requires that '''all critical national infrastructure must maintain analogue backup systems''' capable of sustaining essential operations without AI coordination. The mandate addresses the specific failure mode of the Satori Blackout, in which backup systems were corrupted because they were connected to the same administrative interface as production systems.
+
+==== Air-gap requirements ====
+
+The Act defines "analogue backup" as systems that are:
+
+* '''Physically isolated''' from AI-controlled networks, with no shared administrative interfaces, synchronization protocols, or network connections
+* '''Human-operable''', requiring no AI-generated data, predictions, or coordination for essential functions
+* '''Independently testable''', capable of being activated and verified without dependency on the primary AI system
+
+The Act explicitly prohibits the architecture that caused the Satori Blackout—backup systems connected to production systems through shared administrative interfaces—as a criminal offence under Section 2.4, with penalties of up to 5 years imprisonment for executives who authorize such architectures and corporate fines of up to 円50 billion.
+
+==== Staffing implications ====
+
+The analogue backup mandate creates an implicit staffing requirement: systems that can be operated without AI require trained human operators. The Act does not mandate specific staffing levels (this is governed by the [[Two-Man Mandate]] for rail services and sector-specific regulations), but the Digital Agency's implementation guidance notes that "an analogue backup system without trained operators is not a backup system—it is decoration."
+
+This provision has been cited by the [[Okaiken Transport Workers' Union]] as justification for the OTWU conductor recruitment campaign, which drew 4,200 applications for 200 positions in the first week of the DSA's implementation period.
+
+==== Exempted systems ====
+
+The Act exempts systems where analogue backup is not technically feasible:
+
+* '''Space-based systems''': Satellite coordination (no analogue equivalent exists)
+* '''High-frequency financial trading''': Microsecond-level trading systems (by definition incompatible with human-speed operation)
+* '''Research and development systems''': AI systems not deployed in operational infrastructure
+
+Exempted systems must still comply with the 72-hour Blackout Standard (Section 3) and the 40% AI control cap (Section 1).
+
+=== Section 3: The 72-Hour Blackout Standard ===
+
+The Act establishes a '''72-hour autonomous operation standard''' for all critical national infrastructure. Every system covered by the Act must be capable of sustaining essential operations for a minimum of 72 hours without central AI coordination, including:
+
+* '''Power and cooling''': On-site backup power sufficient for 72 hours of essential operations
+* '''Communication''': Manual communication systems (radio, telephone, physical dispatch) independent of AI-coordinated networks
+* '''Data access''': Physical copies of essential operational data (schedules, protocols, contact lists, system maps) updated at minimum every 30 days
+* '''Decision-making''': Documented procedures for human decision-making in the absence of AI-generated recommendations
+
+The 72-hour figure was derived directly from the duration of the Satori Blackout (May 1–4, 2026). The SDP's drafting committee argued that a system which had already failed for 72 hours in reality must be required to sustain itself for at least that long in future. Minister Ono stated during the committee hearings: "The Blackout Standard is not aspirational. It is the minimum duration for which we already know our infrastructure can fail. Any standard below 72 hours would be an admission that we have learned nothing."
+
+==== Compliance assessment ====
+
+The Digital Agency is required to conduct '''Blackout Readiness Assessments''' of all covered infrastructure within 12 months of commencement. Assessments include:
+
+* '''Tabletop exercises''': Simulated blackout scenarios testing human decision-making capacity
+* '''Physical tests''': Actual activation of analogue backup systems under controlled conditions
+* '''Dependency audits''': Identification of undocumented AI dependencies (the same category of failure that allowed the Satori optimization procedure to corrupt systems engineers believed were isolated)
+
+Systems that fail the assessment must submit a remediation plan within 60 days. Failure to achieve compliance within the statutory timeline constitutes an offence under the Act.
+
+=== Section 4: Digital Agency restructuring ===
+
+The Act restructures the [[Digital Agency (Okaiken)|Digital Agency]] from its previous role as a modernisation and digital transformation body into a '''regulatory and resilience authority'''. The restructured Agency's mandate includes:
+
+* '''Compliance enforcement''': Authority to inspect, assess, and order remediation of AI-dependent infrastructure
+* '''Blackout Readiness Assessments''': Conduct and publish assessments of critical infrastructure resilience
+* '''Divestment oversight''': Review and approve Divestment Compliance Plans submitted by entities exceeding the 40% cap
+* '''International coordination''': Share AI governance frameworks with allied nations (the Sansi MOU on AI control frameworks, signed during the DSA's passage, was the first such agreement)
+
+The Agency's enforcement powers include:
+
+* '''Compliance orders''': Mandatory directives to remediate violations within specified timelines
+* '''Operational restrictions''': Authority to limit or suspend AI-controlled operations that pose imminent risk to public safety
+* '''Penalty assessment''': Authority to impose fines for non-compliance (up to 円1 billion per day for ongoing violations)
+* '''Criminal referral''': Authority to refer violations involving deliberate deception or willful negligence to the Justice Ministry for prosecution
+
+The Agency does not have the power to ground transportation services—a power reserved exclusively for the [[Yamamoto Hina Safety Commission]] for rail and the Civil Aviation Bureau for air traffic. However, the Agency may restrict AI-controlled operations, which may have the functional effect of requiring manual operation or service suspension.
+
+=== Section 5: Technology export controls ===
+
+The Act establishes export controls on AI systems deployed in critical infrastructure, law enforcement, and defense applications:
+
+* '''Due diligence requirement''': AI systems may not be exported to nations under investigation by the [[Adonian Criminal Court]] without Digital Agency approval
+* '''Architectural review''': Exported AI systems must meet the same isolation and backup standards required domestically
+* '''Notification requirement''': All exports of AI systems for law enforcement or defense applications must be reported to the Digital Agency within 30 days
+
+This provision was informed by the [[Special Commission on Digital Infrastructure Accountability|Kizan Commission]]'s discovery that Kizan Systems had exported Satori AI technology to the [[Dagiti National Police]] under a ₱890 million contract approved during the final months of the [[Rodrigo Tañada|Tañada administration]]—with the same vulnerable architecture that caused the Okaiken blackout replicated in the Dagit deployment.
+
+== Support and opposition ==
+
+=== Support ===
+
+The DSA was supported by the three coalition parties (SCP, OSP, SDP) and independent member [[Hayashi Akihiro]] (Ogasawara-3rd), whose statement—"The islands were forgotten once. The Digital Sovereignty Act ensures it cannot happen again."—directly linked his confidence-and-supply agreement to the Act's resilience provisions.
+
+The [[Okaiken Transport Workers' Union]] (OTWU) strongly supported the Act, citing the analogue backup mandate's implicit staffing requirements as consistent with the Two-Man Mandate and the union's broader campaign against automation-driven staffing cuts.
+
+The [[Special Commission on Digital Infrastructure Accountability|Kizan Commission]]'s Phase 4 recommendations, issued during the DSA's committee stage, endorsed the Act's framework and recommended additional provisions on mandatory architectural isolation and independent audit requirements for AI exports.
+
+=== Opposition ===
+
+The [[Liberal Democratic Party (Okaiken)|LDP]] voted against the DSA, with leader [[Koichiro Sadanuma]] arguing that the 40% cap would "cripple Okaiken's technology sector and drive investment to Zong and Illypnia." The LDP's committee amendments focused on softening the cap timeline and adding judicial review of Digital Agency compliance orders—neither of which was accepted.
+
+The [[Progressive Party of Okaiken|PPO]] was split. The party leadership voted for the Act, but two PPO members from urban districts with significant technology-sector employment abstained on the third reading. The PPO's proposed amendments sought to extend the compliance timeline for the 40% cap and exempt "AI advisory systems" from the cap calculation; the first was partially accepted (rural extension), the second was rejected as a loophole that would allow companies to reclassify control functions as advisory.
+
+The technology industry's opposition was led by [[Kizan Systems]], which issued a statement calling the 40% cap "a market intervention that punishes successful companies for the consequences of government procurement policy." The [[Okami Financial Chronicle]] editorialized that the DSA "addresses the symptoms of digital dependency while ignoring its causes—decades of government policy that created and sustained the Kizan monopoly."
+
+== International reception ==
+
+The DSA attracted significant international attention as the first comprehensive AI governance law enacted in response to a critical infrastructure failure:
+
+* '''[[Sansi]]''': A parliamentary delegation extended its visit to Okaiken following the DSA's passage and signed a memorandum of understanding on AI control framework cooperation, expressing interest in the 40% cap and analogue backup mandate as potential models for Sansi's own technology sovereignty initiative
+* '''[[Nakamizu]]''': The Nakamizu Diet held its first hearing on a proposed "Digital Transparency Act" that would impose a 50% AI control cap on critical infrastructure, with the bill's sponsor citing the DSA as "proof that sovereignty and technology can coexist"
+* '''[[Fosian Alliance]]''': Defense ministers convening in Tokuyama addressed the implications of the 72-hour Blackout Standard for collective defense communications
+* '''[[Zong]]''': Zong state media described the DSA as "a belated recognition of risks that centralized AI systems have always posed," while Zong technology firms positioned themselves as alternative providers for infrastructure contracts divested under the 40% cap
+
+== Implementation ==
+
+=== Digital Sovereignty Implementation Task Force ===
+
+Prime Minister Ikazaki announced the formation of a Digital Sovereignty Implementation Task Force chaired by Transport Minister [[Seiran Mochizuki]] on 7 June 2026. The Task Force is responsible for:
+
+* Coordinating compliance across government ministries and private operators
+* Overseeing the Digital Agency's Blackout Readiness Assessment program
+* Managing the transition of Kizan Systems' infrastructure contracts to alternative providers
+* Reporting to the Diet on compliance progress every 90 days
+
+=== Kizan Systems compliance ===
+
+The DSA's 30-day compliance window (8 July 2026) required Kizan Systems to begin immediate action on multiple fronts. As of the Act's commencement, the company faced:
+
+* '''Divestment of approximately 38% of its transportation grid contracts''' to bring Satori AI's control share from 78% to the 40% cap
+* '''Divestment of approximately 12% of its healthcare grid contracts''' (from 52% to 40%)
+* '''Divestment of approximately 21% of its defense grid contracts''' (from 61% to 40%)
+* '''Complete architectural isolation of all backup systems''' from production environments
+* '''Submission of a Divestment Compliance Plan''' within 90 days of commencement
+
+The Satori AI Commission's 14-day document request—served on Kizan Systems on 4 June 2026—required production of the 2022 internal audit that flagged lack of system isolation as "critical," the document that CEO Kizan Toshiaki had overruled. Kizan Systems had not responded as of the DSA's commencement date.
+
+== Relationship to existing law ==
+
+The DSA interacts with several existing statutes:
+
+* '''[[Digital Infrastructure Act]] of 2008''': The DSA does not repeal the DIA, but overrides its provisions where they conflict. The DIA's subsidy framework for domestic AI development remains in force, but the 40% cap limits the market share any subsidised entity can achieve
+* '''Digital Privacy Act of 2019''': The DPA's personal data handling requirements remain in force. The DSA's analogue backup mandate requires that physical copies of operational data comply with the DPA's privacy provisions
+* '''Competitive Bidding Reform Act of 2024''': The CBRA's mandatory public tender requirements for defense contracts complement the DSA's 40% cap by preventing a single provider from re-consolidating control through new contracts
+* '''Emergency Procurement Act''': The DSA restricts the use of emergency procurement provisions for AI-related infrastructure contracts, requiring Digital Agency approval for any AI procurement invoked under emergency authority
+* '''Constitutional provisions''': The DSA is the first statute to operationalize Article 29.4 (digital sovereignty) and Article 29.5 (corporate obligations proportional to incorporation privileges)
+
+== See also ==
+* [[Satori AI Blackout Crisis]]
+* [[Satori AI]]
+* [[Kizan Systems]]
+* [[Kizan Toshiaki]]
+* [[Kousuke Ikazaki]]
+* [[Shizuka Ono]]
+* [[Seiran Mochizuki]]
+* [[Shimane Yoshida]]
+* [[Ikazaki Cabinet]]
+* [[Yamamoto Hina Safety Commission]]
+* [[Special Commission on Digital Infrastructure Accountability]]
+* [[Digital Infrastructure Act]]
+* [[Data-Gate]]
+* [[Digital Agency (Okaiken)]]
+
+== References ==
+{{reflist}}
+
+[[Category:Okaiken legislation]]
+[[Category:2026 in Okaiken politics]]
+[[Category:Artificial intelligence]]
+[[Category:Politics of Okaiken]]
+[[Category:Ikazaki Cabinet]]
+[[Category:Kizan Systems]]
+[[Category:Okaiken topics]]
+[[Category:Okaiken]]

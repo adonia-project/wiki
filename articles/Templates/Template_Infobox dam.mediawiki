@@ -1,0 +1,379 @@
+<includeonly>{{#invoke:Type in location|main|Dam|{{{location|}}}}}{{Infobox
+| bodyclass     = vcard
+| child         = {{if empty|{{{child|}}}|{{{embed|}}}}}
+| above         = {{#ifeq:{{if empty|{{{child|}}}|{{{embed|}}}}}|yes|| {{if empty|{{{name|}}}|{{PAGENAMEBASE}}}} }}
+| aboveclass    = fn org
+| abovestyle    = background-color:skyblue; color:inherit;
+| headerstyle   = background-color:skyblue; color:inherit;
+| title         = {{#ifeq:{{if empty|{{{child|}}}|{{{embed|}}}}}|yes|{{#if:{{{name|}}}|<div style="background-color:skyblue; color:inherit;font-weight:bold">{{{name}}}</div>}}}}
+
+| image         = {{#invoke:InfoboxImage|InfoboxImage|image={{#invoke:WikidataIB|getValue|maxvals=1|P18|name=image|qid={{{qid|}}}|suppressfields={{{suppressfields|}}} |fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}}|onlysourced=no|noicon=yes|{{{image|}}}}}|size={{{image_size|}}}|sizedefault=frameless|alt={{{image_alt|}}}}}
+| caption       = {{{image_caption|}}}
+
+| image2  = {{#invoke:Location map|infobox_pushpin_map
+   | pushpin_relief = {{if empty|{{{pushpin_relief|}}}|yes}}
+   | pushpin_label = {{if empty|{{{pushpin_label|}}}|{{{name|}}}|{{PAGENAMEBASE}}}}
+   | default_width = 235
+}}
+
+| image3      = {{#invoke:Infobox mapframe
+ | autoWithCaption
+ | onByDefault = {{#if:{{{pushpin_map|}}}|no|yes}}
+ | mapframe-marker = dam
+ | mapframe-wikidata = yes 
+ | mapframe-zoom = 13
+ | mapframe-caption = Interactive map of {{if empty|{{{name|}}}|{{PAGENAMEBASE}}}}
+}}
+
+| label1   = Official&nbsp;name
+| data1    = {{{name_official|}}}
+
+| label2   = Country
+| data2    = {{{country|}}}
+
+| label3   = Location
+| data3    = {{{location|}}}
+
+| label4   = Coordinates
+| data4    = {{#if: {{{coordinates|}}}|{{#invoke:Coordinates|coordinsert|{{{coordinates}}}|type:landmark}}{{{coordinates_ref|}}}}}
+
+| label5   = Purpose
+| data5    = {{#switch:{{uc:{{{purpose|}}}}}
+                  |F=[[Flood control]]
+                  |I=[[Irrigation]]
+                  |W=[[Water supply]]
+                  |N=[[Navigability|Navigation]]
+                  |P=[[Hydroelectricity|Power]]
+                  |#default={{{purpose|}}}
+                  }}
+
+| label6   = Status
+| data6    = {{#switch:{{uc:{{{status|}}}}}
+                  |D=Decommissioned
+                  |O=Operational
+                  |P=Proposed
+                  |U=Under construction
+                  |UC=Under construction
+                  |#default={{{status|}}}
+                  }}
+
+| label7   = Construction&nbsp;began
+| data7    = {{{construction_began|}}}
+
+| label8   = Opening&nbsp;date
+| data8    = {{{opening|}}}
+
+| label9   = Demolition&nbsp;date
+| data9    = {{{demolished|}}}
+
+| label10  = Construction&nbsp;cost
+| data10   = {{{cost|}}}
+
+| label11  = Built&nbsp;by
+| data11   = {{{builder|}}}
+
+| label12  = Designed&nbsp;by
+| data12   = {{{designed_by|}}}
+
+| label13  = Owner{{pluralize from text|{{{owner|}}}|plural=s}}
+| data13   = {{{owner|}}}
+
+| label14  = Operator{{pluralize from text|{{{operator|}}}|plural=s}}
+| data14   = {{{operator|}}}
+
+| header15 = {{#if:{{{dam_type|}}}{{{dam_crosses|}}}{{{dam_height|}}}{{{dam_height_foundation|}}}{{{dam_height_thalweg|}}}{{{dam_length|}}}{{{dam_elevation_crest|}}}{{{dam_width_crest|}}}{{{dam_width_base|}}}{{{dam_volume|}}}{{{spillway_count|}}}{{{spillway_type|}}}{{{spillway_capacity|}}}|{{#if:{{{lower_dam_type|}}}{{{lower_dam_crosses|}}}{{{lower_dam_height|}}}{{{lower_dam_height_foundation|}}}{{{lower_dam_height_thalweg|}}}{{{lower_dam_length|}}}{{{lower_dam_elevation_crest|}}}{{{lower_dam_width_crest|}}}{{{lower_dam_width_base|}}}{{{lower_dam_volume|}}}{{{lower_spillway_count|}}}{{{lower_spillway_type|}}}{{{lower_spillway_capacity|}}}{{{lower_res_name|}}}{{{lower_res_capacity_total|}}}{{{lower_res_capacity_active|}}}{{{lower_res_capacity_inactive|}}}{{{lower_res_catchment|}}}{{{lower_res_surface|}}}{{{lower_res_max_length|}}}{{{lower_res_max_width|}}}{{{lower_res_max_depth|}}}{{{lower_res_elevation|}}}{{{lower_res_tidal_range|}}}|Upper dam and spillways|Dam and spillways}}}}
+
+| label16  = [[Dam#Types|Type&nbsp;of&nbsp;dam]]
+| data16   = {{#switch:{{uc:{{{dam_type|}}}}}
+                  |A=[[Arch dam]]
+                  |B=[[Barrage (dam)|Barrage]]
+                  |C=Combination gravity and earth fill dam
+                  |E=[[Embankment dam]]
+                  |F=[[Earth fill dam]]
+                  |G=[[Gravity dam]]
+                  |H=[[Rock-fill dam]]
+                  |AG=[[Arch-gravity dam]]
+                  |#default={{{dam_type|}}}
+                  }}
+
+| label17  = Impounds
+| data17   = {{{dam_crosses|}}}
+
+| label18  = Height<!-- DEPRECIATED. If possible, please use one or more specific height fields below -->
+| data18   = {{{dam_height|}}}
+
+| label19  = Height&nbsp;(foundation)
+| data19   = {{{dam_height_foundation|}}}
+
+| label20  = Height&nbsp;([[thalweg]])
+| data20   = {{{dam_height_thalweg|}}}
+
+| label21  = Length
+| data21   = {{{dam_length|}}}
+
+| label22  = Elevation&nbsp;at&nbsp;crest
+| data22   = {{{dam_elevation_crest|}}}
+
+| label23  = Width&nbsp;(crest)
+| data23   = {{{dam_width_crest|}}}
+
+| label24  = Width&nbsp;(base)
+| data24   = {{{dam_width_base|}}}
+
+| label25  = Dam&nbsp;volume
+| data25   = {{{dam_volume|}}}
+
+| label26  = [[Spillway]]s
+| data26   = {{{spillway_count|}}}
+
+| label27  = Spillway&nbsp;type
+| data27   = {{{spillway_type|}}}
+
+| label28  = Spillway&nbsp;length
+| data28   = {{{spillway_length|}}}
+
+| label29  = Spillway&nbsp;capacity
+| data29   = {{{spillway_capacity|}}}
+
+| label30  = S{{longitem|pillway&nbsp;[[volumetric flow rate]]}}
+| data30   = {{{spillway_volumetric_flow_rate|}}}
+
+| label31  = Spillway&nbsp;type
+| data31   = {{{spillway_type2|}}}
+
+| label32  = Spillway&nbsp;length
+| data32   = {{{spillway_length2|}}}
+
+| label33  = Spillway&nbsp;capacity
+| data33   = {{{spillway_capacity2|}}}
+
+| label34  = {{longitem|Spillway&nbsp;[[volumetric flow rate]]}}
+| data34   = {{{spillway_volumetric_flow_rate2|}}}
+
+| label35  = Spillway&nbsp;type
+| data35   = {{{spillway_type3|}}}
+
+| label36  = Spillway&nbsp;length
+| data36   = {{{spillway_length3|}}}
+
+| label37  = Spillway&nbsp;capacity
+| data37   = {{{spillway_capacity3|}}}
+
+| label38  = {{longitem|Spillway&nbsp;[[volumetric flow rate]]}}
+| data38   = {{{spillway_volumetric_flow_rate3|}}}
+
+| header39 = {{#if:{{{res_name|}}}{{{res_capacity_total|}}}{{{res_capacity_active|}}}{{{res_capacity_inactive|}}}{{{res_catchment|}}}{{{res_surface|}}}{{{res_max_length|}}}{{{res_max_width|}}}{{{res_max_depth|}}}{{{res_elevation|}}}{{{res_tidal_range|}}}|{{#if:{{{lower_dam_type|}}}{{{lower_dam_crosses|}}}{{{lower_dam_height|}}}{{{lower_dam_height_foundation|}}}{{{lower_dam_height_thalweg|}}}{{{lower_dam_length|}}}{{{lower_dam_elevation_crest|}}}{{{lower_dam_width_crest|}}}{{{lower_dam_width_base|}}}{{{lower_dam_volume|}}}{{{lower_spillway_count|}}}{{{lower_spillway_type|}}}{{{lower_spillway_capacity|}}}{{{lower_res_name|}}}{{{lower_res_capacity_total|}}}{{{lower_res_capacity_active|}}}{{{lower_res_capacity_inactive|}}}{{{lower_res_catchment|}}}{{{lower_res_surface|}}}{{{lower_res_max_length|}}}{{{lower_res_max_width|}}}{{{lower_res_max_depth|}}}{{{lower_res_elevation|}}}{{{lower_res_tidal_range|}}}|Upper reservoir|Reservoir}}}}
+
+| label40  = Creates
+| data40   = {{{res_name|}}}
+
+| label41  = Total&nbsp;capacity
+| data41   = {{{res_capacity_total|}}}
+
+| label42  = Active&nbsp;capacity
+| data42   = {{{res_capacity_active|}}}
+
+| label43  = Inactive&nbsp;capacity
+| data43   = {{{res_capacity_inactive|}}}
+
+| label44  = [[Drainage basin|Catchment&nbsp;area]]
+| data44   = {{{res_catchment|}}}
+
+| label45  = Surface&nbsp;area
+| data45   = {{{res_surface|}}}
+
+| label46  = Maximum&nbsp;length
+| data46   = {{{res_max_length|}}}
+
+| label47  = Maximum&nbsp;width
+| data47   = {{{res_max_width|}}}
+
+| label48  = Maximum&nbsp;water&nbsp;depth
+| data48   = {{{res_max_depth|}}}
+
+| label49  = Normal&nbsp;elevation
+| data49   = {{{res_elevation|}}}
+
+| label50  = [[Tidal range|Tidal&nbsp;range]]
+| data50   = {{{res_tidal_range|}}}
+
+| header51 = {{#if:{{{lower_dam_type|}}}{{{lower_dam_crosses|}}}{{{lower_dam_height|}}}{{{lower_dam_height_foundation|}}}{{{lower_dam_height_thalweg|}}}{{{lower_dam_length|}}}{{{lower_dam_elevation_crest|}}}{{{lower_dam_width_crest|}}}{{{lower_dam_width_base|}}}{{{lower_dam_volume|}}}{{{lower_spillway_count|}}}{{{lower_spillway_type|}}}{{{lower_spillway_capacity|}}}|Lower dam and spillways}}
+
+| label52  = [[Dam#Types|Type&nbsp;of&nbsp;dam]]
+| data52   = {{#switch:{{uc:{{{lower_dam_type|}}}}}
+                  |A=[[Arch dam]]
+                  |B=[[Barrage (dam)|Barrage]]
+                  |C=Combination gravity and earth fill dam
+                  |E=[[Embankment dam]]
+                  |F=[[Earth fill dam]]
+                  |G=[[Gravity dam]]
+                  |H=[[Rock-fill dam]]
+                  |AG=[[Arch-gravity dam]]
+                  |#default={{{lower_dam_type|}}}
+                  }}
+
+| label53  = Impounds
+| data53   = {{{lower_dam_crosses|}}}
+
+| label54  = Height<!-- DEPRECIATED. If possible, please use one or more specific height fields below -->
+| data54   = {{{lower_dam_height|}}}
+
+| label55  = Height&nbsp;(foundation)
+| data55   = {{{lower_dam_height_foundation|}}}
+
+| label56  = Height&nbsp;([[thalweg]])
+| data56   = {{{lower_dam_height_thalweg|}}}
+
+| label57  = Length
+| data57   = {{{lower_dam_length|}}}
+
+| label58  = Elevation&nbsp;at&nbsp;crest
+| data58   = {{{lower_dam_elevation_crest|}}}
+
+| label59  = Width&nbsp;(crest)
+| data59   = {{{lower_dam_width_crest|}}}
+
+| label60  = Width&nbsp;(base)
+| data60   = {{{lower_dam_width_base|}}}
+
+| label61  = Dam&nbsp;volume
+| data61   = {{{lower_dam_volume|}}}
+
+| label62  = [[Spillway]]s
+| data62   = {{{lower_spillway_count|}}}
+
+
+| label63  = Spillway&nbsp;type
+| data63   = {{{lower_spillway_type|}}}
+
+| label64  = Spillway&nbsp;length
+| data64   = {{{lower_spillway_length|}}}
+
+| label65  = Spillway&nbsp;capacity
+| data65   = {{{lower_spillway_capacity|}}}
+
+| label66  = {{longitem|Spillway&nbsp;[[volumetric flow rate]]}}
+| data66   = {{{lower_spillway_volumetric_flow_rate|}}}
+
+| label67  = Spillway&nbsp;type
+| data67   = {{{lower_spillway_type2|}}}
+
+| label68  = Spillway&nbsp;length
+| data68   = {{{lower_spillway_length2|}}}
+
+| label69  = Spillway&nbsp;capacity
+| data69   = {{{lower_spillway_capacity2|}}}
+
+| label70  = {{longitem|Spillway&nbsp;[[volumetric flow rate]]}}
+| data70   = {{{lower_spillway_volumetric_flow_rate2|}}}
+
+| label71  = Spillway&nbsp;type
+| data71   = {{{lower_spillway_type3|}}}
+
+| label72  = Spillway&nbsp;length
+| data72   = {{{lower_spillway_length3|}}}
+
+| label73  = Spillway&nbsp;capacity
+| data73   = {{{lower_spillway_capacity3|}}}
+
+| label74  = {{longitem|Spillway&nbsp;[[volumetric flow rate]]}}
+| data74   = {{{lower_spillway_volumetric_flow_rate3|}}}
+
+| header75 = {{#if:{{{lower_res_name|}}}{{{lower_res_capacity_total|}}}{{{lower_res_capacity_active|}}}{{{lower_res_capacity_inactive|}}}{{{lower_res_catchment|}}}{{{lower_res_surface|}}}{{{lower_res_max_length|}}}{{{lower_res_max_width|}}}{{{lower_res_max_depth|}}}{{{lower_res_elevation|}}}{{{lower_res_tidal_range|}}}|Lower reservoir}}
+
+| label76  = Creates
+| data76   = {{{lower_res_name|}}}
+
+| label77  = Total&nbsp;capacity
+| data77   = {{{lower_res_capacity_total|}}}
+
+| label78  = Active&nbsp;capacity
+| data78   = {{{lower_res_capacity_active|}}}
+
+| label79  = Inactive&nbsp;capacity
+| data79   = {{{lower_res_capacity_inactive|}}}
+
+| label80  = [[Drainage basin|Catchment&nbsp;area]]
+| data80   = {{{lower_res_catchment|}}}
+
+| label81  = Surface&nbsp;area
+| data81   = {{{lower_res_surface|}}}
+
+| label82  = Maximum&nbsp;length
+| data82   = {{{lower_res_max_length|}}}
+
+| label83  = Maximum&nbsp;width
+| data83   = {{{lower_res_max_width|}}}
+
+| label84  = Maximum&nbsp;water&nbsp;depth
+| data84   = {{{lower_res_max_depth|}}}
+
+| label85  = Normal&nbsp;elevation
+| data85   = {{{lower_res_elevation|}}}
+
+| label86  = [[Tidal range|Tidal&nbsp;range]]
+| data86   = {{{lower_res_tidal_range|}}}
+
+| header87 = {{#if:{{{plant_name|}}}{{{plant_coordinates|}}}{{{plant_operator|}}}{{{plant_commission|}}}{{{plant_decommission|}}}{{{plant_type|}}}{{{plant_hydraulic_head|}}}{{{plant_turbines|}}}{{{plant_capacity|}}}{{{plant_capacity_factor|}}}{{{plant_storage_hours|}}}{{{plant_annual_gen|}}}|{{if empty|{{{plant_name|}}}|Power Station}}}}
+
+| label88  = Coordinates
+| data88   = {{#if:{{{plant_coordinates|}}}
+ |{{#invoke:Coordinates|coordinsert|{{{plant_coordinates}}}|type:landmark}}{{{plant_coord_ref|}}}
+ }}
+
+| label89  = Operator{{pluralize from text|{{{plant_operator|}}}|plural=s}}
+| data89   = {{{plant_operator|}}}
+
+| label90  = Commission&nbsp;date
+| data90   = {{{plant_commission|}}}
+
+| label91  = Decommission&nbsp;date
+| data91   = {{{plant_decommission|}}}
+
+| label92  = [[Hydroelectricity#Generating methods|Type]]
+| data92   = {{#switch:{{uc:{{{plant_type|}}}}}
+                  |C=Conventional
+                  |P=[[Pumped-storage hydroelectricity|Pumped-storage]]
+                  |R=[[Run-of-the-river hydroelectricity|Run-of-the-river]]
+                  |T=[[Tidal barrage]]
+                  |#default={{{plant_type|}}}
+                  }}
+
+| label93  = [[Hydraulic&nbsp;head]]
+| data93   = {{{plant_hydraulic_head|}}}
+
+| label94  = [[Water turbine|Turbines]]
+| data94   = {{{plant_turbines|}}}
+
+| label95  = Pump-generators
+| data95   = {{{plant_pumpgenerators|}}}
+
+| label96  = Pumps
+| data96   = {{{plant_pumps|}}}
+
+| label97  = [[Nameplate capacity|Installed&nbsp;capacity]]
+| data97   = {{#iferror: {{#expr:0+{{formatnum:{{{plant_capacity|}}}|R}} }}| {{{plant_capacity|}}} | {{{plant_capacity|}}} [[Megawatt|MW]] }}
+
+| label98  = [[Capacity factor|Capacity&nbsp;factor]]
+| data98   = {{{plant_capacity_factor|}}}
+
+| label99  = [[Efficiency|Overall&nbsp;efficiency]]
+| data99   = {{{plant_efficiency|}}}
+
+| label100 = [[Energy storage#Capacity|Storage&nbsp;capacity]]
+| data100  = {{{plant_storage_hours|}}}
+
+| label101 = [[Net generation|{{if empty|{{{plant_annual_gen_year|}}}|Annual}}&nbsp;generation]]
+| data101  = {{#iferror: {{#expr:0+{{formatnum:{{{plant_annual_gen|}}}|R}} }}| {{{plant_annual_gen|}}} | {{{plant_annual_gen|}}} [[GW·h]] }}
+
+| data102  = {{#if:{{{website|}}}|'''Website'''<br/><span class="plainlinks">{{{website|}}}</span>}}
+
+| below    = {{{extra|}}}
+
+}}</includeonly>{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox dam with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox dam]] with unknown parameter "_VALUE_"|ignoreblank=y|mapframe_args=y|pushpin_map_args=y| builder | child | construction_began | coordinates | coordinates_ref | cost | country | dam_crosses | dam_elevation_crest | dam_height | dam_height_foundation | dam_height_thalweg | dam_length | dam_type | dam_volume | dam_width_base | dam_width_crest | demolished | designed_by | embed | extra | fetchwikidata | image | image_alt | image_caption | image_size | location | lower_dam_crosses | lower_dam_elevation_crest | lower_dam_height | lower_dam_height_foundation | lower_dam_height_thalweg | lower_dam_length | lower_dam_type | lower_dam_volume | lower_dam_width_base | lower_dam_width_crest | lower_res_capacity_active | lower_res_capacity_inactive | lower_res_capacity_total | lower_res_catchment | lower_res_elevation | lower_res_max_depth | lower_res_max_length | lower_res_max_width | lower_res_name | lower_res_surface | lower_res_tidal_range | lower_spillway_capacity | lower_spillway_capacity2 | lower_spillway_capacity3 | lower_spillway_count | lower_spillway_length | lower_spillway_length2 | lower_spillway_length3 | lower_spillway_type | lower_spillway_type2 | lower_spillway_type3 | lower_spillway_volumetric_flow_rate | lower_spillway_volumetric_flow_rate2 | lower_spillway_volumetric_flow_rate3 | name | name_official | opening | operator | owner | plant_annual_gen | plant_annual_gen_year | plant_capacity | plant_capacity_factor | plant_commission | plant_coord_ref | plant_coordinates | plant_decommission | plant_efficiency | plant_hydraulic_head | plant_name | plant_operator | plant_pumpgenerators | plant_pumps | plant_storage_hours | plant_turbines | plant_type | purpose | qid | res_capacity_active | res_capacity_inactive | res_capacity_total | res_catchment | res_elevation | res_max_depth | res_max_length | res_max_width | res_name | res_surface | res_tidal_range | spillway_capacity | spillway_capacity2 | spillway_capacity3 | spillway_count | spillway_length | spillway_length2 | spillway_length3 | spillway_type | spillway_type2 | spillway_type3 | spillway_volumetric_flow_rate | spillway_volumetric_flow_rate2 | spillway_volumetric_flow_rate3 | status | suppressfields | website }}{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox dam]]
+| cat = {{main other|Category:Pages using infobox dam with conflicting parameters}}
+| child; embed 
+}}<noinclude>
+{{Documentation}}
+</noinclude>

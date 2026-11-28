@@ -1,0 +1,38 @@
+{{short description|Professional wrestling {{#switch:{{lc:{{{type}}}}}|s=stable|t=tag team|#default=team}}|noreplace}}{{infobox
+|bodyclass = vcard
+|above = {{#if:{{{article_name|}}}|{{{article_name}}}|{{PAGENAMEBASE}}}}
+|aboveclass = fn org
+|image = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|{{#invoke:Wikidata|claim|P18}}}}}|size={{{image size|{{{image_size|{{{imagesize|}}}}}}}}}|sizedefault=frameless|upright=1|alt={{{alt|}}}|suppressplaceholder=yes}}
+|caption = {{{caption|{{#invoke:Wikidata|getImageLegend|FETCH_WIKIDATA}}}}}
+|headerstyle = background: #d0d0d0; color:inherit;
+|labelstyle = white-space: nowrap;
+|header1 = {{#switch:{{lc:{{{type}}}}}|s=[[Glossary of professional wrestling terms#stable|Stable]]|t=[[Tag team]]|#default=Statistics}}
+|label2 = Leader{{Pluralize from text|{{{leaders|}}}|likely=(s)|plural=s}}
+|data2 = {{{leaders|}}}
+|label3 = Members
+|data3 = {{{members}}}
+|label4 = Name{{Pluralize from text|{{{names|}}}|likely=(s)|plural=s|no_comma=1|no_and=1}}
+|data4 = {{{names|}}}
+|label5 = Billed heights
+|data5 = {{{heights|}}}
+|label6 = Combined billed weight
+|data6 = {{{weights|}}}
+|label7 = Hometown
+|data7 = {{{hometown|}}}
+|class7 = label
+|label8 = Billed from
+|data8 = {{{billed|}}}
+|label9 = Former members
+|data9 = {{{former_members|}}}
+|label10 = Debut
+|data10 = {{{debut|}}}
+|label11 = Disbanded
+|data11 = {{{disbanded|}}}
+|label12 = Years active
+|data12 = {{{years_active|}}}
+|label13 = Trained by
+|data13 = {{{trainer|}}}
+|label14 = Website
+|data14 = {{{website|}}}
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox professional wrestling team with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox professional wrestling team]] with unknown parameter "_VALUE_"|ignoreblank=y| article_name | image | image size | image_size | imagesize | alt | caption | type | leaders | members | names | heights | weights | hometown | billed | former_members | debut | disbanded | years_active | trainer | website }}
+<noinclude>{{Documentation}}</noinclude>

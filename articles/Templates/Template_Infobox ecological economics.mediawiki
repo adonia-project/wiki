@@ -128,7 +128,7 @@
 | data53 = {{{universal_basic_services|}}}
 
 <!----------------------Traditional Metrics------------------------->
-| header54 = {{#if:{{{gdp_ppp|}}}{{{gdp_nominal|}}}{{{gdp_per_capita_ppp|}}}{{{gdp_per_capita_nominal|}}}{{{unemployment|}}}{{{inflation|}}}{{{hdi|}}}{{{ihdi|}}}|Traditional Metrics}}
+| header54 = {{#if:{{{gdp_ppp|}}}{{{gdp_nominal|}}}{{{gdp_per_capita_ppp|}}}{{{gdp_per_capita_nominal|}}}{{{unemployment|}}}{{{inflation|}}}{{{hdi|}}}{{{ihdi|}}}{{{average gross salary|}}}{{{average net salary|}}}{{{consumption|}}}{{{gfcf|}}}{{{savings|}}}{{{yield curve|}}}{{{pmi|}}}{{{industries|}}}{{{exports|}}}{{{export-goods|}}}{{{export-partners|}}}{{{imports|}}}{{{import-goods|}}}{{{import-partners|}}}{{{FDI|}}}{{{current account|}}}{{{gross external debt|}}}{{{NIIP|}}}{{{debt|}}}{{{reserves|}}}{{{balance|}}}{{{revenue|}}}{{{expenses|}}}{{{aid|}}}|Traditional Metrics}}
 
 | label55 = GDP (PPP)
 | data55 = {{{gdp_ppp|}}}
@@ -146,10 +146,58 @@
 | data61 = {{{hdi|}}}
 | label62 = {{longitem|Inequality-adjusted HDI}}
 | data62 = {{{ihdi|}}}
+| label63 = {{longitem|Average gross salary}}
+| data63 = {{{average gross salary|}}}
+| label64 = {{longitem|{{w|Net income|{{wrap|Average net salary}}}}}}
+| data64 = {{{average net salary|}}}
+| label65 = {{longitem|Final {{w|Consumption (economics)|{{wrap|consumption expenditure}}}}}}
+| data65 = {{{consumption|}}}
+| label66 = {{longitem|Gross {{w|Gross fixed capital formation|{{wrap|capital formation}}}}}}
+| data66 = {{{gfcf|}}}
+| label67 = Gross savings
+| data67 = {{{savings|}}}
+| label68 = {{longitem|{{w|Yield curve|{{wrap|Yield curve}}}}}}
+| data68 = {{{yield curve|}}}
+| label69 = {{longitem|{{w|Purchasing Managers' Index|{{wrap|Purchasing Managers' Index}}}}}}
+| data69 = {{{pmi|}}}
+| label70 = {{longitem|Main industries}}
+| data70 = {{{industries|}}}
+| label71 = Exports
+| data71 = {{{exports|}}}
+| label72 = {{longitem|Export goods}}
+| data72 = {{{export-goods|}}}
+| label73 = {{longitem|Main export partners}}
+| data73 = {{{export-partners|}}}
+| label74 = Imports
+| data74 = {{{imports|}}}
+| label75 = {{longitem|Import goods}}
+| data75 = {{{import-goods|}}}
+| label76 = {{longitem|Main import partners}}
+| data76 = {{{import-partners|}}}
+| label77 = {{longitem|{{W|Foreign direct investment|FDI}} stock}}
+| data77 = {{{FDI|}}}
+| label78 = {{longitem|{{w|current account (balance of payments)|{{wrap|Current account}}}}}}
+| data78 = {{{current account|}}}
+| label79 = {{longitem|Gross {{w|External debt|{{wrap|external debt}}}}}}
+| data79 = {{{gross external debt|}}}
+| label80 = {{longitem|{{w|Net international investment position|{{wrap|Net international investment position}}}}}}
+| data80 = {{{NIIP|}}}
+| label81 = {{longitem|{{w|List of countries by government debt|{{wrap|Government debt}}}}}}
+| data81 = {{{debt|}}}
+| label82 = {{longitem|{{w|Foreign exchange reserves|{{wrap|Foreign reserves}}}}}}
+| data82 = {{{reserves|}}}
+| label83 = {{longitem|{{w|Government budget balance|{{wrap|Budget balance}}}}}}
+| data83 = {{{balance|}}}
+| label84 = Revenues
+| data84 = {{{revenue|}}}
+| label85 = Expenses
+| data85 = {{{expenses|}}}
+| label86 = Economic aid
+| data86 = {{{aid|}}}
 
 <!----------------------Footer------------------------->
 | belowstyle = background:#e5e5e5;
 | below = {{{footnotes|}}}
-}}</includeonly>{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox ecological economics with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox ecological economics]] with unknown parameter "_VALUE_"|ignoreblank=y| alt | avg_workweek | automation_rate | biodiversity_index | carbon_intensity | caption | circularity_rate | community_cohesion | cooperative_employment | cooperative_gdp_share | country | democratic_participation | degrowth_trajectory | ecological_ceiling_score | economic_democracy_index | education_access | gdp_growth | gdp_nominal | gdp_per_capita_nominal | gdp_per_capita_ppp | gdp_ppp | happiness_index | hdi | healthcare_access | housing_adequacy | ihdi | image | image_size | income_security | inflation | job_satisfaction | labor_participation | land_use_sustainability | leisure_hours | life_satisfaction | material_productivity | mental_wellbeing | product_longevity_index | purpose_index | recycling_rate | resource_footprint | resource_recovery | resource_productivity_growth | social_equity | social_foundation_score | social_ownership | steady_state_indicator | trade_orgs | universal_basic_services | unemployment | water_sustainability | wealth_distribution | waste_per_capita | work_life_balance | worker_ownership | width | fiscal_year | footnotes | currency | food_security | air_quality }}<noinclude>
+}}</includeonly>{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox ecological economics with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox ecological economics]] with unknown parameter "_VALUE_"|ignoreblank=y| aid | air_quality | alt | average gross salary | average net salary | avg_workweek | automation_rate | balance | biodiversity_index | carbon_intensity | caption | circularity_rate | community_cohesion | consumption | cooperative_employment | cooperative_gdp_share | country | currency | current account | debt | democratic_participation | degrowth_trajectory | ecological_ceiling_score | economic_democracy_index | education_access | expenses | export-goods | export-partners | exports | FDI | fiscal_year | food_security | footnotes | gdp_growth | gdp_nominal | gdp_per_capita_nominal | gdp_per_capita_ppp | gdp_ppp | gfcf | gross external debt | happiness_index | hdi | healthcare_access | housing_adequacy | ihdi | image | image_size | import-goods | import-partners | imports | income_security | industries | inflation | job_satisfaction | labor_participation | land_use_sustainability | leisure_hours | life_satisfaction | material_productivity | mental_wellbeing | NIIP | product_longevity_index | purpose_index | pmi | recycling_rate | reserves | resource_footprint | resource_recovery | resource_productivity_growth | revenue | savings | social_equity | social_foundation_score | social_ownership | steady_state_indicator | trade_orgs | universal_basic_services | unemployment | water_sustainability | wealth_distribution | waste_per_capita | width | work_life_balance | worker_ownership | yield curve }}<noinclude>
 {{documentation}}
 </noinclude>

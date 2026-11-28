@@ -1,0 +1,55 @@
+{{Infobox
+|title        = {{#if:{{{country|}}}|Telephone numbers in {{{country}}}}}
+
+|image        = {{#invoke:InfoboxImage|InfoboxImage|image={{{map_image|}}}|size={{{map_size|}}}|alt={{{map_alt|}}}}}
+|caption      = {{{map_caption|}}}
+
+|headerstyle  = background:lavender;color:inherit;
+
+|label2  = Country
+|data2   = {{
+ #if:{{{country|}}}|{{
+  #switch:{{{country_link|}}}
+  | none = {{{country}}}
+  | <!--blank--> = [[{{{country}}}]]
+  | #default = [[{{{country_link|}}}|{{{country|}}}]]
+ }}
+}}
+
+|label3  = Continent
+|data3   = {{#if:{{{continent|}}}|[[Telephone numbers in {{{continent|}}}|{{{continent|}}}]]}}
+
+|label9  = Regulator
+|data9   = {{{regulator|}}}
+
+|label10  = Membership
+|data10   = {{{plan_membership|}}}
+
+|label11  = Numbering plan type
+|data11   = {{{plan_type|{{{dial_plan_type|}}}}}} <!--use numbering plan type (open/closed), not dial plan type-->
+
+|label12  = {{abbr |NSN|National (significant) number}} length
+|data12   = {{{nsn_length|}}}
+
+|label13  =  Format
+|data13   = {{{number_format|}}}
+
+|label14  = Numbering plan
+|data14   = {{{plan_link|}}}
+
+|label15  = Last updated
+|data15   = {{{plan_date|}}}
+
+|label16  = [[W:Telephone country code|Country code]]
+|data16   = {{#if:{{{country_code|}}}|{{{country_code}}}|{{#if:{{{country_calling_code|}}}|{{{country_calling_code}}}}}}}
+
+|label18  = [[W:International call prefix|International access]]
+|data18   = {{{international_prefix|}}}
+
+|label19  = [[W:Trunk prefix|Long-distance]]
+|data19   = {{{trunk_prefix|}}}
+
+|belowstyle = background:lavender;color:inherit;
+
+|below = {{#if:{{{codes_list|}}}|[[{{{codes_list|}}}|List of {{{country|}}} area codes]]}}
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox country telephone plan with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox country telephone plan]] with unknown parameter "_VALUE_" | ignoreblank = y | codes_list | continent | country | country_calling_code | country_code | country_link | dial_plan_type | international_prefix | map_alt | map_caption | map_image | map_size | nsn_length | number_format | plan_date | plan_link | plan_membership | plan_type | regulator | trunk_prefix }}<noinclude>{{documentation}}</noinclude>

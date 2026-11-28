@@ -1,0 +1,10 @@
+<noinclude><!-- Election box no change (adapted for TALOD)
+     -->{{Election box begin}}
+</noinclude>|-
+| colspan="6" | '''No change'''{{#if:{{{swing|}}}|: Swing {{{swing}}}|}}
+|-
+<noinclude>
+{{Election box end}}
+{{documentation}}
+[[Category:Election templates|Election box no change]]
+</noinclude>

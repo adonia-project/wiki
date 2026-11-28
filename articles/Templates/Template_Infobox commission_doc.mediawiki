@@ -1,0 +1,155 @@
+{{Infobox commission
+| name =
+| longtitle =
+| image =
+| image_size =
+| alt =
+| caption =
+| type =
+| status =
+| established =
+| dissolved =
+| authority =
+| country =
+| jurisdiction =
+| chairperson =
+| vice_chair =
+| secretary =
+| members_number =
+| members =
+| parent_organization =
+| reports_to =
+| headquarters =
+| budget =
+| website =
+| purpose =
+| policy_areas =
+| summary =
+| predecessor =
+| successor =
+}}
+
+== Description ==
+
+This template produces an infobox for '''commissions''' — investigative, regulatory, or advisory bodies established by governments or international organizations. It is designed to be country-agnostic and works for any commission in the TALOD universe.
+
+== Parameters ==
+
+=== Identity ===
+; <code>name</code>
+: The most commonly used name of the commission. Defaults to the page name if omitted.
+; <code>longtitle</code>
+: The official or full title of the commission, if different from the common name.
+; <code>image</code>
+: An image filename (without <code>File:</code> prefix), typically a seal, logo, or photograph.
+; <code>image_size</code>
+: Image width (default: 220px).
+; <code>alt</code>
+: Alt text for the image.
+; <code>caption</code>
+: Caption displayed below the image.
+
+=== Overview ===
+; <code>type</code>
+: The type of commission — e.g., ''Investigative'', ''Regulatory'', ''Advisory'', ''Safety'', ''Inquiry''.
+; <code>status</code>
+: Current status — e.g., ''Active'', ''Dissolved'', ''Suspended'', ''Under review''.
+; <code>established</code>
+: Date the commission was established. Use {{tl|Start date}}.
+; <code>dissolved</code>
+: Date the commission was dissolved or adjourned. Use {{tl|End date}}.
+; <code>authority</code>
+: The legal basis for the commission — e.g., an executive order, legislation, or treaty provision.
+; <code>country</code>
+: The country or countries under whose authority the commission operates. Use wiki links.
+; <code>jurisdiction</code>
+: The scope of the commission's authority — e.g., ''National rail safety'', ''Aviation safety (international)''.
+
+=== Leadership and membership ===
+; <code>chairperson</code>
+: The chair or head of the commission. Use wiki links.
+; <code>vice_chair</code>
+: The vice chair or deputy head, if applicable.
+; <code>secretary</code>
+: The commission secretary or chief administrative officer.
+; <code>members_number</code>
+: The number of members on the commission.
+; <code>members</code>
+: A list of notable members. Use {{tl|Plainlist}} or {{tl|Unbulleted list}} for multiple entries.
+
+=== Administration ===
+; <code>parent_organization</code>
+: The parent body that created or oversees the commission.
+; <code>reports_to</code>
+: The person or body to whom the commission reports.
+; <code>headquarters</code>
+: The city or location of the commission's headquarters.
+; <code>budget</code>
+: The commission's annual budget, if publicly disclosed.
+; <code>website</code>
+: Official website URL.
+
+=== Mandate ===
+; <code>purpose</code>
+: The general purpose and scope of the commission's work.
+; <code>policy_areas</code>
+: The policy areas covered by the commission — e.g., ''Transport'', ''Digital infrastructure'', ''Public safety''.
+; <code>summary</code>
+: A brief summary of the commission's key findings or recommendations (for completed commissions).
+
+=== History ===
+; <code>predecessor</code>
+: The body that preceded this commission, if applicable.
+; <code>successor</code>
+: The body that succeeded this commission, if applicable.
+
+== Example ==
+
+=== Investigative commission ===
+
+{{Infobox commission
+| name = Yamamoto Hina Safety Commission
+| longtitle = {{nihongo|山本日奈安全委員会|Yamamoto Hina Anzen Iinkai}}
+| image = Seal of Okaiken.svg
+| caption = Seal of the commission
+| type = Investigative / Safety
+| status = Active
+| established = {{Start date|2026|05|20}}
+| authority = Executive Order No. 1 (Ikazaki Cabinet)
+| country = [[Okaiken]]
+| jurisdiction = National rail safety
+| chairperson = [[Seiran Mochizuki]] (oversight)
+| members_number = 7
+| parent_organization = [[Ministry of Land, Infrastructure, Transport and Tourism (Okaiken)|Ministry of Land, Infrastructure, Transport and Tourism]]
+| reports_to = [[Prime Minister of Okaiken]]
+| headquarters = [[Okami]]
+| purpose = Investigate railway safety failures following the [[Nakayama Station dragging incident]]; authority to ground any rail service without ministerial approval if staffing or safety protocols are insufficient.
+| policy_areas = Rail transport, Public safety
+}}
+
+=== International regulatory commission ===
+
+{{Infobox commission
+| name = ACTA Safety Rating Board
+| longtitle = Adonia Civil Transportation Authority Safety Rating Board
+| type = Regulatory
+| status = Active
+| established = {{Start date|1947|10|15}}
+| authority = [[Treaty of Merced]]
+| country = [[Adonian Community]] (142 member states)
+| jurisdiction = International aviation and maritime safety
+| chairperson = Ingrid Solberg
+| members_number = 15
+| parent_organization = [[Adonia Civil Transportation Authority|ACTA]]
+| headquarters = Merced, [[Volisania]]
+| purpose = Evaluate and rate the civil aviation and maritime safety standards of member states.
+| policy_areas = Aviation, Maritime transport, Safety standards
+}}
+
+== See also ==
+
+* {{tl|Infobox government agency}}
+* {{tl|Infobox organization}}
+
+[[Category:Infobox templates|Commission]]
+[[Category:Commission templates| ]]

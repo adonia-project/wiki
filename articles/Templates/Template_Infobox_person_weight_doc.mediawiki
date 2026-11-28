@@ -1,0 +1,123 @@
+{{Documentation subpage}}
+<!-- Please place categories where indicated at the bottom of this page and interwikis at Wikidata (see [[Wikipedia:Wikidata]]) -->
+{{Notice|This is for use in templates. For articles, please use {{tl|Convert}}.}}
+{{high-use}}
+{{Lua|Module:Person weight}}
+
+This template is used to automatically add conversions of weight measurements displayed by [[Template:Infobox person]] and other [[:Category:Infobox templates|infoboxes]] with a {{para|weight}} parameter.
+
+{{Template see also|Infobox person/height|Infobox person/length}}
+
+== Usage ==
+
+<syntaxhighlight lang="wikitext">
+{{Infobox
+...
+| label# = Weight
+| data#  = {{#if: {{{weight|}}} | {{Infobox person/weight|{{{weight}}}}} }}
+...
+}}
+</syntaxhighlight>
+
+== Examples ==
+
+[[Kilogram]]s:
+
+* {{Para|weight|1 kilogram}} &rarr; {{Infobox person/weight|1 kilogram}}
+* {{Para|weight|108 kg.}} &rarr; {{Infobox person/weight|108 kg.}}
+* {{Para|weight|111kilograms}} &rarr; {{Infobox person/weight|111kilograms}}
+* {{Para|weight|108&amp;nbsp;kgs.}} &rarr; {{Infobox person/weight|108&nbsp;kgs.}}
+
+[[Pound (mass)|Pounds]]:
+
+* {{Para|weight|1 pound}} &rarr; {{Infobox person/weight|1 pound}}
+* {{Para|weight|200 lb.}} &rarr; {{Infobox person/weight|200 lb.}}
+* {{Para|weight|245pounds}} &rarr; {{Infobox person/weight|245pounds}}
+* {{Para|weight|238&amp;nbsp;lbs.}} &rarr; {{Infobox person/weight|238&nbsp;lbs.}}
+
+[[Stone (unit)|Stone]]:
+
+* {{Para|weight|1 stone}} &rarr; {{Infobox person/weight|1 stone}}
+* {{Para|weight|10 st.}} &rarr; {{Infobox person/weight|10 st.}}
+* {{Para|weight|17stones}} &rarr; {{Infobox person/weight|17stones}}
+* {{Para|weight|17&amp;nbsp;sts.}} &rarr; {{Infobox person/weight|17&nbsp;sts.}}
+
+[[Stone (unit)#human body weight|Stone and pounds]]:
+
+* {{Para|weight|17 stone, 7 pounds}} &rarr; {{Infobox person/weight|17 stone, 7 pounds}}
+* {{Para|weight|17 st. 7 lb.}} &rarr; {{Infobox person/weight|17 st. 7 lb.}}
+* {{Para|weight|17stones 1pound}} &rarr; {{Infobox person/weight|17stones 1pound}}
+* {{Para|weight|17&amp;nbsp;sts. 1&amp;nbsp;lbs.}} &rarr; {{Infobox person/weight|17&nbsp;sts. 1&nbsp;lbs.}}
+
+Text and/or [[Help:Footnotes|footnotes (references)]] after weight:
+
+* {{Para|weight|108 kgs (2012)}} &rarr; {{Infobox person/weight|108 kgs (2012)}}
+* {{Para|weight|238 lbs<nowiki><ref>citation goes here</ref></nowiki>}} &rarr; {{Infobox person/weight|238 lbs<ref>citation goes here</ref>}}
+* {{Para|weight|238 lbs (2012)<nowiki><ref>{{cite news|title=title|work=work}}</ref></nowiki>}} &rarr; {{Infobox person/weight|238 lbs (2012)<ref>{{cite news|title=title|work=work}}</ref>}}
+: '''Example references'''
+<references />
+
+{{tl|Convert}} templates, without and with [[wikilink]]ed unit names:
+
+* {{Para|weight|<nowiki>{{Convert|111|kg|lb stlb|abbr=off}}</nowiki>}} &rarr; {{Infobox person/weight|{{Convert|111|kg|lb stlb|abbr=off}}}}
+* {{Para|weight|<nowiki>{{Convert|111|kg|lb stlb|abbr=off|lk=on}}</nowiki>}} &rarr; {{Infobox person/weight|{{Convert|111|kg|lb stlb|abbr=off|lk=on}}}}
+** {{nowiki template demo|format=inline|prefix=output of convert template:&nbsp;|showcode=no|output=nowiki|code=<nowiki>{{Convert|111|kg|lb stlb|abbr=off|lk=on}}</nowiki>}}
+* {{Para|weight|<nowiki>{{Convert|245|lb|kg stlb|abbr=off}}</nowiki>}} &rarr; {{Infobox person/weight|{{Convert|245|lb|kg stlb|abbr=off}}}}
+* {{Para|weight|<nowiki>{{Convert|245|lb|kg stlb|abbr=off|lk=on}}</nowiki>}} &rarr; {{Infobox person/weight|{{Convert|245|lb|kg stlb|abbr=off|lk=on}}}}
+** {{nowiki template demo|format=inline|prefix=output of convert template:&nbsp;|showcode=no|output=nowiki|code=<nowiki>{{Convert|245|lb|kg stlb|abbr=off|lk=on}}</nowiki>}}
+
+Weight ranges with input containing [[en dash]] (–):
+
+* {{Para|weight|108–111 kg}} &rarr; {{Infobox person/weight|108–111 kg}}
+* {{Para|weight|238–245 lb}} &rarr; {{Infobox person/weight|238–245 lb}}
+* {{Para|weight|17–18 st}} &rarr; {{Infobox person/weight|17–18 st}}
+
+Weight ranges with input containing [[hyphen]] (-); output is changed to [[en dash]] by {{tl|Convert}}:
+
+* {{Para|weight|108-111 kg}} &rarr; {{Infobox person/weight|108-111 kg}}
+* {{Para|weight|238-245 lb}} &rarr; {{Infobox person/weight|238-245 lb}}
+* {{Para|weight|17-18 st}} &rarr; {{Infobox person/weight|17-18 st}}
+
+If a template uses {{tnull|Infobox person/weight|<nowiki>{{{weight}}}</nowiki>'''|kg-stlb{{=}}yes'''}}, then an article using that template with an input in [[kilogram|kg]] will display two conversions: [[Pound (mass)|lb]] followed by [[stone|st]]/lb (default is one conversion to lb):
+
+* {{Para|weight|100 kg}} &rarr; {{Infobox person/weight|kg-stlb=yes|100 kg}}
+* {{Para|weight|108–111 kg}} &rarr; {{Infobox person/weight|kg-stlb=yes|108–111 kg}}
+
+If a template uses {{tnull|Infobox person/weight|<nowiki>{{{weight}}}</nowiki>'''|lb-stlb{{=}}yes'''}}, then an article using that template with an input in [[Pound (mass)|lb]] will display two conversions: [[kilogram|kg]] followed by [[stone|st]]/lb (default is one conversion to kg):
+
+* {{Para|weight|200 lb}} &rarr; {{Infobox person/weight|lb-stlb=yes|200 lb}}
+* {{Para|weight|238-245 lb}} &rarr; {{Infobox person/weight|lb-stlb=yes|238-245 lb}}
+
+== Exceptions ==
+
+Does not replace numbers in manually entered conversions, but does replace unit names with abbreviations (examples intentionally show incorrect conversions):
+
+* {{Para|weight|108 kilograms (229 pounds)}} &rarr; {{Infobox person/weight|108 kilograms (229 pounds)}}
+* {{Para|weight|238 pounds (119 kilograms)}} &rarr; {{Infobox person/weight|238 pounds (119 kilograms)}}
+* {{Para|weight|17 stone (229 pounds; 119 kilograms)}} &rarr; {{Infobox person/weight|17 stone (229 pounds; 119 kilograms)}}
+
+Does not replace numeric output of conversion templates such as {{tl|convert}}, but does replace unit names with abbreviations (examples intentionally show different precision than usual):
+
+* {{Para|weight|<nowiki>{{convert|108.1|kg|lb|1|abbr=off}}</nowiki>}} &rarr; {{Infobox person/weight|{{convert|108.1|kg|lb|1|abbr=off}}}}
+** output of convert template: {{convert|108.1|kg|lb|1|abbr=off}}
+* {{Para|weight|<nowiki>{{convert|238.2|lb|kg|2|abbr=off}}</nowiki>}} &rarr; {{Infobox person/weight|{{convert|238.2|lb|kg|2|abbr=off}}}}
+** output of convert template: {{convert|238.2|lb|kg|2|abbr=off}}
+* {{Para|weight|<nowiki>{{convert|17.3|st|1|abbr=off}}</nowiki>}} &rarr; {{Infobox person/weight|{{convert|17.3|st|1|abbr=off}}}}
+** output of convert template: {{convert|17.3|st|1|abbr=off}}
+
+== Areas for improvement ==
+
+Conversion not displayed if unit name contains uppercase characters:
+
+* {{Para|weight|100 Kilograms}} &rarr; {{Infobox person/weight|100 Kilograms}}
+* {{Para|weight|100 KG}} &rarr; {{Infobox person/weight|100 KG}}
+* {{Para|weight|200 Pounds}} &rarr; {{Infobox person/weight|200 Pounds}}
+* {{Para|weight|200 LB}} &rarr; {{Infobox person/weight|200 LB}}
+* {{Para|weight|10 Stone}} &rarr; {{Infobox person/weight|10 Stone}}
+* {{Para|weight|10 ST}} &rarr; {{Infobox person/weight|10 ST}}
+
+<includeonly>{{Sandbox other||
+<!-- Categories below this line, please; interwikis at Wikidata -->
+[[Category:Template implementation details]]
+
+}}</includeonly>

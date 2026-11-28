@@ -1,0 +1,62 @@
+{{Documentation subpage}}
+{{High-use}}
+<!-- Categories and interwikis go at the bottom of this page. -->
+
+This template is used inside other templates. It takes one unnamed parameter and creates a "banner" to be displayed in an infobox.
+
+=== Usage ===
+
+Depending on the value of the parameter, one of the following banners will be displayed. Valid values are Ia, Ib, II, III, IV, V and VI. For more information read the [[World Commission on Protected Areas]] article. If no value is used no banner will be displayed. If an invalid value is used an error message will be displayed.
+
+{| style="border:1px solid gray; width:300px; font-size: 90%; text-align: center; line-height: 1.5;"
+|-
+| {{IUCN banner|Ia}}
+|-
+| {{IUCN banner|Ib}}
+|-
+| {{IUCN banner|II}}
+|-
+| {{IUCN banner|III}}
+|-
+| {{IUCN banner|IV}}
+|-
+| {{IUCN banner|V}}
+|-
+| {{IUCN banner|VI}}
+|}
+
+=== Example ===
+
+{{Infobox
+| above  = My infobox
+| data1  = {{IUCN banner|II}}
+| label2 = Data
+| data2  = My data
+}}
+<syntaxhighlight lang="wikitext" style="width:273px;">
+{{Infobox
+| above  = My infobox
+| data1  = {{IUCN banner|II}}
+| label2 = Data
+| data2  = My data
+}}
+</syntaxhighlight>
+
+=== Used by ===
+* {{tl|Infobox protected area}}
+
+=== Tracking categories ===
+* {{clc|Category:Pages using IUCN banner with invalid value}}
+
+<includeonly>{{Sandbox other||
+<!-- Categories and interwikis go here: -->
+[[Category:IUCN Protected Area infobox templates]]
+[[Category:IUCN templates]]
+[[Category:Place infobox subtemplates]]
+
+[[bn:টেমপ্লেট:IUCN banner]]
+[[id:Templat:IUCN banner]]
+[[ja:Template:IUCN banner]]
+[[ro:Format:Antet IUCN]]
+[[sl:Predloga:IUCN banner]]
+}}</includeonly>

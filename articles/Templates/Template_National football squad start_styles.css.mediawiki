@@ -1,0 +1,9 @@
+/* {{pp-template}} */
+.nat-fs-player th {
+	background-color:inherit;
+	border:0; 
+}
+.nat-fs-player td {
+	text-align: center; 
+	border:0;
+}

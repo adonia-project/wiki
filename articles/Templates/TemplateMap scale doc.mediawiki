@@ -1,0 +1,30 @@
+{{Documentation subpage}}
+{{Lua|Module:Infobox dim}}
+<!-- Categories and interwikis go at the bottom of this page. -->
+
+== Usage ==
+{{tl|Map scale}} is used to generate the scale argument for geohack links. The template accepts a number of (optional) parameters that describe the physical dimensions of an object:
+{{div col|colwidth=15em}}
+* length_mi
+* length_km
+* width_mi
+* width_km
+* area_mi2
+* area_km2
+* area_acre
+* area_ha
+{{div col end}}
+The template can accept parameters that describe the size of the object on the screen: {{para|viewport_cm}} or {{para|viewport_px}}.
+
+The template also accepts other geohack parameters to generate the scale argument:
+* dim
+* type (e.g., "mountain" or "city")
+* population (for type="city" only)
+
+<includeonly>
+<!-- Categories and interwikis go here: -->
+{{Sandbox other||
+[[Category:Map formatting and function templates]]
+[[Category:Place-related infobox templates]]
+}}
+</includeonly>

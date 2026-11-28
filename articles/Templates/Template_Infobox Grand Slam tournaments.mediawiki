@@ -1,0 +1,85 @@
+<includeonly>{{infobox
+| bodystyle = width:23em;
+| title = {{{Name}}}
+| image = {{#invoke:InfoboxImage|InfoboxImage|image={{{Logo|{{{logo|}}}}}}|size={{{Logo size|}}}|alt={{{alt|}}}}} 
+| headerstyle = background:{{{Bar Color|transparent}}}; color:{{Greater color contrast ratio|{{{Bar Color|transparent}}}|white|black}};
+| autoheaders = yes
+
+| data1 = [{{{Web site}}} <span style="color:{{Greater color contrast ratio|{{{Bar Color|transparent}}}|white|black}};">Official website</span>]
+| rowcellstyle1 = background:{{{Bar Color|transparent}}}; color:{{Greater color contrast ratio|{{{Bar Color|transparent}}}|white|black}}; font-weight:bold;
+
+ | label2 = Founded
+ | data2 = {{{Founded|}}}
+
+ | label3 = Editions
+ | data3 = {{{Editions|}}}
+
+ | label4 = Location
+ | data4 = {{br separated entries|{{{City|}}}|{{{Country|}}}}}
+
+ | label5 = Venue
+ | data5 = {{{Venue|}}}
+
+ | label6 = Surface
+ | data6 = {{{Surface|}}}
+
+ | label7 = Prize money
+ | data7 = {{{Prize Money|}}}
+
+ | label8 = Notes
+ | data8 = {{{Notes|}}}
+
+| header9 = Men's
+  
+ | label10 = Draw
+ | data10 = {{{Men Draw|}}}
+
+ | label11 = Current champions
+ | data11 = {{{Men Current|}}}
+
+ | label12 = Most singles titles
+ | data12 = {{{Men Most S|}}}
+
+ | label13 = Most doubles titles
+ | data13 = {{{Men Most D|}}}
+
+| header14 = Women's
+
+ | label15 = Draw
+ | data15 = {{{Women Draw|}}}
+
+ | label16 = Current champions
+ | data16 = {{{Women Current|}}}
+
+ | label17 = Most singles titles
+ | data17 = {{{Women Most S|}}}
+
+ | label18 = Most doubles titles
+ | data18 = {{{Women Most D|}}}
+
+| header19 = Mixed doubles
+
+ | label20 = Draw
+ | data20 = {{{Mixed Draw|}}}
+
+ | label21 = Current champions
+ | data21 = {{{Mixed Current|}}}
+
+ | label22 = Most titles (male)
+ | data22 = {{{Mixed Most M|}}}
+
+ | label23 = Most titles (female)
+ | data23 = {{{Mixed Most F|}}}
+
+| header24 = 
+ | rowcellstyle25 = text-align:left;
+ | data25 = 
+
+| header26 = Last completed
+ | data27 =  {{#if:{{{Last|}}} | ''[[{{{Last}}}|{{{Last alias}}}<!--|Last competition-->]]''}}
+
+| header28 = Ongoing
+ | data29 =  {{#if:{{{Current|}}} | [[File:Tennisball current event.svg|33px|alt=|link=]] ''[[{{{Current|}}}|{{{Current alias|}}}<!--|Current competition-->]]''}}
+}}</includeonly><noinclude>
+{{documentation}}
+</noinclude>

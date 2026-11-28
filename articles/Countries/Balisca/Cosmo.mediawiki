@@ -1,0 +1,116 @@
+{{Short description|Baliscan cooperative civic information and services platform}}
+{{Infobox company
+| name = Cosmo
+| native_name = 
+| logo = 
+| logo_size = 
+| logo_alt = 
+| type = [[w:Worker cooperative|Worker cooperative]] federation
+| traded_as = 
+| ISIN = 
+| industry = [[w:Civic technology|Civic technology]], [[w:Information technology|information technology]], cooperative services
+| genre = 
+| fate = 
+| predecessor = 
+| successor = 
+| founded = {{Start date|2016|df=yes}}
+| founders =
+| defunct =
+| hq_location = [[Castejón]]
+| hq_location_city = 
+| hq_location_country = {{flag|Balisca}}
+| hq_location_coords = 
+| num_locations = 
+| num_employees = 
+| parent = 
+| divisions = 
+| subsid = 
+| products = [[Open Cabildo]] information routing, cooperative services directory, civic engagement tools
+| services = Housing cooperatives, labor exchanges, education collectives, civic information routing
+| revenue = 
+| operating_income = 
+| net_income = 
+| assets = 
+| equity = 
+| owner = 
+| members = 
+| homepage = {{URL|https://www.cosmo.bl/}}
+| footnotes = 
+}}
+
+{{Politics of Balisca}}
+
+'''Cosmo''' is the [[Baliscan Confederation|Baliscan]] [[w:Worker cooperative|worker cooperative]] federation that operates the civic information routing system and cooperative services network underpinning the confederation's [[w:Open-source governance|open-source governance]] and "[[w:E-democracy|wikidemocracy]]" approach. First piloted in 2016 and formally integrated into confederal governance alongside the [[Open Cabildo]] in 2022, Cosmo facilitates the rapid transmission of relevant information from the source of political discussion to the affected populace through automated information sorting software supplemented by human engineers who assess unusual problems, problem trends, and individual appeals.
+
+Cosmo also functions as the confederation's primary cooperative services directory, providing federated access to housing cooperatives, labor exchanges, education collectives, and other cooperative enterprises through the [[communal key]] identity system. It is governed as a [[w:Platform cooperative|platform cooperative]] — democratically controlled by its worker-members and the communal assemblies it serves — and operates in accordance with [[Basic Law: Protection of Privacy|Article XIII]] privacy standards, ensuring that information routing and service access do not compromise personal privacy or enable centralized surveillance.
+
+== History ==
+
+=== Development and pilot (2016–2022) ===
+
+Cosmo was first conceptualized in the early 2010s by a coalition of digital rights activists, cooperative network engineers, and [[w:Syndicalism|syndicalist]] organizers across the confederation. The initial pilot, launched in 2016, was a decentralized information routing system designed to connect communal assemblies with relevant policy discussions, enabling residents to receive timely information about decisions affecting their communities without relying on centralized media or bureaucratic channels. The pilot was tested in several communes across [[Castejón]] and [[Hesperia]] before being gradually expanded to other communities.
+
+The platform gained significant traction during the [[2021 Baliscan civil unrest]], when digital forums were needed for rapid consensus building and information dissemination. The pilot demonstrated that automated information sorting, combined with human oversight for edge cases and appeals, could handle the volume of civic discourse across a confederation of Balisca's scale while maintaining the radical transparency and privacy principles central to Baliscan political culture.
+
+=== Official integration (2022–present) ===
+
+Following the official endorsement of the [[Open Cabildo]] by the [[Confederal Congress]] in 2022, Cosmo was formally integrated into confederal governance as the information routing backbone of the open-source governance system. The integration established Cosmo as the primary channel through which civic information flows between communal assemblies, cantonal councils, the Confederal Congress, and the general populace.
+
+Under the [[Bilal II Council]], Cosmo's role expanded to include the cooperative services directory, providing federated access to housing cooperatives, labor exchanges, education collectives, and other cooperative enterprises. This expansion was facilitated by the launch of the [[communal key]] in 2022, which provided the cryptographic identity infrastructure necessary to authenticate users accessing cooperative services through the platform.
+
+== Architecture ==
+
+Cosmo's architecture follows the same [[w:Federated architecture|federated]] and [[w:Decentralized system|decentralized]] principles that govern the broader Baliscan digital infrastructure. Each commune maintains a local Cosmo node that federates with other nodes across the confederation, ensuring that no central server holds a comprehensive database of user activity or service access patterns.
+
+=== Information routing ===
+
+The core function of Cosmo is the routing of civic information from the source of a political discussion to the populace affected by it. The system employs automated information sorting software that categorizes and prioritizes content based on:
+
+* '''Geographic relevance''': Information is routed to residents of the communes, cantons, and regions directly affected by a given policy discussion.
+* '''Topic affinity''': Residents who have demonstrated interest in specific policy areas — through prior participation in assemblies, votes, or discussions — receive relevant updates.
+* '''Urgency classification''': Time-sensitive decisions, such as imminent votes or emergency assemblies, are prioritized in the routing queue.
+* '''Democratic equity''': The system is designed to prevent the formation of [[w:Echo chamber (media)|echo chambers]] by ensuring that residents are exposed to a diversity of viewpoints, including those that challenge their prior positions.
+
+The automated sorting is supplemented by human engineers — Cosmo worker-members assigned to assess unusual problems, identify problem trends, and adjudicate individual appeals. This hybrid approach — automated efficiency with human oversight — reflects the Baliscan principle that technology should serve democratic values, not replace human judgment.
+
+=== Cooperative services directory ===
+
+In addition to its information routing function, Cosmo serves as the confederation's primary cooperative services directory. Through integration with the [[communal key]], Cosmo provides federated access to:
+
+* '''Housing cooperatives''': Directory and application services for communal housing, cooperative living arrangements, and tenant-managed properties.
+* '''Labor exchanges''': Matching of workers with cooperative enterprises, mutual aid groups, and syndical networks based on skills, location, and preferences.
+* '''Education collectives''': Enrollment and coordination for cooperative schools, popular education programs, and skill-sharing networks.
+* '''Healthcare syndicates''': Access to cooperative healthcare providers, mutual aid medical networks, and communal health resources.
+
+All service access is authenticated through the [[communal key]] and logged locally on the user's communal node, ensuring that no central authority can monitor an individual's service access patterns.
+
+=== Privacy and governance ===
+
+Cosmo operates under [[Basic Law: Protection of Privacy|Article XIII]] of the [[Basic Laws (Balisca)|Basic Laws]], which prohibits centralized surveillance and mandates [[w:Privacy by design|privacy by design]] in all confederal digital systems. The platform's federated architecture ensures that user data remains under the control of local communal registries, and all information routing decisions are made transparently and auditable by the user.
+
+As a [[w:Platform cooperative|platform cooperative]], Cosmo is democratically governed by its worker-members — the engineers, maintainers, and community liaisons who operate the system — and the communal assemblies it serves. Governance decisions, including software updates, routing algorithm changes, and service directory expansions, are made through [[w:Consensus decision-making|consensus-based processes]] open to all members.
+
+== Relationship to the Open Cabildo ==
+
+{{Further|Open Cabildo}}
+
+Cosmo and the [[Open Cabildo]] are complementary systems that together form the backbone of Baliscan [[w:E-democracy|e-democracy]]. The Open Cabildo provides the platform for civic participation — assemblies, discussions, voting — while Cosmo provides the information routing infrastructure that ensures relevant discussions reach the relevant populace. The two systems were developed concurrently and formally integrated into confederal governance in 2022.
+
+The Open Cabildo is built on a fork of the open-source platform [[w:Decidim|Decidim]], while Cosmo's information routing system is a native Baliscan development. Both systems share the same federated infrastructure, [[w:InterPlanetary File System|IPFS-based]] ledger, and communal key authentication, ensuring interoperability and consistent privacy standards across the confederal digital ecosystem.
+
+== See also ==
+
+* [[Open Cabildo]]
+* [[Communal key]]
+* [[Carta Social]]
+* [[w:Open-source governance|Open-source governance]]
+* [[w:Platform cooperative|Platform cooperative]]
+
+== References ==
+{{Reflist}}
+
+{{Balisca articles}}
+[[Category:Balisca]]
+[[Category:Government and politics of Balisca]]
+[[Category:Cooperatives in Balisca]]
+[[Category:Civic technology]]

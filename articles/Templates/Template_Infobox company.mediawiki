@@ -15,13 +15,13 @@
 | image2 = {{#invoke:InfoboxImage |InfoboxImage |image={{{image|}}} |size={{{image_size|}}} |upright={{if empty|{{{image_upright|}}}|1}} |alt={{{image_alt|}}} }}
 | caption2 = {{{image_caption|}}}
 
-| label1  = {{longitem|[[Trade name]]}}
+| label1  = {{longitem|{{w|Trade name}}}}
 |  data1  = {{if empty|{{{trade_name|}}}|{{{trading_name|}}}}}
 
 | label2  = {{longitem|Native name}}
 |  data2  = {{#if:{{{native_name|}}} | {{#if:{{{native_name_lang|}}} | {{lang|{{{native_name_lang}}}|{{{native_name}}} }} | {{{native_name}}} }} }}
 
-| label3  = {{longitem|[[Romanization|Romanized]] name}}
+| label3  = {{longitem|{{w|Romanization|Romanized}} name}}
 |  data3  = {{{romanized_name|}}}
 
 | label4  = Formerly
@@ -32,10 +32,10 @@
 | class5  = category
 |  data5  = {{if empty|{{{type|}}}|{{{company_type|}}}}}
 
-| label6  = {{longitem|[[Ticker symbol|Traded as]]}}
+| label6  = {{longitem|{{w|Ticker symbol|Traded as}}}}
 |  data6  = {{{traded_as|}}}
 
-| label7  = [[International Securities Identification Number|ISIN]]
+| label7  = {{w|International Securities Identification Number|ISIN}}
 |  data7  = {{#invoke:WikidataIB |getValue |rank=best |P946 |name=ISIN |qid={{{qid|}}} |fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}} |suppressfields={{{suppressfields|}}} |onlysourced=yes |noicon={{if empty|{{{noicon|}}}|no}} |sep="<br />" |sorted=yes |{{{ISIN|}}} }}
 
 | label8  = Industry
@@ -110,20 +110,24 @@
 | label26 = Revenue
 |  data26 = {{#invoke:WikidataIB |getValue |rank=best |P2139 |name=revenue |qual=P585 |qid={{{qid|}}} |fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}} |suppressfields={{{suppressfields|}}} |onlysourced=yes |noicon={{if empty|{{{noicon|}}}|no}} |maxvals=1 |{{{revenue|}}}{{#if:{{{revenue_year|}}} | &nbsp;({{{revenue_year}}}) }} }}
 
-| label27 = {{longitem|[[Earnings before interest and taxes|Operating income]]}}
+| label27 = {{longitem|{{w|Earnings before interest and taxes|Operating income}}}}
 |  data27 = {{#invoke:WikidataIB |getValue |rank=best |P3362 |name=operating_income |qual=P585 |qid={{{qid|}}} |fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}} |suppressfields={{{suppressfields|}}} |onlysourced=yes |noicon={{if empty|{{{noicon|}}}|no}} |maxvals=1 |{{{operating_income|}}}{{#if:{{{income_year|}}} | &nbsp;({{{income_year}}}) }} }}
 
-| label28 = {{longitem|[[Net income]]}}
+| label28 = {{longitem|{{w|Net income}}}}
 |  data28 = {{#invoke:WikidataIB |getValue |rank=best |P2295 |name=net_income |qual=P585 |qid={{{qid|}}} |fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}} |suppressfields={{{suppressfields|}}} |onlysourced=yes |noicon={{if empty|{{{noicon|}}}|no}} |maxvals=1 |{{if empty|{{{net_income|}}}|{{{profit|}}}}}{{#if:{{{net_income_year|}}}{{{profit_year|}}} | &nbsp;({{if empty|{{{net_income_year|}}}|{{{profit_year|}}}}}) }} }}
 
-| label29 = [[Assets under management|AUM]]
+| label29 = {{w|Assets under management|AUM}}
 |  data29 = {{{aum|}}}
 
-| label30 = {{nowrap|[[Asset|Total assets]]}}
+| label30 = {{nowrap|{{w|Asset|Total assets}}}}
 |  data30 = {{#invoke:WikidataIB |getValue |rank=best |P2403 |name=assets |qual=P585 |qid={{{qid|}}} |fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}} |suppressfields={{{suppressfields|}}} |onlysourced=yes |noicon={{if empty|{{{noicon|}}}|no}} |maxvals=1 |{{{assets|}}}{{#if:{{{assets_year|}}} | &nbsp;({{{assets_year}}}) }} }}
 
-| label31 = {{nowrap|[[Equity (finance)|Total equity]]}}
+| label31 = {{nowrap|{{w|Equity (finance)|Total equity}}}}
 |  data31 = {{#if:{{{equity|}}} | {{{equity}}}{{#if:{{{equity_year|}}} | &nbsp;({{{equity_year}}})}} }}
+
+| label43 = Market Capitalization
+|  data43 = {{#invoke:WikidataIB |getValue |rank=best |P2139 |name=market_cap |qual=P585 |qid={{{qid|}}} |fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}} |suppressfields={{{suppressfields|}}} |onlysourced=yes |noicon={{if empty|{{{noicon|}}}|no}} |maxvals=1 |{{{market_cap|}}}{{#if:{{{market_cap_year|}}} | &nbsp;({{{market_cap_year}}}) }} }}
+
 
 | label32 = Owner{{#if:{{{owners|}}}|s}}
 |  data32 = {{if empty|{{{owners|}}}|{{{owner|}}}}}
@@ -134,18 +138,18 @@
 | label34 = {{longitem|Number of employees}}
 |  data34 = {{#invoke:WikidataIB |getValue |rank=best |P1128 |name=num_employees |qual=P585 |qid={{{qid|}}} |fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}} |suppressfields={{{suppressfields|}}} |onlysourced=yes |noicon={{if empty|{{{noicon|}}}|no}} |maxvals=1 |{{{num_employees|}}}{{#if:{{{num_employees_year|}}} | &nbsp;({{{num_employees_year}}}) }} }}
 
-| label35 = [[Parent company|Parent]]
+| label35 = {{w|Parent company|Parent}}
 |  data35 = {{#ifeq:{{{owners|}}}{{{owner|}}}{{{parent|}}} || {{#invoke:WikidataIB |getValue |rank=best |P749 |name=parent |qid={{{qid|}}} |fetchwikidata={{if empty|{{{fetchwikidata|}}}|ALL}} |suppressfields={{{suppressfields|}}} |onlysourced=yes |noicon={{if empty|{{{noicon|}}}|no}} |sep="<br />" |sorted=yes }} | {{{parent|}}} }}
 
-| label36 = [[Division (business)|Divisions]]
+| label36 = {{w|Division (business)|Divisions}}
 |  data36 = {{{divisions|}}}
 
-| label37 = [[Subsidiary|Subsidiaries]]
+| label37 = {{w|Subsidiary|Subsidiaries}}
 |  data37 = {{if empty|{{{subsid|}}}|{{{subsidiaries|}}}}}
 
 |  data39 = {{{module|}}}
 
-| label40 = [[Basel III|Capital ratio]]
+| label40 = {{w|Basel III|Capital ratio}}
 |  data40 = {{{ratio|}}}
 
 | label41 = Rating

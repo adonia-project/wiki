@@ -1,0 +1,33 @@
+<noinclude>
+This template places a location dot and optional label on the Okaiken map.
+
+Usage:
+{{Location map Okaiken
+| lat = -16.7422
+| lon = 158.2398
+| label = Okami Chuo
+| label_position = top
+| mark = Red pog.svg
+| marksize = 6
+| width = 300
+}}
+
+Coordinates are in WGS84 (decimal degrees). The map image is [[File:Okaiken location map.svg]].
+
+Geographic bounds of the map image (approximate, covering Harujima island):
+* Top: -15.9821°N
+* Bottom: -17.6337°S
+* Left: 156.4231°E
+* Right: 159.1325°E
+</noinclude><includeonly>{{Location map
+| Okaiken
+| lat = {{{lat|}}}
+| long = {{{lon|}}}
+| label = {{{label|}}}
+| label_position = {{{label_position|top}}}
+| mark = {{{mark|Red pog.svg}}}
+| marksize = {{{marksize|6}}}
+| width = {{{width|300}}}
+| float = {{{float|center}}}
+| border = none
+| caption = }}</includeonly>

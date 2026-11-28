@@ -1,0 +1,216 @@
+{{Documentation subpage}}
+<!-- Please place categories where indicated at the bottom of this page and interwikis at Wikidata (see [[Wikipedia:Wikidata]]) -->
+{{Lua|Module:Infobox|Module:InfoboxImage}}
+
+This template is not for listing the current government members of a cabinet or government. For such a template, see {{tlx|Infobox government cabinet}}. This box is for pages on the structures of [[executive government]]s in some countries ([[Parliamentary system|parliamentary]] and [[semi-presidential system]]), and only on the structure. It should not be used for articles that use the wider meaning of the word government, i.e. all branches of government. It should only be used for executive governments. It should not be used for presidential systems. For presidential systems, use {{tlx|Infobox presidential government}}.
+
+== Usage ==
+{{Parameter names example
+| government_name
+| nativename
+| border
+| image
+| image_size
+| alt
+| image2
+| image_size2
+| alt2
+| caption
+| date_established
+| date_dissolved
+| state
+| country
+| polity
+| leader_title
+| leader_name
+| appointed
+| main_organ 
+| ministries
+| responsible
+| budget
+| address
+| url
+}}
+
+<syntaxhighlight lang="wikitext" style="overflow:auto;">
+{{Infobox executive government
+| government_name  = <!-- if different from page name -->
+| nativename = <!-- wrap with {{Lang}} -->
+| border = <!-- for clarification, options are "state (India)" (for Indian use), "devolved" (for UK use), "federal", "central" -->
+| image = <!-- filename only -->
+| image_size = 
+| alt =
+| image2 = <!-- up to | image4 = -->
+| image_size2 = <!-- up to | image_size4 = -->
+| alt2 = <!-- up to | alt4 = -->
+| caption = 
+| date_established = <!-- {{Start date|YYYY|MM|DD|df=y}} -->
+| date_dissolved = <!-- {{End date|YYYY|MM|DD|df=y}} -->
+| state = <!-- polity governed -->
+| country = <!-- if neither state nor polity are accurate terms of description -->
+| polity = <!-- if polity governed is not a state (e.g. subdivision of a state) -->
+| leader_title = <!-- title of head of govt -->
+| leader_name = <!-- name of the current leader -->
+| appointed = <!-- appointer -->
+| main_organ = 
+| ministries = 
+| responsible = <!-- responsible to parliament/president/monarch? -->
+| budget = <!-- annual budget of the government -->
+| address = <!-- headquarters -->
+| url = <!-- {{URL|example.com}} or {{Official URL}} -->
+}}
+</syntaxhighlight>
+
+== Tracking categories ==
+{{clc|Category:Pages using infobox executive government with unknown parameters}}
+
+== TemplateData ==
+{{TemplateData header}}
+<templatedata>
+{
+	"params": {
+		"background_color": {
+			"label": "Background colour"
+		},
+		"government_name": {
+			"label": "Official name",
+			"description": "If different from page name",
+			"example": "His Majesty's Government",
+			"type": "string"
+		},
+		"nativename": {
+			"label": "Native names",
+			"description": "Wrap with {{ lang }}",
+			"example": "{{ lang | fr | Gouvernement général de l'Indochine française }}",
+			"type": "string"
+		},
+		"border": {
+			"label": "Border",
+			"suggestedvalues": [
+				"Devolved",
+				"Federal",
+				"Central"
+			]
+		},
+		"image": {
+			"label": "Image",
+			"type": "string"
+		},
+		"image_size": {
+			"label": "Image size",
+			"example": "220px",
+			"description": "Pixel width"
+		},
+		"alt": {
+			"label": "Image description",
+			"description": "For the blind",
+			"example": "HM Government with crest",
+			"type": "string"
+		},
+		"image2": {},
+		"image_size2": {},
+		"alt2": {},
+		"image3": {},
+		"image_size3": {},
+		"alt3": {},
+		"image4": {},
+		"image_size4": {},
+		"alt4": {},
+		"caption": {
+			"label": "Caption",
+			"type": "string"
+		},
+		"state": {
+			"label": "State",
+			"description": "Polity governed if a state",
+			"example": "[[United Kingdom]]",
+			"type": "string"
+		},
+		"polity": {
+			"label": "Polity",
+			"description": "Polity governed if not a state",
+			"type": "string"
+		},
+		"country": {
+			"label": "Country",
+			"description": "If governed is not a polity",
+			"type": "string"
+	    },
+		"leader_title": {
+			"label": "Leader title",
+			"description": "What the head of government is known as",
+			"example": "[[Prime Minister of the United Kingdom|Prime Minister]]",
+			"type": "string" 
+        },
+		"leader_name": {
+			"label": "Leader name",
+			"description": "Who is the current leader of the country",
+			"example": "[[Kier Starmer]]",
+			"type": "string"
+		},
+		"appointed": {},
+		"main_organ": {},
+		"ministries": {},
+		"responsible": {},
+		"budget": {
+			"label": "Annual budget",
+			"description": "Specify currency",
+			"example": "{{GBP}}882 billion",
+			"type": "string"
+		},
+		"address": {
+			"label": "Headquarters",
+			"description": "Address of the seat of government",
+			"example": "[[10 Downing Street]]",
+			"type": "string"
+		},
+		"url": {},
+		"date_established": {
+			"aliases": [
+				"date"
+			]
+		},
+		"date_dissolved": {}
+	},
+	"paramOrder": [
+		"government_name",
+		"nativename",
+		"border",
+		"image",
+		"image_size",
+		"alt",
+		"image2",
+		"image_size2",
+		"alt2",
+		"image3",
+		"image_size3",
+		"alt3",
+		"image4",
+		"image_size4",
+		"alt4",
+		"caption",
+		"date_established",
+		"date_dissolved",
+		"state",
+		"polity",
+		"country",
+		"leader_title",
+        "leader_name",
+		"appointed",
+		"main_organ",
+		"ministries",
+		"responsible",
+		"budget",
+		"address",
+		"url",
+		"background_color"
+	],
+	"description": "Infobox for parliamentary and semi-presidential executive government structures.",
+	"format": "{{ _\n | _ = _\n }}"
+}
+</templatedata>
+
+<includeonly>{{Sandbox other||
+<!-- Categories below this line, please; interwikis at Wikidata -->
+[[Category:Politics and government infobox templates|Executive Government]]
+}}</includeonly>

@@ -1,0 +1,24 @@
+{{#if: {{{1|}}} | {{#switch: {{uc:{{{1|}}}}}
+| IA  = <div style="background-color: #E7AF97;color:inherit;">[[IUCN protected area categories|IUCN category]]<!--
+--> Ia ([[strict nature reserve]]){{{2|}}}</div>{{#if:{{NAMESPACE}}||[[Category:IUCN Category Ia]]}}
+| IB  = <div style="background-color: #DACAA5;color:inherit;">[[IUCN protected area categories|IUCN category]]<!--
+--> Ib ([[wilderness area]]){{{2|}}}</div>{{#if:{{NAMESPACE}}||[[Category:IUCN Category Ib]]}}
+| II  = <div style="background-color: #CDE5B2;color:inherit;">[[IUCN protected area categories|IUCN category]]<!--
+--> II ([[national park]]){{{2|}}}</div>{{#if:{{NAMESPACE}}||[[Category:IUCN Category II]]}}
+| III = <div style="background-color: #BFFFBF;color:inherit;">[[IUCN protected area categories|IUCN category]]<!--
+--> III ([[natural monument|natural monument or feature]]){{{2|}}}</div>{{#if:{{NAMESPACE}}||[[Category:IUCN Category III]]}}
+| IV  = <div style="background-color: #B2E5CD;color:inherit;">[[IUCN protected area categories|IUCN category]]<!--
+--> IV (habitat/species management area){{{2|}}}</div>{{#if:{{NAMESPACE}}||[[Category:IUCN Category IV]]}}
+| V   = <div style="background-color: #A5CADA;color:inherit;">[[IUCN protected area categories|IUCN category]]<!--
+--> V (protected landscape/seascape){{{2|}}}</div>{{#if:{{NAMESPACE}}||[[Category:IUCN Category V]]}}
+| VI  = <div style="background-color: #A8BDEC;color:inherit;">[[IUCN protected area categories|IUCN category]]<!--
+--> VI (protected area with sustainable use of natural resources){{{2|}}}</div>{{#if:{{NAMESPACE}}||[[Category:IUCN Category VI]]}}
+| #default = <div style="color: #C80815; font-weight: bold;">An unknown <!--
+-->[[IUCN protected area categories|IUCN category]] was entered.{{main other|[[Category:Pages using IUCN banner with invalid value]]}}</div>
+}} }}<noinclude>
+{{Documentation}}
+<!--
+   PLEASE ADD CATEGORIES AND INTERWIKIS
+   TO THE /doc SUBPAGE, THANKS
+-->
+</noinclude>

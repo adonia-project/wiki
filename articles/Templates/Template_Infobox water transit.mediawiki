@@ -1,0 +1,156 @@
+{{infobox
+| title     = {{if empty|{{{name|}}}|{{PAGENAMEBASE}}}}{{#if:{{{nativename|}}}|<br />{{{nativename}}}}}
+
+| subheader = {{{symbol|}}}
+
+| image     = {{#invoke:InfoboxImage|InfoboxImage|image={{{logo|}}}|size={{if empty|{{{logo_size|}}}|{{{logosize|}}}}}|sizedefault=frameless|alt={{{logo_alt|}}}}}
+| image2    = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{if empty|{{{image_size|}}}|{{{imagesize|}}}}}|sizedefault=frameless|alt={{{alt|}}}}}
+| image3    = {{#invoke:InfoboxImage|InfoboxImage|image={{{image2|}}}|size={{if empty|{{{image2_size|}}}|{{{imagesize|}}}}}|sizedefault=frameless|alt={{{alt2|}}}}}
+| caption{{#if:{{{image2|}}}|3|2}}  = {{if empty|{{{caption|}}}|{{{image_caption|}}}}}
+
+| header1   = 
+
+| label2    = Locale
+| data2     = {{{locale|}}}
+| label3    = [[Waterway]]
+| data3     = {{if empty|{{{waterway|}}}|{{{crosses|}}}}}
+| label4    = [[Boat service|Transit type]]
+| data4     = {{if empty|{{{transit_type|}}}|{{{ferrytype|}}}}}
+| label5    = Route
+| data5     = {{{route|}}}
+| label6    = Line
+| data6     = {{{line|}}}
+| label7    = Carries
+| data7     = {{{carries|}}}
+| label8    = Terminals
+| data8     = {{{quays|}}}
+| label9    = Fleet
+| data9     = {{{vessel_types|}}}
+
+| header10  = 
+
+| label11   = Owner
+| data11    = {{{owner|}}}
+| label12   = Operator
+| data12    = {{{operator|}}}
+| label13   = Authority
+| data13    = {{{authority|}}}
+| label14   = Operation will start
+| data14    = {{{operation_will_start|}}}
+| label15   = Began operation
+| data15    = {{if empty|{{{began_operation|}}}|{{{opened|}}}}}
+| label16   = {{#if:{{{ended_operation|}}}{{{closed|}}}|Ended operation|Ending operation}}
+| data16    = {{#if:{{{ended_operation|}}}{{{closed|}}}|{{if empty|{{{ended_operation|}}}|{{{closed|}}}}}|{{if empty|{{{ending_operation|}}}|{{{closes|}}}}}}}
+| label17   = Predecessor
+| data17    = {{{predecessor|}}}
+| label18   = Successor
+| data18    = {{{successor|}}}
+| label19   = System length
+| data19    = {{{system_length|}}}
+| label110  = Length
+| data110   = {{{length|}}}
+| label20   = Travel time
+| data20    = {{if empty|{{{duration|}}}|{{{traveltime|}}}}}
+| label21   = [[Headway]]
+| data21    = {{{headway|}}}
+| label22   = Frequency
+| data22    = {{{frequency|}}}
+| label23   = No. of lines
+| data23    = {{{lines|}}}
+| label24   = No. of vessels
+| data24    = {{if empty|{{{vessels|}}}|{{{ferries|}}}}}
+| label25   = Hubs
+| data25    = {{{hub|}}}
+| label26   = No. of terminals
+| data26    = {{{terminals|}}}
+| label27   = Daily ridership
+| data27    = {{if empty|{{{ridership|}}}|{{{daily_ridership|}}}|{{{ridershipday|}}}}}
+| label28   = Yearly ridership
+| data28    = {{if empty|{{{yearly_ridership|}}}|{{{ridershipyear|}}}}}
+| label29   = Daily vehicles
+| data29    = {{if empty|{{{daily_vehicles|}}}|{{{vehiclesday|}}}}}
+| label30   = Yearly vehicles
+| data30    = {{if empty|{{{yearly_vehicles|}}}|{{{vehiclesyear|}}}}}
+| label31   = Route ID
+| data31    = {{{id|}}}
+
+| header32 = 
+| data33  = {{#if:{{{connection1|}}}
+ |{{Transport connections|embed=yes
+ | title = Connections at {{{connection1}}}
+ | ship  = {{{ship1|}}}
+ | train = {{{train1|}}}
+ | tram = {{{tram1|}}}
+ | bus = {{{bus1|}}}
+ | road = {{{road1|}}}
+ | airport = {{{airport1|}}}
+}}}}
+
+| data34  = {{#if:{{{connection2|}}}
+ |{{Transport connections|embed=yes
+ | title = Connections at {{{connection2}}}
+ | ship  = {{{ship2|}}}
+ | train = {{{train2|}}}
+ | tram = {{{tram2|}}}
+ | bus = {{{bus2|}}}
+ | road = {{{road2|}}}
+ | airport = {{{airport2|}}}
+}}}}
+
+| data35  = {{#if:{{{connection3|}}}
+ |{{Transport connections|embed=yes
+ | title = Connections at {{{connection3}}}
+ | ship  = {{{ship3|}}}
+ | train = {{{train3|}}}
+ | tram = {{{tram3|}}}
+ | bus = {{{bus3|}}}
+ | road = {{{road3|}}}
+ | airport = {{{airport3|}}}
+}}}}
+
+| data36  = {{#if:{{{connection4|}}}
+ |{{Transport connections|embed=yes
+ | title = Connections at {{{connection4}}}
+ | ship  = {{{ship4|}}}
+ | train = {{{train4|}}}
+ | tram = {{{tram4|}}}
+ | bus = {{{bus4|}}}
+ | road = {{{road4|}}}
+ | airport = {{{airport4|}}}
+}}}}
+
+| label40   = Website
+| data40    = {{{website|}}}
+
+| belowstyle  = vertical-align: middle; padding: 0
+| below       = {{#if:{{{map|}}}|
+<table style="border-spacing: 0; width: 100%; min-width: 100%" class="mw-collapsible {{#switch:{{{map_state|}}}
+ |1|yes|collapsed|hide = mw-collapsed autocollapse
+ |0|no|show|uncollapsed|#default = uncollapsed
+}}">
+<tr style="background-color: #efefef;"><th style="text-align:center"><div style="margin:0 4em">{{if empty|{{{map_name|}}}|Route map}}</div></th></tr>
+<tr><td style="text-align:center; padding-top: 3px">
+{{{map|}}}</td></tr>
+</table>}}
+
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox water transit with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox water transit]] with unknown parameter "_VALUE_"|ignoreblank=y| airport1 | airport2 | airport3 | airport4 | alt | alt2 | authority | began_operation | bus1 | bus2 | bus3 | bus4 | caption | carries | closed | closes | connection1 | connection2 | connection3 | connection4 | crosses | daily_ridership | daily_vehicles | duration | ended_operation | ending_operation | ferries | ferrytype | frequency | headway | hub | id | image | image_caption | image_size | image2 | image2_size | imagesize | length | line | lines | locale | logo | logo_alt | logo_size | logosize | map | map_name | map_state | name | nativename | opened | operation_will_start | operator | owner | predecessor | quays | ridership | ridershipday | ridershipyear | road1 | road2 | road3 | road4 | route | ship1 | ship2 | ship3 | ship4 | successor | symbol | system_length | terminals | train1 | train2 | train3 | train4 | tram1 | tram2 | tram3 | tram4 | transit_type | traveltime | vehiclesday | vehiclesyear | vessel_types | vessels | waterway | website | yearly_ridership | yearly_vehicles }}{{#invoke:Check for conflicting parameters|check
+| template = [[Template:Infobox water transit]]
+| cat = {{main other|Category:Pages using infobox water transit with conflicting parameters}}
+| logo_size; logosize 
+| image_size; imagesize 
+| image2_size; imagesize 
+| caption; image_caption 
+| waterway; crosses 
+| transit_type; ferrytype 
+| began_operation; opened 
+| ended_operation; closed 
+| ending_operation; closes 
+| duration; traveltime 
+| vessels; ferries 
+| ridership; daily_ridership; ridershipday 
+| yearly_ridership; ridershipyear 
+| daily_vehicles; vehiclesday 
+| yearly_vehicles; vehiclesyear 
+}}<noinclude>
+{{documentation}}
+</noinclude>

@@ -1,0 +1,84 @@
+{{Documentation subpage}}
+<!-- Add categories where indicated at the bottom of this page and interwikis at Wikidata -->
+
+This template is for pages on the structures of [[government]]s (with rare form) in some countries, and only on the structure. It should not be used generally for articles about governments. For parliamentary or semi-presidential systems, use {{tlx|Infobox executive government}}. For presidential systems, use {{tlx|Infobox presidential government}}.
+
+== Usage ==
+{{Parameter names example|_template= |government_name |nativename |government_form |image |image_size |alt |image2 |image_size2 |alt2 |image3 |image_size3 |alt3 |image4 |image_size4 |alt4 |caption |date |date_end <!-- |document_type --> |document <!-- |division_type --> |division |country |website |branch1 |branch1_label1 |branch1_data1 |branch1_label2 |branch1_data2 |branch1_label3 |branch1_data3 <!-- |branch2 --> |legislature |speaker |deputy_speaker |members_in_assembly |legislative_council |chairman |deputy_chairman |members_in_council |meeting_place <!-- |branch3 --> |leader_type |leader_title |main_body |leader_type2 |leader_title2 |leader_type3 |leader_title3 |leader_type4 |leader_title4 |appointed |headquarters |main_organ |departments |court |chief_justice_label |chief_justice |extra_courts_label |extra_courts |seat
+}}
+
+<syntaxhighlight lang="wikitext" style="overflow: auto;">
+{{Infobox government
+| government_name  = 
+| nativename       = 
+| government_form  =
+| image            = 
+| image_size       =
+| alt              =
+| image2           = 
+| image_size2      =
+| alt2             =
+| image3           = 
+| image_size3      =
+| alt3             =
+| image4           = 
+| image_size4      =
+| alt4             =
+| caption          = 
+| date             = <!-- {{Start date|YYYY|MM|DD|df=y}} -->
+| date_end         = <!-- {{End date|YYYY|MM|DD|df=y}} -->
+| document_type    = <!-- default is "Founding document" -->
+| document         = <!-- foundation document (i.e. a constitution) -->
+| division_type    = <!-- default is "State" can write "Province" or "Territory"  -->
+| division         = <!-- Name of the state, province or territory" -->
+| country          = <!-- polity governed -->
+| website          = 
+| branch1          = <!-- no section, if left empty -->
+| branch1_label1   = 
+| branch1_data1    = 
+| branch1_label2   = 
+| branch1_data2    = 
+| branch1_label3   = 
+| branch1_data3    = 
+| legislature      = <!-- or | branch2 = -->
+| speaker          = 
+| deputy_speaker   = 
+| members_in_assembly = 
+| legislative_council = 
+| chairman         = 
+| deputy_chairman  = 
+| members_in_council = 
+| meeting_place    = <!-- meeting place(s) of legislature -->
+| branch3          = <!-- default is "Executive branch" -->
+| leader_type      = <!-- default is "Leader" -->
+| leader_title     = <!-- title of head of govt -->
+| main_body        = 
+| leader_type2     = 
+| leader_title2    = <!-- title of 2nd head of govt -->
+| leader_type3     = 
+| leader_title3    = 
+| leader_type4     = 
+| leader_title4    =
+| appointed        = <!-- appointer -->
+| headquarters     = <!-- principal workplace of executive -->
+| main_organ       = <!-- executive -->
+| departments      = <!-- executive departments -->
+| branch4          = <!-- default is "Judicial branch" -->
+| court            = <!-- tribunal -->
+| chief_justice_label = 
+| chief_justice    = 
+| seat             = <!-- seat of the court -->
+| extra_courts_label = 
+| extra_courts     = 
+}}
+</syntaxhighlight>
+
+==See also==
+* {{tl|Infobox government budget}}
+* {{tl|Infobox government cabinet}}
+{{Organization infoboxes}}
+
+<includeonly>{{Sandbox other||
+<!-- Categories below this line, please; interwikis at Wikidata -->
+[[Category:Politics and government infobox templates|Government]]
+}}</includeonly>
