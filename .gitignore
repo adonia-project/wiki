@@ -45,3 +45,6 @@ Thumbs.db
 .env.local
 wiki-data/
 LocalSettings.php
+
+# Wiki bot credentials: keep local, never commit
+sync_config.json
