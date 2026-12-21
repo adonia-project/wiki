@@ -1,0 +1,15 @@
+-- Constant data used by [[Module:Political party]]
+
+local alternate = {
+	["PP-O"] = "Progressive Party of Okaiken",
+}
+
+local full = {
+	["Popular Assemblies Movement"] = {abbrev = "MAP", color = "#7B3F9E", shortname = "",},
+	["Progressive Party of Okaiken"] = {abbrev = "PPO", color = "#008e00", shortname = "Progressive",},
+}
+
+return {
+	full = full,
+	alternate = alternate,
+}

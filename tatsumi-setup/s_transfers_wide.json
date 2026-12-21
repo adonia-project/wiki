@@ -1,0 +1,561 @@
+[
+  {
+    "code": "S01",
+    "name": "Kita",
+    "ward": "Kita",
+    "lat": -16.664006472489532,
+    "lon": 158.13398984706427,
+    "transfers": []
+  },
+  {
+    "code": "S02",
+    "name": "Konishi",
+    "ward": "Kita",
+    "lat": -16.668636120935016,
+    "lon": 158.1439613862363,
+    "transfers": [
+      [
+        "private",
+        "ME",
+        {
+          "code": "",
+          "name_en": "Konishi",
+          "name_jp": null,
+          "sequence": 0,
+          "ward": null,
+          "is_hub": 1,
+          "hub_info": null,
+          "lat": -16.669044738480444,
+          "lon": 158.1438824387629
+        },
+        "Matsubara Electric Railway"
+      ]
+    ]
+  },
+  {
+    "code": "S03",
+    "name": "Nakamizu",
+    "ward": "Kita",
+    "lat": -16.674070193226946,
+    "lon": 158.15435596711282,
+    "transfers": []
+  },
+  {
+    "code": "S04",
+    "name": "Kita-Tatara",
+    "ward": "Tatara",
+    "lat": -16.685870306626118,
+    "lon": 158.16174504091845,
+    "transfers": []
+  },
+  {
+    "code": "S05",
+    "name": "Sogo-taiikukan-mae",
+    "ward": "Nishi",
+    "lat": -16.691562480270356,
+    "lon": 158.17867721685144,
+    "transfers": []
+  },
+  {
+    "code": "S06",
+    "name": "Imaichi-Nishi",
+    "ward": "Nishi",
+    "lat": -16.693889500640896,
+    "lon": 158.18879064206826,
+    "transfers": []
+  },
+  {
+    "code": "S07",
+    "name": "Imaichi-Meimon",
+    "ward": "Tatara",
+    "lat": -16.69522270692244,
+    "lon": 158.19845754111566,
+    "transfers": [
+      [
+        "or",
+        "W",
+        {
+          "code": "W04",
+          "name_en": "Imaichi-Meimon",
+          "name_jp": "今市明門",
+          "sequence": 4,
+          "municipality": "Okami",
+          "prefecture": "Okami Metropolis",
+          "is_hub": 1,
+          "hub_info": "HUB: OR Iwashi Line",
+          "lat": -16.695091208569835,
+          "lon": 158.19789090877399
+        },
+        "OR Iwashi Line"
+      ]
+    ]
+  },
+  {
+    "code": "S08",
+    "name": "Shikimi",
+    "ward": "Sugamo",
+    "lat": -16.697023187265298,
+    "lon": 158.21425265664467,
+    "transfers": []
+  },
+  {
+    "code": "S09",
+    "name": "Amadera-machi (S)",
+    "ward": "Sugamo",
+    "lat": -16.698042407816384,
+    "lon": 158.22357890302325,
+    "transfers": [
+      [
+        "metro",
+        "H",
+        {
+          "code": "H30",
+          "name_en": "Amadera-machi (H)",
+          "name_jp": "天寺町",
+          "sequence": 30,
+          "ward": "Sugamo",
+          "lat": -16.69788126320248,
+          "lon": 158.22356249569285
+        }
+      ]
+    ]
+  },
+  {
+    "code": "S10",
+    "name": "Kurama-machi (S)",
+    "ward": "Sugamo",
+    "lat": -16.699190813505055,
+    "lon": 158.23480727763803,
+    "transfers": [
+      [
+        "metro",
+        "I",
+        {
+          "code": "I08",
+          "name_en": "Kurama-machi (I)",
+          "name_jp": "鞍馬町",
+          "sequence": 8,
+          "ward": "Sugamo",
+          "lat": -16.698861822055967,
+          "lon": 158.23476779523736
+        }
+      ]
+    ]
+  },
+  {
+    "code": "S11",
+    "name": "Kashi (S)",
+    "ward": "Sugamo",
+    "lat": -16.699393850212516,
+    "lon": 158.24160848211145,
+    "transfers": [
+      [
+        "metro",
+        "N",
+        {
+          "code": "N11",
+          "name_en": "Kashi (N)",
+          "name_jp": "樫",
+          "sequence": 11,
+          "ward": "Sugamo",
+          "lat": -16.699163296722357,
+          "lon": 158.2415369344178
+        }
+      ]
+    ]
+  },
+  {
+    "code": "S12",
+    "name": "Tenmaya",
+    "ward": "Sugamo",
+    "lat": -16.709460795982782,
+    "lon": 158.24715400768522,
+    "transfers": []
+  },
+  {
+    "code": "S13",
+    "name": "Yamabe (S)",
+    "ward": "Chiyoda",
+    "lat": -16.728802203754757,
+    "lon": 158.2442011620697,
+    "transfers": [
+      [
+        "metro",
+        "G",
+        {
+          "code": "G20",
+          "name_en": "Yamabe (G)",
+          "name_jp": "山邉",
+          "sequence": 20,
+          "ward": "Chiyoda",
+          "lat": -16.728740894139374,
+          "lon": 158.2442912686257
+        }
+      ],
+      [
+        "metro",
+        "K",
+        {
+          "code": "K07",
+          "name_en": "Yamabe (K)",
+          "name_jp": "山邉",
+          "sequence": 7,
+          "ward": "Chiyoda",
+          "lat": -16.728767159095657,
+          "lon": 158.24425266709895
+        }
+      ]
+    ]
+  },
+  {
+    "code": "S14",
+    "name": "Aoyama Yagura (S)",
+    "ward": "Chiyoda",
+    "lat": -16.734325966363294,
+    "lon": 158.2439977294917,
+    "transfers": []
+  },
+  {
+    "code": "S15",
+    "name": "Okami Chuo (S)",
+    "ward": "Chiyoda",
+    "lat": -16.742186328338878,
+    "lon": 158.23994229081276,
+    "transfers": [
+      [
+        "metro",
+        "C",
+        {
+          "code": "C18",
+          "name_en": "Okami Chuo (C)",
+          "name_jp": "大紙中央",
+          "sequence": 18,
+          "ward": "Chiyoda",
+          "lat": -16.742186328338878,
+          "lon": 158.23994229081276
+        }
+      ],
+      [
+        "metro",
+        "M",
+        {
+          "code": "M20",
+          "name_en": "Okami Chuo (M)",
+          "name_jp": "大紙中央",
+          "sequence": 20,
+          "ward": "Chiyoda",
+          "lat": -16.742372966224007,
+          "lon": 158.24038378993248
+        }
+      ],
+      [
+        "or",
+        "O",
+        {
+          "code": "O01",
+          "name_en": "Okami Chuo",
+          "name_jp": "大紙中央",
+          "sequence": 1,
+          "municipality": "Okami",
+          "prefecture": "Okami Metropolis",
+          "is_hub": 1,
+          "hub_info": "Metro: M19 Otemachi (M)",
+          "lat": -16.742159378441407,
+          "lon": 158.23982797447772
+        },
+        "OR Main Line"
+      ],
+      [
+        "or",
+        "L",
+        {
+          "code": "L01",
+          "name_en": "Okami Chuo",
+          "name_jp": "大紙中央",
+          "sequence": 1,
+          "municipality": "Okami",
+          "prefecture": "Okami Metropolis",
+          "is_hub": 1,
+          "hub_info": "Metro: C18 Okami Chuo (C)",
+          "lat": -16.742159378441407,
+          "lon": 158.23982797447772
+        },
+        "OR Okami Loop Line"
+      ],
+      [
+        "private",
+        "MS",
+        {
+          "code": "",
+          "name_en": "Okami Chuo",
+          "name_jp": null,
+          "sequence": 0,
+          "ward": null,
+          "is_hub": 1,
+          "hub_info": null,
+          "lat": -16.742125824341706,
+          "lon": 158.23989179822925
+        },
+        "Matsubara Electric Railway Senri Line"
+      ]
+    ]
+  },
+  {
+    "code": "S16",
+    "name": "Nagashima-Honcho (S)",
+    "ward": "Chuo",
+    "lat": -16.751067422220157,
+    "lon": 158.25030600827426,
+    "transfers": [
+      [
+        "metro",
+        "A",
+        {
+          "code": "A08",
+          "name_en": "Nagashima-Honcho (A)",
+          "name_jp": "長島本町",
+          "sequence": 8,
+          "ward": "Chuo",
+          "lat": -16.75108962483959,
+          "lon": 158.25028863358662
+        }
+      ]
+    ]
+  },
+  {
+    "code": "S17",
+    "name": "Tamashima Kitaguchi (S)",
+    "ward": "Tama",
+    "lat": -16.752307687369495,
+    "lon": 158.25535140251662,
+    "transfers": [
+      [
+        "metro",
+        "A",
+        {
+          "code": "A09",
+          "name_en": "Tamashima Kitaguchi (A)",
+          "name_jp": "玉島北口",
+          "sequence": 9,
+          "ward": "Tama",
+          "lat": -16.75220335490691,
+          "lon": 158.25487221037454
+        }
+      ]
+    ]
+  },
+  {
+    "code": "S18",
+    "name": "Omi (S)",
+    "ward": "Tama",
+    "lat": -16.75543350439232,
+    "lon": 158.25929544807926,
+    "transfers": [
+      [
+        "metro",
+        "T",
+        {
+          "code": "T39",
+          "name_en": "Omi (T)",
+          "name_jp": "近江",
+          "sequence": 39,
+          "ward": "Tama",
+          "lat": -16.755441537064982,
+          "lon": 158.2592877660017
+        }
+      ]
+    ]
+  },
+  {
+    "code": "S19",
+    "name": "Kachidoki (S)",
+    "ward": "Tama",
+    "lat": -16.758491538806634,
+    "lon": 158.2597185734107,
+    "transfers": [
+      [
+        "metro",
+        "I",
+        {
+          "code": "I20",
+          "name_en": "Kachidoki (I)",
+          "name_jp": "真下",
+          "sequence": 20,
+          "ward": "Tama",
+          "lat": -16.758406144701745,
+          "lon": 158.25950372790686
+        }
+      ]
+    ]
+  },
+  {
+    "code": "S20",
+    "name": "Tama-Byakudou (S)",
+    "ward": "Tama",
+    "lat": -16.762244865853475,
+    "lon": 158.26086966191073,
+    "transfers": [
+      [
+        "metro",
+        "N",
+        {
+          "code": "N27",
+          "name_en": "Tama-Byakudou (N)",
+          "name_jp": "白檀町",
+          "sequence": 27,
+          "ward": "Tama",
+          "lat": -16.762347805524193,
+          "lon": 158.26137615574706
+        }
+      ]
+    ]
+  },
+  {
+    "code": "S21",
+    "name": "Shou (S)",
+    "ward": "Minami",
+    "lat": -16.763076422460216,
+    "lon": 158.26825231638605,
+    "transfers": [
+      [
+        "metro",
+        "N",
+        {
+          "code": "N26",
+          "name_en": "Shou (N)",
+          "name_jp": "庄",
+          "sequence": 26,
+          "ward": "Minami",
+          "lat": -16.763076422460216,
+          "lon": 158.26825231638605
+        }
+      ]
+    ]
+  },
+  {
+    "code": "S22",
+    "name": "Zenrin",
+    "ward": "Tama",
+    "lat": -16.766168591131684,
+    "lon": 158.28126772973673,
+    "transfers": []
+  },
+  {
+    "code": "S23",
+    "name": "Nakamori",
+    "ward": "Minami",
+    "lat": -16.768697309262137,
+    "lon": 158.29511895081706,
+    "transfers": []
+  },
+  {
+    "code": "S24",
+    "name": "Katsura",
+    "ward": "Minami",
+    "lat": -16.776152223948124,
+    "lon": 158.30639894471042,
+    "transfers": []
+  },
+  {
+    "code": "S25",
+    "name": "Shimo",
+    "ward": "Minami",
+    "lat": -16.79963539806359,
+    "lon": 158.31768447859997,
+    "transfers": []
+  },
+  {
+    "code": "S26",
+    "name": "Dai",
+    "ward": "Terao",
+    "lat": -16.814323183492434,
+    "lon": 158.33201686089512,
+    "transfers": []
+  },
+  {
+    "code": "S27",
+    "name": "Kitano",
+    "ward": "Terao",
+    "lat": -16.83399160129715,
+    "lon": 158.33982887737574,
+    "transfers": []
+  },
+  {
+    "code": "S28",
+    "name": "Terao",
+    "ward": "Terao",
+    "lat": -16.84739311022072,
+    "lon": 158.32995593154587,
+    "transfers": []
+  },
+  {
+    "code": "S29",
+    "name": "Terao Tabata (S)",
+    "ward": "Terao",
+    "lat": -16.86509060795135,
+    "lon": 158.32137581095307,
+    "transfers": [
+      [
+        "metro",
+        "H",
+        {
+          "code": "H07",
+          "name_en": "Terao Tabata (H)",
+          "name_jp": "白檀町",
+          "sequence": 7,
+          "ward": "Terao",
+          "lat": -16.865090607951352,
+          "lon": 158.32137581095307
+        }
+      ]
+    ]
+  },
+  {
+    "code": "S30",
+    "name": "Noto",
+    "ward": "Terao",
+    "lat": -16.8725152697944,
+    "lon": 158.31447630603174,
+    "transfers": []
+  },
+  {
+    "code": "S31",
+    "name": "Mito",
+    "ward": "Hineno",
+    "lat": -16.881348175874116,
+    "lon": 158.3012217968607,
+    "transfers": []
+  },
+  {
+    "code": "S32",
+    "name": "Kawauchi",
+    "ward": "Kawauchi",
+    "lat": -16.899861570920034,
+    "lon": 158.29924737936616,
+    "transfers": []
+  },
+  {
+    "code": "S33",
+    "name": "Koe-machi",
+    "ward": "Kawauchi",
+    "lat": -16.912909015887646,
+    "lon": 158.30243072093626,
+    "transfers": []
+  },
+  {
+    "code": "S34",
+    "name": "Seidou-machi",
+    "ward": "Kawauchi",
+    "lat": -16.925522471200352,
+    "lon": 158.31161598595168,
+    "transfers": []
+  },
+  {
+    "code": "S35",
+    "name": "Kaido-cho",
+    "ward": "Kawauchi",
+    "lat": -16.94140047188367,
+    "lon": 158.3121217905694,
+    "transfers": []
+  }
+]

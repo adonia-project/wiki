@@ -1,0 +1,129 @@
+{{Documentation subpage}}
+<!-- PLEASE ADD CATEGORIES AND INTERWIKIS AT THE BOTTOM OF THIS PAGE -->
+{{Lua|Module:Infobox|Module:InfoboxImage|Module:Check for unknown parameters|Module:Location map}}
+{{Uses Wikidata|P856|P18|P180|P5961|P131}}
+This template is used to format an infobox at the top left of an article about a [[property development]], an area of land that is built up or renovated for residential, commercial and/or industrial use. 
+Examples include [[List of research parks|research parks]], [[:Category:Science parks|science parks]], [[List of technology centers|technology centers]], [[business park]]s, [[:Category:Industrial parks|industrial parks]],  [[:Category:Power centers (retail)|power centers (retail)]], [[:Category:Shopping malls|shopping malls]], [[:Category:Mixed-use developments|mixed-use developments]], [[:Category:Gated communities|gated communities]], [[:Category:Housing estates|housing estates]], [[:Category:Retirement communities|retirement communities]] and other [[:Category:Planned residential developments|planned residential developments]].
+
+The template formats information about the development project, the features of the development such as buildings, public spaces and so on, and the location.
+
+== Usage ==
+{{parameter names example | address | architect | buildings | completion_date | coor_pinpoint | coordinates = {{Coords|0|0}}| coordinates_footnotes | cost | developer | divisions | footnotes | image | image_caption | image_map | image_size | location | logo | logo_caption | logo_size | map_alt | map_caption | mapframe | mapframe-zoom | map_size | name | opening_date | operator | other_names | owner | population_as_of | population_footnotes | population_total | public_spaces | type | pushpin_label_position | pushpin_map = World | pushpin_alt | pushpin_caption | pushpin_relief | size | start_date | status | streets | subdivision_name | subdivision_name1 | subdivision_name2 | subdivision_name3 | subdivision_type | subdivision_type1 | subdivision_type2 | subdivision_type3 | transport | utilities | website }}
+<syntaxhighlight lang="wikitext">
+{{Infobox property development
+  | name          = 
+  | other_names   = 
+  | logo          = <!-- Image if available -->
+  | logo_caption  = <!-- Logo caption.  Do not use if no logo. -->
+  | logo_size     = <!-- Size of the logo. E.g. 50px -->
+  | image         = <!-- Image if available -->
+  | image_caption = <!-- Image caption.  Do not use if no image. -->
+  | image_size    = <!-- Size of the image -->
+
+  | start_date      = 
+  | completion_date = 
+  | opening_date    = 
+  | cost            = 
+  | status          = <!-- E.g. planned, in progress, complete, abandoned, demolished -->
+  | size            = 
+  | developer       = 
+  | architect       = 
+  | operator        = 
+  | owner           = 
+  | website         = <!-- {{url|...}}  -->
+
+  | buildings     = 
+  | public_spaces = <!-- e.g. parks, squares etc. -->
+  | divisions     = <!-- Regions, districts etc -->
+  | streets       = 
+  | transport     = <!-- Transportation facilities, e.g. railway stations, tramlines -->
+  | utilities     = <!-- Power, sewage, fire stations etc. -->
+
+  | type                   = 
+  | pushpin_map            = <!-- Name of a pushpin map, or names of maps separated by # -->
+  | pushpin_alt            = 
+  | pushpin_caption        = 
+  | pushpin_label_position = 
+  | pushpin_relief         = 
+  | image_map              = 
+  | map_size               = 
+  | map_alt                = 
+  | map_caption            = 
+  | coordinates            = <!-- {{coord|...|...|display=it}} -->
+  | coor_pinpoint          = 
+  | coordinates_footnotes  = 
+
+  | subdivision_type     = Country
+  | subdivision_name     = 
+  | subdivision_type1    = <!-- e.g. State, province -->
+  | subdivision_name1    = 
+  | subdivision_type2    = 
+  | subdivision_name2    = 
+  | subdivision_type3    = 
+  | subdivision_name3    = 
+  | location             = <!--  Where this property actually is located.  May not be the mailing address -->
+  | address              = <!-- The mailing address of the place.  Do not link! -->
+  | area_total_ha        = 
+  | area_total_acre      = 
+  | area_land_ha         = 
+  | area_land_acre       = 
+  | area_water_ha        = 
+  | area_water_acre      = 
+  | population_footnotes = 
+  | population_as_of     = 
+  | population_total     = 
+}}</syntaxhighlight>
+
+==Example==
+{{Infobox property development
+  | name              = Wirral Waters
+  | image             = Building under construction, Egerton Dock, Birkenhead.jpg
+  | image_caption     = The Tower Wharf redevelopment, adjacent to [[Egerton Dock]] in May 2015
+  | developer         = Peel Holdings
+  | website           = [http://www.wirralwaters.co.uk WirralWaters.co.uk]
+  | divisions         = [[Great Float|East Float]], [[Vittoria Dock]], [[Bidston Dock]]
+  | coordinates       = {{coord|53.3846|-3.0109|display=it|region:GB_scale:20000}}
+  | pushpin_map       = United Kingdom
+  | pushpin_map_size  = 150px 
+  | pushpin_relief    = yes
+  | subdivision_type  = Country
+  | subdivision_name  = England
+  | subdivision_type1 = County
+  | subdivision_name1 = [[Merseyside]]
+  | subdivision_type2 = Town
+  | subdivision_name2 = [[Birkenhead]]
+}}
+
+<syntaxhighlight lang="wikitext">{{Infobox property development
+  | name              = Wirral Waters
+  | image             = Building under construction, Egerton Dock, Birkenhead.jpg
+  | image_caption     = The Tower Wharf redevelopment, adjacent to [[Egerton Dock]] in May 2015
+  | developer         = Peel Holdings
+  | website           = [http://www.wirralwaters.co.uk WirralWaters.co.uk]
+  | divisions         = [[Great Float|East Float]], [[Vittoria Dock]], [[Bidston Dock]]
+  | coordinates       = {{coord|53.3846|-3.0109|display=it|region:GB_scale:20000}}
+  | pushpin_map       = United Kingdom
+  | pushpin_map_size  = 150px 
+  | pushpin_relief    = yes
+  | subdivision_type  = Country
+  | subdivision_name  = England
+  | subdivision_type1 = County
+  | subdivision_name1 = [[Merseyside]]
+  | subdivision_type2 = Town
+  | subdivision_name2 = [[Birkenhead]]
+}}
+</syntaxhighlight>
+
+== Tracking categories ==
+{{Infobox tracking cats}}
+
+==See also==
+*{{tl|infobox settlement}} – for a village, town etc. that has grown up over time rather than being developed as a whole
+
+{{Buildings and structures infobox templates}}
+
+<includeonly>{{Sandbox other||
+<!--Categories below this line, please; interwikis at Wikidata-->
+[[Category:Business infobox templates|Property Development]]
+[[Category:Place infobox templates|Property Development]]
+}}</includeonly>

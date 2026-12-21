@@ -1,0 +1,131 @@
+--[[
+AdoniaCoord — Coordinate display with inline SVG pushpin map for TALOD
+Replaces Geohack-based {{Coord}} with a self-contained SVG pushpin on an Adonia base map.
+
+Usage:
+  {{#invoke:AdoniaCoord|coord|lat|lon|optional_name}}
+  {{#invoke:AdoniaCoord|coord|8|55|S|164|03|E|name=Fangatapu}}
+]]
+
+local p = {}
+
+-- Equirectangular projection matching Adonia_world_pushpin_base.png
+-- Image: 1200x600, lon -180..180, lat -85..85
+-- SVG viewBox: 200x100
+local MAP_W = 200
+local MAP_H = 100
+local LON_MIN = -180
+local LON_MAX = 180
+local LAT_MIN = -85
+local LAT_MAX = 85
+
+local function project(lon, lat)
+    local x = (lon - LON_MIN) / (LON_MAX - LON_MIN) * MAP_W
+    local y = (LAT_MAX - lat) / (LAT_MAX - LAT_MIN) * MAP_H
+    return x, y
+end
+
+local function dms2dec(deg, min, sec, dir)
+    local d = tonumber(deg) or 0
+    local m = tonumber(min) or 0
+    local s = tonumber(sec) or 0
+    local dec = d + m/60 + s/3600
+    if dir and (dir:upper() == 'S' or dir:upper() == 'W') then
+        dec = -dec
+    end
+    return dec
+end
+
+local function parseArgs(args)
+    if tonumber(args[1]) and tonumber(args[2]) and not args[3] then
+        return tonumber(args[1]), tonumber(args[2]), args.name
+    end
+    if tonumber(args[1]) and tonumber(args[2]) and args[3] and not args[4] and not args[3]:match('[NSEW]') then
+        return tonumber(args[1]), tonumber(args[2]), args.name
+    end
+    if tonumber(args[1]) and tonumber(args[2]) and tonumber(args[3]) and args[4] and args[4]:match('[NS]')
+       and tonumber(args[5]) and tonumber(args[6]) and tonumber(args[7]) and args[8] and args[8]:match('[EW]') then
+        return dms2dec(args[1], args[2], args[3], args[4]), dms2dec(args[5], args[6], args[7], args[8]), args.name
+    end
+    if tonumber(args[1]) and tonumber(args[2]) and args[3] and args[3]:match('[NS]')
+       and tonumber(args[4]) and tonumber(args[5]) and args[6] and args[6]:match('[EW]') then
+        return dms2dec(args[1], args[2], nil, args[3]), dms2dec(args[4], args[5], nil, args[6]), args.name
+    end
+    if tonumber(args[1]) and args[2] and args[2]:match('[NS]')
+       and tonumber(args[3]) and args[4] and args[4]:match('[EW]') then
+        return dms2dec(args[1], nil, nil, args[2]), dms2dec(args[3], nil, nil, args[4]), args.name
+    end
+    if tonumber(args[1]) and tonumber(args[2]) then
+        return tonumber(args[1]), tonumber(args[2]), args.name
+    end
+    return nil, nil, args.name
+end
+
+local function dec2dms(dec, pos_suffix, neg_suffix)
+    local suffix = dec >= 0 and pos_suffix or neg_suffix
+    dec = math.abs(dec)
+    local d = math.floor(dec)
+    local min = (dec - d) * 60
+    local m = math.floor(min)
+    local s = (min - m) * 60
+    if s >= 0.5 then
+        return string.format('%d°%02d′%02d″%s', d, m, math.floor(s + 0.5), suffix)
+    elseif m > 0 then
+        return string.format('%d°%02d′%s', d, m, suffix)
+    else
+        return string.format('%d°%s', d, suffix)
+    end
+end
+
+function p.coord(frame)
+    local args
+    if frame.args[1] and not frame:getParent() then
+        args = frame.args
+    else
+        args = require('Module:Arguments').getArgs(frame, {wrappers = 'Template:AdoniaCoord'})
+    end
+    
+    local lat, lon, name = parseArgs(args)
+    
+    if not lat or not lon then
+        return '<span class="error">AdoniaCoord: could not parse coordinates</span>'
+    end
+    
+    local latStr = dec2dms(lat, 'N', 'S')
+    local lonStr = dec2dms(lon, 'E', 'W')
+    local decStr = string.format('%.4f', lat) .. ', ' .. string.format('%.4f', lon)
+    local px, py = project(lon, lat)
+    
+    local svgContent = string.format(
+        '<svg width="120" height="60" viewBox="0 0 %d %d" xmlns="http://www.w3.org/2000/svg" style="border:1px solid #ccc;border-radius:2px;vertical-align:middle;">'
+        .. '<rect width="%d" height="%d" fill="#f0f2f5" />'
+        .. '<image href="/wiki/Special:Redirect/file/Adonia_world_pushpin_base.png" x="0" y="0" width="%d" height="%d" preserveAspectRatio="xMidYMid slice" />'
+        .. '<circle cx="%.1f" cy="%.1f" r="5" fill="none" stroke="#c0392b" stroke-width="0.5" opacity="0.4" />'
+        .. '<circle cx="%.1f" cy="%.1f" r="2" fill="#c0392b" stroke="#fff" stroke-width="0.5" />'
+        .. '</svg>',
+        MAP_W, MAP_H, MAP_W, MAP_H, MAP_W, MAP_H, px, py, px, py
+    )
+    
+    if name then
+        return string.format(
+            '<span class="adonia-coord" style="display:inline-block;">'
+            .. '<span class="geo-dms" title="Location in Adonia">%s %s</span>'
+            .. '<span style="display:none" class="geo">%s</span>'
+            .. '<span class="adonia-pushpin-map" style="display:inline-block;vertical-align:middle;margin-left:4px;">%s</span>'
+            .. '<span style="display:none">&#xfeff;(<span class="fn org">%s</span>)</span>'
+            .. '</span>',
+            latStr, lonStr, decStr, svgContent, name
+        )
+    else
+        return string.format(
+            '<span class="adonia-coord" style="display:inline-block;">'
+            .. '<span class="geo-dms" title="Location in Adonia">%s %s</span>'
+            .. '<span style="display:none" class="geo">%s</span>'
+            .. '<span class="adonia-pushpin-map" style="display:inline-block;vertical-align:middle;margin-left:4px;">%s</span>'
+            .. '</span>',
+            latStr, lonStr, decStr, svgContent
+        )
+    end
+end
+
+return p

@@ -1,0 +1,155 @@
+/* Base Main Page Box Styling (Light & Dark Mode Adaptive) */
+.mp-box {
+	border: 1px solid var(--border-color-subtle, #c8ccd1);
+	background-color: var(--background-color-base, #ffffff);
+	color: var(--color-base, #202122);
+	padding: 0 0.8em 0.6em;
+	margin-bottom: 10px;
+	box-sizing: border-box;
+}
+
+/* Section Headers matching Wikipedia's styling */
+.mp-h2 {
+	margin: 0.5em 0 !important;
+	border: 1px solid var(--border-color-subtle, #a3b0bf);
+	background-color: var(--background-color-progressive-subtle, #cedff2);
+	color: var(--color-base, #202122) !important;
+	padding: 0.25em 0.5em;
+	font-family: inherit;
+	font-size: 120% !important;
+	font-weight: bold;
+	line-height: 1.3;
+	border-bottom: 1px solid var(--border-color-subtle, #a3b0bf) !important;
+}
+
+/* Wikipedia-style color accents per column (Light Mode) */
+#mp-left .mp-h2 {
+	background-color: #cef2e0;
+	border-color: #a3bfb1;
+}
+
+#mp-right .mp-h2 {
+	background-color: #cedff2;
+	border-color: #a3b0bf;
+}
+
+#mp-lower .mp-h2 {
+	background-color: #ddcef2;
+	border-color: #afa3bf;
+}
+
+#mp-map .mp-h2,
+#mp-rc-outer .mp-h2 {
+	background-color: var(--background-color-neutral-subtle, #eaecf0);
+	border-color: var(--border-color-subtle, #c8ccd1);
+}
+
+/* Vector 2022 Dark Mode Overrides */
+html.skin-theme-clientpref-night #mp-left .mp-h2 {
+	background-color: #162b22;
+	border-color: #2b4c3d;
+}
+
+html.skin-theme-clientpref-night #mp-right .mp-h2 {
+	background-color: #162436;
+	border-color: #2b4260;
+}
+
+html.skin-theme-clientpref-night #mp-lower .mp-h2 {
+	background-color: #241a33;
+	border-color: #413059;
+}
+
+/* OS-level automatic dark mode support */
+@media (prefers-color-scheme: dark) {
+	html.skin-theme-clientpref-os #mp-left .mp-h2 {
+		background-color: #162b22;
+		border-color: #2b4c3d;
+	}
+	html.skin-theme-clientpref-os #mp-right .mp-h2 {
+		background-color: #162436;
+		border-color: #2b4260;
+	}
+	html.skin-theme-clientpref-os #mp-lower .mp-h2 {
+		background-color: #241a33;
+		border-color: #413059;
+	}
+}
+
+/* Top Welcome Banner */
+#mp-topbanner {
+	background-color: var(--background-color-neutral-subtle, #f8f9fa);
+	border: 1px solid var(--border-color-subtle, #c8ccd1);
+	padding: 0.9em 1em;
+	margin-bottom: 6px;
+	text-align: center;
+}
+
+#mp-welcome {
+	font-size: 162%;
+	line-height: 1.2;
+	margin: 0;
+	padding: 0;
+	border: none !important;
+	font-family: inherit;
+	font-weight: normal;
+}
+
+#mp-subtitle {
+	font-size: 95%;
+	color: var(--color-subtle, #54595d);
+	margin-top: 0.2em;
+}
+
+#articlecount {
+	font-size: 85%;
+	margin-top: 0.3em;
+}
+
+/* Separated 5-Link Navigation Bar */
+#mp-navbar {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-around;
+	align-items: center;
+	background-color: var(--background-color-progressive-subtle, #eaf3ff);
+	border: 1px solid var(--border-color-progressive, #a3b0bf);
+	padding: 0.45em 0.5em;
+	margin-bottom: 10px;
+	font-size: 95%;
+	font-weight: 500;
+}
+
+#mp-navbar a {
+	padding: 0.2em 0.6em;
+}
+
+/* Two-Column Flexbox Grid (55% Left / 45% Right like Wikipedia) */
+#mp-upper {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	align-items: stretch;
+}
+
+#mp-left {
+	flex: 1 1 54%;
+	min-width: 300px;
+}
+
+#mp-right {
+	flex: 1 1 44%;
+	min-width: 280px;
+}
+
+/* Map & Recent Changes containers */
+#mp-map-content {
+	text-align: center;
+	overflow-x: auto;
+	padding: 0.4em 0;
+}
+
+#mp-rc-footer {
+	text-align: center;
+	margin-top: 0.8em;
+}

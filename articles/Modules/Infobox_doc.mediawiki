@@ -1,0 +1,20 @@
+{{High-use|3308957|all-pages = yes}}
+{{module rating|protected}}
+{{Lua|Module:Navbar|Module:Italic title}}
+{{Uses TemplateStyles|Module:Infobox/styles.css|Template:Hlist/styles.css|Template:Plainlist/styles.css}}
+
+'''Module:Infobox''' is a [[WP:Module|module]] that implements the {{tl|Infobox}} template. Please see the template page for usage instructions.
+
+== Tracking categories ==
+* {{clc|Pages using infobox templates with ignored data cells}}
+* {{clc|Articles using infobox templates with no data rows}}
+* {{clc|Pages using embedded infobox templates with the title parameter}}
+
+<includeonly>{{#ifeq:{{SUBPAGENAME}}|sandbox||
+[[Category:Modules that add a tracking category]]
+[[Category:Wikipedia infoboxes]]
+[[Category:Infobox modules]]
+[[Category:Modules that check for strip markers]]
+}}</includeonly><noinclude>
+[[Category:Module documentation pages]]
+</noinclude>

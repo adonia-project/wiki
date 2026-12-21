@@ -1,0 +1,51 @@
+{{v|t|e|style=float: right|template=Wikipedia:WikiProject Geographical coordinates/globe:}}
+The <code>globe:</code> parameter specifies the [[planet]], [[dwarf planet]], [[asteroid]], or [[natural satellite]] upon which the coordinates reside.  Apart from ''[[earth]]'' (the default), recognized values are: ''[[Mercury (planet)|mercury]]'', ''[[venus]]'', ''[[moon]]'', ''[[mars]]'', ''[[Phobos (moon)|phobos]]'', ''[[Deimos (moon)|deimos]]'', ''[[Ceres (dwarf planet)|ceres]]'', ''[[4 Vesta|vesta]]'', ''[[jupiter]]'', ''[[Ganymede (moon)|ganymede]]'', ''[[Callisto (moon)|callisto]]'', ''[[Io (moon)|io]]'', ''[[Europa (moon)|europa]]'', ''[[Mimas (moon)|mimas]]'', ''[[enceladus]]'', ''[[Tethys (moon)|tethys]]'', ''[[Dione (moon)|dione]]'', ''[[Rhea (moon)|rhea]]'', ''[[Titan (moon)|titan]]'', ''[[Hyperion (moon)|hyperion]]'', ''[[Iapetus (moon)|iapetus]]'', ''[[Phoebe (moon)|phoebe]]'', ''[[Miranda (moon)|miranda]]'', ''[[Ariel (moon)|ariel]]'', ''[[Umbriel (moon)|umbriel]]'', ''[[Titania (moon)|titania]]'', ''[[Oberon (moon)|oberon]]'', ''[[Triton (moon)|triton]]'', ''[[pluto]]'', and ''[[Charon (moon)|charon]]''.
+
+{| class="wikitable sortable"
+|+ Samples
+! Subject
+! G
+! Markup
+! Result
+|-
+| [[Kittu (crater)|Kittu Crater]]
+| ganymede
+| <code><nowiki>{{coord|0.4|N|334.6|W|globe:ganymede}}</nowiki></code>
+| {{coord|0.4|N|334.6|W|globe:ganymede}}
+|-
+| [[Viking 2]] lander
+| mars
+| <code><nowiki>{{coord|48.269|N|225.990|W|globe:mars}}</nowiki></code>
+| {{coord|48.269|N|225.990|W|globe:mars}}
+|-
+| [[Mozart (crater)|Mozart Crater]]
+| mercury
+| <code><nowiki>{{coord|7.8|N|190.5|W|globe:mercury}}</nowiki></code>
+| {{coord|7.8|N|190.5|W|globe:mercury}}
+|-
+| [[Apollo 11]] lander
+| moon
+| <code><nowiki>{{coord|0|40|26.69|N|23|28|22.69|E|globe:moon}}</nowiki></code>
+| {{coord|0|40|26.69|N|23|28|22.69|E|globe:moon}}
+|-
+| [[Ksa (crater)|Ksa Crater]]
+| titan
+| <code><nowiki>{{coord|14.0|N|65.4|W|globe:titan}}</nowiki></code>
+| {{coord|14.0|N|65.4|W|globe:titan}}
+|-
+| [[Venera 13]] lander
+| venus
+| <code><nowiki>{{coord|7.5|S|303|E|globe:venus}}</nowiki></code>
+| {{coord|7.5|S|303|E|globe:venus}}
+|-
+| [[Stickney (crater)|Stickney Crater]]
+| phobos
+| <code><nowiki>{{coord|1|N|49|W|globe:phobos}}</nowiki></code>
+| {{coord|1|N|49|W|globe:phobos}}
+|}
+
+Very rough mapping is provided on geohack for almost all supported globes. The pop-out WikiMiniAtlas system provides limited mapping for Moon, Mars, Mercury, Venus, Io, and Titan, {{as of|2021|02|lc=1}}.
+
+The maps roughly imply a coordinate reference system, but do not clearly specify one (unlike Earth's WGS84). Since the template defaults to east longitude, the <code>|W|</code> direction must be specified for globes that measure longitude westward. For celestial coordinates, use {{tl|Sky}} instead.
+
+[[Category:WikiProject Geographical coordinates]]

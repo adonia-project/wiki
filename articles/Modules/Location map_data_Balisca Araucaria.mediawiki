@@ -1,0 +1,10 @@
+return {
+	name = 'Araucaria',
+	top = -38,
+	bottom = -43,
+	left = -41,
+	right = -40,
+	image = 'Araucaria location map.png',
+	image1 = 'Relief Map of Araucaria.png',
+	defaultscale = 0.59
+}

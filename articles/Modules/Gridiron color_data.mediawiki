@@ -1,0 +1,181 @@
+--------------------------------------------------------------------------------
+-- Module:Gridiron color/data
+-- Color data for Okaiken X-League and Okami Collegiate Gaikyū League teams
+-- Based on Wikipedia Module:Gridiron color/data format
+--
+-- Normal team formatting:
+-- ["team name"] = {"primary color", "secondary color", "tertiary color", "alternative primary", "alternative secondary"},
+--
+-- Team alternative name formatting:
+-- ["team alternative name"] = "team name",
+--------------------------------------------------------------------------------
+
+return {
+-- START X-League --
+["X-League"] = {"#C8102E", "#FFFFFF", "#000000", "#000000", "#C8102E"},
+
+-- ===== Division 1 (2025 season) ===== --
+
+["Okami Direwolves"] = {"#C8102E", "#FFFFFF", "#000000", "#000000", "#C8102E",
+	{
+		["Okami Direwolves 1985thru2013"] = {"#B22222", "#FFFFFF", "#000000", "#000000", "#B22222"},
+	}
+},
+["Direwolves"] = "Okami Direwolves",
+["Okami Dire Wolves"] = "Okami Direwolves",
+
+["Toyozawa Ironblades"] = {"#00338D", "#FFFFFF", "#A5ACAF", "#A5ACAF", "#00338D",
+	{
+		["Toyozawa Ironblades 1985thru2001"] = {"#00274D", "#FFFFFF", "#A5ACAF", "#A5ACAF", "#00274D"},
+	}
+},
+["Ironblades"] = "Toyozawa Ironblades",
+["Toyozawa Iron Blades"] = "Toyozawa Ironblades",
+
+["Soma Samurai"] = {"#8B0000", "#C5B358", "#000000", "#C5B358", "#000000",
+	{
+		["Soma Samurai 1985thru2000"] = {"#7A0000", "#D4AF37", "#000000", "#D4AF37", "#000000"},
+		["Soma Forges"] = {"#7A0000", "#D4AF37", "#000000", "#D4AF37", "#000000"},
+		["Saitama Samurai"] = {"#8B0000", "#C5B358", "#000000", "#C5B358", "#000000"},
+		["Saitama Forges"] = "Soma Forges",
+	}
+},
+["Samurai"] = "Soma Samurai",
+["Soma Forges"] = "Soma Samurai",
+["Saitama Samurai"] = "Soma Samurai",
+["Saitama Forges"] = "Soma Samurai",
+
+["Aizawa Iron Hawks"] = {"#002244", "#FFFFFF", "#FF6B00", "#FF6B00", "#FFFFFF",
+	{
+		["Aizawa Iron Hawks 1985thru2010"] = {"#0A2240", "#FFFFFF", "#E86000", "#E86000", "#FFFFFF"},
+		["Aizawa Shipbuilding"] = {"#0A2240", "#FFFFFF", "#E86000", "#E86000", "#FFFFFF"},
+	}
+},
+["Iron Hawks"] = "Aizawa Iron Hawks",
+["Aizawa Ironhawks"] = "Aizawa Iron Hawks",
+
+["Shinagawa Kraken"] = {"#006778", "#FFFFFF", "#000000", "#000000", "#006778",
+	{
+		["Shinagawa Kraken 2004thru2013"] = {"#005967", "#FFFFFF", "#000000", "#000000", "#005967"},
+		["Shinagawa Mariners"] = {"#0A2240", "#FFFFFF", "#C0C0C0", "#C0C0C0", "#0A2240"},
+		["Fukuoka Kraken"] = {"#006778", "#FFFFFF", "#000000", "#000000", "#006778"},
+	}
+},
+["Kraken"] = "Shinagawa Kraken",
+["Shinagawa Mariners"] = "Shinagawa Kraken",
+["Fukuoka Kraken"] = "Shinagawa Kraken",
+
+["Tokuyama Steelers"] = {"#000000", "#FFB612", "#FFFFFF", "#FFB612", "#000000",
+	{
+		["Tokuyama Steelers 1985thru2005"] = {"#1A1A1A", "#E8B11C", "#FFFFFF", "#E8B11C", "#000000"},
+		["Tokuyama Steelworkers"] = {"#1A1A1A", "#E8B11C", "#FFFFFF", "#E8B11C", "#000000"},
+		["Koshien Steelers"] = {"#000000", "#FFB612", "#FFFFFF", "#FFB612", "#000000"},
+		["Koshien Steelworkers"] = "Tokuyama Steelworkers",
+	}
+},
+["Steelers"] = "Tokuyama Steelers",
+["Tokuyama Steelworkers"] = "Tokuyama Steelers",
+["Koshien Steelers"] = "Tokuyama Steelers",
+["Koshien Steelworkers"] = "Tokuyama Steelers",
+
+["Minatojima Tide"] = {"#0066B3", "#FFFFFF", "#00B4A0", "#00B4A0", "#FFFFFF",
+	{
+		["Minatojima Tide 1993thru2014"] = {"#005A9C", "#FFFFFF", "#009E8E", "#009E8E", "#FFFFFF"},
+	}
+},
+["Tide"] = "Minatojima Tide",
+
+["Sendai Blitz"] = {"#0080C6", "#FFFFFF", "#002B5C", "#FFFFFF", "#0080C6",
+	{
+		["Sendai Blitz 1993thru2014"] = {"#0070B0", "#FFFFFF", "#002B5C", "#FFFFFF", "#0070B0"},
+	}
+},
+["Blitz"] = "Sendai Blitz",
+
+["Mito Blacksmiths"] = {"#5C1A0A", "#FF6600", "#000000", "#FF6600", "#FFFFFF"},
+["Blacksmiths"] = "Mito Blacksmiths",
+
+["Akita Frost Wolves"] = {"#8C8C8C", "#000000", "#4DA6D9", "#4DA6D9", "#FFFFFF",
+	{
+		["Akita Frost Wolves 2001thru2018"] = {"#7A7A7A", "#000000", "#3D8FB8", "#3D8FB8", "#FFFFFF"},
+	}
+},
+["Frost Wolves"] = "Akita Frost Wolves",
+
+["Yonezawa Vipers"] = {"#006241", "#FFD100", "#000000", "#FFD100", "#006241",
+	{
+		["Yonezawa Vipers 2001thru2018"] = {"#004D33", "#FFCC00", "#000000", "#FFCC00", "#004D33"},
+		["Nagoya Vipers"] = {"#006241", "#FFD100", "#000000", "#FFD100", "#006241"},
+	}
+},
+["Vipers"] = "Yonezawa Vipers",
+["Nagoya Vipers"] = "Yonezawa Vipers",
+
+["Gunma Thunder"] = {"#4F2683", "#FFC62F", "#FFFFFF", "#FFC62F", "#4F2683",
+	{
+		["Gunma Thunder 2001thru2015"] = {"#3D168B", "#FABB2F", "#FFFFFF", "#FABB2F", "#3D168B"},
+		["Kanto Thunder"] = {"#4F2683", "#FFC62F", "#FFFFFF", "#FFC62F", "#4F2683"},
+	}
+},
+["Thunder"] = "Gunma Thunder",
+["Kanto Thunder"] = "Gunma Thunder",
+
+-- ===== Division 2 (2025 season) ===== --
+
+["Yamagata Anvils"] = {"#2C2C2C", "#C60C30", "#FFFFFF", "#C60C30", "#FFFFFF"},
+["Anvils"] = "Yamagata Anvils",
+
+["Okazaki Phoenix"] = {"#E65100", "#000000", "#C5B358", "#000000", "#E65100"},
+["Phoenix"] = "Okazaki Phoenix",
+
+["Sanda Hammers"] = {"#B87333", "#FFFFFF", "#0A2240", "#0A2240", "#B87333"},
+["Hammers"] = "Sanda Hammers",
+
+["Fukushima Blaze"] = {"#D50A0A", "#FFD700", "#000000", "#FFD700", "#000000"},
+["Blaze"] = "Fukushima Blaze",
+
+["Haruno Storm"] = {"#4A4A4A", "#69BE28", "#FFFFFF", "#69BE28", "#FFFFFF"},
+["Storm"] = "Haruno Storm",
+
+["Ehime Anchors"] = {"#0A1420", "#BA9459", "#FFFFFF", "#BA9459", "#FFFFFF"},
+["Anchors"] = "Ehime Anchors",
+
+["Ishijima Ironworks"] = {"#8B3A2A", "#FFFFFF", "#333333", "#333333", "#FFFFFF"},
+["Ironworks"] = "Ishijima Ironworks",
+
+["Iwate Crushers"] = {"#5A5A5A", "#DC143C", "#FFFFFF", "#DC143C", "#FFFFFF"},
+["Crushers"] = "Iwate Crushers",
+
+-- END X-League --
+
+-- START Okami Collegiate Gaikyū League --
+["Okami Collegiate Gaikyū League"] = {"#00338D", "#FFFFFF", "#C8102E", "#C8102E", "#FFFFFF"},
+["Kanto Collegiate Gaikyū League"] = "Okami Collegiate Gaikyū League",
+
+["Okami Teikoku University"] = {"#3D0C5C", "#FFFFFF", "#C5B358", "#C5B358", "#3D0C5C"},
+["Okami Teikoku"] = "Okami Teikoku University",
+["OTU"] = "Okami Teikoku University",
+
+["Keio University"] = {"#5F8DB5", "#FFFFFF", "#0A2240", "#0A2240", "#FFFFFF"},
+["Keio"] = "Keio University",
+
+["Waseda University"] = {"#7A003C", "#FFFFFF", "#000000", "#000000", "#FFFFFF"},
+["Waseda"] = "Waseda University",
+
+["Toyozawa University"] = {"#003319", "#FFFFFF", "#FFB612", "#FFB612", "#003319"},
+["Toyozawa U"] = "Toyozawa University",
+
+["Saitama University"] = {"#E51937", "#FFFFFF", "#000000", "#000000", "#FFFFFF"},
+["Saitama U"] = "Saitama University",
+
+["Kanto University"] = {"#00338D", "#FFFFFF", "#C60C30", "#C60C30", "#FFFFFF"},
+["Kanto U"] = "Kanto University",
+
+-- END Okami Collegiate Gaikyū League --
+
+-- START Okaiken national team --
+["Okaiken national Lurandian Football team"] = {"#C8102E", "#FFFFFF", "#000000", "#000000", "#C8102E"},
+["Iron Samurais"] = "Okaiken national Lurandian Football team",
+["Okaiken Gaikyū Daihyō"] = "Okaiken national Lurandian Football team",
+-- END Okaiken national team --
+}

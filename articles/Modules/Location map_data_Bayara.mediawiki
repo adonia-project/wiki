@@ -1,0 +1,10 @@
+return {
+	name = 'Bayara',
+	top = -32,
+	bottom = -39,
+	left = -38,
+	right = -34,
+	image = 'Bayara location map.png',
+	image1 = 'Relief Map of Bayara.png',
+	defaultscale = 0.59
+}

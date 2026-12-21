@@ -1,0 +1,7 @@
+<templatestyles src="Pre/styles.css"/>{{#if:{{{space|}}}{{{width|}}}{{{style|}}}|{{#tag:pre|{{{1|<noinclude>Sample text</noinclude>}}}|format=wikitext|class=pre {{#ifeq:{{{border|}}}|no|pre-borderless}}|style={{#if:{{{space|}}}|white-space: {{{space}}};}} {{#if:{{{width|}}}|width: {{{width}}};}} {{{style|}}}}}|{{#tag:pre|{{{1|<noinclude>Sample text</noinclude>}}}|format=wikitext|class=pre {{#ifeq:{{{border|}}}|no|pre-borderless}}}}}}<noinclude>
+{{Documentation}}
+<!--
+   PLEASE ADD CATEGORIES AND INTERWIKIS
+   TO THE /doc SUBPAGE, THANKS
+-->
+</noinclude>

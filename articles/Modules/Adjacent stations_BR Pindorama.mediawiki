@@ -1,0 +1,32 @@
+local pindorama = "%1 Station (Pindorama)"
+local brp = "%1 Station (BR Pindorama)"
+
+local p = {
+	["lang"] = "en-GB",
+	["system icon"] = "[[File:Transpindorama logo.svg|20px|link=Transpindorama|alt=Logo of the Pindorama Railway Company (BR Pindorama)]]",
+	["system title"] = "[[Transpindorama|BR Pindorama]]",
+	["system color"] = "000000",
+	["name format"] = { "font-size: 180%; font-family:sans-serif; font-weight: bolder; color: #ffffff; background-color: #413f46;  border-left: 20px solid #000000; padding: 0.6em 0 0.6em 0;",
+},
+	["header background color"] = "EEEEEE",
+	["header text color"] = "000000",
+	["station format"] = {
+		"%1 Station",
+		-- FLAG: add Pindorama-specific disambiguation entries here as stations are created
+		-- e.g. ["Maracaju"] = pindorama,
+	},
+	["lines"] = {
+		["_default"] = {
+			["color"] = "000000",
+		},
+		["AVB Pindorama"] = {
+			["title"] = "[[Maracaju-Tava high-speed rail line|AVB ''Pindorama'']]",
+			["color"] = "000000",
+			["left terminus"] = "Maracaju",
+			["right terminus"] = "Ka'aÿra",
+			-- opened 2018; shares trackage with freight through the Yabasa Tunnel (per AVB article)
+		},
+	},
+}
+
+return p

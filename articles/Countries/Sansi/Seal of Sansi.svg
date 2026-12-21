@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" width="512" height="512">
+  <circle cx="256" cy="256" r="248" fill="#dc2910"/>
+  <circle cx="256" cy="256" r="248" fill="none" stroke="#fddc04" stroke-width="10"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#fddc04" stroke-width="4"/>
+  <!-- mountain glyph (shan, 山) -->
+  <path fill="#fddc04" d="M196 268 V176 h22 v56 h22 V148 h32 v84 h22 v-52 h22 v88 Z"/>
+  <!-- waves (market-water) -->
+  <rect x="186" y="296" width="140" height="12" fill="#fddc04"/>
+  <rect x="202" y="322" width="108" height="12" fill="#fddc04"/>
+  <rect x="218" y="348" width="76" height="12" fill="#fddc04"/>
+  <!-- ring text -->
+  <path id="ringT" fill="none" d="M256,256 m-160,0 a160,160 0 1,1 320,0 a160,160 0 1,1 -320,0"/>
+  <text font-family="serif" font-size="44" fill="#fddc04" letter-spacing="14">
+    <textPath xlink:href="#ringT" startOffset="4%">山市共和國</textPath>
+  </text>
+  <text font-family="serif" font-size="22" fill="#fddc04" letter-spacing="6">
+    <textPath xlink:href="#ringT" startOffset="58%">REPUBLIC OF SANSI</textPath>
+  </text>
+</svg>

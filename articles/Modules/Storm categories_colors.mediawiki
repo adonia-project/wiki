@@ -1,0 +1,24 @@
+local p = {}
+local cats = require("Module:Storm categories/categories").cats
+
+-- Ambiguous color names. This is because the old {[storm colour}} itself is 
+-- extremely ambiguous. This is also used to override the output of some codes.
+local colors = {
+	-- Basin colors
+	["5"] = cats["cat5"].color,
+	["4"] = cats["cat4"].color,
+	["3"] = cats["cat3"].color,
+	["2"] = cats["cat2"].color,
+	["1"] = cats["cat1"].color,
+	-- Depression
+	["d"] = "1591de",
+	-- FMS scale
+	["a5"] = cats["aus5"].color,
+	["a4"] = cats["aus4"].color,
+	["a3"] = cats["aus3"].color,
+	["a2"] = cats["aus2"].color,
+	["a1"] = cats["aus1"].color
+}
+
+p.colors = colors
+return p

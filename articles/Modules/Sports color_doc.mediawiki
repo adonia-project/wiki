@@ -1,0 +1,39 @@
+{{module rating|release}}
+<!-- Categories go at the bottom of this page and interwikis go in Wikidata. -->
+{{High-use}}
+
+This module is used by
+: {{tl|Basketball color}}, {{tl|Basketball color cell}}, {{tl|Basketball color cell2}}
+: {{tl|Infobox basketball biography/style}}
+: {{tl|Baseball color}}
+: {{tl|Baseball primary style}}, {{tl|Baseball secondary style}}
+: {{tl|Infobox MLB}}, {{tl|Infobox baseball biography}}
+: {{tl|Navbox ice hockey}}
+: {{tl|Handball color}}, {{tl|Handball color cell}}, {{tl|Handball color cell2}}
+: {{tl|Esports color}}
+
+== Usage ==
+* {{tld|<nowiki>#</nowiki>invoke:{{BASEPAGENAME}}|color}} in any of the various color templates
+* {{tld|<nowiki>#</nowiki>invoke:{{BASEPAGENAME}}|colorcell}} in any of the various color cell templates
+* {{tld|<nowiki>#</nowiki>invoke:{{BASEPAGENAME}}|colorcell2}} in any of the various color cell2 templates
+* {{tld|<nowiki>#</nowiki>invoke:{{BASEPAGENAME}}|check}} to check to see if a team has defined colors
+
+== Updating team colors ==
+See:
+* [[Module:Sports color/baseball]]
+* [[Module:Sports color/basketball]]
+* [[Module:Sports color/esports]]
+* [[Module:Sports color/handball]]
+* [[Module:Sports color/ice hockey]]
+* [[Module:Sports color/unisport]]
+* [[Module:Sports color/volleyball]]
+
+== Check ==
+* {{tld|<nowiki>#</nowiki>invoke:{{BASEPAGENAME}}|check}} to check to see if a team has defined colors
+
+{{Sports color templates}}
+
+<includeonly>{{#ifeq:{{SUBPAGENAME}}|sandbox||
+<!-- Categories below this line; interwikis at Wikidata -->
+[[Category:Sports color modules]]
+}}</includeonly>

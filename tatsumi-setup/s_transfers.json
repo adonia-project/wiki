@@ -1,0 +1,254 @@
+[
+  {
+    "code": "S01",
+    "name": "Kita",
+    "ward": "Kita",
+    "transfers": []
+  },
+  {
+    "code": "S02",
+    "name": "Konishi",
+    "ward": "Kita",
+    "transfers": []
+  },
+  {
+    "code": "S03",
+    "name": "Nakamizu",
+    "ward": "Kita",
+    "transfers": []
+  },
+  {
+    "code": "S04",
+    "name": "Kita-Tatara",
+    "ward": "Tatara",
+    "transfers": []
+  },
+  {
+    "code": "S05",
+    "name": "Sogo-taiikukan-mae",
+    "ward": "Nishi",
+    "transfers": []
+  },
+  {
+    "code": "S06",
+    "name": "Imaichi-Nishi",
+    "ward": "Nishi",
+    "transfers": []
+  },
+  {
+    "code": "S07",
+    "name": "Imaichi-Meimon",
+    "ward": "Tatara",
+    "transfers": []
+  },
+  {
+    "code": "S08",
+    "name": "Shikimi",
+    "ward": "Sugamo",
+    "transfers": []
+  },
+  {
+    "code": "S09",
+    "name": "Amadera-machi (S)",
+    "ward": "Sugamo",
+    "transfers": []
+  },
+  {
+    "code": "S10",
+    "name": "Kurama-machi (S)",
+    "ward": "Sugamo",
+    "transfers": []
+  },
+  {
+    "code": "S11",
+    "name": "Kashi (S)",
+    "ward": "Sugamo",
+    "transfers": []
+  },
+  {
+    "code": "S12",
+    "name": "Tenmaya",
+    "ward": "Sugamo",
+    "transfers": []
+  },
+  {
+    "code": "S13",
+    "name": "Yamabe (S)",
+    "ward": "Chiyoda",
+    "transfers": []
+  },
+  {
+    "code": "S14",
+    "name": "Aoyama Yagura (S)",
+    "ward": "Chiyoda",
+    "transfers": []
+  },
+  {
+    "code": "S15",
+    "name": "Okami Chuo (S)",
+    "ward": "Chiyoda",
+    "transfers": [
+      [
+        "metro",
+        "C",
+        {
+          "code": "C18",
+          "name_en": "Okami Chuo (C)",
+          "name_jp": "大紙中央",
+          "sequence": 18,
+          "ward": "Chiyoda",
+          "lat": -16.742186328338878,
+          "lon": 158.23994229081276
+        }
+      ]
+    ]
+  },
+  {
+    "code": "S16",
+    "name": "Nagashima-Honcho (S)",
+    "ward": "Chuo",
+    "transfers": []
+  },
+  {
+    "code": "S17",
+    "name": "Tamashima Kitaguchi (S)",
+    "ward": "Tama",
+    "transfers": []
+  },
+  {
+    "code": "S18",
+    "name": "Omi (S)",
+    "ward": "Tama",
+    "transfers": []
+  },
+  {
+    "code": "S19",
+    "name": "Kachidoki (S)",
+    "ward": "Tama",
+    "transfers": []
+  },
+  {
+    "code": "S20",
+    "name": "Tama-Byakudou (S)",
+    "ward": "Tama",
+    "transfers": []
+  },
+  {
+    "code": "S21",
+    "name": "Shou (S)",
+    "ward": "Minami",
+    "transfers": [
+      [
+        "metro",
+        "N",
+        {
+          "code": "N26",
+          "name_en": "Shou (N)",
+          "name_jp": "庄",
+          "sequence": 26,
+          "ward": "Minami",
+          "lat": -16.763076422460216,
+          "lon": 158.26825231638605
+        }
+      ]
+    ]
+  },
+  {
+    "code": "S22",
+    "name": "Zenrin",
+    "ward": "Tama",
+    "transfers": []
+  },
+  {
+    "code": "S23",
+    "name": "Nakamori",
+    "ward": "Minami",
+    "transfers": []
+  },
+  {
+    "code": "S24",
+    "name": "Katsura",
+    "ward": "Minami",
+    "transfers": []
+  },
+  {
+    "code": "S25",
+    "name": "Shimo",
+    "ward": "Minami",
+    "transfers": []
+  },
+  {
+    "code": "S26",
+    "name": "Dai",
+    "ward": "Terao",
+    "transfers": []
+  },
+  {
+    "code": "S27",
+    "name": "Kitano",
+    "ward": "Terao",
+    "transfers": []
+  },
+  {
+    "code": "S28",
+    "name": "Terao",
+    "ward": "Terao",
+    "transfers": []
+  },
+  {
+    "code": "S29",
+    "name": "Terao Tabata (S)",
+    "ward": "Terao",
+    "transfers": [
+      [
+        "metro",
+        "H",
+        {
+          "code": "H07",
+          "name_en": "Terao Tabata (H)",
+          "name_jp": "白檀町",
+          "sequence": 7,
+          "ward": "Terao",
+          "lat": -16.865090607951352,
+          "lon": 158.32137581095307
+        }
+      ]
+    ]
+  },
+  {
+    "code": "S30",
+    "name": "Noto",
+    "ward": "Terao",
+    "transfers": []
+  },
+  {
+    "code": "S31",
+    "name": "Mito",
+    "ward": "Hineno",
+    "transfers": []
+  },
+  {
+    "code": "S32",
+    "name": "Kawauchi",
+    "ward": "Kawauchi",
+    "transfers": []
+  },
+  {
+    "code": "S33",
+    "name": "Koe-machi",
+    "ward": "Kawauchi",
+    "transfers": []
+  },
+  {
+    "code": "S34",
+    "name": "Seidou-machi",
+    "ward": "Kawauchi",
+    "transfers": []
+  },
+  {
+    "code": "S35",
+    "name": "Kaido-cho",
+    "ward": "Kawauchi",
+    "transfers": []
+  }
+]

@@ -1,0 +1,68 @@
+{{Module rating|prealpha}}
+This module is used to store type data for use with several road templates, including {{tl|jct}} and {{tl|routelist row}}. It defines the road data for the [[Balisca|Baliscan]] confederal road network.
+
+== Route types ==
+
+{| class="wikitable"
+! Type !! Description !! Shield !! Abbreviation !! Example
+|-
+| A || [[Autopista]] (confederal motorway) || [[File:Balisca A%route%.svg|20px]] || A&nbsp;%route% || A 8
+|-
+| RC || [[Ruta confederal]] (confederal trunk highway) || [[File:Balisca RC%route%.svg|20px]] || RC&nbsp;%route% || RC 1
+|}
+
+=== Auxiliary types ===
+
+The following auxiliary types are defined for both '''A''' and '''RC''' route types:
+
+{| class="wikitable"
+! Type !! Description !! Banner
+|-
+| A-Spur / RC-Spur || Spur route || Spur plate
+|-
+| A-Bus / RC-Bus || Business route || Business plate
+|-
+| A-Alt / RC-Alt || Alternate route || Alternate plate
+|-
+| A-Byp / RC-Byp || Bypass route || Bypass plate
+|-
+| A-Truck / RC-Truck || Truck route || Truck plate
+|-
+| A-Toll / RC-Toll || Toll route || Toll plate
+|-
+| A-Hist / RC-Hist || Historic route || Historic plate
+|}
+
+== Shield design ==
+
+All Baliscan road shields use the California state route shield style (the "spade" shape), with a background color of '''{{color|#00496b|#00496b}}''' and white route numbers. The shield design is shared across both the autopista and ruta confederal systems, differentiated by the route prefix (A or RC) in the shield filename.
+
+Shield files should be named:
+* ''Balisca A%route%.svg'' for autopista routes (e.g., [[File:Balisca A8.svg|20px]])
+* ''Balisca RC%route%.svg'' for ruta confederal routes (e.g., [[File:Balisca RC1.svg|20px]])
+
+== Color specification ==
+
+{| class="wikitable"
+! Component !! Color !! HEX
+|-
+| Shield background || Dark teal || {{color|#00496b|#00496b}}
+|-
+| Route number || White || #FFFFFF
+|-
+| Banner plate background || Dark teal || {{color|#00496b|#00496b}}
+|-
+| Banner plate text || White || #FFFFFF
+|}
+
+== Maintenance ==
+
+All routes in the autopista and ruta confederal systems are maintained by the [[Confederal Secretariat of Transport (Balisca)|Confederal Secretariat of Transport]].
+
+== See also ==
+* [[Autopista]]
+* [[Ruta confederal]]
+* [[Module:Road data/banners/BAL]] — banner plate definitions
+* [[Module:Road data/util]] — utility functions
+
+<includeonly>[[Category:Baliscan road data modules|*]]</includeonly><noinclude>[[Category:Baliscan road data modules|*]]</noinclude>

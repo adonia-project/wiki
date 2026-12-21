@@ -10,18 +10,18 @@
 | status            = Operational
 | locale            = [[Okami]], [[Okaiken]]
 | start             = [[Gomyo Station|Gomyo]] (GG01)
-| end               = [[Iwamura Station|Iwamura]] (GG07)
-| stations          = 7
+| end               = [[Nogata Station|Nogata]] (GG06) / [[Iwamura Station|Iwamura]] transfer (separate {{RailGauge|1067mm}} platform)
+| stations          = 6
 | open              = {{start date and age|1947|df=y}}
 | owner             = [[Gomyo Railway]]
 | operator          = [[Gomyo Railway]]
 | ridership         = 147,839 (FY2025)
-| linelength        = {{cvt|9.1|km|mi|abbr=on}}
-| gauge             = {{RailGauge|sg|allk=on}}
+| linelength        = {{cvt|7.7|km|mi|abbr=on}}
+| gauge             = {{RailGauge|1067mm|allk=on}}
 | electrification   = {{1500 V DC|conductor=y}} (Overhead catenary)
 }}
 
-The {{nihongo|'''Gomyo Railway Gomyo Line'''|御毛鉄道御毛線|Gomyo Railway Gomyo-sen}} is a commuter rail line in [[Okami]], [[Okaiken]], operated by [[Gomyo Railway]]. Spanning 9.1 kilometers from [[Gomyo Station|Gomyo]] to [[Iwamura Station|Iwamura]], the line runs east–west through the inland southern districts of the Okami metropolitan area, connecting the Gomyo Railway’s [[Gomyo Railway Dogo Line|Dogo Line]] terminus at Gomyo with the southern Kume lowlands at Iwamura, where it interchanges with the [[Fukukyu Fukushima Line]]. The line is slated for absorption into the [[Okami Metro]] network in 2031, when it will become the southern arm of the [[Nanboku Line (Okami)|Nanboku Line]].
+The {{nihongo|'''Gomyo Railway Gomyo Line'''|御毛鉄道御毛線|Gomyo Railway Gomyo-sen}} is a {{RailGauge|1067mm}} narrow-gauge commuter rail line in [[Okami]], [[Okaiken]], operated by [[Gomyo Railway]]. Spanning 7.7 kilometers across 6 core stations in the GIS network from [[Gomyo Station|Gomyo]] to [[Nogata Station|Nogata]] (with a separate eastern transfer platform adjacent to [[Iwamura Station|Iwamura]] on the {{RailGauge|sg}} standard-gauge [[Fukukyu Fukushima Line]], with no physical track-sharing), the line runs east–west through the inland southern districts of the Okami metropolitan area. Because its {{RailGauge|1067mm}} gauge and 1,500 V DC overhead catenary match the Okami Metro [[Nanboku Line (Okami)|Nanboku Line]], the line is slated for absorption into Okami Metro in 2031 as the southern arm of the Nanboku Line.
 
 ==History==
 
@@ -114,20 +114,15 @@ All stations are located in the [[Okami]] metropolitan area.
 | 
 | 12,492
 | {{coord|-16.848334795624616|158.09186145940387|display=inline}}
-|-
-| GG07
-| [[Iwamura Station|Iwamura]]
-| 琴美野
-| 1.4
-| 9.1
-| [[Fukukyu Fukushima Line]]
-| 37,492
-| {{coord|-16.8488|158.1048|display=inline}}
 |}
+
+''Note: [[Iwamura Station|Iwamura]] (FY2025 ridership: 37,492; {{coord|-16.8488|158.1048|display=inline}}) is represented in the metropolitan GIS layer under the [[Fukukyu Fukushima Line]] (FK14), where Gomyo Railway maintains an independent {{RailGauge|1067mm}} narrow-gauge transfer platform with no physical track-sharing against Fukukyu's {{RailGauge|sg}} standard-gauge tracks. Similarly, at [[Gomyo Station|Gomyo]], Gomyo Railway platforms are separated from standard-gauge [[Sugitetsu Main Line]] facilities.''
 
 ==Service pattern==
 
 Trains operate over the full length of the line at 15-minute intervals throughout the day, with additional peak-period services raising the effective headway to 8 minutes during the morning and evening peaks. The end-to-end journey time is approximately 16 minutes. First trains depart Gomyo at 05:12 and Nogata at 05:20, with last trains arriving shortly after midnight.
+
+All services operate as Local commuter trains at '''base fare only (¥0 surcharge)''' under Okami's private tapered matrix (¥160 base for 1–3 km), accepting [[Oka-Pass]] with '''−¥70 hub transfer discounts''' at designated interchange gates (and transitioning to the unified Okami Metro five-band fare structure upon the planned 2031 [[Nanboku Line (Okami)|Nanboku Line]] absorption). See [[Urban transport in Okami#Fare integration and ticketing]].
 
 ==Ridership==
 

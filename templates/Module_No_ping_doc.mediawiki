@@ -1,0 +1,8 @@
+{{high-use}}
+{{Module rating|protected}}
+This module implements {{tl|no ping}}. Please see the template page for documentation.
+
+<includeonly>{{#ifeq:{{SUBPAGENAME}}|sandbox||
+<!-- Categories go here and interwikis go in Wikidata. -->
+
+}}</includeonly>

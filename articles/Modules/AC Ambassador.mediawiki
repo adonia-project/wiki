@@ -1,0 +1,49 @@
+local p = {}
+local data = mw.loadData("Module:AC Ambassador/data")
+
+-- {{AC Ambassador|Country}} -> linked ambassador name, or Vacant in italics
+-- {{AC Ambassador|Country|since}} -> accreditation date, or empty
+function p.main(frame)
+	local country = frame.args[1]
+	if country == nil then return "" end
+	country = mw.text.trim(country)
+	local entry = data[country]
+	local mode = frame.args[2]
+	if mode and mw.text.trim(mode) == "since" then
+		if entry and entry.since then return entry.since end
+		return ""
+	end
+	if entry and entry.name and entry.name ~= "" then
+		return "[[" .. entry.name .. "]]"
+	end
+	return "''Vacant''"
+end
+
+-- {{Ambassadors of the Adonian Community}} -> table of all non-vacant seats
+function p.list(frame)
+	local rows = {}
+	for country, entry in pairs(data) do
+		if entry.name and entry.name ~= "" then
+			table.insert(rows, {
+				country = country,
+				name = entry.name,
+				since = entry.since or "",
+			})
+		end
+	end
+	table.sort(rows, function(a, b) return a.country < b.country end)
+	local out = {
+		"{| class=\"wikitable\"",
+		"! Member state !! Ambassador !! Since",
+	}
+	for _, r in ipairs(rows) do
+		table.insert(out, "|-")
+		table.insert(out, "| " .. frame:expandTemplate{ title = "flag", args = { r.country } })
+		table.insert(out, "| [[" .. r.name .. "]]")
+		table.insert(out, "| " .. r.since)
+	end
+	table.insert(out, "|}")
+	return table.concat(out, "\n")
+end
+
+return p

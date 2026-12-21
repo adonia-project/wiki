@@ -1,0 +1,173 @@
+/* {{pp-template}} */
+.sidebar {
+	width: 22em;
+	float: right;
+	clear: right;
+	margin: 0.5em 0 1em 1em;
+	background: var(--background-color-neutral-subtle, #f8f9fa);
+	color: var(--color-base, #202122);
+	border: 1px solid var(--border-color-subtle, #aaa);
+	padding: 0.2em;
+	text-align: center;
+	line-height: 1.4em;
+	font-size: 88%;
+	border-collapse: collapse;
+	display: table;
+}
+
+body.skin-minerva .mw-parser-output .sidebar {
+	display: table !important;
+	float: right !important;
+	margin: 0.5em 0 1em 1em !important;
+}
+
+.sidebar-subgroup {
+	width: 100%;
+	margin: 0;
+	border-spacing: 0;
+}
+
+.sidebar-left {
+	float: left;
+	clear: left;
+	margin: 0.5em 1em 1em 0;
+}
+
+.sidebar-none {
+	float: none;
+	clear: both;
+	margin: 0.5em 1em 1em 0;
+}
+
+.sidebar-outer-title {
+	padding: 0 0.4em 0.2em;
+	font-size: 125%;
+	line-height: 1.2em;
+	font-weight: bold;
+}
+
+.sidebar-top-image {
+	padding: 0.4em;
+}
+
+.sidebar-top-caption,
+.sidebar-pretitle-with-top-image,
+.sidebar-caption {
+	padding: 0.2em 0.4em 0;
+	line-height: 1.2em;
+}
+
+.sidebar-pretitle {
+	padding: 0.4em 0.4em 0;
+	line-height: 1.2em;
+}
+
+.sidebar-title,
+.sidebar-title-with-pretitle {
+	padding: 0.2em 0.8em;
+	font-size: 145%;
+	line-height: 1.2em;
+}
+
+.sidebar-title-with-pretitle {
+	padding: 0.1em 0.4em;
+}
+
+.sidebar-image {
+	padding: 0.2em 0.4em 0.4em;
+}
+
+.sidebar-heading {
+	padding: 0.1em 0.4em;
+	line-height: 1.2em;
+	font-weight: bold;
+}
+
+.sidebar-content {
+	padding: 0 0.5em 0.4em;
+}
+
+.sidebar-content-with-subgroup {
+	padding: 0.1em 0.4em 0.2em;
+}
+
+.sidebar-above,
+.sidebar-below {
+	padding: 0.3em 0.8em;
+	font-weight: bold;
+}
+
+.sidebar-collapse .sidebar-above,
+.sidebar-collapse .sidebar-below {
+	border-top: 1px solid var(--border-color-subtle, #aaa);
+	border-bottom: 1px solid var(--border-color-subtle, #aaa);
+}
+
+.sidebar-navbar {
+	text-align: right;
+	font-size: 115%;
+	padding: 0 0.4em 0.4em;
+}
+
+.sidebar-list-title {
+	text-align: left;
+	font-weight: bold;
+	line-height: 1.6em;
+	font-size: 105%;
+}
+
+.sidebar-list-title-c {
+	text-align: center;
+	font-weight: bold;
+	line-height: 1.6em;
+	font-size: 105%;
+}
+
+.sidebar-list {
+	text-align: left;
+	line-height: 1.6em;
+	font-size: 105%;
+}
+
+.sidebar-list-c {
+	text-align: center;
+	line-height: 1.6em;
+	font-size: 105%;
+}
+
+.sidebar-list ul,
+.sidebar-list-c ul {
+	margin: 0 0 0 1.6em;
+	padding: 0;
+}
+
+.sidebar-list li,
+.sidebar-list-c li {
+	margin-bottom: 0.1em;
+}
+
+.sidebar-list li:last-child,
+.sidebar-list-c li:last-child {
+	margin-bottom: 0;
+}
+
+.sidebar-sublist ul {
+	margin: 0 0 0 1.6em;
+	padding: 0;
+}
+
+/* Collapse buttons */
+.sidebar .mw-collapsible-toggle {
+	width: auto;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 720px) {
+	body.mediawiki .mw-parser-output .sidebar {
+		width: 100% !important;
+		clear: both;
+		float: none !important;
+		margin-left: 0 !important;
+		margin-right: 0 !important;
+	}
+}

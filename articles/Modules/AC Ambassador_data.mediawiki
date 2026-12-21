@@ -1,0 +1,18 @@
+-- Data page for [[Module:AC Ambassador]].
+-- Each entry: ["Country"] = { name = "Ambassador Name", since = "date accredited" }
+-- Set name = "" (or remove the entry) to mark the seat vacant.
+return {
+	["Aina'akea"] = { name = "Kahikilani Alaula", since = "14 January 2023" },
+	["Balisca"] = { name = "Laia Cattaneo", since = "3 February 2023" },
+	["Balboa"] = { name = "Oriol Vendrell", since = "15 March 2023" },
+	["Burawa"] = { name = "Sagal Warsame", since = "19 April 2026" },
+	["Dagit"] = { name = "Kiko Jarandilla", since = "8 June 2026" },
+	["Dakare"] = { name = "Amadu Bari", since = "3 April 2024" },
+	["Daras"] = { name = "Wei Zhaolin", since = "1 June 2021" },
+	["Lacashe"] = { name = "Marta Shirsi", since = "10 January 2025" },
+	["Okaiken"] = { name = "Reiko Sonoda", since = "12 June 2026" },
+	["Maianka"] = { name = "Idil Barre", since = "7 February 2022" },
+	["Nakamizu"] = { name = "", since = "" },
+	["Sinchew"] = { name = "Daleko Vu Hahkina", since = "1 October 2026" },
+	["Zong"] = { name = "Ong Bêng-heng", since = "1 September 2026" },
+}

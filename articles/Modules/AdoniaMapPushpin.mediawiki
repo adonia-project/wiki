@@ -1,0 +1,63 @@
+--[[
+AdoniaMapPushpin — Server-side pushpin renderer for the Adonia map page.
+Reads coordinates from the subpage title format: Adonia_map/<Name>/<lat>,<lon>
+e.g. Adonia_map/Fangatapu/-14.25,-170.75
+Uses CSS-positioned divs (MediaWiki-safe, no SVG needed).
+]]
+
+local p = {}
+
+function p.render(frame)
+    local title = mw.title.getCurrentTitle()
+    local parts = mw.text.split(title.fullText, '/')
+    
+    -- Default: no pushpin, just show the map
+    if #parts < 3 then
+        return '[[File:Adonia_world_pushpin_base.svg|1200px|center|World map of Adonia with graticules]]'
+    end
+    
+    local name = parts[2] or ''
+    name = mw.uri.decode(name)
+    name = name:gsub('_', ' ')
+    
+    local coordStr = parts[3] or ''
+    local latStr, lonStr = coordStr:match('^([%d%.%-]+),([%d%.%-]+)$')
+    local lat = tonumber(latStr)
+    local lon = tonumber(lonStr)
+    
+    if not lat or not lon then
+        return '[[File:Adonia_world_pushpin_base.svg|1200px|center|World map of Adonia with graticules]]'
+    end
+    
+    -- Equirectangular projection matching Adonia_world_pushpin_base.svg
+    -- viewBox: 1728x864, lon -180..180, lat -85..85
+    -- Convert to percentages of the 1200px-wide image
+    local pxPct = (lon + 180) / 360 * 100  -- % of width
+    local pyPct = (23.970742 + (85 - lat) / 170 * 816.058516) / 864 * 100    -- % of image height (accounting for SVG margins)
+    
+    -- CSS-only pushpin using MediaWiki-safe HTML
+    local result = string.format(
+        '<div style="position:relative;display:inline-block;max-width:1200px;width:100%%;margin:0 auto;">'
+        .. '[[File:Adonia_world_pushpin_base.svg|1200px|center|World map of Adonia with graticules]]'
+        -- Outer ring (pulse effect)
+        .. '<div style="position:absolute;left:%.2f%%;top:%.2f%%;width:20px;height:20px;'
+        .. 'margin-left:-10px;margin-top:-10px;border:2px solid rgba(192,57,43,0.5);'
+        .. 'border-radius:50%%;pointer-events:none;z-index:10;"></div>'
+        -- Inner dot
+        .. '<div style="position:absolute;left:%.2f%%;top:%.2f%%;width:10px;height:10px;'
+        .. 'margin-left:-5px;margin-top:-5px;background:#c0392b;border:1.5px solid #fff;'
+        .. 'border-radius:50%%;pointer-events:none;z-index:11;"></div>'
+        -- Label
+        .. '<div style="position:absolute;top:0;left:0;width:100%%;text-align:center;padding:6px 0;'
+        .. 'background:rgba(255,255,255,0.85);font-weight:bold;color:#333;pointer-events:none;z-index:12;">'
+        .. '%s</div>'
+        .. '</div>',
+        pxPct, pyPct,  -- outer ring
+        pxPct, pyPct,  -- inner dot
+        name
+    )
+    
+    return result
+end
+
+return p

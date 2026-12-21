@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200">
+  <!-- Simple Japanese Expressway Green Sign -->
+  <rect x="2" y="2" width="316" height="196" rx="28" ry="28" fill="#00703c" />
+  <!-- Inner White Border -->
+  <rect x="12" y="12" width="296" height="176" rx="20" ry="20" fill="none" stroke="#ffffff" stroke-width="6" />
+  <!-- "OMK" in GD-Highway Gothic JA -->
+  <g transform="translate(160, 100) scale(0.108452, -0.108452) translate(-1216.5, -385.0)">
+    <g transform="translate(0, 0)"><path d="M403 879C170 879 57 653 57 384C57 117 170 -109 403 -109C636 -109 749 117 749 384C749 653 636 879 403 879ZM205 384C205 617 283 738 403 738C523 738 601 617 601 384C601 152 523 32 403 32C283 32 205 152 205 384Z" fill="#ffffff" /></g>
+    <g transform="translate(806, 0)"><path d="M615 851H792V-81H650V540L495 -81H367L212 540V-81H71V851H247L431 117Z" fill="#ffffff" /></g>
+    <g transform="translate(1669, 0)"><path d="M537 -81 318 338 212 194V-81H71V851H212V423L516 851H686L410 466L707 -81Z" fill="#ffffff" /></g>
+  </g>
+</svg>

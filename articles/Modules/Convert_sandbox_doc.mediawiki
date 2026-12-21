@@ -1,0 +1,18 @@
+When making a change, copy the current modules to the sandbox pages, then edit the sandbox copies.
+
+If wanted, use the purge link just above to update the following status report.
+{{#invoke:convert/sandbox/testcases|check_sandbox}}
+
+Use the following template to test the results (example <code><nowiki>{{convert/sandbox|123|lb|kg}}</nowiki></code>):
+*[[Template:Convert/sandbox]] • invokes the sandbox modules and shows all warnings
+
+Testscases:
+*[[Module:Convert/sandbox/testcases]] • templates to be tested, with expected outputs
+*[[Module talk:Convert/sandbox/testcases]] • view test results
+*[[Template:Convert/testcases#Sandbox testcases]] • more tests
+
+It is not necessary to save a module before viewing test results. For example, [[Module:Convert/sandbox]] could be edited. While still editing that page, paste
+:{{nowrap|<code>Module talk:Convert/sandbox/testcases</code>}}
+into the page title box under "Preview page with this template", then click "Show preview".<noinclude>
+[[Category:Module documentation pages]]
+</noinclude>

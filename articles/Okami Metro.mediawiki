@@ -3,356 +3,587 @@
 | name = Okami Metro
 | image = Okami Metro Logo.svg
 | imagesize = 80px
-| image2 = Okami-Metro Series4000-01.png
+| image2 = Okami-Metro TypeA.jpg
 | imagesize2 = 300px
-| caption2 = A [[Okami Metro 4000 series|4000 series]] train on the [[Miyoshi Line]].
+| caption2 = A [[Rolling stock of Okami Metro#B23T series|B23T (Type B)]] train on the [[Miyoshi Line]].
 | native_name = 大紙メトロ{{efn|The official name of the network in Sanese is written as '''Okami Metro''' (in Mercian).|name=metroname}}
 | owner = [[Okami Metro Co., Ltd.]]
-| locale = [[Okami Metropolitan Area]], [[Okaiken]]
+| locale = [[Okami Metropolis]], [[Okaiken]]
 | transit_type = [[Rapid transit|Metro]]; [[Automated guideway transit|AGT]]
 | lines = 13 (12 subway + 1 AGT)
-| stations = 413<ref name="overview" />
-| ridership = 20,308,903 (FY2025)
-| annual_ridership =
+| stations = 412 (across 326 complexes)
+| ridership = ~19.7 million daily (FY2026)
+| annual_ridership = ~7.19 billion (FY2026)
 | operator = [[Okami Municipal Transportation Bureau]] (1935–2018) <br />Okami Metro Co. (2018–present)
 | began_operation = {{start date and age|1935|06|15|df=y}}
-| system_length = {{cvt|503.3|km|mi|abbr=on}}<ref name="overview"/><br>{{cvt|512.0|km|mi|abbr=on}} (incl. New Tram)
-| track_gauge = {{RailGauge|sg|allk=on}}<br />{{RailGauge|1067mm|allk=on}}{{efn|[[Nanboku Line (Okami)|Nanboku]], [[Tokuyama Line|Tokuyama]], and [[Shitayanagi Line|Shitayanagi]] lines}}
-| top_speed = {{cvt|80|–|100|km/h|mph|abbr=on}}
-| el = {{750 V DC|conductor=y}}<br />{{1,500 V DC}} [[overhead catenary]]{{efn|[[Nagata Line|Nagata]] and [[Imaichi Line|Imaichi]] lines}}<br />600 [[Volt|V]] [[Three-phase electric power|3-phase]] [[Alternating current|AC]] 60 [[Hertz|Hz]] third rail {{efn|[[Nankō Port Town Line]]}}
+| system_length = {{cvt|487.7|km|mi|abbr=on}} (subway)<br>{{cvt|496.2|km|mi|abbr=on}} (incl. New Tram)
+| track_gauge = {{RailGauge|sg|allk=on}} (9 subway lines)<br />{{RailGauge|1067mm|allk=on}}{{efn|[[Nanboku Line (Okami)|Nanboku]], [[Tokuyama Line]], and [[Shitayanagi Line]] operate on 1,067 mm narrow gauge (97.6 km total) for through-running with Okaiken Railways.|name=gauge}}
+| top_speed = {{cvt|55|–|100|km/h|mph|abbr=on}} ({{cvt|80|–|100|km/h|abbr=on}} subway; {{cvt|55|km/h|abbr=on}} AGT)
+| el = {{1,500 V DC}} [[overhead catenary]] (11 subway lines){{efn|In the authoritative Okami Metro GIS alignment dataset, 11 of 12 heavy-rail lines carry a nominal 1,500 V DC catenary rating (supporting reciprocal suburban through-running), while the Imaichi Line is listed at 750 V DC in the main line registry (1,500 V DC linear-motor overhead catenary in legacy/secondary attributes) and older core sectors retain 750 V DC third-rail power.|name=el}}<br />{{750 V DC|conductor=y}} ([[Imaichi Line]] / core third-rail sectors)<br />600 [[Volt|V]] [[Three-phase electric power|3-phase]] [[Alternating current|AC]] 60 [[Hertz|Hz]] guideway{{efn|[[Nankō Port Town Line]] automated guideway transit (AGT).|name=agt}}
 | map = [[File:Okami Metro Map.svg|300px]]
 | map_state = collapsed
 }}
 
-The {{nihongo|'''Okami Metro'''|岡見メトロ|Okami Metoro}} is a major [[rapid transit system]] in the [[Okami|Okami Metropolitan Area]] of [[Okaiken]], operated by [[Okami Metro Co., Ltd.]], and originally opened in 1935 as the Okami Municipal Subway. It is the largest underground transit network in Okaiken and one of the most extensively used daily transit systems in the nation.
+The {{nihongo|'''Okami Metro'''|岡見メトロ|Okami Metoro}} is a major [[rapid transit system]] in the [[Okami|Okami Metropolitan Area]] of [[Okaiken]], operated by [[Okami Metro Co., Ltd.]], and originally opened in 1935 as the Okami Municipal Subway. It is the largest underground transit network in Okaiken and one of the most heavily used daily rapid transit systems in the nation.
 
-Okami Metro forms an integral part of the extensive mass transit system of Greater Okami, operating 12 subway lines and one [[automated guideway transit]] (AGT) line known as the "New Tram." As of 2026, the network comprises {{cvt|512.0|km|mi|abbr=on}} of track and serves 413 stations across the metropolitan area. The system transports approximately 20.3 million passengers daily, functioning as the primary urban transport backbone for [[Okami]] and connecting it to surrounding municipalities through its connections with many private rail operators in the area. The network's daily ridership places it among the busiest metro systems in the world.
+Okami Metro forms an integral part of Greater Okami's rail backbone, operating 12 heavy-rail subway lines spanning {{cvt|487.7|km|mi|abbr=on}} and one [[automated guideway transit]] (AGT) line spanning {{cvt|8.45|km|mi|abbr=on}} known as the "New Tram," for a total system length of {{cvt|496.18|km|mi|abbr=on}}. Serving '''412''' line-stations consolidated into '''326''' physical station complexes across all 20 Special Wards of [[Okami]] and 17 surrounding suburban municipalities, the network transports approximately 19.7 million daily line trips (~7.19 billion annually as of FY2026), ranking among the busiest metro systems in the world.
 
-Okami Metro is legally classified partially under the Tram Act and partially under the Railway Business Act, though it operates entirely as a heavy rail metro system. Major routes include the [[Miyoshi Line]], which serves as the primary north-south artery beneath Miyoshi Boulevard, and the [[Chūō Line (Okami)|Chūō Line]], which bisects the city east-to-west. The system is closely integrated with regional rail networks, including [[Okaiken Railways]] (OR) and private railways such as [[Okaden|Okami Electric Railway (Okaden)]], allowing for seamless through-service on several lines. The [[Tozai Line (Okami)|Tozai Line]], the longest line in the system at {{cvt|64.2|km|mi|abbr=on}}, connects the western suburbs to the eastern industrial zones through direct through-running with Okaiken Railways commuter lines.
+Okami Metro is legally classified partially under the Tram Act and partially under the Railway Business Act, though its twelve heavy-rail corridors operate entirely as grade-separated rapid transit. Major routes include the [[Miyoshi Line]] ({{cvt|52.94|km|mi|abbr=on}}), which serves as the primary north–south artery beneath Miyoshi Boulevard across 16 districts, and the [[Chūō Line (Okami)|Chūō Line]] ({{cvt|34.97|km|mi|abbr=on}}), which bisects the capital east–west past [[Okami Chuo Station|Okami Chūō]] and the [[National Diet of Okaiken]]. The system is closely integrated with [[Okaiken Railways]] (OR) and private commuter railways such as [[Akitetsu]], [[Okaden|Okami Electric Railway (Okaden)]], [[Fukukyu Railway]], [[Tokuden]], and [[Toukai Main Line|Toukai Railway]], enabling direct through-service on multiple corridors. The [[Tozai Line (Okami)|Tozai Line]], the longest line in the system at {{cvt|62.88|km|mi|abbr=on}} and 64 stations, connects western Takanoko across the urban core to eastern Tobe via reciprocal suburban through-running.
 
-Following the privatization of the [[Okami Municipal Transportation Bureau]] on April 1, 2018, the system has undergone significant modernization, including the introduction of the Satori-AI integrated passenger management system, the rollout of new rolling stock, and the refurbishment of major stations. The flagship [[Okami Metro 4000 series|4000 series]] trains, introduced in 2023, feature a distinctive futuristic design with hexagonal windows and onboard Wi-Fi integrated with the city's Satori Network, and were specifically commissioned to serve as the face of the transport network for the upcoming [[Expo]].
+Following the privatization of the [[Okami Municipal Transportation Bureau]] on April 1, 2018, the network underwent sweeping fleet and station modernization—standardizing rolling stock under a Type-Year-Traction classification system (A–D heavy rail plus G-class AGT), introducing Satori-AI passenger management on newer B23T, D23L, and D25L / D25LC fleets, achieving 100% platform screen door installation, and launching post-May 2026 offline manual-signaling decoupling upgrades across all thirteen lines.
 
-==History==
+== History ==
 
-===Early transit and tram era (1905–1930)===
+=== Early transit and municipal tram era (1905–1930) ===
+In 1905, the [[Okami Municipal Transportation Bureau]] inaugurated Okami's municipal streetcar network, consolidating private omnibus routes and early horse-drawn tramways across the five historic islands of the Kumagawa Delta. Following the [[Saito Restoration]] of 1871 and the opening of Okaiken's first railway between Okami and [[Tokuyama]] in 1872, the capital's population surged past 1.5 million. Streetcars quickly became the primary arteries linking the administrative core on Tenkyō-jima, the merchant quarters of Mugishima, and the industrial docks of Ryūbi-jima.
 
-In 1905, the Okami Municipal Transportation Bureau began operating its municipal tram system. As the Imperial capital's industry expanded rapidly following the [[Sanese-Relastovan War]], the streetcar network grew to cover most of the city, providing essential connectivity between the growing industrial districts, commercial centers, and residential neighborhoods. The tram system was initially hailed as a symbol of Okami's modernization, and by the 1910s, it carried hundreds of thousands of passengers daily across dozens of routes.
+By the mid-1920s, however, surface congestion had reached a breaking point. Rapid urbanization, growing automobile traffic, and narrow historic bridge approaches across the Kōryū, Garyū, and Sōryū rivers slowed central streetcars to under 10 km/h (6.2 mph) during peak hours. In 1927, the Municipal Transportation Bureau convened a rapid transit committee to evaluate grade-separated alternatives. Concluding that subterranean heavy rail would better withstand coastal typhoons and avoid disrupting the dense commercial frontage of [[Miyoshi-suji]], municipal planners approved Okami's first subway beneath the central north–south axis.
 
-However, by the 1920s, surface congestion had become a serious problem. The rapid growth of the city's population, combined with the increasing prevalence of automobile traffic and horse-drawn wagons, led to chronic delays on the street-level tram network. Average tram speeds dropped to below {{cvt|10|km/h|mph|abbr=on}} in the city center, and the Municipal Transportation Bureau began studying grade-separated solutions as early as 1927. Several proposals were considered, including elevated railways and underground subways, before the decision was made to construct a subway line beneath Miyoshi Boulevard, one of the city's busiest thoroughfares.
+=== First subway and the Great Adonian War (1930–1952) ===
+Cut-and-cover excavation began in 1930 through the soft alluvial silt and high water tables of the Kumagawa Delta, requiring reinforced concrete box tunnels and early waterproof lining techniques. The initial segment of the [[Miyoshi Line]] opened on June 15, 1935, operating between [[Okami Chūō]] on Tenkyō-jima and [[Hozumi Oiwake]]. As the first publicly operated subway in [[Okaiken]], it carried over 100,000 passengers on its opening day.
 
-===First subway and prewar expansion (1930–1940)===
+Domestic railcar builders supplied the opening fleet, later retroactively classified under the modern designation as the B35T series (Type B, 1935, third-rail rotary). Built with riveted steel bodies, varnished wooden interiors, and 750 V DC third-rail power collection, the B35T sets established the loading gauge for Okami's early heavy-rail tunnels. Plans to extend the Miyoshi Line south across the Kōryū River to [[Tamashima]] and construct an east–west trunk line were suspended as the [[Great Adonian War]] (1935–1952) escalated and steel, cement, and labor were diverted to the war effort.
 
-Construction of the first subway line began in 1930. The first section of what is now the [[Miyoshi Line]] opened on June 15, 1935, operating between [[Okami Chūō Station|Okami Chūō]] and [[Hozumi-Oiwake Station|Hozumi Oiwake]]. It was the first publicly operated subway in Okaiken and only the second underground railway in the nation. The opening was celebrated with large public ceremonies, and the line proved immediately popular, carrying over 100,000 passengers on its first day of operation.
+During the devastating incendiary air raids of March 9–10, 1951, firestorms destroyed over 40 percent of Okami's urban area, leveling much of Tamashima and Mugishima. While surface tram depots, power substations, and station entrances suffered heavy damage, the deeper concrete bores beneath Tenkyō-jima remained structurally intact and served as emergency air-raid shelters until the [[Armistice of Okami]] ended the conflict in 1952.
 
-The initial rolling stock, designated the [[Okami Metro 0 series|0 series]], was built by local manufacturers and featured wooden interiors with steel exteriors. The success of the first segment prompted plans for further expansion, including an east-west line and extensions to the Miyoshi Line toward the densely inhabited island of [[Tamashima]]. However, these plans were disrupted by the outbreak of the [[Great Adonian War]].
+=== Postwar reconstruction and the 1960 Adonian Games (1952–1968) ===
+Following the armistice, the municipal government launched a sweeping decentralization plan to relieve pressure on the ruined castle town and channel growth into satellite centers such as Kanda, [[Shinbashi]], Jomyou-in, Tama, and Rinkan. As the [[Sanese Industrial Miracle]] accelerated population growth, surface trams could no longer absorb commuter demand. In 1958, the city ratified a twenty-year subway master plan designed to replace congested streetcar corridors with underground rapid transit and integrate with suburban railways such as [[Okaiken Railways]], the [[Fukukyu Railway]], and the [[Akitetsu Railway]].
 
-===Wartime and postwar recovery (1940–1960)===
+Ahead of the [[1960 Adonian Games]]—which also saw the debut of the [[Harujima Shinkansen]] in 1959—the bureau prioritized core underground capacity. The [[Tozai Line]] opened in 1961 as Okami's second subway line, introducing the all-steel C61T / C61C series (Type C, 1961, third-rail and overhead catenary rotary). With wider double-leaf doors, fluorescent lighting, and fire-resistant interiors, the C61T / C61C fleet significantly increased throughput over the prewar B35T cars. Construction of the [[Chūō Line]] followed in 1967, anchoring east–west connectivity across the central islands as legacy tram lines were progressively retired.
 
-Construction to connect the Miyoshi Line to [[Tamashima]] was halted during the [[Great Adonian War]], as resources and labor were diverted to the war effort. The existing subway infrastructure suffered damage from aerial bombing, particularly in the central city stations, but the tunnels themselves largely survived. Following the war, the Municipal Transportation Bureau focused on repairing existing infrastructure and restoring tram services, which remained the primary mode of public transit in the immediate postwar years.
+=== The Shinkyō era and rapid grid expansion (1968–1995) ===
+The [[Quiet Revolution]] of 1968 transformed Okaiken into a Federal Republic, and in 1971 Executive Order 99 renamed the capital Shinkyō. Two years later, in 1973, the merger of Okami Prefecture and Okami City created the unified Okami Metropolitan Government, giving urban planners centralized authority over mass transit. Under the technocratic administration of the Shinkyō era, the subway expanded from four lines to ten to serve the booming [[Nagashima Tower District]], the Aoi Financial District, and the Metabolist redevelopment of western Tama.
 
-The postwar economic recovery brought renewed urgency to subway expansion. By the mid-1950s, Okami's population had swelled dramatically, and the tram network was once again overwhelmed. In 1958, the city approved a comprehensive subway expansion plan that would add several new lines over the following two decades. The [[Tozai Line (Okami)|Tozai Line]] was the first to be constructed under this plan, opening in 1961 as the system's second line. The second-generation [[Okami Metro 1000 series|1000 series]] rolling stock was introduced on this line, featuring all-steel construction and significantly higher capacity than the original 0 series.
+Mechanized shield-tunneling allowed the network to bore beneath canals and riverbeds without halting surface traffic. The [[Asahi Line]] opened in 1975, followed by the [[Shitayanagi Line]] in 1978—the same year the Metabolist [[Tama Island Transit Hub]] opened to stack metro, bus, and commercial concourses on Tamashima. Reciprocal through-running agreements with Okaiken Railways and private commuter operators expanded rapidly during this period, introducing 1,500 V DC overhead catenary sections alongside traditional third-rail corridors so suburban trains could run directly into the metropolitan core.
 
-===Rapid expansion era (1960–1990)===
+In 1981, the [[Tokuyama Line]] and [[Tedorigawa Line]] expanded the heavy-rail grid, coinciding with the debut of the B81T series—the network's first fleet equipped with factory-installed air conditioning, stainless-steel bodyshells, and automated passenger displays—alongside catenary-equipped B81C variants for through-running corridors. That same year, the [[Nankō Port Town Line]] ("New Tram") opened as Okami's first [[automated guideway transit]] (AGT) line, connecting reclaimed bayfront districts on rubber-tired, 600 V three-phase AC G81P series (later joined and modernized by G18P sets in 2018) people-mover vehicles. The [[Nanboku Line]] opened in 1984, followed by the diagonal [[Hitotsubashi Line]] in 1988 to relieve peak crowding across the central core.
 
-The 1960s and 1970s saw the most rapid period of expansion in the system's history. The [[Asahi Line]] opened in 1965, followed by the [[Chūō Line (Okami)|Chūō Line]] in 1967, the [[Nanboku Line (Okami)|Nanboku Line]] in 1969, and the [[Tokuyama Line]] in 1969. By 1970, a grid of six lines had been established, forming the basic skeleton of the modern network. The [[Shitayanagi Line]] opened in 1974, and the [[Tedorigawa Line]] in 1981, bringing the total to eight lines.
+As the late-1980s [[bubble economy]] drove land values in the Aoi district to record highs, the bureau turned to compact tunneling technologies for older neighborhoods where full-size heavy-rail bores were prohibitively expensive. In 1990, the [[Nagata Line]] inaugurated [[linear motor]] propulsion on the network using the compact, 1,500 V DC overhead-catenary D90L series (Type D, 1990, linear motor), whose low-floor profile permitted smaller tunnel diameters and tighter curves.
 
-The third-generation [[Okami Metro 2000 series|2000 series]] rolling stock was introduced in 1981, featuring air conditioning and improved passenger information systems. The same year, the [[Nankō Port Town Line]] opened as the system's first automated guideway transit line, using the [[Okami Metro 100 series|100 series]] AGT rolling stock to serve the reclaimed port area in Okami Bay. The [[Hitotsubashi Line]] opened in 1988, providing a crucial diagonal connection across the network.
+=== Seismic retrofits, Lost Decades, and the 2012 Adonian Games (1995–2018) ===
+The collapse of the bubble economy in the early 1990s ushered in the [[Lost Decades]], slowing capital budgets even as ridership remained high. On January 17, 1995, the magnitude 7.3 [[1995 Minamishinano earthquake]] prompted sweeping national seismic code revisions. Although Okami lay outside the epicenter on Yagikoshu, the Metropolitan Transportation Bureau launched a multi-year seismic reinforcement program across its delta tunnels, river crossings, and elevated viaducts.
 
-In 1990, the [[Nagata Line]] was opened as the system's first line to utilize [[linear motor]] technology, allowing for smaller tunnel diameters and sharper curves in the dense older districts of the city. The [[Okami Metro 3000 series|3000 series]] linear motor trains were specifically developed for this line. The [[Tokushige Line]] followed in 1995, extending the network further into the southern suburbs.
+Expansion continued at a more measured pace: the high-capacity Type A [[Tokushige Line]] opened in 1995, and the [[Imaichi Line]] opened in 2006 as the twelfth subway line and second linear-motor corridor, completing the modern 13-line footprint of twelve subway lines and one AGT line. Following the [[Jutsu Restoration]] of 2011, which restored the constitutional monarchy and returned the city's official name to Okami via referendum, the [[2012 Adonian Games]] catalyzed eastern waterfront redevelopment and funded the extension of the Shitayanagi Line into the Tobu waterfront district.
 
-===Modern era and privatization (2000–present)===
+=== Privatization, standardization, and the Satori era (2018–present) ===
+Despite serving over 400 stations and carrying nearly twenty million passengers daily, decades of deep-bore construction debt and aging Shinkyō-era infrastructure strained municipal finances. On April 1, 2018, the network was privatized as [[Okami Metro Co., Ltd.]], ending 113 years of direct municipal transit operation.
 
-The [[Imaichi Line]], opened in 2006, was the last new subway line to be added to the network, also utilizing linear motor technology. By this time, the system had grown to 12 subway lines and one AGT line, serving over 300 stations. However, the Municipal Transportation Bureau faced mounting financial pressures, with operating costs rising and fare revenues insufficient to cover maintenance and expansion.
+Privatization launched a sweeping technical overhaul, including station-wide platform screen door installations, commercial redevelopment of major interchanges, and deep integration with the [[Satori AI]] platform developed in Kanda Ward for automated passenger flow and predictive maintenance. At the same time, Okami Metro formally standardized its rolling stock under the type-year-traction designation system, pairing vehicle class (A through D, or G for guideway) with the two-digit build year and a traction suffix (T for third-rail rotary, C for catenary rotary, L for linear motor, or P for people mover).
 
-On April 1, 2018, the system was privatized as [[Okami Metro Co., Ltd.]], ending over 80 years of direct municipal management. The privatization was accompanied by a comprehensive modernization program, including the introduction of the Satori-AI integrated passenger management system, the rollout of the new [[Okami Metro 5000 series|5000 series]] rolling stock, and the refurbishment of the 2000 series and 100 series fleets. The [[Okami Metro 6000 series|6000 series]] was introduced in 2020, followed by the flagship [[Okami Metro 4000 series|4000 series]] in 2023 and the [[Okami Metro 7000 series|7000 series]] in 2025. The 3000 series linear motor trains are currently being retired and replaced with 5000 series stock.
+In partnership with [[Okami Heavy Industries]], the company introduced the A18T, A18C, and B18T / B18C series in 2018 while executing mid-life modernization programs for surviving B81T and G81P sets alongside new G18P AGT units. Subsequent deliveries included the C20T and C20C series in 2020 for Type C lines, the B23T and D23L series in June 2023 equipped with Satori Network Wi-Fi and updated interiors, the D25L / D25LC series in 2025 to accelerate retirement of aging D90L sets, and the high-capacity A26T series in 2026 for peak trunk-line demand.
 
-[[File:Okami Metro Map.svg|thumb|right|400px|Okami Metro system map. All 13 lines and 413 stations.]]
+From May 1 to May 4, 2026, the [[Satori AI Blackout Crisis]] exposed the risks of algorithmic dependency when a 72-hour cascade failure in the Satori AI grid disrupted automated dispatching, station signage, and flood-control interfaces across Okami, causing widespread transit suspensions. In the aftermath, under the [[Digital Sovereignty Act]] of June 2026 and the "Fortress State" resilience agenda of Prime Minister [[Kousuke Ikazaki]], Okami Metro initiated a network-wide hardware decoupling program to install independent manual override controls and offline signaling fallbacks across all thirteen lines.
 
-==Lines==
+== Lines ==
 
-Currently, there are 12 subway lines and one [[automated guideway transit]] (AGT) line known as the "New Tram." The system spans {{cvt|503.3|km|mi|sp=us}} of subway track and {{cvt|8.7|km|mi|sp=us}} of AGT track, for a total of {{cvt|512.0|km|mi|sp=us}}, and serves 413 stations. Each line is identified by a letter code and a line color, which are used consistently across station signage, train livery, and passenger information displays.
+Okami Metro operates 12 heavy-rail subway lines ({{cvt|487.72|km|mi|sp=us}}) and one rubber-tired AGT guideway line ({{cvt|8.45|km|mi|sp=us}}), totaling '''{{cvt|496.18|km|mi|sp=us}}''' across '''412 stations''' (326 physical complexes). Nine subway lines ({{cvt|390.1|km|mi|abbr=on}} — Lines M, T, A, C, N, I, D, H, G) use {{RailGauge|sg|allk=on}} standard gauge, while three corridors ({{cvt|97.6|km|mi|abbr=on}} — Lines B, K, S) use {{RailGauge|1067mm|allk=on}} Cape Gauge for physical interoperability with Okaiken Railways; each line is identified by a dedicated letter code, route number, and map color used across {tl|OMSN} station signage and fleet liveries.
 
-A key feature of the Okami Metro is its extensive through-service agreements and physical track connectors with [[Okaiken Railways]] (OR) and private suburban operators. The [[Tozai Line (Okami)|Tozai Line]] connects with the [[Fukukyu Fukushima Line]] via the Toukai–Fukukyu Connecting Link and interfaces with regional commuter corridors across the east–west axis. The [[Asahi Line]] links directly with the [[Akitetsu Akita Line]] via the [[Akitetsu Asahi Line Connector]] near Enokigawa and Hiyori-cho, while the [[Chūō Line (Okami)|Chūō Line]] connects with the [[Okaden Toyohama Line]] at [[Koi Station|Koi]] via the Okaden Chuo Line Connector, and the [[Imaichi Line]] links to the [[Toukai Main Line]] corridor via the Toukai–Imaichi Rail Link at Kawabata Mon. In addition, the narrow-gauge ({{RailGauge|1067mm}}) [[Tokuyama Line]] operates reciprocal through-services with [[Okaiken Railways]] via the OR Tokuyama Line North Connector (at Mitani to the [[OR Iwashi Line]]) and the OR Tokuyama Line Metro Connector (at Hikari-cho to the [[OR Main Line]]), while the [[Nanboku Line (Okami)|Nanboku Line]] is scheduled to absorb and through-run with the [[Gomyo Railway Gomyo Line]] via its southern extension to Iwamura.
+A defining operational feature of Okami Metro is its extensive [[through-service]] network via dedicated physical track connectors:
+* The '''[[Tozai Line (Okami)|Tozai Line]]''' links to the [[Fukukyu Fukushima Line]] and eastern Okaiken Railways commuter tracks via the Toukai–Fukukyu Connecting Link.
+* The '''[[Asahi Line]]''' feeds directly into the [[Akitetsu Akita Line]] via the [[Akitetsu Asahi Line Connector]] near Enokigawa and Hiyori-cho.
+* The '''[[Chūō Line (Okami)|Chūō Line]]''' connects with the [[Okaden Toyohama Line]] at [[Koi Station|Koi]] via the Okaden Chuo Line Connector.
+* The '''[[Imaichi Line]]''' (linking [[Okami-Tobu Airport]] Terminals 1 and 2 to the CBD) connects with the [[Toukai Main Line]] corridor via the Toukai–Imaichi Rail Link at Kawabata Mon.
+* The narrow-gauge '''[[Tokuyama Line]]''' operates reciprocal through-services with [[Okaiken Railways]] via the OR Tokuyama Line North Connector (linking Mitani to the [[OR Iwashi Line]]) and OR Tokuyama Line Metro Connector (at Hikari-cho onto the [[OR Main Line]]).
+* The narrow-gauge '''[[Nanboku Line (Okami)|Nanboku Line]]''' is scheduled under a 2025 agreement to extend south from Kume Chuo to [[Iwamura Station|Iwamura]] and absorb the [[Gomyo Railway Gomyo Line|Gomyo Line]] by 2031.
 
-The network is structured around several major interchange hubs, including [[Okami Chuo Station|Okami Chūō]], where the Miyoshi, Chūō, and Shitayanagi lines converge; [[Hozumi-Oiwake Station|Hozumi-Oiwake]], where the Miyoshi, Tozai, and Asahi lines meet; and [[Rokumanji Station|Rokumanji]], where the Miyoshi, Tozai, and Nagata lines intersect. These hubs are among the busiest stations in the network, with several handling over 200,000 daily entries each.
+[[File:Okami Metro Map.svg|thumb|right|340px|Okami Metro system map showing all 13 lines (M, T, A, C, B, K, N, I, S, D, H, G, P) and 412 stations.]]
 
 {| class="wikitable sortable" style="margin:auto; text-align:center;"
 |-
-! Name
-! Line color
-! Line icon
-! Line number
+! Code
+! Line
+! Color
+! Line No.
 ! Sanese
-! First Opened
-! Length
+! Opened
+! GIS Length
 ! Termini
 ! Stations
-! Rolling stock type
+! Avg. spacing
+! Gauge
+! Electrification
+! Top speed
+! Rolling stock class
 |-
-|
-! colspan="10" | [[Rapid transit]]
+! colspan="14" | [[Rapid transit|Heavy-rail rapid transit]] (12 lines, {{cvt|487.72|km|mi|abbr=on}}, 403 stations)
 |-
-| style="text-align:left;" |[[Miyoshi Line]]
-| style="background:#9370DB; color:white;" | Lavender
 | style="text-align:center;"|{{OMSN|M|00}}
+| style="text-align:left;" | [[Miyoshi Line]]
+| style="background:#9370DB; color:white;" | Lavender
 | Line 1
 | 三好線
 | 1935
-| {{cvt|54.5|km|mi|abbr=on}}
-| Yuyama Chuo to Okada
+| {{cvt|52.94|km|mi|abbr=on}}
+| style="text-align:left;" | Yuyama Chuo ({{OMSN|M|01}}) – Okada ({{OMSN|M|43}})
 | 43
+| 1.26 km
+| {{RailGauge|sg}}
+| 1,500 V DC (catenary / 750 V core)
+| 80 km/h
 | Type B (8-car)
 |-
-| style="text-align:left;" |[[Tozai Line (Okami)|Tozai Line]]
-| style="background:#f4a460; color:white;" | Orange
 | style="text-align:center;"|{{OMSN|T|00}}
+| style="text-align:left;" | [[Tozai Line (Okami)|Tozai Line]]
+| style="background:#f4a460; color:white;" | Orange
 | Line 2
 | 東西線
 | 1961
-| {{cvt|64.2|km|mi|abbr=on}}
-| Takanoko to Hojo Daigaku-mae
+| {{cvt|62.88|km|mi|abbr=on}}
+| style="text-align:left;" | Takanoko ({{OMSN|T|01}}) – Hojo Daigaku-mae ({{OMSN|T|64}})
 | 64
+| 1.00 km
+| {{RailGauge|sg}}
+| 1,500 V DC
+| 100 km/h
 | Type C (6-car)
 |-
-| style="text-align:left;" |[[Chūō Line (Okami)|Chūō Line]]
-| style="background:#009e60; color:white;" | Green
-| style="text-align:center;"|{{OMSN|C|00}}
-| Line 4
-| 中央線
-| 1967
-| {{cvt|36.5|km|mi|abbr=on}}
-| Koi to Nagata-cho
-| 26
-| Type D (5-car)
-|-
-| style="text-align:left;" |[[Asahi Line]]
-| style="background:#32cd32; color:white;" | Lime Green
 | style="text-align:center;"|{{OMSN|A|00}}
+| style="text-align:left;" | [[Asahi Line]]
+| style="background:#32cd32; color:white;" | Lime Green
 | Line 3
 | 朝日線
 | 1965
-| {{cvt|17.3|km|mi|abbr=on}}
-| Hozumi-Oiwake to Tobe Kaigan
+| {{cvt|16.76|km|mi|abbr=on}}
+| style="text-align:left;" | Hozumi-Oiwake ({{OMSN|A|01}}) – Tobe Kaigan ({{OMSN|A|21}})
 | 21
+| 0.84 km
+| {{RailGauge|sg}}
+| 1,500 V DC
+| 100 km/h
 | Type B (8-car)
 |-
-| style="text-align:left;" |[[Shitayanagi Line]]
-| style="background:#ffd700; color:black;" | Gold
-| style="text-align:center;"|{{OMSN|S|00}}
-| Line 9
-| 下柳線
-| 1974
-| {{cvt|50.5|km|mi|abbr=on}}
-| Kita to Kaido-cho
-| 36
-| Type C (6-car)
+| style="text-align:center;"|{{OMSN|C|00}}
+| style="text-align:left;" | [[Chūō Line (Okami)|Chūō Line]]
+| style="background:#009e60; color:white;" | Green
+| Line 4
+| 中央線
+| 1967
+| {{cvt|34.97|km|mi|abbr=on}}
+| style="text-align:left;" | Koi ({{OMSN|C|01}}) – Nagatacho ({{OMSN|C|26}})
+| 26
+| 1.40 km
+| {{RailGauge|sg}}
+| 1,500 V DC
+| 80 km/h
+| Type D (5-car)
 |-
-| style="text-align:left;" |[[Nagata Line]]
-| style="background:#ff0099; color:white;" | Pink
-| style="text-align:center;"|{{OMSN|N|00}}
-| Line 7
-| 長田線
-| 1990
-| {{cvt|62.3|km|mi|abbr=on}}
-| Toji-cho to Komorebi-machi
-| 38
-| Type B (8-car)
-|-
-| style="text-align:left;" |[[Hitotsubashi Line]]
-| style="background:#dc143c; color:white;" | Crimson
-| style="text-align:center;"|{{OMSN|H|00}}
-| Line 11
-| 一橋線
-| 1988
-| {{cvt|52.7|km|mi|abbr=on}}
-| Kifune to Takahama
-| 36
-| Type B (8-car)
-|-
-| style="text-align:left;" |[[Nanboku Line (Okami)|Nanboku Line]]
-| style="background:#4169E1; color:white;" | Blue
 | style="text-align:center;"|{{OMSN|B|00}}
+| style="text-align:left;" | [[Nanboku Line (Okami)|Nanboku Line]]
+| style="background:#4169E1; color:white;" | Royal Blue
 | Line 5
 | 南北線
 | 1969
-| {{cvt|26.4|km|mi|abbr=on}}
-| Kume Chuo to Kitanada
+| {{cvt|25.89|km|mi|abbr=on}}
+| style="text-align:left;" | Kume Chuo ({{OMSN|B|01}}) – Kitanada ({{OMSN|B|24}})
 | 24
+| 1.13 km
+| {{RailGauge|1067mm}}
+| 1,500 V DC
+| 100 km/h
 | Type A (10-car)
 |-
-| style="text-align:left;" |[[Imaichi Line]]
-| style="background:#d46f09; color:white;" | Light Brown
-| style="text-align:center;"|{{OMSN|I|00}}
-| Line 8
-| 今市線
-| 2006
-| {{cvt|18.2|km|mi|abbr=on}}
-| Airport T1 to Minami-Sasame
-| 23
-| Type D (5-car)
-|-
-| style="text-align:left;" |[[Tokuyama Line]]
-| style="background:#910f91; color:white;" | Purple
 | style="text-align:center;"|{{OMSN|K|00}}
+| style="text-align:left;" | [[Tokuyama Line]]
+| style="background:#910f91; color:white;" | Purple
 | Line 6
 | 徳山線
 | 1969
-| {{cvt|26.9|km|mi|abbr=on}}
-| Tokai to Hikari-cho
+| {{cvt|26.04|km|mi|abbr=on}}
+| style="text-align:left;" | Tokai ({{OMSN|K|01}}) – Hikaricho ({{OMSN|K|21}})
 | 21
+| 1.30 km
+| {{RailGauge|1067mm}}
+| 1,500 V DC
+| 100 km/h
 | Type A (10-car)
 |-
-| style="text-align:left;" |[[Tedorigawa Line]]
-| style="background:#663300; color:white;" | Dark Brown
+| style="text-align:center;"|{{OMSN|N|00}}
+| style="text-align:left;" | [[Nagata Line]]
+| style="background:#ff0099; color:white;" | Pink
+| Line 7
+| 長田線
+| 1990
+| {{cvt|60.87|km|mi|abbr=on}}
+| style="text-align:left;" | Tojicho ({{OMSN|N|01}}) – Komorebimachi ({{OMSN|N|38}})
+| 37{{efn|Station numbers run N01–N38 with N14 unassigned between Higan (N13) and Shiokazemachi (N15).|name=n14}}
+| 1.69 km
+| {{RailGauge|sg}}
+| 1,500 V DC
+| 100 km/h
+| Type B (8-car)
+|-
+| style="text-align:center;"|{{OMSN|I|00}}
+| style="text-align:left;" | [[Imaichi Line]]
+| style="background:#d46f09; color:white;" | Light Brown
+| Line 8
+| 今市線
+| 2006
+| {{cvt|18.07|km|mi|abbr=on}}
+| style="text-align:left;" | Okami-Tobu Airport T1 ({{OMSN|I|01}}) – Minami-Sasame ({{OMSN|I|23}})
+| 23
+| 0.82 km
+| {{RailGauge|sg}}
+| 750 V / 1,500 V DC
+| 100 km/h
+| Type D (5-car)
+|-
+| style="text-align:center;"|{{OMSN|S|00}}
+| style="text-align:left;" | [[Shitayanagi Line]]
+| style="background:#ffd700; color:black;" | Gold
+| Line 9
+| 下柳線
+| 1974
+| {{cvt|45.69|km|mi|abbr=on}}
+| style="text-align:left;" | Kita ({{OMSN|S|01}}) – Kaidocho ({{OMSN|S|36}})
+| 36
+| 1.31 km
+| {{RailGauge|1067mm}}
+| 1,500 V DC
+| 100 km/h
+| Type C (6-car)
+|-
 | style="text-align:center;"|{{OMSN|D|00}}
+| style="text-align:left;" | [[Tedorigawa Line]]
+| style="background:#663300; color:white;" | Dark Brown
 | Line 10
 | 手取川線
 | 1981
-| {{cvt|53.2|km|mi|abbr=on}}
-| Nami-cho to Hon-Karasaki
+| {{cvt|52.64|km|mi|abbr=on}}
+| style="text-align:left;" | Namicho ({{OMSN|D|01}}) – Hon-Karasaki ({{OMSN|D|37}})
 | 37
+| 1.46 km
+| {{RailGauge|sg}}
+| 1,500 V DC
+| 100 km/h
 | Type C (6-car)
 |-
-| style="text-align:left;" |[[Tokushige Line]]
-| style="background:#008080; color:white;" | Teal
+| style="text-align:center;"|{{OMSN|H|00}}
+| style="text-align:left;" | [[Hitotsubashi Line]]
+| style="background:#dc143c; color:white;" | Crimson
+| Line 11
+| 一橋線
+| 1988
+| {{cvt|51.30|km|mi|abbr=on}}
+| style="text-align:left;" | Kifune ({{OMSN|H|01}}) – Takahama ({{OMSN|H|37}})
+| 36{{efn|Station numbers run H01–H37 with H23 unassigned between Hiiragicho (H22) and Hiyoricho (H24).|name=h23}}
+| 1.47 km
+| {{RailGauge|sg}}
+| 1,500 V DC
+| 100 km/h
+| Type B (8-car)
+|-
 | style="text-align:center;"|{{OMSN|G|00}}
+| style="text-align:left;" | [[Tokushige Line]]
+| style="background:#008080; color:white;" | Teal
 | Line 12
 | 徳重線
 | 1995
-| {{cvt|40.6|km|mi|abbr=on}}
-| Tedori Chuo to Tobe Museum
+| {{cvt|39.68|km|mi|abbr=on}}
+| style="text-align:left;" | Tedori Chuo ({{OMSN|G|01}}) – Tobe Museum ({{OMSN|G|35}})
 | 35
+| 1.17 km
+| {{RailGauge|sg}}
+| 1,500 V DC
+| 100 km/h
 | Type A (10-car)
 |-
-|
-! colspan="10" | [[Automated guideway transit]]
+! colspan="14" | [[Automated guideway transit]] (1 line, {{cvt|8.45|km|mi|abbr=on}}, 9 stations)
 |-
-| style="text-align:left;" |[[Nankō Port Town Line]]
-| style="background:#71a7d8; color:white;" | Light Blue
 | style="text-align:center;"|{{OMSN|P|00}}
+| style="text-align:left;" | [[Nankō Port Town Line]]
+| style="background:#71a7d8; color:white;" | Light Blue
 | New Tram
 | 南港ポートタウン線
 | 1981
-| {{cvt|8.7|km|mi|abbr=on}}
-| Minato-misaki to Iyonada
+| {{cvt|8.45|km|mi|abbr=on}}
+| style="text-align:left;" | Minatomisaki ({{OMSN|P|01}}) – Iyonada ({{OMSN|P|09}})
 | 9
-| AGT (4-car)
+| 1.06 km
+| Rubber-tired AGT
+| 600 V 3-phase AC
+| 55 km/h
+| Type G AGT (4-car)
 |}
 
-==Rolling stock==
+== Network geography and coverage ==
 
-Okami Metro operates a diverse fleet of rolling stock tailored to the specific technical requirements of its lines. Following the 2018 privatization, the company introduced a standardized classification system for its rolling stock, similar to the classification systems used by metro systems in China. This system categorizes trains into four types (A through D) based on car length, width, and capacity, plus a separate category for the AGT fleet. This standardization has streamlined procurement and maintenance, allowing for greater interoperability between lines that share the same type.
+=== Spatial extent and ward distribution ===
+Spatial analysis of the Okami Metro station registry (412 line-stations) demonstrates how the network complements the corridor-based [[Okaiken Railways]] and private suburban railways by blanketing inner neighborhoods while projecting deep into outer suburbs. Exactly '''298 stations''' (72.3%) lie within the municipal boundaries of Okami City's '''20 Special Wards''', serving every special ward in the capital, while the remaining '''114 stations''' (27.7%) extend into '''17 surrounding metropolitan municipalities''' across Greater Okami.
 
-The majority of the network utilizes standard third-rail electrification (750 V DC). However, the [[Nagata Line]] and [[Imaichi Line]] utilize overhead catenary systems (1,500 V DC) to accommodate linear motor propulsion, which allows for smaller tunnel diameters and tighter curve radii in the dense older districts of the city. The [[Nankō Port Town Line]] uses 600 V AC three-phase third rail for its rubber-tired AGT vehicles.
+The densest concentration of metro infrastructure lies inside the historic Kumagawa Delta and central wards of Chiyoda (40 stations physically within ward bounds; 41 assigned in the station table), Tama (37), Minami (28), Nagata (26), Minato (25), Aoi (20), Sugamo (19), Tamade (16), Rokumanji (16), and Chūō (14). Several long radial trunks span dozens of neighborhoods: the [[Miyoshi Line]] traverses 16 districts from outer northwestern Yuyama to southeastern Masaki, the [[Tozai Line (Okami)|Tozai Line]] serves 16 districts from western Takanoko to eastern Tobe, the [[Tokushige Line]] crosses 13 districts, and the [[Nagata Line]] serves 12 districts.
 
-===Classification system===
+{| class="wikitable sortable" style="margin:auto; text-align:center;"
+|+ Station concentration across Okami's 20 Special Wards (spatial boundary basis) & suburban extensions
+|-
+! Special Ward !! Stations (in ward) !! Area (km²) !! Pop. (2026) !! Outer suburban districts (114 stations across 17 municipalities)
+|-
+| Chiyoda || 40 || 10.0 || 267,734 || style="text-align:left;" rowspan="10" | Mitsu-Minato (24), Tobe (20), Oka (11), Takanoko (8), Kume (8), Karasaki (6), Shigenobu (6), Masaki (5), Kawauchi (5), Hojo (4), Sugisawa (3), Yuyama (2), Ishite (2), Takahama (2), Habu (2), Iwaida (1), Yodo (1)
+|-
+| Tama || 37 || 10.8 || 324,948
+|-
+| Minami || 28 || 66.2 || 1,368,489
+|-
+| Nagata || 26 || 44.8 || 898,126
+|-
+| Minato || 25 || 18.8 || 448,397
+|-
+| Aoi || 20 || 14.4 || 288,449
+|-
+| Sugamo || 19 || 23.0 || 456,673
+|-
+| Tamade || 16 || 6.1 || 129,660
+|-
+| Rokumanji || 16 || 6.4 || 162,783
+|-
+| Chūō || 14 || 6.2 || 129,806
+|-
+| Higashi, Nishi, Yanagimoto, Terao, Uonuma, Hineno, Sakura, Kita, Kanda, Tatara || 57 (2–11 each) || 265.1 || 4,148,140 || style="text-align:left;" | Complete coverage of all 20 Special Wards (298 stations across 471.7 km²)
+|}
+
+=== Inter-station spacing and technical standards ===
+Operating patterns vary markedly between central airport/downtown distributors and long cross-suburban trunks:
+* '''Tight central & airport spacing''': The [[Imaichi Line]] averages '''0.82 km''' between stops (down to 0.25 km in central blocks), linking both [[Okami-Tobu Airport]] Terminals 1 and 2 directly into Chiyoda, Tama, and Minami. The inner-district [[Asahi Line]] similarly averages '''0.84 km''', and the 64-station [[Tozai Line (Okami)|Tozai Line]] averages '''1.00 km'''.
+* '''Wide suburban spacing & 100 km/h corridors''': Ten of the twelve subway lines are rated for {{cvt|100|km/h|abbr=on}} operation—led in stop spacing by the [[Nagata Line]] ('''1.69 km''' avg), [[Hitotsubashi Line]] ('''1.47 km''' avg), and [[Tedorigawa Line]] ('''1.46 km''' avg). Only the legacy [[Miyoshi Line]] and [[Chūō Line (Okami)|Chūō Line]] are speed-limited at {{cvt|80|km/h|abbr=on}} in central curvature, while the AGT [[Nankō Port Town Line]] operates at {{cvt|55|km/h|abbr=on}}.
+
+=== Major interchange hubs and regional rail connections ===
+Clustering the 412 metro stations within a 300-meter pedestrian transfer radius consolidates the network into '''326 physical station complexes''': '''255''' single-line stations, '''59''' two-line interchanges, '''11''' three-line metro hubs, and '''1''' four-line central mega-hub at [[Okami Chuo Station|Okami Chūō]] (where the Miyoshi, Shitayanagi, and Chūō lines meet beneath the OR/Shinkansen concourse alongside the adjacent [[Imaichi Line]] stop at National Diet of Okaiken - East). Spatially, '''46 metro line-stations''' lie within 350 meters of [[Okaiken Railways]] (OR) stations and '''54''' connect directly to Greater Okami private railways.
+
+{| class="wikitable sortable" style="margin:auto;"
+|+ Major multi-line Okami Metro interchange hubs (3 or more Metro lines within 300 m)
+|-
+! Interchange Hub !! Ward !! Metro lines served !! OR & Private Railway connections (within 350 m)
+|-
+| '''[[Okami Chuo Station|Okami Chūō]]''' (incl. National Diet East) || Chiyoda || {{OMSN|C|18}} {{OMSN|I|15}} {{OMSN|M|20}} {{OMSN|S|15}} || [[Harujima Shinkansen]], [[OR Main Line]], [[OR Okami Loop Line]], [[Fukukyu Fukushima Line]], [[Matsubara Electric Railway|Matsubara Senri Line]]
+|-
+| '''[[Otemachi Station (Okami)|Otemachi]]''' || Chiyoda || {{OMSN|B|15}} {{OMSN|M|19}} {{OMSN|S|16}} || [[OR Main Line]], [[OR Okami Loop Line]], [[Akitetsu Akita Line]], [[Sanshi Main Line]], [[Yometsu Main Line]], [[Matsubara Electric Railway|Matsubara Senri Line]]
+|-
+| '''[[Hozumi-Oiwake Station|Hozumi-Oiwake]]''' || Aoi || {{OMSN|A|01}} {{OMSN|M|15}} {{OMSN|T|27}} || [[OR Main Line]], [[OR Okami Loop Line]], [[OR Iwashi Line]], Sanshi–Tokuden Connector
+|-
+| '''[[Rokumanji Station|Rokumanji]]''' || Rokumanji || {{OMSN|M|31}} {{OMSN|N|18}} {{OMSN|T|50}} || Eastern triangular three-line trunk hub
+|-
+| '''Asahimachi Chuo''' || Chiyoda || {{OMSN|A|06}} {{OMSN|C|16}} {{OMSN|I|16}} || [[Fukukyu Fukushima Line]]
+|-
+| '''Tokushige''' || Rokumanji || {{OMSN|B|22}} {{OMSN|D|22}} {{OMSN|N|17}} || Adjacent to Tedorigawa Depot junction
+|-
+| '''Yamabe''' || Chiyoda || {{OMSN|G|20}} {{OMSN|K|07}} {{OMSN|S|13}} || Central Chiyoda triple-level interchange
+|-
+| '''Nagatacho''' || Minato || {{OMSN|C|26}} {{OMSN|D|25}} {{OMSN|P|02}} || [[OR Minato Line]]; AGT gateway to Nankō Port
+|-
+| '''Kachidoki / Tatsumi''' || Tama || {{OMSN|D|13}} {{OMSN|I|20}} {{OMSN|S|20}} || High-density Tama residential hub
+|-
+| '''Tamabyakudou''' || Tama || {{OMSN|D|12}} {{OMSN|N|27}} {{OMSN|S|21}} || Tama north–south distributor hub
+|-
+| '''Takagawa''' || Minami || {{OMSN|A|14}} {{OMSN|G|28}} {{OMSN|N|23}} || [[Okaden Toyohama Line]]
+|-
+| '''Amatsumaramachi''' || Mitsu-Minato || {{OMSN|D|29}} {{OMSN|I|05}} {{OMSN|N|09}} || Northeast Mitsu-Minato airport corridor hub
+|}
+
+== Rolling stock ==
+{{Main|Rolling stock of Okami Metro}}
+Okami Metro operates a diverse fleet of rolling stock tailored to the technical requirements of its thirteen lines. Following the 2018 privatization, the company replaced its legacy municipal series numbering (such as the 1000–7000 and 100 series) with a standardized classification and designation system categorizing heavy-rail fleets into four classes (A through D) based on consist length, car width, and capacity, alongside Class G for the [[Nankō Port Town Line]] automated guideway transit (AGT) fleet.
+
+Under this '''type–year–traction''' convention, each series code pairs the vehicle class letter, the last two digits of build year, and a traction suffix: <code>T</code> for 750 V DC third-rail rotary propulsion, <code>C</code> for 1,500 V DC overhead-catenary rotary propulsion used on 1,067 mm Cape-gauge and suburban through-running trunks, <code>L</code> for 1,500 V DC overhead-catenary linear-motor propulsion, and <code>P</code> for 600 V three-phase AC rubber-tired guideway vehicles.
+
+[[File:Okami Metro Full Fleet Scale Comparison.png|thumb|center|upright=4.2|Proportional 1:1 unstretched scale comparison of all 21 assembled Okami Metro consists (1935–2026), scaled to vehicle loading-gauge height for station-box planning. See [[Rolling stock of Okami Metro]] for individual consist elevations and PSD alignments.]]
+
+The [[Miyoshi Line]] and [[Hitotsubashi Line]] operate pure 750 V DC third-rail stock (B35T, B65T, B81T, B18T, B23T) alongside [[Chūō Line (Okami)|Chūō]] pre-linear (C67T) and [[Tokushige Line]] (A74T/A84T) third-rail units with bogie collector shoes and no roof pantographs; the 1,067 mm [[Nanboku Line (Okami)|Nanboku Line]], [[Tokuyama Line]], and [[Shitayanagi Line]] alongside through-running [[Tozai Line (Okami)|Tozai]] / [[Asahi Line]] / [[Tedorigawa Line]] diagrams operate 1,500 V DC overhead-catenary pantograph sets (A69C, A84C, A18C, A26C, B65C, B81C, B18C, C61C, C67C, C74C, C81C, C20C); the compact [[Nagata Line]], [[Chūō Line (Okami)|Chūō Line]], and [[Imaichi Line]] operate 1,500 V DC overhead-catenary linear-motor sets (D90L, D06L, D23L, D25LC); and the [[Nankō Port Town Line]] uses 600 V AC three-phase guideway power (G81P / G18P).
+
+=== Classification system ===
 
 {| class="wikitable" style="margin:auto; text-align:center;"
 |-
 ! Type
 ! Cars per train
-! Train length
+! Nominal / Measured length
 ! Car width
 ! Approx. capacity
-! Lines
+! Assigned lines
 |-
-| '''Type A'''
+| [[Rolling stock of Okami Metro#Type A|Type A]]
 | 10 cars
-| {{cvt|200|m|ft|abbr=on}}
+| {{cvt|200|m|ft|abbr=on}} (193.0–193.3 m aligned)
 | {{cvt|3.0|m|ft|abbr=on}}
-| ~1,500
-| B, G, K
+| 2,400–2,600
+| [[Nanboku Line (Okami)|Nanboku Line]], [[Tokuyama Line]], [[Tokushige Line]]
 |-
-| '''Type B'''
+| [[Rolling stock of Okami Metro#Type B|Type B]]
 | 8 cars
-| {{cvt|160|m|ft|abbr=on}}
+| {{cvt|160|m|ft|abbr=on}} (154.6–155.1 m PSD; 135.9 m 1935)
 | {{cvt|2.8|m|ft|abbr=on}}
-| ~1,200
-| A, H, M, N
+| 1,800–2,000
+| [[Miyoshi Line]], [[Asahi Line]], [[Hitotsubashi Line]], [[Nagata Line]]
 |-
-| '''Type C'''
+| [[Rolling stock of Okami Metro#Type C|Type C]]
 | 6 cars
-| {{cvt|120|m|ft|abbr=on}}
-| {{cvt|2.8|m|ft|abbr=on}}
-| ~900
-| D, S, T
-|-
-| '''Type D'''
-| 5 cars
-| {{cvt|100|m|ft|abbr=on}}
+| {{cvt|120|m|ft|abbr=on}} (113.4–114.0 m 4-door; 84.6–85.2 m 3-door compact)
 | {{cvt|2.6|m|ft|abbr=on}}
-| ~750
-| C, I
+| 1,200–1,400
+| [[Tozai Line (Okami)|Tozai Line]], [[Shitayanagi Line]], [[Tedorigawa Line]]
 |-
-| '''AGT'''
+| [[Rolling stock of Okami Metro#Type D|Type D]]
+| 5 cars
+| {{cvt|85|m|ft|abbr=on}} (84.1–84.7 m aligned)
+| {{cvt|2.5|m|ft|abbr=on}}
+| 800–1,000
+| [[Chūō Line (Okami)|Chūō Line]], [[Imaichi Line]]
+|-
+| [[Rolling stock of Okami Metro#Type G (AGT)|Type G (AGT)]]
 | 4 cars
-| {{cvt|45|m|ft|abbr=on}}
-| {{cvt|2.4|m|ft|abbr=on}}
-| ~300
-| P
+| {{cvt|32|m|ft|abbr=on}} (30.0–30.3 m symmetric)
+| {{cvt|2.3|m|ft|abbr=on}}
+| 250–300
+| [[Nankō Port Town Line]]
 |}
 
-===Fleet overview===
-
-The rolling stock fleet has evolved through several generations since the system's opening in 1935. The original [[Okami Metro 0 series|0 series]] trains, introduced for the opening of the Miyoshi Line in 1935, were retired in the 1960s and replaced by the [[Okami Metro 1000 series|1000 series]], which served as the second-generation fleet from 1961 through the 1990s before being fully retired. The third-generation [[Okami Metro 2000 series|2000 series]], introduced in 1981, was the mainstay of the Miyoshi and Tozai Lines for over three decades; it was refurbished in 2018 and is currently being phased out in favor of newer stock.
-
-The [[Okami Metro 3000 series|3000 series]], introduced in 1990, was the system's first linear motor train, designed specifically for the Nagata and Imaichi lines. These trains are currently being retired and replaced by 5000 series stock. The [[Okami Metro 100 series|100 series]], introduced in 1981 for the Nankō Port Town Line AGT, was refurbished in 2018 and continues to serve as the sole AGT fleet.
-
-The current mainstay of the fleet is the [[Okami Metro 5000 series|5000 series]], introduced in 2018 following the privatization. Manufactured by [[Okami Heavy Industries]], these trains serve as Type A and Type B stock for the Nanboku, Tokushige, Tokuyama, Asahi, Hitotsubashi, Miyoshi, and Nagata lines. The [[Okami Metro 6000 series|6000 series]], introduced in 2020, serves as Type C stock for the Tedorigawa, Shitayanagi, and Tozai lines. The [[Okami Metro 7000 series|7000 series]], the newest addition introduced in 2025, serves as Type D stock for the Chūō and Imaichi lines.
-
-The flagship of the fleet is the [[Okami Metro 4000 series|4000 series]], introduced in June 2023 on the Miyoshi and Chūō lines. These trains feature a distinctive futuristic design reminiscent of a spacecraft, with hexagonal windows and onboard Wi-Fi integrated with the city's Satori Network. They were specifically commissioned to serve as the face of the transport network for the upcoming Expo. The 4000 series operates as a special variant of Type B and Type D stock, with enhanced passenger amenities and a unique exterior livery.
+=== Fleet overview ===
+Historical and bridge rolling stock provides an unbroken operational genealogy across every line from its opening year (see the complete per-line timeline and consist diagrams at [[Rolling stock of Okami Metro]]). Following the May 2026 [[Satori AI Blackout Crisis]] and the [[Digital Sovereignty Act]], all active fleets entered a phased hardware decoupling retrofit to add independent manual override controls and offline signaling fallbacks alongside existing Satori Network systems.
 
 {| class="wikitable"
-! style="width:5em;" |Series
-!Image
-!Note
 |-
-|[[Okami Metro 2000 series|2000 series]]
-|
-|Third-generation fleet introduced 1981. Mainstay of the Miyoshi and Tozai Lines. Refurbished in 2018. Currently being phased out.
+! Series
+! Vehicle type & cars
+! Traction
+! Image
+! Assigned lines & notes
 |-
-|[[Okami Metro 3000 series|3000 series]]
-|[[File:Osaka_Subway_31901F_20110913.jpg|160x160px]]
-|Linear motor train introduced 1990 for the Nagata and Imaichi Lines. Being retired and replaced by 5000 series stock.
+| [[Rolling stock of Okami Metro#B35T series|B35T series]]
+| Type B (8-car)
+| 750 V DC third rail (T)
+| [[File:Okami Metro B35T.png|160px]]
+| Original 1935 opening stock for the [[Miyoshi Line]] (135.9 m); retired in the 1960s.
 |-
-|[[Okami Metro 100 series|100 series]]
-|[[File:Osaka_subway_New70.jpg|160x160px]]
-|AGT fleet introduced 1981 for the Nankō Port Town Line. Refurbished in 2018.
+| [[Rolling stock of Okami Metro#C61C series|C61T / C61C series]]
+| Type C (6-car)
+| 1,500 V DC catenary (C)
+| [[File:Okami Metro C61C.png|160px]]
+| Corrugated stainless fleet introduced 1961 for the [[Tozai Line (Okami)|Tozai Line]] (113.6 m); joined by [[#C67C|C67C]] (1967) and C75C (1975).
 |-
-|[[Okami Metro 4000 series|4000 series]]
-|[[File:Osaka_Metro_400.jpg|160x160px]]
-|Flagship fleet introduced June 2023. Futuristic design with hexagonal windows and Satori Network WiFi. Operates on the Miyoshi and Chūō Lines.
+| [[Rolling stock of Okami Metro#B65T series|B65T / B65C series]]
+| Type B (8-car)
+| 750 V DC third rail (T) / 1,500 V DC catenary (C)
+| [[File:Okami Metro B65T.jpg|160px]] <br /> [[File:Okami Metro B65C.jpg|160px]]
+| 1965 horizontal-ribbed steel fleets: '''B65T''' for [[Miyoshi Line]] (155.1 m) and overhead '''B65C''' for [[Asahi Line]] (154.7 m).
 |-
-|[[Okami Metro 5000 series|5000 series]]
-|
-|Current mainstay fleet introduced 2018. Type A/B stock manufactured by Okami Heavy Industries. Operates on B, G, K, A, H, M, N lines.
+| [[Rolling stock of Okami Metro#C67T series|C67T / C67C series]]
+| Type C (6-car)
+| 750 V DC third rail (T) / 1,500 V DC catenary (C)
+| [[File:Okami Metro C67T.jpg|160px]] <br /> [[File:Okami Metro C67C.jpg|160px]]
+| 1967 fleets: third-rail '''C67T''' (113.4 m) for the pre-linear [[Chūō Line (Okami)|Chūō Line]], and catenary '''C67C''' for [[Tozai Line (Okami)|Tozai]] through-service.
 |-
-|[[Okami Metro 6000 series|6000 series]]
-|
-|Type C stock introduced 2020. Operates on D, S, T lines.
+| [[Rolling stock of Okami Metro#A69C series|A69C series]]
+| Type A (10-car)
+| 1,500 V DC catenary (C)
+| [[File:Okami Metro A69C.jpg|160px]]
+| 1969 corrugated stainless opening fleet for [[Nanboku Line (Okami)|Nanboku]] and [[Tokuyama Line]]s with 4 diamond pantographs (193.2 m).
 |-
-|[[Okami Metro 7000 series|7000 series]]
-|
-|Type D stock introduced 2025. Operates on C, I lines.
+| [[Rolling stock of Okami Metro#C74C series|C74C series]]
+| Type C (6-car)
+| 1,500 V DC catenary (C)
+| [[File:Okami Metro C74C Shitayanagi 6car Consist.png|160px]]
+| 1974 3-door-per-car 1,067 mm opening stock in Shitayanagi Gold (85.2 m), matched to C20C compact door spacing.
+|-
+| [[Rolling stock of Okami Metro#A76T series|A74T / A76T series]]
+| Type A (10-car)
+| 750 V DC third rail (T)
+| [[File:Okami Metro A76T Tokushige 10car Consist.png|160px]]
+| 1974–1976 stainless third-rail fleet for [[Tokushige Line]] (193.3 m).
+|-
+| [[Rolling stock of Okami Metro#B81T series|B81T / B81C series]]
+| Type B (8-car)
+| 750 V DC third rail (T) / catenary (C)
+| [[File:Okami Metro B81T.png|160px]]
+| Introduced 1981 for [[Miyoshi Line]], [[Hitotsubashi Line]], and [[Asahi Line]] (154.6 m); PSD-aligned with B18T and B23T.
+|-
+| [[Rolling stock of Okami Metro#C81C series|C81C series]]
+| Type C (6-car)
+| 1,500 V DC catenary (C)
+| [[File:Okami Metro C81C Tedorigawa 6car Consist.png|160px]]
+| 1981 Shinkyō stainless fleet serving [[Tedorigawa Line]], [[Tozai Line (Okami)|Tozai Line]], and [[Shitayanagi Line]] (113.9–114.0 m).
+|-
+| [[Rolling stock of Okami Metro#A84T series|A84T / A84C series]]
+| Type A (10-car)
+| 750 V DC third rail (T) / catenary (C)
+| [[File:Okami Metro A84T.jpg|160px]]
+| 1984 stainless Shinkyō fleet serving [[Tokushige Line]], [[Nanboku Line (Okami)|Nanboku Line]], and [[Tokuyama Line]].
+|-
+| [[Rolling stock of Okami Metro#G81P / G18P series|G81P / G18P series]]
+| Type G AGT (4-car)
+| 600 V 3-phase AC guideway (P)
+| [[File:Okami Metro G18P.jpg|160px]]
+| Bidirectional symmetric 4-car New Tram sets for [[Nankō Port Town Line]] (1981 G81P at 30.0 m; 2018 G18P chevron at 30.3 m).
+|-
+| [[Rolling stock of Okami Metro#D90L series|D90L series]]
+| Type D (5-car)
+| 1,500 V DC linear motor (L)
+| [[File:Okami Metro D90L.png|160px]]
+| Compact overhead-catenary linear-motor fleet introduced 1990 for [[Nagata Line]] and [[Chūō Line (Okami)|Chūō Line]] (84.1 m aligned).
+|-
+| [[Rolling stock of Okami Metro#D06L series|D06L series]]
+| Type D (5-car)
+| 1,500 V DC linear motor (L)
+| [[File:Okami Metro D06L.jpg|160px]]
+| 2006 second-generation linear-motor fleet opening the [[Imaichi Line]] in Imaichi Amber (84.5 m).
+|-
+| [[Rolling stock of Okami Metro#A18C series|A18T / A18C series]]
+| Type A (10-car)
+| 1,500 V DC catenary (C) / third rail (T)
+| [[File:Okami Metro A18C.png|160px]]
+| Post-privatization 10-car Type A fleet (2018) for [[Nanboku Line (Okami)|Nanboku]], [[Tokuyama Line]], and [[Tokushige Line]]s (193.3 m).
+|-
+| [[Rolling stock of Okami Metro#B18T series|B18T / B18C series]]
+| Type B (8-car)
+| 750 V DC third rail (T) / catenary (C)
+| [[File:Okami Metro B18C.png|160px]]
+| Post-privatization 8-car fleet (2018) for [[Hitotsubashi Line]], [[Miyoshi Line]], [[Nagata Line]], and [[Asahi Line]] (154.7 m).
+|-
+| [[Rolling stock of Okami Metro#C20C series|C20C series]]
+| Type C (6-car)
+| 1,500 V DC catenary (C)
+| [[File:Okami Metro C20C.png|160px]]
+| 3-door-per-car 6-car Type C flagship introduced 2020 for [[Shitayanagi Line]], [[Tozai Line (Okami)|Tozai Line]], and [[Tedorigawa Line]] (84.6 m).
+|-
+| [[Rolling stock of Okami Metro#B23T series|B23T series]]
+| Type B (8-car)
+| 750 V DC third rail (T)
+| [[File:Okami-Metro TypeA.jpg|160px]]
+| 8-car Miyoshi Flagship third-rail fleet (June 2023) with Satori Network Wi-Fi and 32-door Type B PSD spacing (155.1 m).
+|-
+| [[Rolling stock of Okami Metro#D23L series|D23L series]]
+| Type D (5-car)
+| 1,500 V DC linear motor (L)
+| [[File:Okami Metro D23L.png|160px]]
+| 5-car overhead linear-motor fleet introduced June 2023 for [[Chūō Line (Okami)|Chūō Line]] and [[Imaichi Line]] (84.7 m).
+|-
+| [[Rolling stock of Okami Metro#D25LC series|D25L / D25LC series]]
+| Type D (5-car)
+| 1,500 V DC linear motor (L / LC)
+| [[File:Okami Metro D25LC.png|160px]]
+| Modern 5-car overhead linear-motor flagship introduced 2025 for [[Chūō Line (Okami)|Chūō]] and [[Imaichi Line]]s (84.3–84.4 m).
+|-
+| [[Rolling stock of Okami Metro#A26C series|A26C series]]
+| Type A (10-car)
+| 1,500 V DC catenary (C)
+| [[File:Okami Metro A26T.png|160px]]
+| High-capacity 10-car 1,500 V DC catenary fleet (2026) for [[Nanboku Line (Okami)|Nanboku]] and [[Tokuyama Line]]s with 40-door PSD compatibility (193.0 m).
 |}
+== Stations and accessibility ==
 
-==Stations and accessibility==
+Okami Metro stations are renowned for their integration with the city's environment. Following the 2018 privatization, major hubs like [[Okami Chuo Station|Okami Chūō]], [[Otemachi Station (Okami)|Otemachi]], and [[Hozumi-Oiwake Station|Hozumi-Oiwake]] were renovated to include massive LED displays, biometric ticketing gates, and improved wayfinding systems. The Satori-AI passenger management system, deployed across the network, provides real-time service information, crowd density monitoring, and personalized route guidance through the Okami Metro mobile application.
 
-Okami Metro stations are renowned for their integration with the city's environment. Following the 2018 privatization, major hubs like [[Okami Chuo Station|Okami Chūō]], [[Otemachi Station|Otemachi]], and [[Hozumi-Oiwake Station|Hozumi-Oiwake]] were renovated to include massive LED displays, biometric ticketing gates, and improved wayfinding systems. The Satori-AI passenger management system, deployed across the network, provides real-time service information, crowd density monitoring, and personalized route guidance through the Okami Metro mobile application.
+[[Universal accessibility|Universal accessibility]] is a standard across all 412 stations (326 physical complexes). The "One Route" initiative, launched in 2019, ensures that there is at least one barrier-free path from street level to the platform at every station in the network. This includes [[elevator]]s, [[wheelchair ramp]]s, [[tactile paving]], and [[platform screen door]]s. All stations are equipped with [[accessible toilet]]s and [[multipurpose rooms]] for passengers with special needs. As of 2026, 100% of stations have platform screen doors installed, making Okami Metro one of the few systems in the world to achieve full platform edge door coverage.
 
-[[Universal accessibility|Universal accessibility]] is a standard across all 413 stations. The "One Route" initiative, launched in 2019, ensures that there is at least one barrier-free path from street level to the platform at every station in the network. This includes [[elevator]]s, [[wheelchair ramp]]s, [[tactile paving]], and [[platform screen door]]s. All stations are equipped with [[accessible toilet]]s and [[multipurpose rooms]] for passengers with special needs. As of 2026, 100% of stations have platform screen doors installed, making Okami Metro one of the few systems in the world to achieve full platform edge door coverage.
+Station numbering follows a systematic scheme using the {{tl|OMSN}} (Okami Metro Station Number) format, with each station assigned a line code letter and a two-digit sequential number. For example, {{OMSN|M|01}} through {{OMSN|M|43}} denote stations on the Miyoshi Line, {{OMSN|T|01}} through {{OMSN|T|64}} denote stations on the Tozai Line, and {{OMSN|P|01}} through {{OMSN|P|09}} denote stations on the Nankō Port Town Line. This system was introduced in 2018 and is displayed on all station signage, train destination indicators, and passenger information materials.
 
-Station numbering follows a systematic scheme using the {{tl|OMSN}} (Okami Metro Station Number) format, with each station assigned a line code letter and a two-digit sequential number. For example, {{OMSN|M|01}} denotes the first station on the Miyoshi Line, and {{OMSN|P|09}} denotes the ninth station on the Nankō Port Town Line. This system was introduced in 2018 and is displayed on all station signage, train destination indicators, and passenger information materials.
-
-==See also==
+== See also ==
 * [[Transport in Okaiken]]
+* [[Urban transport in Okami]]
 * [[List of Okami Metro stations]]
 * [[Okaiken National Railways]]
 
-==References==
+== References ==
 {{reflist|30em}}
 
-==Notes==
+== Notes ==
 {{notelist|30em}}
 
 {{Metro systems in Okaiken}}

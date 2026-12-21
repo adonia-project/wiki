@@ -25,7 +25,7 @@ The '''Tozai Line''' (東西線 ''Tōzai-sen'') is Line 2 of the [[Okami Metro]]
 
 Opened in 1961 as the second subway line in Okami, the Tozai Line was built to relieve severe surface congestion on the east–west tram corridor that had served as the city's primary cross-town surface route since the early 20th century. The line's construction marked a significant expansion of the city's underground transit network, complementing the existing [[Miyoshi Line]] and establishing the grid pattern that characterizes the Okami Metro to this day. With 20 interchange stations, the Tozai Line intersects nearly every other line in the network and plays a critical role in facilitating cross-city journeys.
 
-The Tozai Line is notable for its [[through-service]] operations with [[Okaiken Railways]] commuter lines, allowing trains to continue beyond the network's boundaries onto surface railway tracks. This integration provides seamless travel from the western suburbs through the city centre to the eastern industrial zones without requiring passengers to transfer. The line operates using 6-car Type C trains at a maximum speed of 100 km/h, powered by 1,500 V DC overhead catenary on standard 1,435 mm gauge track.
+The Tozai Line is notable for its [[through-service]] operations with standard-gauge ({{RailGauge|sg}}) private commuter corridors such as the [[Fukukyu Fukushima Line]] (via the '''Fukukyu–Tozai Connector (Takanoko)''' and the Toukai–Fukukyu Connecting Link), allowing trains to continue beyond the subway core onto surface private tracks while providing cross-platform interchanges—rather than physical track-sharing—with {{RailGauge|1067mm}} [[Okaiken Railways]] lines at major hubs such as [[Hozumi-Oiwake Station|Hozumi-Oiwake]] and [[Minami Okami Station|Minami Okami]]. The line operates using 6-car Type C trains at a maximum speed of 100 km/h, powered by 1,500 V DC overhead catenary on standard 1,435 mm gauge track.
 
 == History ==
 
@@ -35,7 +35,7 @@ The line was extended gradually through the 1960s and 1970s, reaching westward i
 
 Extensions continued through the 1980s and 1990s, with the line reaching the eastern wards of Higashi and Minami in stages. The final extension to [[Hojo Daigaku-mae]] in the Tobe ward was completed in the early 2000s, bringing the line to its current length of 64.2 km and 64 stations. In recent years, several station mergers have been implemented in the Tama section to improve operational efficiency, as the extremely close station spacing was causing significant delays and reducing overall line capacity. These mergers have been controversial among local residents but have generally improved travel times.
 
-The through-service arrangement with [[Okaiken Railways]] was established in the 1990s and has since been expanded. The integration allows Tozai Line trains to continue beyond [[Takanoko]] onto Okaiken Railways western commuter lines, and beyond [[Hojo Daigaku-mae]] onto eastern commuter services. This through-service arrangement has been widely praised for reducing transfer burdens and is considered a model for future integration projects in Okaiken. The line was privatized in 2018 along with the rest of the Okami Metro network.
+The through-service arrangement with standard-gauge private railway operators (principally [[Fukukyu Electric Railway]] via the '''Fukukyu–Tozai Connector (Takanoko)''' and Toukai–Fukukyu Connecting Link) was established in the 1990s and has since been expanded. Because the Tozai Line uses {{RailGauge|sg}} standard gauge while [[Okaiken Railways]] conventional lines use {{RailGauge|1067mm}} narrow gauge, connections with OR are provided as cross-platform interchanges rather than physical track-sharing. The integration has been widely praised for reducing transfer burdens and is considered a model for future integration projects in Okaiken. The line was privatized in 2018 along with the rest of the Okami Metro network.
 
 == Route description ==
 
@@ -50,13 +50,13 @@ In the eastern section, the line passes through the Tama ward, where the tight s
 {| class="wikitable sortable" style="margin:auto; text-align:center;"
 ! # !! Station !! Sanese !! Location !! Interchange
 |-
-| {{OMSN|T|01}} || Takanoko || 鷹子 || Takanoko-ku, Okami || 
+| {{OMSN|T|01}} || Takanoko || 鷹子 || Takanoko-ku, Okami || [[Fukukyu Fukushima Line]] (via Fukukyu–Tozai Connector)
 |-
 | {{OMSN|T|02}} || Ishioka || 石岡 || Takanoko-ku, Okami || 
 |-
 | {{OMSN|T|03}} || Otsuki || 大月 || Takanoko-ku, Okami || 
 |-
-| {{OMSN|T|04}} || Higashi Takanoko || 東鷹子 || Takanoko-ku, Okami || 
+| {{OMSN|T|04}} || Higashi Takanoko || 東鷹子 || Takanoko-ku, Okami || [[Yometsu Main Line]]
 |-
 | {{OMSN|T|05}} || Sakuragi || 桜木 || Takanoko-ku, Okami || 
 |-
@@ -112,7 +112,7 @@ In the eastern section, the line passes through the Tama ward, where the tight s
 |-
 | {{OMSN|T|31}} || Hiiragi-cho || 柊町 || Nagata-ku, Okami || {{OMSN|H|22}} [[Hitotsubashi Line|Hitotsubashi Line]]<br>[[Fukukyu Fukushima Line]]
 |-
-| {{OMSN|T|32}} || Kasuga || 春日 || Nagata-ku, Okami || 
+| {{OMSN|T|32}} || Kasuga || 春日 || Nagata-ku, Okami || [[Fukukyu Fukushima Line]]<br>[[Tokuden Sakae Line]]
 |-
 | {{OMSN|T|33}} || Kasuganohara || 春日ノ原 || Nagata-ku, Okami || {{OMSN|B|12}} [[Nanboku Line|Nanboku Line]]
 |-
@@ -158,7 +158,7 @@ In the eastern section, the line passes through the Tama ward, where the tight s
 |-
 | {{OMSN|T|54}} || Atsuta || 熱田 || Higashi-ku, Okami || 
 |-
-| {{OMSN|T|55}} || Tatsumi || 巽 || Higashi-ku, Okami || {{OMSN|A|18}} [[Asahi Line|Asahi Line]]
+| {{OMSN|T|55}} || Tatsumi || 巽 || Higashi-ku, Okami || {{OMSN|A|18}} [[Asahi Line|Asahi Line]]<br>[[Tokuden Main Line]]
 |-
 | {{OMSN|T|56}} || Higashi Shigemachi || 東重町 || Higashi-ku, Okami || {{OMSN|K|17}} [[Tokuyama Line|Tokuyama Line]]
 |-
@@ -177,12 +177,12 @@ In the eastern section, the line passes through the Tama ward, where the tight s
 | {{OMSN|T|63}} || Kawaei || 川栄 || Tobe-ku, Okami || 
 |-
 | {{OMSN|T|64}} || Hojo Daigaku-mae || 北条大学前 || Tobe-ku, Okami || 
-|}}
+|}
 
 == Rolling stock ==
 
 === Current ===
-* '''6000 series''' — The primary rolling stock of the Tozai Line, introduced in 2020 by [[Okami Heavy Industries]]. These 6-car Type C trains were designed as the successor to the 2000 series and feature modern passenger information systems, energy-efficient propulsion, and improved accessibility. The 6000 series is shared with other Type C lines in the Okami Metro network and is equipped for through-service operations with Okaiken Railways, featuring compatible signalling and control systems.
+* '''6000 series''' — The primary rolling stock of the Tozai Line, introduced in 2020 by [[Okami Heavy Industries]]. These 6-car Type C trains were designed as the successor to the 2000 series and feature modern passenger information systems, energy-efficient propulsion, and improved accessibility. The 6000 series is shared with other Type C lines in the Okami Metro network and is equipped for through-service operations with standard-gauge private railways (such as the [[Fukukyu Fukushima Line]]), featuring compatible signalling and control systems.
 * '''2000 series''' — A legacy fleet dating to 1981, these trains were extensively refurbished in 2018 to extend their service life. The refurbishment included updated interiors, new propulsion systems, and improved lighting. The 2000 series is being progressively phased out as additional 6000 series trains are delivered. The remaining 2000 series trains primarily operate during off-peak hours and on shorter through-service runs.
 
 === Historical ===
@@ -191,9 +191,9 @@ In the eastern section, the line passes through the Tama ward, where the tight s
 
 == Through-service ==
 
-The Tozai Line operates through-service with [[Okaiken Railways]] commuter lines at both ends of the route. At the western terminus of [[Takanoko]], trains continue onto Okaiken Railways western commuter lines, serving the outer suburban communities beyond the Okami Metro network. At the eastern terminus of [[Hojo Daigaku-mae]], trains also connect via the Toukai–Fukukyu Connecting Link to the [[Fukukyu Fukushima Line]] and eastern commuter services, linking the industrial zones and university campuses of the eastern corridor.
+The Tozai Line operates through-service with standard-gauge ({{RailGauge|sg}}) private commuter corridors rather than {{RailGauge|1067mm}} [[Okaiken Railways]] lines. At the western terminus [[Takanoko]], the '''Fukukyu–Tozai Connector (Takanoko)''' links directly onto the [[Fukukyu Fukushima Line]], while in central Okami the Toukai–Fukukyu Connecting Link connects with the [[Tokuden]] standard-gauge network, enabling seamless cross-metropolitan journeys between the western/southwestern suburbs and eastern industrial zones. At major hubs such as [[Hozumi-Oiwake Station|Hozumi-Oiwake]] and [[Minami Okami Station|Minami Okami]], passengers transfer cross-platform to narrow-gauge [[Okaiken Railways]] services.
 
-The through-service arrangement was first established in the 1990s and has been progressively expanded since. To enable through-service operations, the 6000 series rolling stock was designed with compatible signalling, control, and power systems that meet Okaiken Railways standards. This integration allows for seamless travel from the western suburbs through the city centre to the eastern industrial zones without requiring passengers to transfer, significantly reducing journey times for cross-regional commuters.
+To enable through-service operations across the standard-gauge private network, the 6000 series rolling stock was designed with compatible signalling, control, and 1,500 V DC overhead catenary systems. This integration significantly reduces journey times for cross-regional commuters.
 
 The through-service is one of the most heavily used features of the Okami Metro system, with approximately 30% of Tozai Line trains continuing beyond the network boundaries during peak hours. The arrangement has been cited as a model for future transit integration projects across Okaiken and has influenced similar developments in other metropolitan areas.
 

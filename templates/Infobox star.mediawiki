@@ -1,0 +1,49 @@
+{{#invoke:infobox|infoboxTemplate
+| class       = vcard
+| titleclass  = fn org
+| title       = {{{name|<includeonly>{{PAGENAMEBASE}}</includeonly>}}}
+| image       = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|upright={{if empty|{{{image_scale|}}}|1.1}}|alt={{{image_alt|}}}}}
+| caption     = {{{caption|}}}
+| headerstyle = background-color:#FFC969; color:inherit;
+| labelstyle  = max-width:{{if empty|{{{label_width|}}}|11em}};
+| autoheaders = y
+
+| header1     = Observation data
+
+| label2      = Constellation
+|  data2      = {{{constellation|}}}
+| label3      = Spectral type
+|  data3      = {{{spectral|}}}
+| label4      = Apparent magnitude
+|  data4      = {{{appmag|}}}
+| label5      = Absolute magnitude
+|  data5      = {{{absmag|}}}
+| label6      = Distance
+|  data6      = {{{distance|}}}
+
+| header10    = Characteristics
+
+| label11     = Mass
+|  data11     = {{{mass|}}}
+| label12     = Radius
+|  data12     = {{{radius|}}}
+| label13     = Diameter
+|  data13     = {{{diameter|}}}
+| label14     = Luminosity
+|  data14     = {{{luminosity|}}}
+| label15     = Surface gravity
+|  data15     = {{{gravity|}}}
+| label16     = Temperature
+|  data16     = {{{temperature|}}}
+| label17     = Metallicity
+|  data17     = {{{metallicity|}}}
+| label18     = Rotation
+|  data18     = {{{rotation|}}}
+| label19     = Age
+|  data19     = {{{age|}}}
+
+| header20    = Other designations
+|  data21     = {{{names|}}}
+}}<noinclude>
+{{documentation}}
+</noinclude>

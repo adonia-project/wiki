@@ -1,0 +1,57 @@
+{{Infobox
+|above       = {{#if:{{{name|}}}|{{{name}}}|{{PAGENAMEBASE}}}}
+|image       = {{#invoke:InfoboxImage|InfoboxImage|image={{{image|}}}|size={{{image_size|}}}|sizedefault=frameless|upright={{#if:{{{image_upright|}}}|{{{image_upright}}}|1}}|alt={{{alt|}}}|suppressplaceholder=yes}}
+|caption     = {{{caption|}}}
+|headerstyle = background-color: #d0d0d0; color:inherit;
+|labelstyle  = white-space: nowrap
+|label1      = [[Professional wrestling promotion|Promotion]]
+|data1       = {{{promotion|}}}
+|label2      = Brand
+|data2       = {{{brand|}}}
+|label3      = Date
+|data3       = {{#if:{{{date|}}}|{{{date}}}}}{{#if:{{{date_aired|}}}|<br/>({{#ifeq:{{lc:{{{future|}}}}}|y|to be aired|aired}} {{{date_aired}}})}}
+|label4      = City
+|data4       = {{{city|}}}
+|label5      = Venue
+|data5       = {{{venue|}}}
+|label6      = Attendance
+|data6       = {{{attendance|}}}
+|label7      = [[Tagline]]
+|data7       = {{#if:{{{tagline|}}}|''{{{tagline}}}''}}
+|header13    = {{#if: {{{lastevent|}}}{{{nextevent|}}}|{{#ifeq:{{lc:{{{liveevent|}}}}}|y|Event|Pay-per-view}} chronology}}
+|data14      = {{#if: {{{lastevent|}}}{{{nextevent|}}}|
+{{{!}} style="width:100%;"
+{{!}} style="width: 50%; padding: 0.2em 0.1em 0.2em 0; text-align: center;" {{!}} ←&nbsp;'''Previous'''<br />{{#if:{{{lastevent|}}}|{{{lastevent}}}|&mdash;}}
+{{!}} style="width: 50%; padding: 0.2em 0 0.2em 0.1em; text-align: center;" {{!}} '''Next'''&nbsp;→<br />{{#if:{{{nextevent|}}}|{{{nextevent}}}|&mdash;}}
+{{!}}} }}
+|header15    = {{#if: {{{lastevent2|}}}{{{nextevent2|}}}|{{{event}}} chronology}}
+|data16      = {{#if: {{{lastevent2|}}}{{{nextevent2|}}}|
+{{{!}} style="width:100%;"
+{{!}} style="width: 50%; padding: 0.2em 0.1em 0.2em 0; text-align: center;" {{!}} ←&nbsp;'''Previous'''<br />{{#if:{{{lastevent2|}}}|{{{lastevent2}}}|&mdash;}}
+{{!}} style="width: 50%; padding: 0.2em 0 0.2em 0.1em; text-align: center;" {{!}} '''Next'''&nbsp;→<br />{{#if:{{{nextevent2|}}}|{{{nextevent2}}}|&mdash;}}
+{{!}}} }}
+}}<noinclude>
+{{Documentation|content=
+== Usage ==
+{{Infobox professional wrestling event
+| name       =
+| image      =
+| caption    =
+| promotion  =
+| brand      =
+| date       =
+| date_aired =
+| city       =
+| venue      =
+| attendance =
+| tagline    =
+| liveevent  =
+| lastevent  =
+| nextevent  =
+| event      =
+| lastevent2 =
+| nextevent2 =
+}}
+}}
+[[Category:Wrestling infobox templates]]
+</noinclude>

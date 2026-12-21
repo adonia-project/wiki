@@ -1,0 +1,9 @@
+return {
+    name = 'Burawa',
+    top = 0,
+    bottom = 324,
+    left = 0,
+    right = 588,
+    image = 'Burawa location map.svg',
+    defaultscale = 0.59
+}

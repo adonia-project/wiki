@@ -1,0 +1,38 @@
+[
+  {
+    "code": "O01",
+    "name_en": "Okami Chuo",
+    "name_jp": "大紙中央",
+    "sequence": 1,
+    "municipality": "Okami",
+    "prefecture": "Okami Metropolis",
+    "is_hub": 1,
+    "hub_info": "Metro: M19 Otemachi (M)",
+    "lat": -16.742159378441407,
+    "lon": 158.23982797447772
+  },
+  {
+    "code": "O02",
+    "name_en": "Hozumi-Oiwake",
+    "name_jp": "穂積追分",
+    "sequence": 2,
+    "municipality": "Okami",
+    "prefecture": "Okami Metropolis",
+    "is_hub": 1,
+    "hub_info": "Metro: M16 Sakaemachi",
+    "lat": -16.732802145482193,
+    "lon": 158.21631370505867
+  },
+  {
+    "code": "O03",
+    "name_en": "Motomachi",
+    "name_jp": "本町",
+    "sequence": 3,
+    "municipality": "Okami",
+    "prefecture": "Okami Metropolis",
+    "is_hub": 1,
+    "hub_info": "Metro: M25 Taisho",
+    "lat": -16.74830919569579,
+    "lon": 158.260261749431
+  }
+]

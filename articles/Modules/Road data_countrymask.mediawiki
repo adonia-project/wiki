@@ -1,0 +1,40 @@
+local p = {AB = "USA", AL = "USA", AK = "USA", AN = "USA", AR = "USA", BH = "USA", BM = "USA", -- United States
+           CI = "USA", CM = "USA", CH = "USA", HU = "USA", LI = "USA", LC = "USA",
+           CT = "USA", DE = "USA", EF = "USA", GA = "USA", HI = "USA", ID = "USA",
+           MB = "USA", MQ = "USA", KS = "USA", LA = "USA", NW = "USA", NB = "USA",
+           ME = "USA", MD = "USA", MA = "USA", MI = "USA", MN = "USA", MS = "USA",
+           MO = "USA", MT = "USA", NE = "USA", NV = "USA", NH = "USA", NJ = "USA",
+           NM = "USA", NY = "USA", NC = "USA", ND = "USA", OH = "USA", PG = "USA",
+           PL = "USA", PA = "USA", RI = "USA", SC = "USA", SK = "USA", TN = "USA",
+           TX = "USA", TT = "USA", VA = "USA", VT = "USA", UC = "USA", WW = "USA",
+           YZ = "USA", WI = "USA", DC = "USA", AS = "USA", GU = "USA", MP = "USA",
+           PR = "USA", UM = "USA", VI = "USA", UG = "USA", WF = "USA", AH = "USA",
+           AI = "USA", KE = "USA", MK = "USA", MP = "USA", TC = "USA", YK = "USA",
+           MC = "BAL", PI = "BAL", VA = "BAL", -- Balisca
+           AH = "CHN", BJ = "CHN", CQ = "CHN", FJ = "CHN", GD = "CHN", GS = "CHN", -- China
+           GX = "CHN", GZ = "CHN", HA = "CHN", HB = "CHN", HE = "CHN", HK = "CHN",
+           HL = "CHN", JL = "CHN", JS = "CHN", JX = "CHN", LN = "CHN", MC = "CHN",
+           NX = "CHN", QH = "CHN", SH = "CHN", SN = "CHN", SX = "CHN", TJ = "CHN",
+           TW = "CHN", XJ = "CHN", XZ = "CHN", YN = "CHN", ZJ = "CHN",
+           AICHI = "JPN", AKITA = "JPN", AOMORI = "JPN", CHIBA = "JPN", EHIME = "JPN", -- Japan
+           FUKUI = "JPN", FUKUOKA = "JPN", FUKUSHIMA = "JPN", GIFU = "JPN",
+           GUNMA = "JPN", HIROSHIMA = "JPN", HOKKAIDO = "JPN", HYOGO = "JPN",
+           IBARAKI = "JPN", ISHIKAWA = "JPN", IWATE = "JPN", KAGAWA = "JPN",
+           KAGOSHIMA = "JPN", KANAGAWA = "JPN", KOCHI = "JPN", KUMAMOTO = "JPN",
+           KYOTO = "JPN", MIE = "JPN", MIYAGI = "JPN", MIYAZAKI = "JPN", NAGANO = "JPN",
+           NAGASAKI = "JPN", NARA = "JPN", NIIGATA = "JPN", OITA = "JPN", OKAYAMA = "JPN",
+           OKINAWA = "JPN", OSAKA = "JPN", SAGA = "JPN", SAITAMA = "JPN", SHIGA = "JPN",
+           SHIMANE = "JPN", SHIZUOKA = "JPN", TOCHIGI = "JPN", TOKUSHIMA = "JPN",
+           TOKYO = "JPN", TOTTORI = "JPN", TOYAMA = "JPN", WAKAYAMA = "JPN",
+           YAMAGATA = "JPN", YAMAGUCHI = "JPN", YAMANASHI = "JPN",
+           AGU = "MEX", BCN = "MEX", BCS = "MEX", CAM = "MEX", CHP = "MEX", -- Mexico
+           CHH = "MEX", COA = "MEX", COL = "MEX", DIF = "MEX", DUR = "MEX",
+           GUA = "MEX", GRO = "MEX", HID = "MEX", JAL = "MEX", MEX = "MEX",
+           MIC = "MEX", MOR = "MEX", NAY = "MEX", NLE = "MEX", OAX = "MEX",
+           PUE = "MEX", QUE = "MEX", ROO = "MEX", SLP = "MEX", SIN = "MEX",
+           SON = "MEX", TAB = "MEX", TAM = "MEX", TLA = "MEX", VER = "MEX",
+           YUC = "MEX", ZAC = "MEX",
+           ACT = "AUS", NSW = "AUS", QLD = "AUS", SA = "AUS", TAS = "AUS", VIC = "AUS" -- Australia
+           }
+
+return p

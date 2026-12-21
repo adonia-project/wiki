@@ -1,0 +1,38 @@
+-- Balisca
+-- All Baliscan road shields and banner plates use the color #00496b (dark teal)
+
+local BAL = {}
+
+BAL.to = {
+	shield = {
+		arg = "type",
+		default = "To plate Balisca"
+	},
+	shieldsize = "20"
+}
+
+BAL.dir = {
+	shield = {
+		arg = "dir",
+		east = "East plate Balisca",
+		north = "North plate Balisca",
+		south = "South plate Balisca",
+		west = "West plate Balisca",
+		East = "East plate Balisca",
+		North = "North plate Balisca",
+		South = "South plate Balisca",
+		West = "West plate Balisca",
+		begins = "Begin plate Balisca",
+		ends = "End plate Balisca"
+	},
+	shieldsize = "20"
+}
+
+BAL.suffix = {
+	shield = {
+		arg = "type",
+		default = "Balisca"
+	}
+}
+
+return BAL

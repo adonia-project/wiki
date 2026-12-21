@@ -1,0 +1,66 @@
+{{High-use|no-percent=yes}}
+{{Language templates}}
+{{Lua|Module:Arguments|Module:Lang/configuration|Module:Lang/data|Module:Lang/ISO 639 synonyms|Module:Lang/tag from name|Module:Lang/data/is latn data|Module:Lang/langx|Module:Unicode data|Module:Yesno}}
+
+This module exists primarily to provide correct HTML markup for non–English language text where that text is used in the English Wikipedia. It has a secondary purpose of providing correct visual rendering for this non-English text. The module was developed to consolidate processing for {{tlx|lang}}, {{tlx|langx}}, and {{tlx|transliteration}} templates into a single source and to use a clearly defined data set extracted from international standards. It provides error checking and reporting to ensure that the HTML rendered is correct for browsers and screen readers.
+
+Other templates that get language name support from this module are:
+* {{tlx|native name}}
+
+==Data set==
+The data set is specified in [[Module:Lang/data]] and its included data modules:
+* language tag-and-name data
+** [[Module:Lang/data/iana languages]] – from IANA [https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry language-subtag-registry file]
+* language script data
+** [[Module:Lang/data/iana scripts]] – from IANA language-subtag-registry file
+* language region data
+** [[Module:Lang/data/iana regions]] – from IANA language-subtag-registry file
+* language variant data
+** [[Module:Lang/data/iana variants]] – from IANA language-subtag-registry file
+* suppressed-script data
+** [[Module:Lang/data/iana suppressed scripts]] – from IANA language-subtag-registry file
+
+The data set also includes supplementary data modules:
+* override and other non-standard data
+** [[Module:Lang/ISO 639 synonyms]] – maps three character ISO 639-2, -2T, -3 codes to two character ISO 639-1 codes – from [https://www.loc.gov/standards/iso639-2/php/English_list.php Codes for the Representation of Names of Languages]
+** [[Module:Lang/tag from name]] – reversed language tag-and-name data so that the language name is the key and the language tag is the value
+
+== Testcases ==
+* [[Module:Lang/testcases]] ([[Module talk:Lang/testcases|run]])
+* category_from_tag()
+** [[Module:Lang/testcases/ISO 639-1 category from tag]] ([[Module talk:Lang/testcases/ISO 639-1 category from tag|run]])
+** [[Module:Lang/testcases/ISO 639-3-1 category from tag]] (A–H) ([[Module talk:Lang/testcases/ISO 639-3-1 category from tag|run]])
+** [[Module:Lang/testcases/ISO 639-3-2 category from tag]] (I–N) ([[Module talk:Lang/testcases/ISO 639-3-2 category from tag|run]])
+** [[Module:Lang/testcases/ISO 639-3-3 category from tag]] (O–Z) ([[Module talk:Lang/testcases/ISO 639-3-3 category from tag|run]])
+** [[Module:Lang/testcases/ISO 639 deprecated and override category from tag]] ([[Module talk:Lang/testcases/ISO 639 deprecated and override category from tag|run]])
+* name_from_tag()
+** [[Module:Lang/testcases/ISO 639-1 name from tag]] ([[Module talk:Lang/testcases/ISO 639-1 name from tag|run]])
+** [[Module:Lang/testcases/ISO 639-3-1 name from tag]] (A–H) ([[Module talk:Lang/testcases/ISO 639-3-1 name from tag|run]])
+** [[Module:Lang/testcases/ISO 639-3-2 name from tag]] (I–N) ([[Module talk:Lang/testcases/ISO 639-3-2 name from tag|run]])
+** [[Module:Lang/testcases/ISO 639-3-3 name from tag]] (O–Z) ([[Module talk:Lang/testcases/ISO 639-3-3 name from tag|run]])
+** [[Module:Lang/testcases/ISO 639 deprecated and override name from tag]] ([[Module talk:Lang/testcases/ISO 639 deprecated and override name from tag|run]])
+* tag_from_name()
+** [[Module:Lang/testcases/ISO 639-1 tag from name]] ([[Module talk:Lang/testcases/ISO 639-1 tag from name|run]])
+** [[Module:Lang/testcases/ISO 639-3-1 tag from name]] (A–H) ([[Module talk:Lang/testcases/ISO 639-3-1 tag from name|run]])
+** [[Module:Lang/testcases/ISO 639-3-2 tag from name]] (I–N) ([[Module talk:Lang/testcases/ISO 639-3-2 tag from name|run]])
+** [[Module:Lang/testcases/ISO 639-3-3 tag from name]] (O–Z) ([[Module talk:Lang/testcases/ISO 639-3-3 tag from name|run]])
+** [[Module:Lang/testcases/ISO 639 deprecated and override tag from name]] ([[Module talk:Lang/testcases/ISO 639 deprecated and override tag from name|run]])
+
+==Tracking categories==
+* {{Category link with count|Lang and lang-xx template errors}}
+* {{Category link with count|Transliteration template errors}}
+* {{Category link with count|Lang and lang-xx code promoted to ISO 639-1}}
+* {{Category link with count|Lang and lang-xx using deprecated ISO 639 codes}}
+
+==See also==
+MoS on foreign words:
+* {{Section link|Wikipedia:Manual of Style/Text formatting#Foreign terms}}
+
+<includeonly>{{#ifeq:{{SUBPAGENAME}}|sandbox | |
+<!-- Categories below this line, please; interwikis at Wikidata -->
+[[Category:Language-related modules]]
+[[Category:Modules that check for strip markers]]
+
+}}</includeonly><noinclude>
+[[Category:Module documentation pages]]
+</noinclude>

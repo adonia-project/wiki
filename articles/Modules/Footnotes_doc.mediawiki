@@ -1,0 +1,13 @@
+{{Module rating |protected}}
+{{Documentation subpage}}
+{{high-use|141605}}
+{{Lua|Module:Footnotes/anchor id list|Module:Footnotes/whitelist|Module:Arguments}}
+Implements {{tl|sfn}}, {{tl|harvard citation}}, and variants of those templates.
+
+For an explanation of generated error messages and how to alter their appearance, see [[:Category:Harv and Sfn template errors#Error messages|here]].
+
+For end-to-end tests of the sandbox version of this module, see {{enum|[[Template:Sfnp/test 1]]|[[Template:Sfnp/test 2]]|[[Template:Sfnp/test 3]].}}
+
+==Tracking categories==
+* {{clc|Harv and Sfn no-target errors}}
+* {{clc|Harv and Sfn multiple-target errors}}

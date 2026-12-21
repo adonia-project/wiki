@@ -1,0 +1,8 @@
+return {
+	name = 'Adonia',
+	top = 90,
+	bottom = -90,
+	left = -180,
+	right = 180,
+	image = 'Adonia_WGS84_Status.png',
+	image1='Adonia_WGS84_Status.png'}

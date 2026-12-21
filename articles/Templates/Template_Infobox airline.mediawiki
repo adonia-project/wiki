@@ -13,15 +13,15 @@
 
 | headerstyle = background-color: lightgrey;
 
-| data1 = {{#if:{{{IATA|}}}{{{ICAO|}}}{{{CDD|}}}{{{callsign|}}}|
+| data1 = {{#if:{{{AATA|}}}{{{ACAO|}}}{{{CDD|}}}{{{callsign|}}}|
 {{{!}} style="border-collapse: collapse; width: 100%; background-color: lightgrey; font-weight: bold; line-height: 1;"
 {{!}}-
-! scope="col" style="padding-top: 0.5em; border-right: 1px solid white; text-align: center;" {{!}} [[w:IATA airline designator|IATA]]
-! scope="col" style="padding-top: 0.5em; border-right: 1px solid white; text-align: center;" {{!}} {{#if:{{{CDD|}}}|[[Nav Canada|{{abbr|CDD|Canadian Domestic Designators}}]]|[[w:ICAO airline designator|ICAO]]}}
+! scope="col" style="padding-top: 0.5em; border-right: 1px solid white; text-align: center;" {{!}} [[w:AATA airline designator|AATA]]
+! scope="col" style="padding-top: 0.5em; border-right: 1px solid white; text-align: center;" {{!}} {{#if:{{{CDD|}}}|[[Nav Canada|{{abbr|CDD|Canadian Domestic Designators}}]]|[[w:ACAO airline designator|ACAO]]}}
 ! scope="col" style="padding-top: 0.5em; text-align: center;" {{!}} [[w:Airline call sign|Callsign]]
 {{!}}-
-{{!}} class="nickname" style="padding-bottom: 0.5em; border-right: 1px solid white; text-align: center;" {{!}} {{if empty|{{{IATA|}}}|—}}
-{{!}} class="nickname" style="padding-bottom: 0.5em; border-right: 1px solid white; text-align: center;" {{!}} {{#if:{{{CDD|}}}|{{{CDD|}}}|{{if empty|{{{ICAO|}}}|—}}}}
+{{!}} class="nickname" style="padding-bottom: 0.5em; border-right: 1px solid white; text-align: center;" {{!}} {{if empty|{{{AATA|}}}|—}}
+{{!}} class="nickname" style="padding-bottom: 0.5em; border-right: 1px solid white; text-align: center;" {{!}} {{#if:{{{CDD|}}}|{{{CDD|}}}|{{if empty|{{{ACAO|}}}|—}}}}
 {{!}} class="nickname" style="padding-bottom: 0.5em; text-align: center;" {{!}} {{if empty|{{{callsign|}}}|—}}
 {{!}}}
 }}
@@ -116,7 +116,7 @@
 | template = Infobox airline
 | cat = {{main other|Category:Pages using infobox airline with conflicting parameters}}
 | ceased; defunct
-}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox airline with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox airline]] with unknown parameter "_VALUE_"|ignoreblank=y| airline | alliance | alt | aoc | assets | bases | callsign | caption | CDD | ceased | commenced | defunct | destinations | equity | fleet_size | focus_cities | founded | founder | founders | frequent_flyer | headquarters | hubs | IATA | ICAO | image | image_size | image_upright | ISIN | key_people | logo | logo_size | logo_upright | logo_alt | logo_caption | net_income | notes | num_employees | operating_income | parent | profit | revenue | secondary_hubs | subsidiaries | traded_as | website
+}}{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox airline with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox airline]] with unknown parameter "_VALUE_"|ignoreblank=y| airline | alliance | alt | aoc | assets | bases | callsign | caption | CDD | ceased | commenced | defunct | destinations | equity | fleet_size | focus_cities | founded | founder | founders | frequent_flyer | headquarters | hubs | AATA | ACAO | image | image_size | image_upright | ISIN | key_people | logo | logo_size | logo_upright | logo_alt | logo_caption | net_income | notes | num_employees | operating_income | parent | profit | revenue | secondary_hubs | subsidiaries | traded_as | website
 }}<noinclude>
 {{documentation}}
 <!--Please add this template's categories to the /doc subpage, not here - thanks!-->

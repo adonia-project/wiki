@@ -1,0 +1,31 @@
+{{Documentation subpage}}
+<!-- Categories where indicated at the bottom of this page, please -->
+{{Nosubst}}
+{{Wikipedia:Article alerts/Bot use warning}}
+
+This is the {{tl|Requested move/dated}} sub-template.
+
+Do not use this template directly; use {{tls|Requested move}} instead.
+
+This template is called by {{tls|Requested move}}. It holds some of the code for {{tlf|Requested move}}, while {{tlf|Requested move}} itself performs parameter preprocessing.
+
+The bot [[User:RMCD bot|RMCD bot]] reports pages [[WP:Transclusion|transcluding]] this template at:
+* [[WP:Requested moves/Current discussions]] and [[WP:Requested moves/Current discussions (alt)]]
+* [[WP:Requested moves/Current discussions (table)]]
+* [[WP:Dashboard/Requested moves]]
+
+This template will categorise tagged articles into [[:Category:Requested moves]], [[:Category:Fulfilled page move requests]] or [[:Category:Pages with incorrectly substituted templates]].
+
+For more documentation, see {{tl|Requested move}}.
+
+== See also ==
+*[[Template:Requested move/dated/mirror]]
+*[[Template:Requested move/end]]
+*[[Wikipedia:Requested moves]]
+
+<includeonly>{{Sandbox other|
+| <!-- Categories below this line, please: -->
+[[Category:Wikipedia metatemplates]]
+[[Category:Wikipedia page-name maintenance templates]]
+
+}}</includeonly>

@@ -10,16 +10,16 @@
 | status            = Operational
 | locale            = [[Okami]], [[Okaiken]]
 | start             = [[Yogo Station|Yogo]] (TS01)
-| end               = [[Nagashima Nichome Station|Nagashima Nichome]] (TS12)
-| stations          = 12
+| end               = [[Sakaemachi Station|Sakaemachi]] (TS14)
+| stations          = 14
 | open              = {{start date and age|1968|df=y}}
 | owner             = [[Tokuden]]
-| linelength        = {{cvt|22.0|km|mi|abbr=on}}
+| linelength        = {{cvt|10.6|km|mi|abbr=on}}
 | gauge             = {{RailGauge|sg|allk=on}}
 | electrification   = {{1500 V DC|conductor=y}} (Overhead catenary)
 }}
 
-The {{nihongo|'''Tokuden Sakae Line'''|徳電校線|Tokuden Sakae-sen}} is a commuter rail line in [[Okami]], [[Okaiken]], operated by [[Tokuden]]. Spanning 22.0 kilometers from [[Yogo Station|Yogo]] to [[Nagashima Nichome Station|Nagashima Nichome]], it serves as a private railway line serving the Okami metropolitan area.
+The {{nihongo|'''Tokuden Sakae Line'''|徳電校線|Tokuden Sakae-sen}} is a commuter rail line in [[Okami]], [[Okaiken]], operated by [[Tokuden]]. Spanning 10.6 kilometers from [[Yogo Station|Yogo]] to [[Nagashima Nichome Station|Nagashima Nichome]], it serves as a private railway line serving the Okami metropolitan area.
 
 ==History==
 
@@ -48,107 +48,129 @@ All stations are located in the [[Okami]] metropolitan area.
 | 0.0
 | {{rint|okami|T}} [[Tozai Line (Okami)|Tozai Line]]
 | Tamade
-| {{coord|-16.74085793285924|158.28851114850016|display=inline}}
+| {{coord|-16.740858|158.288511|display=inline}}
 |-
 | TS02
 | [[Yugawara Station|Yugawara]]
 | 湯河原
-| 1.5
-| 1.5
-| {{rint|okami|M}} [[Miyoshi Line]]
+| 1.2
+| 1.2
+| {{rint|okami|M}} [[Miyoshi Line]]<br>{{rint|okami|K}} [[Tokuyama Line]]
 | Tamade
-| {{coord|-16.733356975634585|158.2770839044162|display=inline}}
+| {{coord|-16.733357|158.277084|display=inline}}
 |-
 | TS03
 | [[Chuo Nagashima Station|Chuo Nagashima]]
 | 中央長島
-| 1.8
-| 3.3
-| {{rint|okami|C}} [[Chūō Line (Okami)|Chūō Line]]
+| 1.6
+| 2.8
+| {{rint|okami|C}} [[Chūō Line (Okami)|Chūō Line]]<br>{{rint|okami|B}} [[Nanboku Line (Okami)|Nanboku Line]]
 | Chuo
-| {{coord|-16.73177338403916|158.26009573187335|display=inline}}
+| {{coord|-16.731773|158.260096|display=inline}}
 |-
 | TS04
 | [[Nagashima Park Station|Nagashima Park]]
 | 長島公園
 | 0.8
-| 4.1
+| 3.7
 | {{rint|okami|G}} [[Tokushige Line]]
 | Chuo
-| {{coord|-16.73902347310231|158.2584803426524|display=inline}}
+| {{coord|-16.739023|158.25848|display=inline}}
 |-
 | TS05
-| [[Kawabata Mon Station|Kawabata Mon]]
-| 川端門
-| 1.8
-| 5.9
-| {{rint|okami|I}} [[Imaichi Line]]
+| [[Nagashima Nichome Station|Nagashima Nichome]]
+| 長島二丁目
+| 0.5
+| 4.2
+| 
 | Chuo
-| {{coord|-16.75367775511559|158.25053910850104|display=inline}}
+| {{coord|-16.743001|158.255831|display=inline}}
 |-
 | TS06
-| [[Itobashi Station|Itobashi]]
-| 糸橋
-| 1.4
-| 7.3
-| {{rint|okami|T}} [[Tozai Line (Okami)|Tozai Line]]
-| Nagata
-| {{coord|-16.759058884446105|158.23873362829607|display=inline}}
+| [[Tokudennagashima Station|Tokudennagashima]]
+| 徳電長島
+| 0.6
+| 4.9
+| {{rint|okami|M}} [[Miyoshi Line]]<br>[[OR Okami Loop Line]]
+| Chuo
+| {{coord|-16.747272|158.252137|display=inline}}
 |-
 | TS07
+| [[Nagashima-Honcho Station|Nagashima-Honcho]]
+| 長島本町
+| 0.5
+| 5.3
+| {{rint|okami|A}} [[Asahi Line]]<br>{{rint|okami|S}} [[Shitayanagi Line]]
+| Chuo
+| {{coord|-16.751054|158.250404|display=inline}}
+|-
+| TS08
+| [[Kawabata Mon Station|Kawabata Mon]]
+| 川端門
+| 0.3
+| 5.6
+| {{rint|okami|I}} [[Imaichi Line]]
+| Chuo
+| {{coord|-16.753678|158.250539|display=inline}}
+|-
+| TS09
+| [[Kita Inoko-Machi Station|Kita Inoko-Machi]]
+| 北亥の子町
+| 0.8
+| 6.5
+| {{rint|okami|C}} [[Chūō Line (Okami)|Chūō Line]]<br>{{rint|okami|T}} [[Tozai Line (Okami)|Tozai Line]]
+| Chiyoda
+| {{coord|-16.757375|158.24458|display=inline}}
+|-
+| TS10
+| [[Itobashi Station|Itobashi]]
+| 糸橋
+| 0.6
+| 7.1
+| {{rint|okami|T}} [[Tozai Line (Okami)|Tozai Line]]
+| Nagata
+| {{coord|-16.759052|158.23873|display=inline}}
+|-
+| TS11
 | [[Hino Station|Hino]]
 | ひの
 | 1.2
-| 8.5
-| {{rint|okami|B}} [[Nanboku Line (Okami)|Nanboku Line]]
-| Nagata
-| {{coord|-16.7590386221507|158.22715368016713|display=inline}}
-|-
-| TS08
-| [[Hiyori-cho Station|Hiyori-cho]]
-| 日和町
-| 1.4
-| 9.9
-| {{rint|okami|A}} [[Asahi Line]]
-| Nagata
-| {{coord|-16.746125426996368|158.2255747392366|display=inline}}
-|-
-| TS09
-| [[Sakaemachi Station|Sakaemachi]]
-| 栄町
-| 1.1
-| 11.0
-| {{rint|okami|M}} [[Miyoshi Line]]<br>[[OR Okami Loop Line]]
-| Aoi
-| {{coord|-16.739355035889194|158.21861607850857|display=inline}}
-|-
-| TS10
-| [[Kita Inoko-Machi Station|Kita Inoko-Machi]]
-| —
-| 3.4
-| 14.4
+| 8.2
 | 
-| —
-| {{coord|-16.7573745906968|158.24457967841406|display=inline}}
-|-
-| TS11
-| [[Tokuden-Nagashima Station|Tokuden-Nagashima]]
-| —
-| 1.4
-| 15.8
-| 
-| —
-| {{coord|-16.747271763177686|158.25213708288604|display=inline}}
+| Nagata
+| {{coord|-16.758988|158.227255|display=inline}}
 |-
 | TS12
-| [[Nagashima Nichome Station|Nagashima Nichome]]
-| —
-| 0.6
-| 16.4
-| 
-| —
-| {{coord|-16.743001109797824|158.25583125660532|display=inline}}
+| [[Kasuga Station|Kasuga]]
+| 春日
+| 0.8
+| 9.0
+| {{rint|okami|T}} [[Tozai Line (Okami)|Tozai Line]]<br>[[Fukukyu Fukushima Line]]
+| Nagata
+| {{coord|-16.752218|158.226092|display=inline}}
+|-
+| TS13
+| [[Hiyoricho Station|Hiyoricho]]
+| 日和町
+| 0.7
+| 9.7
+| {{rint|okami|A}} [[Asahi Line]]<br>{{rint|okami|H}} [[Hitotsubashi Line]]<br>[[Akitetsu Akita Line]]
+| Nagata
+| {{coord|-16.746125|158.225574|display=inline}}
+|-
+| TS14
+| [[Sakaemachi Station|Sakaemachi]]
+| 栄町
+| 0.9
+| 10.6
+| {{rint|okami|M}} [[Miyoshi Line]]<br>[[Matsubara Electric Railway Senri Line]]
+| Aoi
+| {{coord|-16.739355|158.218616|display=inline}}
 |}
+
+==Services and fares==
+
+The Tokuden Sakae Line acts as the central {{RailGauge|sg}} standard-gauge connector trunk linking the [[Sanshi Main Line]] (via the Sanshi–Tokuden Connector), [[Tokuden Main Line]], [[Tokuden Airport Express Line]], [[Fukukyu Fukushima Line]] (via the Toukai–Fukukyu Connecting Link), and Metro [[Imaichi Line]] (via the Toukai–Imaichi Rail Link). Dual-mode (linear motor / rotary) Type D ''Hirao Express'' and ''Tobu Express'' trains transit the line on cross-city airport runs, while all Local, Express, and Rapid trains carry '''¥0 surcharge (base fare only)'''. Optional Limited Express through-trains add +¥500 / ¥800 / ¥1,100 by total trip distance. [[Oka-Pass]] automatically applies '''−¥100''' through-service and '''−¥70''' hub transfer discounts. See [[Urban transport in Okami#Fare integration and ticketing]].
 
 ==See also==
 

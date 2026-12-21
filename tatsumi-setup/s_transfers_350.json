@@ -1,0 +1,544 @@
+[
+  {
+    "code": "S01",
+    "name": "Kita",
+    "ward": "Kita",
+    "transfers": []
+  },
+  {
+    "code": "S02",
+    "name": "Konishi",
+    "ward": "Kita",
+    "transfers": [
+      {
+        "type": "private",
+        "line_code": "ME",
+        "line_name": "Matsubara Electric Railway",
+        "station_code": "",
+        "station_name": "Konishi",
+        "distance_m": 46.2
+      }
+    ]
+  },
+  {
+    "code": "S03",
+    "name": "Nakamizu",
+    "ward": "Kita",
+    "transfers": []
+  },
+  {
+    "code": "S04",
+    "name": "Kita-Tatara",
+    "ward": "Tatara",
+    "transfers": []
+  },
+  {
+    "code": "S05",
+    "name": "Sogo-taiikukan-mae",
+    "ward": "Nishi",
+    "transfers": []
+  },
+  {
+    "code": "S06",
+    "name": "Imaichi-Nishi",
+    "ward": "Nishi",
+    "transfers": [
+      {
+        "type": "private",
+        "line_code": "SM",
+        "line_name": "Sanshi Main Line",
+        "station_code": "SM06",
+        "station_name": "Imaichi-Nishi",
+        "distance_m": 183.8
+      }
+    ]
+  },
+  {
+    "code": "S07",
+    "name": "Imaichi-Meimon",
+    "ward": "Tatara",
+    "transfers": [
+      {
+        "type": "or",
+        "line_code": "W",
+        "line_name": "OR Iwashi Line",
+        "station_code": "W04",
+        "station_name": "Imaichi-Meimon",
+        "distance_m": 62.1
+      }
+    ]
+  },
+  {
+    "code": "S08",
+    "name": "Shikimi",
+    "ward": "Sugamo",
+    "transfers": []
+  },
+  {
+    "code": "S09",
+    "name": "Amadera-machi (S)",
+    "ward": "Sugamo",
+    "transfers": [
+      {
+        "type": "metro",
+        "line_code": "H",
+        "line_name": null,
+        "station_code": "H30",
+        "station_name": "Amadera-machi (H)",
+        "distance_m": 18.0
+      }
+    ]
+  },
+  {
+    "code": "S10",
+    "name": "Kurama-machi (S)",
+    "ward": "Sugamo",
+    "transfers": [
+      {
+        "type": "metro",
+        "line_code": "I",
+        "line_name": null,
+        "station_code": "I08",
+        "station_name": "Kurama-machi (I)",
+        "distance_m": 36.8
+      }
+    ]
+  },
+  {
+    "code": "S11",
+    "name": "Kashi (S)",
+    "ward": "Sugamo",
+    "transfers": [
+      {
+        "type": "metro",
+        "line_code": "N",
+        "line_name": null,
+        "station_code": "N11",
+        "station_name": "Kashi (N)",
+        "distance_m": 26.7
+      }
+    ]
+  },
+  {
+    "code": "S12",
+    "name": "Tenmaya",
+    "ward": "Sugamo",
+    "transfers": []
+  },
+  {
+    "code": "S13",
+    "name": "Yamabe (S)",
+    "ward": "Chiyoda",
+    "transfers": [
+      {
+        "type": "metro",
+        "line_code": "G",
+        "line_name": null,
+        "station_code": "G20",
+        "station_name": "Yamabe (G)",
+        "distance_m": 11.8
+      },
+      {
+        "type": "metro",
+        "line_code": "K",
+        "line_name": null,
+        "station_code": "K07",
+        "station_name": "Yamabe (K)",
+        "distance_m": 6.7
+      }
+    ]
+  },
+  {
+    "code": "S14",
+    "name": "Aoyama Yagura (S)",
+    "ward": "Chiyoda",
+    "transfers": [
+      {
+        "type": "metro",
+        "line_code": "B",
+        "line_name": null,
+        "station_code": "B17",
+        "station_name": "Aoyama Yagura (B)",
+        "distance_m": 120.4
+      }
+    ]
+  },
+  {
+    "code": "S15",
+    "name": "Okami Chuo (S)",
+    "ward": "Chiyoda",
+    "transfers": [
+      {
+        "type": "metro",
+        "line_code": "C",
+        "line_name": null,
+        "station_code": "C17",
+        "station_name": "National Diet of Okaiken - East",
+        "distance_m": 264.8
+      },
+      {
+        "type": "metro",
+        "line_code": "C",
+        "line_name": null,
+        "station_code": "C18",
+        "station_name": "Okami Chuo (C)",
+        "distance_m": 0.0
+      },
+      {
+        "type": "metro",
+        "line_code": "I",
+        "line_name": null,
+        "station_code": "I15",
+        "station_name": "National Diet of Okaiken - West",
+        "distance_m": 347.5
+      },
+      {
+        "type": "metro",
+        "line_code": "M",
+        "line_name": null,
+        "station_code": "M20",
+        "station_name": "Okami Chuo (M)",
+        "distance_m": 51.4
+      },
+      {
+        "type": "or",
+        "line_code": "O",
+        "line_name": "OR Main Line",
+        "station_code": "O01",
+        "station_name": "Okami Chuo",
+        "distance_m": 12.5
+      },
+      {
+        "type": "or",
+        "line_code": "L",
+        "line_name": "OR Okami Loop Line",
+        "station_code": "L01",
+        "station_name": "Okami Chuo",
+        "distance_m": 12.5
+      },
+      {
+        "type": "private",
+        "line_code": "FK",
+        "line_name": "Fukukyu Fukushima Line",
+        "station_code": "FK01",
+        "station_name": "Okami Chuo",
+        "distance_m": 70.5
+      },
+      {
+        "type": "private",
+        "line_code": "MS",
+        "line_name": "Matsubara Electric Railway Senri Line",
+        "station_code": "",
+        "station_name": "Okami Chuo",
+        "distance_m": 8.6
+      }
+    ]
+  },
+  {
+    "code": "S16",
+    "name": "Nagashima-Honcho (S)",
+    "ward": "Chuo",
+    "transfers": [
+      {
+        "type": "metro",
+        "line_code": "A",
+        "line_name": null,
+        "station_code": "A08",
+        "station_name": "Nagashima-Honcho (A)",
+        "distance_m": 3.1
+      },
+      {
+        "type": "metro",
+        "line_code": "I",
+        "line_name": null,
+        "station_code": "I18",
+        "station_name": "Kawabata Mon",
+        "distance_m": 305.4
+      },
+      {
+        "type": "private",
+        "line_code": "TS",
+        "line_name": "Tokuden Sakae Line",
+        "station_code": "TS05",
+        "station_name": "Kawabata Mon",
+        "distance_m": 291.3
+      }
+    ]
+  },
+  {
+    "code": "S17",
+    "name": "Tamashima Kitaguchi (S)",
+    "ward": "Tama",
+    "transfers": [
+      {
+        "type": "metro",
+        "line_code": "A",
+        "line_name": null,
+        "station_code": "A09",
+        "station_name": "Tamashima Kitaguchi (A)",
+        "distance_m": 52.3
+      }
+    ]
+  },
+  {
+    "code": "S18",
+    "name": "Omi (S)",
+    "ward": "Tama",
+    "transfers": [
+      {
+        "type": "metro",
+        "line_code": "D",
+        "line_name": null,
+        "station_code": "D14",
+        "station_name": "Nagisa-cho (D)",
+        "distance_m": 333.8
+      },
+      {
+        "type": "metro",
+        "line_code": "I",
+        "line_name": null,
+        "station_code": "I19",
+        "station_name": "Kusanaga (I)",
+        "distance_m": 312.4
+      },
+      {
+        "type": "metro",
+        "line_code": "I",
+        "line_name": null,
+        "station_code": "I20",
+        "station_name": "Kachidoki (I)",
+        "distance_m": 331.3
+      },
+      {
+        "type": "metro",
+        "line_code": "T",
+        "line_name": null,
+        "station_code": "T38",
+        "station_name": "Kusanaga (T)",
+        "distance_m": 315.6
+      },
+      {
+        "type": "metro",
+        "line_code": "T",
+        "line_name": null,
+        "station_code": "T39",
+        "station_name": "Omi (T)",
+        "distance_m": 1.2
+      },
+      {
+        "type": "metro",
+        "line_code": "T",
+        "line_name": null,
+        "station_code": "T40",
+        "station_name": "Nagisa-cho (T)",
+        "distance_m": 329.4
+      }
+    ]
+  },
+  {
+    "code": "S19",
+    "name": "Kachidoki (S)",
+    "ward": "Tama",
+    "transfers": [
+      {
+        "type": "metro",
+        "line_code": "D",
+        "line_name": null,
+        "station_code": "D13",
+        "station_name": "Kachidoki (D)",
+        "distance_m": 219.0
+      },
+      {
+        "type": "metro",
+        "line_code": "I",
+        "line_name": null,
+        "station_code": "I20",
+        "station_name": "Kachidoki (I)",
+        "distance_m": 24.8
+      },
+      {
+        "type": "metro",
+        "line_code": "I",
+        "line_name": null,
+        "station_code": "I21",
+        "station_name": "Tatsumi (I)",
+        "distance_m": 223.2
+      },
+      {
+        "type": "metro",
+        "line_code": "T",
+        "line_name": null,
+        "station_code": "T39",
+        "station_name": "Omi (T)",
+        "distance_m": 342.2
+      }
+    ]
+  },
+  {
+    "code": "S20",
+    "name": "Tama-Byakudou (S)",
+    "ward": "Tama",
+    "transfers": [
+      {
+        "type": "metro",
+        "line_code": "D",
+        "line_name": null,
+        "station_code": "D12",
+        "station_name": "Tama-Byakudou (D)",
+        "distance_m": 74.6
+      },
+      {
+        "type": "metro",
+        "line_code": "N",
+        "line_name": null,
+        "station_code": "N27",
+        "station_name": "Tama-Byakudou (N)",
+        "distance_m": 55.1
+      }
+    ]
+  },
+  {
+    "code": "S21",
+    "name": "Shou (S)",
+    "ward": "Minami",
+    "transfers": [
+      {
+        "type": "metro",
+        "line_code": "N",
+        "line_name": null,
+        "station_code": "N26",
+        "station_name": "Shou (N)",
+        "distance_m": 0.0
+      }
+    ]
+  },
+  {
+    "code": "S22",
+    "name": "Zenrin",
+    "ward": "Tama",
+    "transfers": []
+  },
+  {
+    "code": "S23",
+    "name": "Nakamori",
+    "ward": "Minami",
+    "transfers": [
+      {
+        "type": "private",
+        "line_code": "OT",
+        "line_name": "Okaden Toyohama Line",
+        "station_code": "OT32",
+        "station_name": "Nakamori",
+        "distance_m": 308.4
+      }
+    ]
+  },
+  {
+    "code": "S24",
+    "name": "Katsura",
+    "ward": "Minami",
+    "transfers": []
+  },
+  {
+    "code": "S25",
+    "name": "Shimo",
+    "ward": "Minami",
+    "transfers": [
+      {
+        "type": "or",
+        "line_code": "L",
+        "line_name": "OR Okami Loop Line",
+        "station_code": "L16",
+        "station_name": "Shimo",
+        "distance_m": 136.7
+      }
+    ]
+  },
+  {
+    "code": "S26",
+    "name": "Dai",
+    "ward": "Terao",
+    "transfers": []
+  },
+  {
+    "code": "S27",
+    "name": "Kitano",
+    "ward": "Terao",
+    "transfers": [
+      {
+        "type": "or",
+        "line_code": "Q",
+        "line_name": "OR Okazaki Line",
+        "station_code": "Q03",
+        "station_name": "Kitano",
+        "distance_m": 140.9
+      }
+    ]
+  },
+  {
+    "code": "S28",
+    "name": "Terao",
+    "ward": "Terao",
+    "transfers": []
+  },
+  {
+    "code": "S29",
+    "name": "Terao Tabata (S)",
+    "ward": "Terao",
+    "transfers": [
+      {
+        "type": "metro",
+        "line_code": "H",
+        "line_name": null,
+        "station_code": "H07",
+        "station_name": "Terao Tabata (H)",
+        "distance_m": 0.0
+      }
+    ]
+  },
+  {
+    "code": "S30",
+    "name": "Noto",
+    "ward": "Terao",
+    "transfers": []
+  },
+  {
+    "code": "S31",
+    "name": "Mito",
+    "ward": "Hineno",
+    "transfers": [
+      {
+        "type": "private",
+        "line_code": "OO",
+        "line_name": "Okaden Okazaki Line",
+        "station_code": "OO02",
+        "station_name": "Mito",
+        "distance_m": 159.2
+      }
+    ]
+  },
+  {
+    "code": "S32",
+    "name": "Kawauchi",
+    "ward": "Kawauchi",
+    "transfers": []
+  },
+  {
+    "code": "S33",
+    "name": "Koe-machi",
+    "ward": "Kawauchi",
+    "transfers": []
+  },
+  {
+    "code": "S34",
+    "name": "Seidou-machi",
+    "ward": "Kawauchi",
+    "transfers": []
+  },
+  {
+    "code": "S35",
+    "name": "Kaido-cho",
+    "ward": "Kawauchi",
+    "transfers": []
+  }
+]

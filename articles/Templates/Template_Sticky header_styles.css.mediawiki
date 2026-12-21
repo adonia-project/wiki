@@ -43,8 +43,8 @@
   /* Plain table headers. */
   .sticky-header:not(.wikitable),
   .sticky-header-multi:not(.wikitable) {
-    background-color: white;
-  }
+  background-color: var(--background-color-base, white);
+}
   /* Plain table headers. */
   .sticky-header:not(.wikitable) > *, /* For thead, tbody. */
   .sticky-header:not(.wikitable) > thead > tr:first-child,

@@ -1,0 +1,17 @@
+{{Module rating |release}}
+{{Lua|Module:TableTools|Module:Arguments}}
+<!-- Please place categories where indicated at the bottom of this page and interwikis at Wikidata (see [[Wikipedia:Wikidata]]) -->
+See {{tl|Graphical timeline/testcases}} for tests.
+
+== Usage ==
+
+<code><nowiki>{{</nowiki>#invoke:{{BASEPAGENAME}}|main}}</code>: generates a graphical timeline.
+
+See {{tl|Graphical timeline/doc}} for parameters
+
+<includeonly>{{#ifeq:{{SUBPAGENAME}}|sandbox | |
+<!-- Categories below this line, please; interwikis at Wikidata -->
+
+}}</includeonly><noinclude>
+[[Category:Module documentation pages]]
+</noinclude>

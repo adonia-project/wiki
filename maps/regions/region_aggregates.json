@@ -1,0 +1,130 @@
+{
+  "Tokami": {
+    "prefs": [
+      "Okami Metropolis",
+      "Miyagi",
+      "Fukushima",
+      "Yamagata",
+      "Yonezawa",
+      "Tokuyama",
+      "Iwate",
+      "Akita"
+    ],
+    "pop25": 36473837,
+    "pop20": 36668167,
+    "area": 25676.870000000003,
+    "island": "Harujima",
+    "color": "#c0e0d0",
+    "kanji": "都見"
+  },
+  "Urakawa": {
+    "prefs": [
+      "Okazaki",
+      "Hirogawa",
+      "Kofu",
+      "Ishiwara"
+    ],
+    "pop25": 3479972,
+    "pop20": 3554783,
+    "area": 14278.71,
+    "island": "Harujima",
+    "color": "#d0f0c0",
+    "kanji": "浦川"
+  },
+  "Ishijima": {
+    "prefs": [
+      "Aizawa",
+      "Ogasawara",
+      "Gunma",
+      "Shiga",
+      "Tochigi",
+      "Ishijima",
+      "Ehime",
+      "Noto",
+      "Haruno",
+      "Shimabara",
+      "Kiso",
+      "Tachibara",
+      "Suzuka"
+    ],
+    "pop25": 17641007,
+    "pop20": 17998865,
+    "area": 42072.64,
+    "island": "Ishijima",
+    "color": "#c0d0f0",
+    "kanji": "石島"
+  },
+  "Miseto": {
+    "prefs": [
+      "Toyozawa Metropolis",
+      "Mito",
+      "Ise",
+      "Mie",
+      "Seto"
+    ],
+    "pop25": 15503379,
+    "pop20": 15586994,
+    "area": 17493.46,
+    "island": "Yagikoshu",
+    "color": "#f0e0c0",
+    "kanji": "三瀬戸"
+  },
+  "Soma": {
+    "prefs": [
+      "Saitama",
+      "Kochi"
+    ],
+    "pop25": 4056360,
+    "pop20": 4090805,
+    "area": 11765.93,
+    "island": "Yagikoshu",
+    "color": "#d0c0f0",
+    "kanji": "相馬"
+  },
+  "Nakayagikoshu": {
+    "prefs": [
+      "Kurosaki",
+      "Nagayama",
+      "Obama",
+      "Kagami"
+    ],
+    "pop25": 3433941,
+    "pop20": 3527069,
+    "area": 25458.86,
+    "island": "Yagikoshu",
+    "color": "#f0d0c0",
+    "kanji": "中八木甲州"
+  },
+  "Sanzu": {
+    "prefs": [
+      "Okayama",
+      "Tosa",
+      "Naruto",
+      "Shiogami"
+    ],
+    "pop25": 4192923,
+    "pop20": 4290475,
+    "area": 12444.12,
+    "island": "Yagikoshu (Sanzu)",
+    "color": "#f0c8e0",
+    "kanji": "三途"
+  },
+  "Nankai": {
+    "prefs": [
+      "Nagato",
+      "Sakai",
+      "Mizuno",
+      "Uruwa",
+      "Mutsu",
+      "Aomori",
+      "Oita",
+      "Kii"
+    ],
+    "pop25": 4826714,
+    "pop20": 5039846,
+    "area": 51031.45,
+    "island": "Yagikoshu",
+    "color": "#d0d0d0",
+    "kanji": "南海"
+  }
+}

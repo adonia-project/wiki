@@ -1,0 +1,49 @@
+{{Documentation subpage}}
+
+This module contains the location map data for '''Balisca'''. It is used by {{tl|Location map}} and related templates to place markers on a neutral Balisca-wide map. Settlement pages may specify a same-grid, community-highlighted pushpin image instead.
+
+== Map data ==
+
+The current map frame is:
+
+<syntaxhighlight lang="lua">
+return {
+    name = 'Balisca',
+    top = 60.0,
+    bottom = 18.5,
+    left = -121.0,
+    right = -63.0,
+    image = 'Balisca-wide region locator.svg',
+    defaultscale = 1
+}
+</syntaxhighlight>
+
+== Notes ==
+
+* The SVG's 2048 × 1465 canvas uses a linear EPSG:4326 mainland frame spanning 121°W–63°W and 18.5°N–60°N. All Baliscan land is #FEFEE9. The bounds correspond to the geographic coordinates used by the Balisca city dataset; changing the map background does not change individual cities' latitude and longitude.
+* A settlement page's `pushpin_image` may highlight its community in #FEFEE9 against tan (#F7E1B3) Baliscan territory elsewhere. All seven community images use this same canvas and geographic frame. Older 647 × 402 images cannot be used with these coordinates.
+* The [[Boreal Islands]] and [[Cabu Verd]] are illustrated in insets at the top of the SVG. Those insets use separate scales and cannot be positioned by this module's single rectangular mainland coordinate transform. Use an inset-specific location map for island pushpins.
+* The Castejón coordinate anchor is:
+
+<syntaxhighlight lang="wikitext">
+{{coord|34|11|20.1|N|71|15|18.0|W|display=inline,title}}
+</syntaxhighlight>
+
+== Usage ==
+
+<syntaxhighlight lang="wikitext">
+{{Location map | Balisca
+ | label = Castejón
+ | coordinates = {{coord|34|11|20.1|N|71|15|18.0|W|display=inline}}
+}}
+</syntaxhighlight>
+
+== See also ==
+
+* [[Module:Location map]]
+* [[Module:Location map/data]]
+* [[:File:Balisca-wide region locator.svg|Neutral Balisca map]]
+* Community variants: [[:File:Balisca community locator - Araucaria.svg|Araucaria]], [[:File:Balisca community locator - Bayara.svg|Bayara]], [[:File:Balisca community locator - Cerdanya.svg|Cerdanya]], [[:File:Balisca community locator - Estuaria.svg|Estuaria]], [[:File:Balisca community locator - Hesperia.svg|Hesperia]], [[:File:Balisca community locator - Pindorama.svg|Pindorama]], [[:File:Balisca community locator - Castejón.svg|Castejón]]
+
+[[Category:Location map documentation pages]]
+[[Category:Balisca]]

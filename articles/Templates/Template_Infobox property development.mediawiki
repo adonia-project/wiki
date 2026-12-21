@@ -1,0 +1,140 @@
+<includeonly>{{Infobox
+| bodyclass  = vcard
+| titleclass = fn org
+| title      = {{if empty|{{{name|}}}|{{PAGENAMEBASE}}}}
+| imageclass = logo
+| image      = {{#invoke:InfoboxImage|InfoboxImage|image={{{logo|}}}|size={{{logo_size|}}}}}
+| caption    = {{{logo_caption|}}}
+
+| image2     = {{#invoke:InfoboxImage |InfoboxImage |image={{#ifeq:{{lc:{{{embed}}}}} | yes | {{{image|}}} |{{Wdib |rank=best |P18 |name=image |qid={{{qid|}}} |fetchwikidata={{{fetchwikidata|ALL}}} |suppressfields={{{suppressfields|}}} |onlysourced=no |noicon=yes |maxvals=1 |{{{image|}}} }} }} |size={{{image_size|}}} |sizedefault=frameless |upright={{{image_upright|1}}} |alt={{{image_alt|}}} }}
+| caption2   = {{{image_caption|{{#if:{{Wdib |rank=best |P18 |name=image_caption |qid={{{qid|}}} |qual=P5961 |qualsonly=true |fetchwikidata={{{fetchwikidata|ALL}}} |suppressfields={{{suppressfields|}}} |onlysourced=no |noicon=yes |maxvals=1 |linked=no |{{{image_caption|}}} }}{{Wdib |rank=best |P18 |name=name |qid={{{qid|}}} |qual=P180 |qualsonly=true |fetchwikidata={{{fetchwikidata|ALL}}} |suppressfields={{{suppressfields|}}} |onlysourced=no |noicon=yes |maxvals=1 |linked=no |{{{name|}}} }}{{Wdib |rank=best |P18 |name=location |qid={{{qid|}}} |qual=P131 |qualsonly=true |fetchwikidata={{{fetchwikidata|ALL}}} |suppressfields={{{suppressfields|}}} |onlysourced=no |noicon=yes |maxvals=1 |{{{location|}}} }}|{{#invoke:String2|ucfirst|{{Space separated entries
+    | {{Wdib |rank=best |P18 |name=image_caption |qid={{{qid|}}} |qual=P5961 |qualsonly=true |fetchwikidata={{{fetchwikidata|ALL}}} |suppressfields={{{suppressfields|}}} |onlysourced=no |noicon=yes |maxvals=1 |linked=no |{{{image_caption|}}} }}
+    | {{#if:{{Wdib |rank=best |P18 |name=image_caption |qid={{{qid|}}} |qual=P5961 |qualsonly=true |fetchwikidata={{{fetchwikidata|ALL}}} |suppressfields={{{suppressfields|}}} |onlysourced=no |noicon=yes |maxvals=1 |linked=no |{{{image_caption|}}} }}|of}}
+    | {{#if:{{Wdib |rank=best |P18 |name=name |qid={{{qid|}}} |qual=P180 |qualsonly=true |fetchwikidata={{{fetchwikidata|ALL}}} |suppressfields={{{suppressfields|}}} |onlysourced=no |noicon=yes |maxvals=1 |linked=no |{{{name|}}} }}
+        | {{Wdib |rank=best |P18 |name=name |qid={{{qid|}}} |qual=P180 |qualsonly=true |fetchwikidata={{{fetchwikidata|ALL}}} |suppressfields={{{suppressfields|}}} |onlysourced=no |noicon=yes |maxvals=1 |linked=no |{{{name|}}} }}
+        | {{#if:{{{name|}}} | {{{name}}} | {{PAGENAMEBASE}} }}
+      }}
+    | {{#if:{{Wdib |rank=best |P18 |name=image_caption |qid={{{qid|}}} |qual=P5961 |qualsonly=true |fetchwikidata={{{fetchwikidata|ALL}}} |suppressfields={{{suppressfields|}}} |onlysourced=no |noicon=yes |maxvals=1 |linked=no |{{{image_caption|}}} }}||of }}
+    | {{#if:{{Wdib |rank=best |P18 |name=image_caption |qid={{{qid|}}} |qual=P5961 |qualsonly=true |fetchwikidata={{{fetchwikidata|ALL}}} |suppressfields={{{suppressfields|}}} |onlysourced=no |noicon=yes |maxvals=1 |linked=no |{{{image_caption|}}} }}
+        || {{#if:{{{name|}}} | {{{name}}} | {{PAGENAMEBASE}} }}
+      }}
+    | {{#if:{{Wdib |rank=best |P18 |name=subdivision_name |qid={{{qid|}}} |qual=P131 |qualsonly=true |fetchwikidata={{{fetchwikidata|ALL}}} |suppressfields={{{suppressfields|}}} |onlysourced=no |noicon=yes |maxvals=1 }}|in}}
+    | {{Wdib |rank=best |P18 |name=subdivision_name |qid={{{qid|}}} |qual=P131 |qualsonly=true |fetchwikidata={{{fetchwikidata|ALL}}} |suppressfields={{{suppressfields|}}} |onlysourced=no |noicon=yes |maxvals=1 }}
+    }}}}}}}}}
+
+| headerstyle = background:#ccf; color:inherit;
+| autoheaders = yes
+
+| header1  = Project
+
+| label2   = Other&nbsp;names
+| data2    = {{{other_names|}}}
+
+| label3   = {{longitem|Construction started}}
+| data3    = {{{start_date|}}}
+
+| label4   = Completed
+| data4    = {{{completion_date|}}}
+
+| label5   = Opening&nbsp;date
+| data5    = {{{opening_date|}}}
+
+| label6   = {{longitem|Construction cost}}
+| data6    = {{{cost|}}}
+
+| label7   = Status
+| data7    = {{{status|}}}
+
+| label8   = Size
+| data8    = {{{size|}}}
+
+| label9   = Developer 
+| data9    = {{{developer|}}}
+
+| label10  = Architect
+| data10   = {{{architect|}}}
+
+| label11  = Operator 
+| data11   = {{{operator|}}}
+
+| label12  = Owner 
+| data12   = {{{owner|}}}
+
+| label13  = Website 
+| data13   = {{If empty|{{{website|}}}|{{Official URL}}}}
+
+| header14 = Physical features
+
+| label15  = Major&nbsp;buildings
+| data15   = {{{buildings|}}}
+
+| label16  = Public&nbsp;spaces
+| data16   = {{{public_spaces|}}}
+
+| label17  = Divisions
+| data17   = {{{divisions|}}}
+
+| label18  = Streets
+| data18   = {{{streets|}}}
+
+| label19  = Transport
+| data19   = {{{transport|}}}
+
+| label20  = Utilities
+| data20   = {{{utilities|}}}
+
+| header21 = Location
+| data22   = {{Infobox settlement |embed=yes
+  | type = {{{type|}}}
+  | mapframe        = {{{mapframe|}}}
+  | mapframe-zoom   = {{{mapframe-zoom|}}}
+  
+  | pushpin_map      = {{{pushpin_map|}}}
+  | pushpin_map_size = {{{pushpin_map_size|}}}
+  | pushpin_alt      = {{{pushpin_alt|}}}
+  | pushpin_caption  = {{{pushpin_caption|}}}
+  | pushpin_relief   = {{{pushpin_relief|}}}
+  | pushpin_label    = {{{pushpin_label|}}}
+  | pushpin_label_size = {{{pushpin_label_size|}}}
+  | pushpin_label_position = {{{pushpin_label_position|}}}
+  | pushpin_mark       = {{{pushpin_mark|}}}
+  | pushpin_mark_size  = {{{pushpin_mark_size|}}}
+  | pushpin_background = {{{pushpin_background|}}}
+  
+  | image_map     = {{{image_map|}}}
+  | map_size      = {{{map_size|}}}
+  | map_alt       = {{{map_alt|}}}
+  | map_caption   = {{{map_caption|}}}
+  
+  | coordinates           = {{{coordinates|}}}
+  | coor_pinpoint         = {{{coor_pinpoint|}}}
+  | coordinates_footnotes = {{{coordinates_footnotes|}}}
+  
+  | subdivision_type  = {{if empty|{{{subdivision_type|}}}|Country}}
+  | subdivision_name  = {{{subdivision_name|}}}
+  | subdivision_type1 = {{{subdivision_type1|}}}
+  | subdivision_name1 = {{{subdivision_name1|}}}
+  | subdivision_type2 = {{{subdivision_type2|}}}
+  | subdivision_name2 = {{{subdivision_name2|}}}
+  | subdivision_type3 = {{{subdivision_type3|}}}
+  | subdivision_name3 = {{{subdivision_name3|}}}
+  | subdivision_type4 = Location
+  | subdivision_name4 = {{{location|}}}
+  | subdivision_type5 = Address
+  | subdivision_name5 = {{{address|}}}
+  
+  | area_total_ha   = {{{area_total_ha|}}}
+  | area_land_ha    = {{{area_land_ha|}}}
+  | area_water_ha   = {{{area_water_ha|}}}
+  | area_total_acre = {{{area_total_acre|}}}
+  | area_land_acre  = {{{area_land_acre|}}}
+  | area_water_acre = {{{area_water_acre|}}}
+  
+  | population_footnotes = {{{population_footnotes|}}}
+  | population_as_of     = {{{population_as_of|}}}
+  | population_total     = {{{population_total|}}}
+  }}
+| below    = {{{footnotes|}}}
+}}</includeonly>{{#invoke:Check for unknown parameters|check|unknown={{main other|[[Category:Pages using infobox property development with unknown parameters|_VALUE_{{PAGENAME}}]]}}|preview=Page using [[Template:Infobox property development]] with unknown parameter "_VALUE_" | ignoreblank = y | pushpin_map_args = y | address | architect | area_land_acre | area_land_ha | area_total_acre | area_total_ha | area_water_acre | area_water_ha | buildings | completion_date | coor_pinpoint | coordinates | coordinates_footnotes | cost | developer | divisions | footnotes | image | image_caption | image_map | image_size | location | logo | logo_caption | logo_size | map_alt | map_caption | map_size | mapframe | mapframe-zoom | name | opening_date | operator | other_names | owner | population_as_of | population_footnotes | population_total | public_spaces  | size | start_date | status | streets | subdivision_name | subdivision_name1 | subdivision_name2 | subdivision_name3 | subdivision_type | subdivision_type1 | subdivision_type2 | subdivision_type3 | transport | type | utilities | website }}<noinclude>
+{{Documentation}}
+</noinclude>

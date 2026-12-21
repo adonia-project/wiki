@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Okaiken Interactive Map - Position Comparison</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+.map-container { position: relative; display: inline-block; }
+.map-container img { display: block; }
+.map-container .label {
+    position: absolute;
+    text-align: center;
+    font-size: 9px;
+    color: #000;
+    background: rgba(255,255,255,0.7);
+    padding: 1px 3px;
+    border-radius: 2px;
+    white-space: nowrap;
+}
+.map-container .label.old {
+    color: red;
+    border: 1px solid red;
+    background: rgba(255,200,200,0.7);
+}
+.map-container .label.new {
+    color: blue;
+    border: 1px solid blue;
+    background: rgba(200,200,255,0.7);
+}
+h2 { margin-top: 30px; }
+.legend { margin: 10px 0; font-size: 14px; }
+.legend span { margin-right: 20px; }
+.legend .old-label { color: red; font-weight: bold; }
+.legend .new-label { color: blue; font-weight: bold; }
+</style>
+</head>
+<body>
+<h1>Okaiken Interactive Map - Position Comparison</h1>
+<div class="legend">
+    <span class="old-label">Red = OLD positions (current)</span>
+    <span class="new-label">Blue = NEW positions (corrected)</span>
+</div>
+
+<h2>OLD Positions (Current Template)</h2>
+<div class="map-container" id="old-map">
+    <img src="prefectures_wikipedia_style.svg" width="850">
+    <!-- Old labels will be inserted here -->
+</div>
+
+<h2>NEW Positions (Corrected)</h2>
+<div class="map-container" id="new-map">
+    <img src="prefectures_wikipedia_style.svg" width="850">
+    <!-- New labels will be inserted here -->
+</div>
+
+<h2>Overlay (Both positions on same map)</h2>
+<div class="map-container" id="overlay-map">
+    <img src="prefectures_wikipedia_style.svg" width="850">
+    <!-- Both old and new labels will be inserted here -->
+</div>
+
+<script>
+// Old positions (from current template)
+const oldLabels = {
+    "Aomori": {x: -669, y: -685},
+    "Oita": {x: -767, y: -605},
+    "Kii": {x: -619, y: -594},
+    "Sakai": {x: -508, y: -592},
+    "Mutsu": {x: -571, y: -584},
+    "Uruwa": {x: -572, y: -528},
+    "Mizuno": {x: -536, y: -526},
+    "Nagato": {x: -501, y: -509},
+    "Kagami": {x: -535, y: -502},
+    "Obama": {x: -444, y: -481},
+    "Nagayama": {x: -454, y: -456},
+    "Ise": {x: -400, y: -445},
+    "Mito": {x: -403, y: -432},
+    "Kurosaki": {x: -439, y: -428},
+    "Seto": {x: -410, y: -398},
+    "Toyozawa": {x: -395, y: -416},
+    "Mie": {x: -356, y: -415},
+    "Saitama": {x: -292, y: -383},
+    "Kochi": {x: -259, y: -382},
+    "Okayama": {x: -218, y: -369},
+    "Shiogami": {x: -299, y: -358},
+    "Tosa": {x: -183, y: -353},
+    "Naruto": {x: -196, y: -339},
+    "Suzuka": {x: -360, y: -316},
+    "Hirogawa": {x: -166, y: -312},
+    "Ishiwara": {x: -198, y: -298},
+    "Kofu": {x: -155, y: -284},
+    "Okazaki": {x: -116, y: -271},
+    "Fukushima": {x: -76, y: -263},
+    "Tokuyama": {x: -125, y: -261},
+    "Yonezawa": {x: -89, y: -248},
+    "Okami": {x: -103, y: -243},
+    "Tachibara": {x: -331, y: -235},
+    "Akita": {x: -66, y: -233},
+    "Miyagi": {x: -23, y: -233},
+    "Yamagata": {x: -97, y: -232},
+    "Kiso": {x: -361, y: -227},
+    "Shimabara": {x: -332, y: -213},
+    "Haruno": {x: -360, y: -189},
+    "Iwate": {x: -58, y: -185},
+    "Ehime": {x: -325, y: -184},
+    "Tochigi": {x: -341, y: -161},
+    "Shiga": {x: -325, y: -159},
+    "Noto": {x: -357, y: -157},
+    "Ishijima": {x: -346, y: -139},
+    "Gunma": {x: -319, y: -136},
+    "Aizawa": {x: -312, y: -118},
+    "Ogasawara": {x: -246, y: -32}
+};
+
+// New positions (corrected)
+const newLabels = {
+    "Aomori": {x: -532, y: -514},
+    "Oita": {x: -448, y: -506},
+    "Kii": {x: -525, y: -510},
+    "Sakai": {x: -591, y: -606},
+    "Mutsu": {x: -468, y: -501},
+    "Uruwa": {x: -515, y: -560},
+    "Mizuno": {x: -473, y: -580},
+    "Nagato": {x: -558, y: -622},
+    "Kagami": {x: -494, y: -581},
+    "Obama": {x: -621, y: -622},
+    "Nagayama": {x: -595, y: -568},
+    "Ise": {x: -655, y: -623},
+    "Mito": {x: -589, y: -619},
+    "Kurosaki": {x: -558, y: -623},
+    "Seto": {x: -641, y: -620},
+    "Toyozawa": {x: -641, y: -636},
+    "Mie": {x: -589, y: -613},
+    "Saitama": {x: -749, y: -670},
+    "Kochi": {x: -786, y: -657},
+    "Okayama": {x: -722, y: -666},
+    "Shiogami": {x: -677, y: -706},
+    "Tosa": {x: -588, y: -720},
+    "Naruto": {x: -702, y: -631},
+    "Suzuka": {x: -402, y: -433},
+    "Hirogawa": {x: -87, y: -232},
+    "Ishiwara": {x: -69, y: -232},
+    "Kofu": {x: -125, y: -259},
+    "Okazaki": {x: -473, y: -240},
+    "Fukushima": {x: -473, y: -155},
+    "Tokuyama": {x: -371, y: -225},
+    "Yonezawa": {x: -276, y: -148},
+    "Okami": {x: -366, y: -164},
+    "Tachibara": {x: -246, y: -394},
+    "Akita": {x: -327, y: -130},
+    "Miyagi": {x: -366, y: -81},
+    "Yamagata": {x: -368, y: -87},
+    "Kiso": {x: -259, y: -396},
+    "Shimabara": {x: -101, y: -284},
+    "Haruno": {x: -212, y: -370},
+    "Iwate": {x: -276, y: -76},
+    "Ehime": {x: -180, y: -337},
+    "Tochigi": {x: -386, y: -351},
+    "Shiga": {x: -241, y: -337},
+    "Noto": {x: -373, y: -318},
+    "Ishijima": {x: -324, y: -371},
+    "Gunma": {x: -279, y: -351},
+    "Aizawa": {x: -368, y: -294},
+    "Ogasawara": {x: -419, y: -441}
+};
+
+function addLabels(container, labels, cssClass) {
+    for (const [name, pos] of Object.entries(labels)) {
+        const left = Math.abs(pos.x) - 6;
+        const top = Math.abs(pos.y) - 8;
+        const div = document.createElement('div');
+        div.className = 'label ' + cssClass;
+        div.style.left = left + 'px';
+        div.style.top = top + 'px';
+        div.textContent = name;
+        container.appendChild(div);
+    }
+}
+
+// Add labels to each map
+addLabels(document.getElementById('old-map'), oldLabels, 'old');
+addLabels(document.getElementById('new-map'), newLabels, 'new');
+addLabels(document.getElementById('overlay-map'), oldLabels, 'old');
+addLabels(document.getElementById('overlay-map'), newLabels, 'new');
+</script>
+</body>
+</html>

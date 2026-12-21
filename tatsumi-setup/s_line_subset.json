@@ -1,0 +1,454 @@
+{
+  "stations": [
+    {
+      "code": "S01",
+      "name_en": "Kita",
+      "name_jp": "北",
+      "sequence": 1,
+      "ward": "Kita"
+    },
+    {
+      "code": "S02",
+      "name_en": "Konishi",
+      "name_jp": "小西",
+      "sequence": 2,
+      "ward": "Kita"
+    },
+    {
+      "code": "S03",
+      "name_en": "Nakamizu",
+      "name_jp": "中瑞",
+      "sequence": 3,
+      "ward": "Kita"
+    },
+    {
+      "code": "S04",
+      "name_en": "Kita-Tatara",
+      "name_jp": "北多羅",
+      "sequence": 4,
+      "ward": "Tatara"
+    },
+    {
+      "code": "S05",
+      "name_en": "Sogo-taiikukan-mae",
+      "name_jp": "総合体育館前",
+      "sequence": 5,
+      "ward": "Nishi"
+    },
+    {
+      "code": "S06",
+      "name_en": "Imaichi-Nishi",
+      "name_jp": "今市西",
+      "sequence": 6,
+      "ward": "Nishi"
+    },
+    {
+      "code": "S07",
+      "name_en": "Imaichi-Meimon",
+      "name_jp": "今市名門",
+      "sequence": 7,
+      "ward": "Tatara"
+    },
+    {
+      "code": "S08",
+      "name_en": "Shikimi",
+      "name_jp": "樒",
+      "sequence": 8,
+      "ward": "Sugamo"
+    },
+    {
+      "code": "S09",
+      "name_en": "Amadera-machi",
+      "name_jp": "天寺町",
+      "sequence": 9,
+      "ward": "Sugamo"
+    },
+    {
+      "code": "S10",
+      "name_en": "Kurama-machi",
+      "name_jp": "鞍馬町",
+      "sequence": 10,
+      "ward": "Sugamo"
+    },
+    {
+      "code": "S11",
+      "name_en": "Kashi",
+      "name_jp": "樫",
+      "sequence": 11,
+      "ward": "Sugamo"
+    },
+    {
+      "code": "S12",
+      "name_en": "Tenmaya",
+      "name_jp": "天満屋",
+      "sequence": 12,
+      "ward": "Sugamo"
+    },
+    {
+      "code": "S13",
+      "name_en": "Yamabe",
+      "name_jp": "山邉",
+      "sequence": 13,
+      "ward": "Chiyoda"
+    },
+    {
+      "code": "S14",
+      "name_en": "Aoyama Yagura",
+      "name_jp": "青山櫓",
+      "sequence": 14,
+      "ward": "Chiyoda"
+    },
+    {
+      "code": "S15",
+      "name_en": "Okami Chuo",
+      "name_jp": "大紙中央",
+      "sequence": 15,
+      "ward": "Chiyoda"
+    },
+    {
+      "code": "S16",
+      "name_en": "Nagashima-Honcho",
+      "name_jp": "長嶋本町",
+      "sequence": 16,
+      "ward": "Chuo"
+    },
+    {
+      "code": "S17",
+      "name_en": "Tamashima Kitaguchi",
+      "name_jp": "玉島北口",
+      "sequence": 17,
+      "ward": "Tama"
+    },
+    {
+      "code": "S18",
+      "name_en": "Omi",
+      "name_jp": "林城町",
+      "sequence": 18,
+      "ward": "Tama"
+    },
+    {
+      "code": "S19",
+      "name_en": "Kachidoki",
+      "name_jp": "重忠",
+      "sequence": 19,
+      "ward": "Tama"
+    },
+    {
+      "code": "S20",
+      "name_en": "Tama-Byakudou",
+      "name_jp": "百道町",
+      "sequence": 20,
+      "ward": "Tama"
+    },
+    {
+      "code": "S21",
+      "name_en": "Shou",
+      "name_jp": "庄",
+      "sequence": 21,
+      "ward": "Minami"
+    },
+    {
+      "code": "S22",
+      "name_en": "Zenrin",
+      "name_jp": "禅林",
+      "sequence": 22,
+      "ward": "Tama"
+    },
+    {
+      "code": "S23",
+      "name_en": "Nakamori",
+      "name_jp": "中森",
+      "sequence": 23,
+      "ward": "Minami"
+    },
+    {
+      "code": "S24",
+      "name_en": "Katsura",
+      "name_jp": "桂",
+      "sequence": 24,
+      "ward": "Minami"
+    },
+    {
+      "code": "S25",
+      "name_en": "Shimo",
+      "name_jp": "下",
+      "sequence": 25,
+      "ward": "Minami"
+    },
+    {
+      "code": "S26",
+      "name_en": "Dai",
+      "name_jp": "大",
+      "sequence": 26,
+      "ward": "Terao"
+    },
+    {
+      "code": "S27",
+      "name_en": "Kitano",
+      "name_jp": "北野",
+      "sequence": 27,
+      "ward": "Terao"
+    },
+    {
+      "code": "S28",
+      "name_en": "Terao",
+      "name_jp": "寺尾",
+      "sequence": 28,
+      "ward": "Terao"
+    },
+    {
+      "code": "S29",
+      "name_en": "Terao Tabata",
+      "name_jp": "百道町",
+      "sequence": 29,
+      "ward": "Terao"
+    },
+    {
+      "code": "S30",
+      "name_en": "Noto",
+      "name_jp": "能登",
+      "sequence": 30,
+      "ward": "Terao"
+    },
+    {
+      "code": "S31",
+      "name_en": "Mito",
+      "name_jp": "水戸",
+      "sequence": 31,
+      "ward": "Hineno"
+    },
+    {
+      "code": "S32",
+      "name_en": "Kawauchi",
+      "name_jp": "川内",
+      "sequence": 32,
+      "ward": "Kawauchi"
+    },
+    {
+      "code": "S33",
+      "name_en": "Koe-machi",
+      "name_jp": "声町",
+      "sequence": 33,
+      "ward": "Kawauchi"
+    },
+    {
+      "code": "S34",
+      "name_en": "Seidou-machi",
+      "name_jp": "清澄町",
+      "sequence": 34,
+      "ward": "Kawauchi"
+    },
+    {
+      "code": "S35",
+      "name_en": "Kaido-cho",
+      "name_jp": "街道町",
+      "sequence": 35,
+      "ward": "Kawauchi"
+    }
+  ],
+  "transfers": {
+    "1": [],
+    "2": [
+      {
+        "type": "private",
+        "wiki": "Matsubara Electric Railway"
+      }
+    ],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [
+      {
+        "type": "private",
+        "wiki": "Sanshi Main Line"
+      }
+    ],
+    "7": [
+      {
+        "type": "or",
+        "wiki": "OR Iwashi Line"
+      }
+    ],
+    "8": [],
+    "9": [
+      {
+        "type": "metro",
+        "code": "H",
+        "seq": 30,
+        "wiki_title": "Hitotsubashi Line",
+        "display": "Hitotsubashi Line"
+      }
+    ],
+    "10": [
+      {
+        "type": "metro",
+        "code": "I",
+        "seq": 8,
+        "wiki_title": "Imaichi Line",
+        "display": "Imaichi Line"
+      }
+    ],
+    "11": [
+      {
+        "type": "metro",
+        "code": "N",
+        "seq": 11,
+        "wiki_title": "Nagata Line",
+        "display": "Nagata Line"
+      }
+    ],
+    "12": [],
+    "13": [
+      {
+        "type": "metro",
+        "code": "G",
+        "seq": 20,
+        "wiki_title": "Tokushige Line",
+        "display": "Tokushige Line"
+      },
+      {
+        "type": "metro",
+        "code": "K",
+        "seq": 7,
+        "wiki_title": "Tokuyama Line",
+        "display": "Tokuyama Line"
+      }
+    ],
+    "14": [],
+    "15": [
+      {
+        "type": "metro",
+        "code": "C",
+        "seq": 18,
+        "wiki_title": "Chūō Line (Okami)",
+        "display": "Chūō Line"
+      },
+      {
+        "type": "metro",
+        "code": "M",
+        "seq": 20,
+        "wiki_title": "Miyoshi Line",
+        "display": "Miyoshi Line"
+      },
+      {
+        "type": "or",
+        "wiki": "OR Main Line"
+      },
+      {
+        "type": "or",
+        "wiki": "OR Okami Loop Line"
+      },
+      {
+        "type": "private",
+        "wiki": "Fukukyu Fukushima Line"
+      },
+      {
+        "type": "private",
+        "wiki": "Matsubara Electric Railway Senri Line"
+      }
+    ],
+    "16": [
+      {
+        "type": "metro",
+        "code": "A",
+        "seq": 8,
+        "wiki_title": "Asahi Line",
+        "display": "Asahi Line"
+      }
+    ],
+    "17": [
+      {
+        "type": "metro",
+        "code": "A",
+        "seq": 9,
+        "wiki_title": "Asahi Line",
+        "display": "Asahi Line"
+      }
+    ],
+    "18": [
+      {
+        "type": "metro",
+        "code": "T",
+        "seq": 39,
+        "wiki_title": "Tozai Line (Okami)",
+        "display": "Tozai Line"
+      }
+    ],
+    "19": [
+      {
+        "type": "metro",
+        "code": "I",
+        "seq": 20,
+        "wiki_title": "Imaichi Line",
+        "display": "Imaichi Line"
+      }
+    ],
+    "20": [
+      {
+        "type": "metro",
+        "code": "D",
+        "seq": 12,
+        "wiki_title": "Tedorigawa Line",
+        "display": "Tedorigawa Line"
+      },
+      {
+        "type": "metro",
+        "code": "N",
+        "seq": 27,
+        "wiki_title": "Nagata Line",
+        "display": "Nagata Line"
+      }
+    ],
+    "21": [
+      {
+        "type": "metro",
+        "code": "N",
+        "seq": 26,
+        "wiki_title": "Nagata Line",
+        "display": "Nagata Line"
+      }
+    ],
+    "22": [],
+    "23": [
+      {
+        "type": "private",
+        "wiki": "Okaden Toyohama Line"
+      }
+    ],
+    "24": [],
+    "25": [
+      {
+        "type": "or",
+        "wiki": "OR Okami Loop Line"
+      }
+    ],
+    "26": [],
+    "27": [
+      {
+        "type": "or",
+        "wiki": "OR Okazaki Line"
+      }
+    ],
+    "28": [],
+    "29": [
+      {
+        "type": "metro",
+        "code": "H",
+        "seq": 7,
+        "wiki_title": "Hitotsubashi Line",
+        "display": "Hitotsubashi Line"
+      }
+    ],
+    "30": [],
+    "31": [
+      {
+        "type": "private",
+        "wiki": "Okaden Okazaki Line"
+      }
+    ],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": []
+  }
+}

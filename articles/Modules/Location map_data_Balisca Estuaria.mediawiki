@@ -1,0 +1,9 @@
+return {
+	name = 'Estuaria',
+	top = -27.25,
+	bottom = -34.14,
+	left = -39.16,
+	right = -32.35,
+	image = 'Estuaria location map.png',
+	image1 = 'Relief map of Estuaria.png',
+}

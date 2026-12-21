@@ -1,0 +1,18 @@
+-- Constant data used by [[Module:Political party]]
+
+local alternate = {
+	["Kei Yamada"] = "Kei Yamada and Friends",
+}
+
+local full = {
+	["Kei Yamada and Friends"] = {abbrev = "KYF", color = "#DDA0DD", shortname = "",},
+}
+
+local full = {
+	["Kadarist Platform"] = {abbrev = "PK", color = "#CD1025", shortname = "Kadarists",},
+}
+
+return {
+	full = full,
+	alternate = alternate,
+}

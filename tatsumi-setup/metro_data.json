@@ -1,0 +1,5110 @@
+{
+  "M": {
+    "line_code": "M",
+    "name": "Miyoshi Line",
+    "name_jp": "三好線",
+    "line_number": 1,
+    "color": "Lavender",
+    "hex_color": "#9370DB",
+    "text_color": "white",
+    "opened": 1935,
+    "train_length": "8 cars",
+    "train_type": "Type B",
+    "stations": 43,
+    "hubs": 14,
+    "length_km": 54.5,
+    "min_spacing": 426.0,
+    "max_spacing": 2903.0,
+    "avg_spacing": 1275.0,
+    "first_station": "Yuyama Chuo",
+    "last_station": "Okada",
+    "station_list": [
+      {
+        "seq": 1,
+        "name_en": "Yuyama Chuo",
+        "name_jp": "友山中央",
+        "ward": "Yuyama",
+        "lat": -16.65498,
+        "lon": 158.01625,
+        "interchanges": []
+      },
+      {
+        "seq": 2,
+        "name_en": "Higashi-Yuyama",
+        "name_jp": "東友山",
+        "ward": "Yuyama",
+        "lat": -16.65518,
+        "lon": 158.03488,
+        "interchanges": []
+      },
+      {
+        "seq": 3,
+        "name_en": "Nishi-Sugisawa",
+        "name_jp": "西杉沢",
+        "ward": "Sugisawa",
+        "lat": -16.65547,
+        "lon": 158.06103,
+        "interchanges": []
+      },
+      {
+        "seq": 4,
+        "name_en": "Hon-Sugisawa",
+        "name_jp": "本杉沢",
+        "ward": "Sugisawa",
+        "lat": -16.65889,
+        "lon": 158.08136,
+        "interchanges": []
+      },
+      {
+        "seq": 5,
+        "name_en": "Sakura",
+        "name_jp": "佐倉",
+        "ward": "Sugisawa",
+        "lat": -16.66991,
+        "lon": 158.09331,
+        "interchanges": []
+      },
+      {
+        "seq": 6,
+        "name_en": "Iwaida",
+        "name_jp": "岩井田",
+        "ward": "Iwaida",
+        "lat": -16.68482,
+        "lon": 158.10457,
+        "interchanges": []
+      },
+      {
+        "seq": 7,
+        "name_en": "Kanda Park",
+        "name_jp": "神田公園",
+        "ward": "Kanda",
+        "lat": -16.69535,
+        "lon": 158.11251,
+        "interchanges": []
+      },
+      {
+        "seq": 8,
+        "name_en": "Kandacho",
+        "name_jp": "神田町",
+        "ward": "Kanda",
+        "lat": -16.70085,
+        "lon": 158.12618,
+        "interchanges": []
+      },
+      {
+        "seq": 9,
+        "name_en": "Tatara",
+        "name_jp": "多々良",
+        "ward": "Tatara",
+        "lat": -16.70848,
+        "lon": 158.14284,
+        "interchanges": []
+      },
+      {
+        "seq": 10,
+        "name_en": "Mizusawa",
+        "name_jp": "水沢",
+        "ward": "Sakura",
+        "lat": -16.71691,
+        "lon": 158.14758,
+        "interchanges": []
+      },
+      {
+        "seq": 11,
+        "name_en": "Kawabata-kyo (M)",
+        "name_jp": "川端京",
+        "ward": "Sakura",
+        "lat": -16.7215,
+        "lon": 158.16009,
+        "interchanges": [
+          {
+            "line": "G",
+            "name": "Kawabata-kyo",
+            "distance": 32
+          }
+        ]
+      },
+      {
+        "seq": 12,
+        "name_en": "Misake",
+        "name_jp": "味酒",
+        "ward": "Nishi",
+        "lat": -16.71876,
+        "lon": 158.1828,
+        "interchanges": []
+      },
+      {
+        "seq": 13,
+        "name_en": "Nishi-Kamiya",
+        "name_jp": "西紙屋",
+        "ward": "Aoi",
+        "lat": -16.72364,
+        "lon": 158.19785,
+        "interchanges": []
+      },
+      {
+        "seq": 14,
+        "name_en": "Kamiya-cho (M)",
+        "name_jp": "紙屋町",
+        "ward": "Aoi",
+        "lat": -16.73094,
+        "lon": 158.21009,
+        "interchanges": [
+          {
+            "line": "T",
+            "name": "Kamiya-cho (T)",
+            "distance": 14
+          }
+        ]
+      },
+      {
+        "seq": 15,
+        "name_en": "Hozumi-Oiwake (M)",
+        "name_jp": "穂積追分",
+        "ward": "Aoi",
+        "lat": -16.73458,
+        "lon": 158.2149,
+        "interchanges": [
+          {
+            "line": "A",
+            "name": "Hozumi-Oiwake (A)",
+            "distance": 72
+          },
+          {
+            "line": "T",
+            "name": "Hozumi-Oiwake (T)",
+            "distance": 25
+          }
+        ]
+      },
+      {
+        "seq": 16,
+        "name_en": "Sakaemachi",
+        "name_jp": "栄町",
+        "ward": "Aoi",
+        "lat": -16.73957,
+        "lon": 158.21921,
+        "interchanges": []
+      },
+      {
+        "seq": 17,
+        "name_en": "Aoi (Gakushuin-mae) (M)",
+        "name_jp": "葵 (学習院前)",
+        "ward": "Aoi",
+        "lat": -16.74024,
+        "lon": 158.22367,
+        "interchanges": [
+          {
+            "line": "H",
+            "name": "Aoi (Gakushuin-mae) (H)",
+            "distance": 1
+          }
+        ]
+      },
+      {
+        "seq": 18,
+        "name_en": "Tsubaki",
+        "name_jp": "椿",
+        "ward": "Chiyoda",
+        "lat": -16.74108,
+        "lon": 158.2292,
+        "interchanges": []
+      },
+      {
+        "seq": 19,
+        "name_en": "Otemachi (M)",
+        "name_jp": "大手町",
+        "ward": "Chiyoda",
+        "lat": -16.74184,
+        "lon": 158.23406,
+        "interchanges": [
+          {
+            "line": "B",
+            "name": "Otemachi (B)",
+            "distance": 7
+          }
+        ]
+      },
+      {
+        "seq": 20,
+        "name_en": "Okami Chuo (M)",
+        "name_jp": "大紙中央",
+        "ward": "Chiyoda",
+        "lat": -16.74237,
+        "lon": 158.24038,
+        "interchanges": [
+          {
+            "line": "C",
+            "name": "Okami Chuo (C)",
+            "distance": 53
+          },
+          {
+            "line": "S",
+            "name": "Okami Chuo (S)",
+            "distance": 53
+          },
+          {
+            "line": "C",
+            "name": "National Diet of Okaiken - East",
+            "distance": 262
+          }
+        ]
+      },
+      {
+        "seq": 21,
+        "name_en": "Mugishima",
+        "name_jp": "麦島",
+        "ward": "Chuo",
+        "lat": -16.74526,
+        "lon": 158.24669,
+        "interchanges": []
+      },
+      {
+        "seq": 22,
+        "name_en": "Miyoshi-Nagashima",
+        "name_jp": "三好長島",
+        "ward": "Chuo",
+        "lat": -16.74705,
+        "lon": 158.25168,
+        "interchanges": []
+      },
+      {
+        "seq": 23,
+        "name_en": "Motomachi",
+        "name_jp": "本町",
+        "ward": "Tama",
+        "lat": -16.74835,
+        "lon": 158.26025,
+        "interchanges": []
+      },
+      {
+        "seq": 24,
+        "name_en": "Honmyoji (M)",
+        "name_jp": "本妙寺",
+        "ward": "Tama",
+        "lat": -16.74771,
+        "lon": 158.2656,
+        "interchanges": [
+          {
+            "line": "D",
+            "name": "Honmyoji (D)",
+            "distance": 16
+          }
+        ]
+      },
+      {
+        "seq": 25,
+        "name_en": "Taisho",
+        "name_jp": "大正",
+        "ward": "Tama",
+        "lat": -16.74486,
+        "lon": 158.26929,
+        "interchanges": []
+      },
+      {
+        "seq": 26,
+        "name_en": "Tama Center (M)",
+        "name_jp": "多摩センター",
+        "ward": "Tama",
+        "lat": -16.74208,
+        "lon": 158.27194,
+        "interchanges": [
+          {
+            "line": "G",
+            "name": "Tama Center",
+            "distance": 9
+          }
+        ]
+      },
+      {
+        "seq": 27,
+        "name_en": "Sozenji",
+        "name_jp": "崇禅寺",
+        "ward": "Tama",
+        "lat": -16.73869,
+        "lon": 158.27465,
+        "interchanges": []
+      },
+      {
+        "seq": 28,
+        "name_en": "Yugawara (M)",
+        "name_jp": "湯河原",
+        "ward": "Tamade",
+        "lat": -16.73344,
+        "lon": 158.27772,
+        "interchanges": [
+          {
+            "line": "K",
+            "name": "Yugawara (K)",
+            "distance": 45
+          }
+        ]
+      },
+      {
+        "seq": 29,
+        "name_en": "Tokuyama Hondori (M)",
+        "name_jp": "徳山本通",
+        "ward": "Tamade",
+        "lat": -16.72817,
+        "lon": 158.28076,
+        "interchanges": [
+          {
+            "line": "T",
+            "name": "Tokuyama Hondori (T)",
+            "distance": 34
+          }
+        ]
+      },
+      {
+        "seq": 30,
+        "name_en": "Minami-Rokumanji (M)",
+        "name_jp": "南六万寺",
+        "ward": "Rokumanji",
+        "lat": -16.72314,
+        "lon": 158.28372,
+        "interchanges": [
+          {
+            "line": "T",
+            "name": "Minami-Rokumanji (T)",
+            "distance": 0
+          }
+        ]
+      },
+      {
+        "seq": 31,
+        "name_en": "Rokumanji (M)",
+        "name_jp": "六万寺",
+        "ward": "Rokumanji",
+        "lat": -16.7181,
+        "lon": 158.28668,
+        "interchanges": [
+          {
+            "line": "T",
+            "name": "Rokumanji (T)",
+            "distance": 24
+          },
+          {
+            "line": "N",
+            "name": "Rokumanji (N)",
+            "distance": 15
+          }
+        ]
+      },
+      {
+        "seq": 32,
+        "name_en": "Fukaebashi (M)",
+        "name_jp": "深江橋",
+        "ward": "Rokumanji",
+        "lat": -16.71393,
+        "lon": 158.29087,
+        "interchanges": [
+          {
+            "line": "T",
+            "name": "Fukaebashi (T)",
+            "distance": 12
+          }
+        ]
+      },
+      {
+        "seq": 33,
+        "name_en": "Komyoike",
+        "name_jp": "光明池",
+        "ward": "Minato",
+        "lat": -16.70742,
+        "lon": 158.2978,
+        "interchanges": []
+      },
+      {
+        "seq": 34,
+        "name_en": "Tsukimiyama",
+        "name_jp": "月見山",
+        "ward": "Minato",
+        "lat": -16.70361,
+        "lon": 158.30575,
+        "interchanges": []
+      },
+      {
+        "seq": 35,
+        "name_en": "Otori",
+        "name_jp": "鳳",
+        "ward": "Minato",
+        "lat": -16.71314,
+        "lon": 158.31075,
+        "interchanges": []
+      },
+      {
+        "seq": 36,
+        "name_en": "Iyonada",
+        "name_jp": "伊予灘",
+        "ward": "Minato",
+        "lat": -16.72556,
+        "lon": 158.31604,
+        "interchanges": []
+      },
+      {
+        "seq": 37,
+        "name_en": "Nanko-guchi",
+        "name_jp": "南港口",
+        "ward": "Tobe",
+        "lat": -16.73264,
+        "lon": 158.32744,
+        "interchanges": []
+      },
+      {
+        "seq": 38,
+        "name_en": "Takasago",
+        "name_jp": "高砂",
+        "ward": "Tobe",
+        "lat": -16.74275,
+        "lon": 158.33632,
+        "interchanges": []
+      },
+      {
+        "seq": 39,
+        "name_en": "Tobe Kaigan (M)",
+        "name_jp": "砥部海岸",
+        "ward": "Tobe",
+        "lat": -16.75016,
+        "lon": 158.35168,
+        "interchanges": [
+          {
+            "line": "A",
+            "name": "Tobe Kaigan (A)",
+            "distance": 10
+          }
+        ]
+      },
+      {
+        "seq": 40,
+        "name_en": "Koizumi",
+        "name_jp": "古泉",
+        "ward": "Masaki",
+        "lat": -16.75699,
+        "lon": 158.37104,
+        "interchanges": []
+      },
+      {
+        "seq": 41,
+        "name_en": "Nishi-Masaki",
+        "name_jp": "西松前",
+        "ward": "Masaki",
+        "lat": -16.7651,
+        "lon": 158.38675,
+        "interchanges": []
+      },
+      {
+        "seq": 42,
+        "name_en": "Masaki",
+        "name_jp": "松前",
+        "ward": "Masaki",
+        "lat": -16.77437,
+        "lon": 158.40109,
+        "interchanges": []
+      },
+      {
+        "seq": 43,
+        "name_en": "Okada",
+        "name_jp": "岡田",
+        "ward": "Masaki",
+        "lat": -16.78271,
+        "lon": 158.41397,
+        "interchanges": []
+      }
+    ]
+  },
+  "T": {
+    "line_code": "T",
+    "name": "Tozai Line",
+    "name_jp": "東西線",
+    "line_number": 2,
+    "color": "Orange",
+    "hex_color": "#f4a460",
+    "text_color": "white",
+    "opened": 1961,
+    "train_length": "6 cars",
+    "train_type": "Type C",
+    "stations": 64,
+    "hubs": 20,
+    "length_km": 64.2,
+    "min_spacing": 327.0,
+    "max_spacing": 1964.0,
+    "avg_spacing": 1007.0,
+    "first_station": "Takanoko",
+    "last_station": "Hojo Daigaku-mae",
+    "station_list": [
+      {
+        "seq": 1,
+        "name_en": "Takanoko",
+        "name_jp": "鷹子",
+        "ward": "Takanoko",
+        "lat": -16.89921,
+        "lon": 158.03568,
+        "interchanges": []
+      },
+      {
+        "seq": 2,
+        "name_en": "Ishioka",
+        "name_jp": "石岡",
+        "ward": "Takanoko",
+        "lat": -16.89048,
+        "lon": 158.04168,
+        "interchanges": []
+      },
+      {
+        "seq": 3,
+        "name_en": "Otsuki",
+        "name_jp": "大月",
+        "ward": "Takanoko",
+        "lat": -16.88284,
+        "lon": 158.04695,
+        "interchanges": []
+      },
+      {
+        "seq": 4,
+        "name_en": "Higashi Takanoko",
+        "name_jp": "東高野子",
+        "ward": "Takanoko",
+        "lat": -16.87545,
+        "lon": 158.05203,
+        "interchanges": []
+      },
+      {
+        "seq": 5,
+        "name_en": "Sakuragi",
+        "name_jp": "桜木",
+        "ward": "Takanoko",
+        "lat": -16.86788,
+        "lon": 158.05734,
+        "interchanges": []
+      },
+      {
+        "seq": 6,
+        "name_en": "Yokogahara",
+        "name_jp": "横ヶ原",
+        "ward": "Takanoko",
+        "lat": -16.85766,
+        "lon": 158.0663,
+        "interchanges": []
+      },
+      {
+        "seq": 7,
+        "name_en": "Takanohara",
+        "name_jp": "高ノ原",
+        "ward": "Takanoko",
+        "lat": -16.84844,
+        "lon": 158.07811,
+        "interchanges": []
+      },
+      {
+        "seq": 8,
+        "name_en": "Kosaki",
+        "name_jp": "小咲",
+        "ward": "Takanoko",
+        "lat": -16.8395,
+        "lon": 158.08948,
+        "interchanges": []
+      },
+      {
+        "seq": 9,
+        "name_en": "Akano",
+        "name_jp": "赤野",
+        "ward": "Kume",
+        "lat": -16.82878,
+        "lon": 158.09719,
+        "interchanges": []
+      },
+      {
+        "seq": 10,
+        "name_en": "Nishi Kashiwa",
+        "name_jp": "西柏",
+        "ward": "Kume",
+        "lat": -16.82006,
+        "lon": 158.10768,
+        "interchanges": []
+      },
+      {
+        "seq": 11,
+        "name_en": "Kashiwa Honmachi",
+        "name_jp": "柏本町",
+        "ward": "Kume",
+        "lat": -16.8175,
+        "lon": 158.11847,
+        "interchanges": []
+      },
+      {
+        "seq": 12,
+        "name_en": "Takenotsuka",
+        "name_jp": "竹ノ塚",
+        "ward": "Kume",
+        "lat": -16.81555,
+        "lon": 158.12798,
+        "interchanges": []
+      },
+      {
+        "seq": 13,
+        "name_en": "Hanami",
+        "name_jp": "花見",
+        "ward": "Kume",
+        "lat": -16.81328,
+        "lon": 158.13936,
+        "interchanges": []
+      },
+      {
+        "seq": 14,
+        "name_en": "Matsuno",
+        "name_jp": "松野",
+        "ward": "Oka",
+        "lat": -16.80906,
+        "lon": 158.14611,
+        "interchanges": []
+      },
+      {
+        "seq": 15,
+        "name_en": "Mikura",
+        "name_jp": "末蔵",
+        "ward": "Oka",
+        "lat": -16.79983,
+        "lon": 158.14977,
+        "interchanges": []
+      },
+      {
+        "seq": 16,
+        "name_en": "Okaichi",
+        "name_jp": "岡市",
+        "ward": "Oka",
+        "lat": -16.78962,
+        "lon": 158.15333,
+        "interchanges": []
+      },
+      {
+        "seq": 17,
+        "name_en": "Nishioka",
+        "name_jp": "西岡",
+        "ward": "Oka",
+        "lat": -16.78017,
+        "lon": 158.15663,
+        "interchanges": []
+      },
+      {
+        "seq": 18,
+        "name_en": "Nishi Kanaya",
+        "name_jp": "西金屋",
+        "ward": "Oka",
+        "lat": -16.77101,
+        "lon": 158.15986,
+        "interchanges": []
+      },
+      {
+        "seq": 19,
+        "name_en": "Futaguchi (T)",
+        "name_jp": "蓋口",
+        "ward": "Uonuma",
+        "lat": -16.7635,
+        "lon": 158.16284,
+        "interchanges": []
+      },
+      {
+        "seq": 20,
+        "name_en": "Minami Uonuma",
+        "name_jp": "南魚沼",
+        "ward": "Uonuma",
+        "lat": -16.75475,
+        "lon": 158.1685,
+        "interchanges": []
+      },
+      {
+        "seq": 21,
+        "name_en": "Uonumacho",
+        "name_jp": "魚沼町",
+        "ward": "Uonuma",
+        "lat": -16.74873,
+        "lon": 158.17129,
+        "interchanges": []
+      },
+      {
+        "seq": 22,
+        "name_en": "Hon-Uonuma",
+        "name_jp": "本魚沼",
+        "ward": "Uonuma",
+        "lat": -16.74324,
+        "lon": 158.17357,
+        "interchanges": []
+      },
+      {
+        "seq": 23,
+        "name_en": "Uonuma Sanchome",
+        "name_jp": "魚沼三丁目",
+        "ward": "Uonuma",
+        "lat": -16.73756,
+        "lon": 158.17614,
+        "interchanges": []
+      },
+      {
+        "seq": 24,
+        "name_en": "Minami Misake",
+        "name_jp": "南味酒",
+        "ward": "Nishi",
+        "lat": -16.73096,
+        "lon": 158.18586,
+        "interchanges": []
+      },
+      {
+        "seq": 25,
+        "name_en": "Kamiya Gochome",
+        "name_jp": "紙屋五丁目",
+        "ward": "Aoi",
+        "lat": -16.73024,
+        "lon": 158.19732,
+        "interchanges": []
+      },
+      {
+        "seq": 26,
+        "name_en": "Kamiya-cho (T)",
+        "name_jp": "紙屋町",
+        "ward": "Aoi",
+        "lat": -16.73102,
+        "lon": 158.20998,
+        "interchanges": [
+          {
+            "line": "M",
+            "name": "Kamiya-cho (M)",
+            "distance": 14
+          }
+        ]
+      },
+      {
+        "seq": 27,
+        "name_en": "Hozumi-Oiwake (T)",
+        "name_jp": "穂積追分",
+        "ward": "Aoi",
+        "lat": -16.73477,
+        "lon": 158.21479,
+        "interchanges": [
+          {
+            "line": "M",
+            "name": "Hozumi-Oiwake (M)",
+            "distance": 25
+          },
+          {
+            "line": "A",
+            "name": "Hozumi-Oiwake (A)",
+            "distance": 96
+          }
+        ]
+      },
+      {
+        "seq": 28,
+        "name_en": "Minami-Hozumi-Oiwake (T)",
+        "name_jp": "南穂積追分",
+        "ward": "Aoi",
+        "lat": -16.73785,
+        "lon": 158.21537,
+        "interchanges": [
+          {
+            "line": "A",
+            "name": "Minami-Hozumi-Oiwake (A)",
+            "distance": 21
+          }
+        ]
+      },
+      {
+        "seq": 29,
+        "name_en": "Matsubaraguchi",
+        "name_jp": "松原口",
+        "ward": "Aoi",
+        "lat": -16.74263,
+        "lon": 158.21477,
+        "interchanges": []
+      },
+      {
+        "seq": 30,
+        "name_en": "Matsubayashi",
+        "name_jp": "松林",
+        "ward": "Nagata",
+        "lat": -16.74824,
+        "lon": 158.21562,
+        "interchanges": []
+      },
+      {
+        "seq": 31,
+        "name_en": "Hiiragi-cho (T)",
+        "name_jp": "柊町",
+        "ward": "Nagata",
+        "lat": -16.75091,
+        "lon": 158.22001,
+        "interchanges": [
+          {
+            "line": "H",
+            "name": "Hiiragi-cho (H)",
+            "distance": 4
+          }
+        ]
+      },
+      {
+        "seq": 32,
+        "name_en": "Kasuga",
+        "name_jp": "春日",
+        "ward": "Nagata",
+        "lat": -16.75229,
+        "lon": 158.22629,
+        "interchanges": []
+      },
+      {
+        "seq": 33,
+        "name_en": "Kasuganohara (T)",
+        "name_jp": "春日ノ原",
+        "ward": "Nagata",
+        "lat": -16.75711,
+        "lon": 158.23145,
+        "interchanges": [
+          {
+            "line": "B",
+            "name": "Kasuganohara (B)",
+            "distance": 5
+          }
+        ]
+      },
+      {
+        "seq": 34,
+        "name_en": "Itobashi",
+        "name_jp": "糸橋",
+        "ward": "Nagata",
+        "lat": -16.75886,
+        "lon": 158.239,
+        "interchanges": []
+      },
+      {
+        "seq": 35,
+        "name_en": "Kayabashi",
+        "name_jp": "萱橋",
+        "ward": "Chiyoda",
+        "lat": -16.75895,
+        "lon": 158.24296,
+        "interchanges": []
+      },
+      {
+        "seq": 36,
+        "name_en": "Inoko-machi (T)",
+        "name_jp": "亥の子町",
+        "ward": "Chiyoda",
+        "lat": -16.75885,
+        "lon": 158.246,
+        "interchanges": [
+          {
+            "line": "C",
+            "name": "Inoko-machi (C)",
+            "distance": 17
+          }
+        ]
+      },
+      {
+        "seq": 37,
+        "name_en": "Minami Nagashima (Spa World Mae)",
+        "name_jp": "南長島 (スパーワルド前)",
+        "ward": "Chuo",
+        "lat": -16.75737,
+        "lon": 158.25258,
+        "interchanges": []
+      },
+      {
+        "seq": 38,
+        "name_en": "Kusanaga (T)",
+        "name_jp": "草永",
+        "ward": "Tama",
+        "lat": -16.75599,
+        "lon": 158.25639,
+        "interchanges": [
+          {
+            "line": "I",
+            "name": "Kusanaga (I)",
+            "distance": 5
+          }
+        ]
+      },
+      {
+        "seq": 39,
+        "name_en": "Omi (T)",
+        "name_jp": "近江",
+        "ward": "Tama",
+        "lat": -16.75544,
+        "lon": 158.25929,
+        "interchanges": [
+          {
+            "line": "S",
+            "name": "Omi (S)",
+            "distance": 1
+          }
+        ]
+      },
+      {
+        "seq": 40,
+        "name_en": "Nagisa-cho (T)",
+        "name_jp": "渚町",
+        "ward": "Tama",
+        "lat": -16.75579,
+        "lon": 158.26237,
+        "interchanges": [
+          {
+            "line": "D",
+            "name": "Nagisa-Cho (D)",
+            "distance": 8
+          }
+        ]
+      },
+      {
+        "seq": 41,
+        "name_en": "Tomita (T)",
+        "name_jp": "富田",
+        "ward": "Tama",
+        "lat": -16.75572,
+        "lon": 158.2664,
+        "interchanges": [
+          {
+            "line": "A",
+            "name": "Tomita (A)",
+            "distance": 7
+          }
+        ]
+      },
+      {
+        "seq": 42,
+        "name_en": "Kawasaki",
+        "name_jp": "川崎",
+        "ward": "Tama",
+        "lat": -16.75268,
+        "lon": 158.2728,
+        "interchanges": []
+      },
+      {
+        "seq": 43,
+        "name_en": "Ikuno",
+        "name_jp": "生野",
+        "ward": "Tamade",
+        "lat": -16.74996,
+        "lon": 158.27646,
+        "interchanges": []
+      },
+      {
+        "seq": 44,
+        "name_en": "Bandaimachi (T)",
+        "name_jp": "磐梯町",
+        "ward": "Tamade",
+        "lat": -16.74719,
+        "lon": 158.28047,
+        "interchanges": [
+          {
+            "line": "G",
+            "name": "Bandaimachi",
+            "distance": 4
+          }
+        ]
+      },
+      {
+        "seq": 45,
+        "name_en": "Yuki Daigaku (T)",
+        "name_jp": "由紀大学前",
+        "ward": "Tamade",
+        "lat": -16.7429,
+        "lon": 158.28239,
+        "interchanges": [
+          {
+            "line": "K",
+            "name": "Uramachi (K)",
+            "distance": 38
+          }
+        ]
+      },
+      {
+        "seq": 46,
+        "name_en": "Yogo",
+        "name_jp": "余郷",
+        "ward": "Tamade",
+        "lat": -16.74037,
+        "lon": 158.28678,
+        "interchanges": []
+      },
+      {
+        "seq": 47,
+        "name_en": "Hatano",
+        "name_jp": "羽田野",
+        "ward": "Tamade",
+        "lat": -16.73416,
+        "lon": 158.28402,
+        "interchanges": []
+      },
+      {
+        "seq": 48,
+        "name_en": "Tokuyama Hondori (T)",
+        "name_jp": "徳山本通",
+        "ward": "Tamade",
+        "lat": -16.72838,
+        "lon": 158.28098,
+        "interchanges": [
+          {
+            "line": "M",
+            "name": "Tokuyama Hondori (M)",
+            "distance": 34
+          }
+        ]
+      },
+      {
+        "seq": 49,
+        "name_en": "Minami-Rokumanji (T)",
+        "name_jp": "南六万寺",
+        "ward": "Rokumanji",
+        "lat": -16.72314,
+        "lon": 158.28372,
+        "interchanges": [
+          {
+            "line": "M",
+            "name": "Minami-Rokumanji (M)",
+            "distance": 0
+          }
+        ]
+      },
+      {
+        "seq": 50,
+        "name_en": "Rokumanji (T)",
+        "name_jp": "六万寺",
+        "ward": "Rokumanji",
+        "lat": -16.71826,
+        "lon": 158.28683,
+        "interchanges": [
+          {
+            "line": "M",
+            "name": "Rokumanji (M)",
+            "distance": 24
+          },
+          {
+            "line": "N",
+            "name": "Rokumanji (N)",
+            "distance": 12
+          }
+        ]
+      },
+      {
+        "seq": 51,
+        "name_en": "Fukaebashi (T)",
+        "name_jp": "深江橋",
+        "ward": "Rokumanji",
+        "lat": -16.71401,
+        "lon": 158.29094,
+        "interchanges": [
+          {
+            "line": "M",
+            "name": "Fukaebashi (M)",
+            "distance": 12
+          }
+        ]
+      },
+      {
+        "seq": 52,
+        "name_en": "Otori",
+        "name_jp": "南鳳",
+        "ward": "Minato",
+        "lat": -16.71036,
+        "lon": 158.29938,
+        "interchanges": []
+      },
+      {
+        "seq": 53,
+        "name_en": "Minami Otori",
+        "name_jp": "南鳳",
+        "ward": "Minato",
+        "lat": -16.72146,
+        "lon": 158.30376,
+        "interchanges": []
+      },
+      {
+        "seq": 54,
+        "name_en": "Atsuta",
+        "name_jp": "熱田",
+        "ward": "Higashi",
+        "lat": -16.73386,
+        "lon": 158.30875,
+        "interchanges": []
+      },
+      {
+        "seq": 55,
+        "name_en": "Tatsumi (T)",
+        "name_jp": "巽",
+        "ward": "Higashi",
+        "lat": -16.74624,
+        "lon": 158.31439,
+        "interchanges": [
+          {
+            "line": "A",
+            "name": "Tatsumi (A)",
+            "distance": 46
+          }
+        ]
+      },
+      {
+        "seq": 56,
+        "name_en": "Higashi Shigemachi (T)",
+        "name_jp": "東重町",
+        "ward": "Higashi",
+        "lat": -16.75503,
+        "lon": 158.31277,
+        "interchanges": [
+          {
+            "line": "K",
+            "name": "Higashi Shigemachi (K)",
+            "distance": 4
+          }
+        ]
+      },
+      {
+        "seq": 57,
+        "name_en": "Minami Okami (T)",
+        "name_jp": "南大紙",
+        "ward": "Minami",
+        "lat": -16.76506,
+        "lon": 158.31315,
+        "interchanges": [
+          {
+            "line": "G",
+            "name": "Minami Okami (G)",
+            "distance": 59
+          }
+        ]
+      },
+      {
+        "seq": 58,
+        "name_en": "Tobeguchi",
+        "name_jp": "砥部口",
+        "ward": "Tobe",
+        "lat": -16.77009,
+        "lon": 158.32995,
+        "interchanges": []
+      },
+      {
+        "seq": 59,
+        "name_en": "Satomura",
+        "name_jp": "里村",
+        "ward": "Tobe",
+        "lat": -16.78058,
+        "lon": 158.34088,
+        "interchanges": []
+      },
+      {
+        "seq": 60,
+        "name_en": "Sekiya",
+        "name_jp": "関谷",
+        "ward": "Tobe",
+        "lat": -16.79133,
+        "lon": 158.35097,
+        "interchanges": []
+      },
+      {
+        "seq": 61,
+        "name_en": "Amano",
+        "name_jp": "天野",
+        "ward": "Tobe",
+        "lat": -16.80106,
+        "lon": 158.36108,
+        "interchanges": []
+      },
+      {
+        "seq": 62,
+        "name_en": "Yatomura",
+        "name_jp": "谷戸村",
+        "ward": "Tobe",
+        "lat": -16.81176,
+        "lon": 158.37129,
+        "interchanges": []
+      },
+      {
+        "seq": 63,
+        "name_en": "Kawaei",
+        "name_jp": "川栄",
+        "ward": "Tobe",
+        "lat": -16.82589,
+        "lon": 158.38081,
+        "interchanges": []
+      },
+      {
+        "seq": 64,
+        "name_en": "Hojo Daigaku-mae",
+        "name_jp": "北条大学前",
+        "ward": "Tobe",
+        "lat": -16.83939,
+        "lon": 158.39225,
+        "interchanges": []
+      }
+    ]
+  },
+  "A": {
+    "line_code": "A",
+    "name": "Asahi Line",
+    "name_jp": "朝日線",
+    "line_number": 3,
+    "color": "Lime Green",
+    "hex_color": "#32cd32",
+    "text_color": "white",
+    "opened": 1965,
+    "train_length": "8 cars",
+    "train_type": "Type B",
+    "stations": 21,
+    "hubs": 13,
+    "length_km": 17.3,
+    "min_spacing": 421.0,
+    "max_spacing": 1675.0,
+    "avg_spacing": 836.0,
+    "first_station": "Hozumi-Oiwake (A)",
+    "last_station": "Tobe Kaigan (A)",
+    "station_list": [
+      {
+        "seq": 1,
+        "name_en": "Hozumi-Oiwake (A)",
+        "name_jp": "穂積追分",
+        "ward": "Aoi",
+        "lat": -16.73405,
+        "lon": 158.21527,
+        "interchanges": [
+          {
+            "line": "M",
+            "name": "Hozumi-Oiwake (M)",
+            "distance": 72
+          },
+          {
+            "line": "T",
+            "name": "Hozumi-Oiwake (T)",
+            "distance": 96
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "name_en": "Minami-Hozumi-Oiwake (A)",
+        "name_jp": "南穂積追分",
+        "ward": "Aoi",
+        "lat": -16.73783,
+        "lon": 158.21556,
+        "interchanges": [
+          {
+            "line": "T",
+            "name": "Minami-Hozumi-Oiwake (T)",
+            "distance": 21
+          }
+        ]
+      },
+      {
+        "seq": 3,
+        "name_en": "Hon-Kitahama",
+        "name_jp": "本北浜",
+        "ward": "Aoi",
+        "lat": -16.74255,
+        "lon": 158.21846,
+        "interchanges": []
+      },
+      {
+        "seq": 4,
+        "name_en": "Hiyori-cho (A)",
+        "name_jp": "日和町",
+        "ward": "Nagata",
+        "lat": -16.74568,
+        "lon": 158.22537,
+        "interchanges": [
+          {
+            "line": "H",
+            "name": "Hiyori-cho (H)",
+            "distance": 12
+          }
+        ]
+      },
+      {
+        "seq": 5,
+        "name_en": "Koen-Minami (A)",
+        "name_jp": "公園南",
+        "ward": "Chiyoda",
+        "lat": -16.74631,
+        "lon": 158.23461,
+        "interchanges": [
+          {
+            "line": "B",
+            "name": "Koen-Minami (B)",
+            "distance": 46
+          }
+        ]
+      },
+      {
+        "seq": 6,
+        "name_en": "Asahimachi Chuo (A)",
+        "name_jp": "旭町中央",
+        "ward": "Chiyoda",
+        "lat": -16.74752,
+        "lon": 158.23944,
+        "interchanges": [
+          {
+            "line": "I",
+            "name": "Asahimachi Chuo (I)",
+            "distance": 8
+          },
+          {
+            "line": "C",
+            "name": "Asahimachi Chuo (C)",
+            "distance": 5
+          }
+        ]
+      },
+      {
+        "seq": 7,
+        "name_en": "Mugishima-guchi",
+        "name_jp": "麦島口",
+        "ward": "Chuo",
+        "lat": -16.74923,
+        "lon": 158.2454,
+        "interchanges": []
+      },
+      {
+        "seq": 8,
+        "name_en": "Nagashima-Honcho  (A)",
+        "name_jp": "長島本町",
+        "ward": "Chuo",
+        "lat": -16.75109,
+        "lon": 158.25029,
+        "interchanges": [
+          {
+            "line": "S",
+            "name": "Nagashima-Honcho (S)",
+            "distance": 3
+          }
+        ]
+      },
+      {
+        "seq": 9,
+        "name_en": "Tamashima Kitaguchi (A)",
+        "name_jp": "玉島北口",
+        "ward": "Tama",
+        "lat": -16.7522,
+        "lon": 158.25487,
+        "interchanges": [
+          {
+            "line": "S",
+            "name": "Tamashima Kitaguchi (S)",
+            "distance": 54
+          }
+        ]
+      },
+      {
+        "seq": 10,
+        "name_en": "Iroha (A)",
+        "name_jp": "彩華",
+        "ward": "Tama",
+        "lat": -16.753,
+        "lon": 158.26226,
+        "interchanges": [
+          {
+            "line": "D",
+            "name": "Iroha (D)",
+            "distance": 19
+          }
+        ]
+      },
+      {
+        "seq": 11,
+        "name_en": "Tomita (A)",
+        "name_jp": "富田",
+        "ward": "Tama",
+        "lat": -16.75575,
+        "lon": 158.26646,
+        "interchanges": [
+          {
+            "line": "T",
+            "name": "Tomita (T)",
+            "distance": 7
+          }
+        ]
+      },
+      {
+        "seq": 12,
+        "name_en": "Asahijima",
+        "name_jp": "旭島",
+        "ward": "Tama",
+        "lat": -16.75647,
+        "lon": 158.27147,
+        "interchanges": []
+      },
+      {
+        "seq": 13,
+        "name_en": "Kairyugawa",
+        "name_jp": "海龍川",
+        "ward": "Tama",
+        "lat": -16.75462,
+        "lon": 158.27773,
+        "interchanges": []
+      },
+      {
+        "seq": 14,
+        "name_en": "Takagawa (A)",
+        "name_jp": "高川",
+        "ward": "Minami",
+        "lat": -16.75329,
+        "lon": 158.2891,
+        "interchanges": [
+          {
+            "line": "G",
+            "name": "Takagawa (G)",
+            "distance": 27
+          },
+          {
+            "line": "N",
+            "name": "Takagawa (N)",
+            "distance": 34
+          }
+        ]
+      },
+      {
+        "seq": 15,
+        "name_en": "Isaniwa",
+        "name_jp": "伊佐爾波",
+        "ward": "Minami",
+        "lat": -16.75706,
+        "lon": 158.29928,
+        "interchanges": []
+      },
+      {
+        "seq": 16,
+        "name_en": "Shigemachi (A)",
+        "name_jp": "重町",
+        "ward": "Higashi",
+        "lat": -16.75277,
+        "lon": 158.30519,
+        "interchanges": [
+          {
+            "line": "K",
+            "name": "Shigemachi (K)",
+            "distance": 92
+          }
+        ]
+      },
+      {
+        "seq": 17,
+        "name_en": "Asakayama",
+        "name_jp": "浅香山",
+        "ward": "Higashi",
+        "lat": -16.74786,
+        "lon": 158.3079,
+        "interchanges": []
+      },
+      {
+        "seq": 18,
+        "name_en": "Tatsumi (A)",
+        "name_jp": "巽",
+        "ward": "Higashi",
+        "lat": -16.74637,
+        "lon": 158.31478,
+        "interchanges": [
+          {
+            "line": "T",
+            "name": "Tatsumi (T)",
+            "distance": 46
+          }
+        ]
+      },
+      {
+        "seq": 19,
+        "name_en": "Tanabe",
+        "name_jp": "田辺",
+        "ward": "Tobe",
+        "lat": -16.74769,
+        "lon": 158.32542,
+        "interchanges": []
+      },
+      {
+        "seq": 20,
+        "name_en": "Tobe Honmachi",
+        "name_jp": "砥部本町",
+        "ward": "Tobe",
+        "lat": -16.749,
+        "lon": 158.33659,
+        "interchanges": []
+      },
+      {
+        "seq": 21,
+        "name_en": "Tobe Kaigan (A)",
+        "name_jp": "砥部海岸",
+        "ward": "Tobe",
+        "lat": -16.75024,
+        "lon": 158.35163,
+        "interchanges": [
+          {
+            "line": "M",
+            "name": "Tobe Kaigan (M)",
+            "distance": 10
+          }
+        ]
+      }
+    ]
+  },
+  "C": {
+    "line_code": "C",
+    "name": "Chūō Line",
+    "name_jp": "中央線",
+    "line_number": 4,
+    "color": "Green",
+    "hex_color": "#009e60",
+    "text_color": "white",
+    "opened": 1967,
+    "train_length": "5 cars",
+    "train_type": "Type D",
+    "stations": 26,
+    "hubs": 9,
+    "length_km": 36.5,
+    "min_spacing": 265.0,
+    "max_spacing": 2606.0,
+    "avg_spacing": 1376.0,
+    "first_station": "Koi",
+    "last_station": "Nagatacho (C)",
+    "station_list": [
+      {
+        "seq": 1,
+        "name_en": "Koi",
+        "name_jp": "鯉",
+        "ward": "Shigenobu",
+        "lat": -16.92803,
+        "lon": 158.19469,
+        "interchanges": []
+      },
+      {
+        "seq": 2,
+        "name_en": "Yama-cho",
+        "name_jp": "山町",
+        "ward": "Shigenobu",
+        "lat": -16.92613,
+        "lon": 158.21809,
+        "interchanges": []
+      },
+      {
+        "seq": 3,
+        "name_en": "Ishite",
+        "name_jp": "石手",
+        "ward": "Ishite",
+        "lat": -16.91683,
+        "lon": 158.23799,
+        "interchanges": []
+      },
+      {
+        "seq": 4,
+        "name_en": "Mon-machi",
+        "name_jp": "門町",
+        "ward": "Ishite",
+        "lat": -16.89417,
+        "lon": 158.24256,
+        "interchanges": []
+      },
+      {
+        "seq": 5,
+        "name_en": "Kairyu-machi",
+        "name_jp": "海龍町",
+        "ward": "Hineno",
+        "lat": -16.87548,
+        "lon": 158.25535,
+        "interchanges": []
+      },
+      {
+        "seq": 6,
+        "name_en": "Kokou",
+        "name_jp": "孤高",
+        "ward": "Minami",
+        "lat": -16.86076,
+        "lon": 158.26297,
+        "interchanges": []
+      },
+      {
+        "seq": 7,
+        "name_en": "Rinjou",
+        "name_jp": "林城",
+        "ward": "Minami",
+        "lat": -16.84768,
+        "lon": 158.26154,
+        "interchanges": []
+      },
+      {
+        "seq": 8,
+        "name_en": "Kinsuta-cho (C)",
+        "name_jp": "金鬢町",
+        "ward": "Yanagimoto",
+        "lat": -16.83321,
+        "lon": 158.26046,
+        "interchanges": [
+          {
+            "line": "H",
+            "name": "Kinsuta-cho (H)",
+            "distance": 30
+          }
+        ]
+      },
+      {
+        "seq": 9,
+        "name_en": "Tanabata",
+        "name_jp": "七夕",
+        "ward": "Yanagimoto",
+        "lat": -16.81905,
+        "lon": 158.26872,
+        "interchanges": []
+      },
+      {
+        "seq": 10,
+        "name_en": "Yamagata",
+        "name_jp": "山形",
+        "ward": "Yanagimoto",
+        "lat": -16.803,
+        "lon": 158.27286,
+        "interchanges": []
+      },
+      {
+        "seq": 11,
+        "name_en": "Sakaki",
+        "name_jp": "榊",
+        "ward": "Yanagimoto",
+        "lat": -16.78746,
+        "lon": 158.27243,
+        "interchanges": []
+      },
+      {
+        "seq": 12,
+        "name_en": "Shimabara",
+        "name_jp": "島原",
+        "ward": "Yanagimoto",
+        "lat": -16.77781,
+        "lon": 158.25964,
+        "interchanges": []
+      },
+      {
+        "seq": 13,
+        "name_en": "Ajisai-machi (C)",
+        "name_jp": "紫陽花町",
+        "ward": "Chiyoda",
+        "lat": -16.76423,
+        "lon": 158.25036,
+        "interchanges": [
+          {
+            "line": "N",
+            "name": "Ajisai-machi (N)",
+            "distance": 196
+          }
+        ]
+      },
+      {
+        "seq": 14,
+        "name_en": "Inoko-machi (C)",
+        "name_jp": "亥の子町",
+        "ward": "Chiyoda",
+        "lat": -16.75893,
+        "lon": 158.24587,
+        "interchanges": [
+          {
+            "line": "T",
+            "name": "Inoko-machi (T)",
+            "distance": 17
+          }
+        ]
+      },
+      {
+        "seq": 15,
+        "name_en": "Yonezawa",
+        "name_jp": "米沢",
+        "ward": "Chiyoda",
+        "lat": -16.75331,
+        "lon": 158.24249,
+        "interchanges": []
+      },
+      {
+        "seq": 16,
+        "name_en": "Asahimachi Chuo (C)",
+        "name_jp": "旭町中央",
+        "ward": "Chiyoda",
+        "lat": -16.74751,
+        "lon": 158.2394,
+        "interchanges": [
+          {
+            "line": "A",
+            "name": "Asahimachi Chuo (A)",
+            "distance": 5
+          },
+          {
+            "line": "I",
+            "name": "Asahimachi Chuo (I)",
+            "distance": 7
+          }
+        ]
+      },
+      {
+        "seq": 17,
+        "name_en": "National Diet of Okaiken - East",
+        "name_jp": "国会議事堂前東",
+        "ward": "Chiyoda",
+        "lat": -16.7445,
+        "lon": 158.23935,
+        "interchanges": [
+          {
+            "line": "M",
+            "name": "Okami Chuo (M)",
+            "distance": 262
+          },
+          {
+            "line": "S",
+            "name": "Okami Chuo (S)",
+            "distance": 265
+          },
+          {
+            "line": "I",
+            "name": "National Diet of Okaiken - West",
+            "distance": 210
+          }
+        ]
+      },
+      {
+        "seq": 18,
+        "name_en": "Okami Chuo (C)",
+        "name_jp": "大紙中央",
+        "ward": "Chiyoda",
+        "lat": -16.74219,
+        "lon": 158.23994,
+        "interchanges": [
+          {
+            "line": "M",
+            "name": "Okami Chuo (M)",
+            "distance": 53
+          },
+          {
+            "line": "S",
+            "name": "Okami Chuo (S)",
+            "distance": 0
+          }
+        ]
+      },
+      {
+        "seq": 19,
+        "name_en": "Komorebi",
+        "name_jp": "木漏れ日",
+        "ward": "Chiyoda",
+        "lat": -16.73839,
+        "lon": 158.24644,
+        "interchanges": []
+      },
+      {
+        "seq": 20,
+        "name_en": "City Hall (C)",
+        "name_jp": "楽庵町",
+        "ward": "Chiyoda",
+        "lat": -16.7366,
+        "lon": 158.25234,
+        "interchanges": [
+          {
+            "line": "G",
+            "name": "City Hall",
+            "distance": 13
+          }
+        ]
+      },
+      {
+        "seq": 21,
+        "name_en": "Chuo Nagashima",
+        "name_jp": "鉄",
+        "ward": "Chuo",
+        "lat": -16.73207,
+        "lon": 158.25978,
+        "interchanges": [
+          {
+            "line": "B",
+            "name": "Nanboku Nagashima",
+            "distance": 139
+          }
+        ]
+      },
+      {
+        "seq": 22,
+        "name_en": "Hamakura (C)",
+        "name_jp": "濱倉",
+        "ward": "Chuo",
+        "lat": -16.72433,
+        "lon": 158.26013,
+        "interchanges": [
+          {
+            "line": "K",
+            "name": "Hamakura (K)",
+            "distance": 8
+          }
+        ]
+      },
+      {
+        "seq": 23,
+        "name_en": "Iwa",
+        "name_jp": "岩",
+        "ward": "Chuo",
+        "lat": -16.71767,
+        "lon": 158.26561,
+        "interchanges": []
+      },
+      {
+        "seq": 24,
+        "name_en": "Settsu",
+        "name_jp": "摂津",
+        "ward": "Rokumanji",
+        "lat": -16.71214,
+        "lon": 158.27523,
+        "interchanges": []
+      },
+      {
+        "seq": 25,
+        "name_en": "Shiokaze-machi (C)",
+        "name_jp": "潮風町",
+        "ward": "Minato",
+        "lat": -16.70191,
+        "lon": 158.27223,
+        "interchanges": [
+          {
+            "line": "N",
+            "name": "Shiokaze-machi (N)",
+            "distance": 12
+          }
+        ]
+      },
+      {
+        "seq": 26,
+        "name_en": "Nagatacho (C)",
+        "name_jp": "永田町",
+        "ward": "Minato",
+        "lat": -16.69453,
+        "lon": 158.27048,
+        "interchanges": [
+          {
+            "line": "D",
+            "name": "Nagatacho (D)",
+            "distance": 6
+          },
+          {
+            "line": "P",
+            "name": "Nagata-cho (P)",
+            "distance": 19
+          }
+        ]
+      }
+    ]
+  },
+  "B": {
+    "line_code": "B",
+    "name": "Nanboku Line",
+    "name_jp": "南北線",
+    "line_number": 5,
+    "color": "Blue",
+    "hex_color": "#4169E1",
+    "text_color": "white",
+    "opened": 1969,
+    "train_length": "10 cars",
+    "train_type": "Type A",
+    "stations": 24,
+    "hubs": 10,
+    "length_km": 26.4,
+    "min_spacing": 499.0,
+    "max_spacing": 1875.0,
+    "avg_spacing": 1123.0,
+    "first_station": "Kume Chuo",
+    "last_station": "Kitanada (B)",
+    "station_list": [
+      {
+        "seq": 1,
+        "name_en": "Kume Chuo",
+        "name_jp": "久米中央",
+        "ward": "Kume",
+        "lat": -16.84354,
+        "lon": 158.14102,
+        "interchanges": []
+      },
+      {
+        "seq": 2,
+        "name_en": "Gotenyama",
+        "name_jp": "御殿山",
+        "ward": "Kume",
+        "lat": -16.83809,
+        "lon": 158.14999,
+        "interchanges": []
+      },
+      {
+        "seq": 3,
+        "name_en": "Kume Gakuin-mae",
+        "name_jp": "久米学院前",
+        "ward": "Kume",
+        "lat": -16.83085,
+        "lon": 158.16189,
+        "interchanges": []
+      },
+      {
+        "seq": 4,
+        "name_en": "Hanamaki Koen",
+        "name_jp": "花巻公園",
+        "ward": "Oka",
+        "lat": -16.82327,
+        "lon": 158.17457,
+        "interchanges": []
+      },
+      {
+        "seq": 5,
+        "name_en": "Koga",
+        "name_jp": "甲賀",
+        "ward": "Nagata",
+        "lat": -16.81773,
+        "lon": 158.18564,
+        "interchanges": []
+      },
+      {
+        "seq": 6,
+        "name_en": "Tedori Chuo (B)",
+        "name_jp": "手取中央",
+        "ward": "Nagata",
+        "lat": -16.80868,
+        "lon": 158.19126,
+        "interchanges": [
+          {
+            "line": "G",
+            "name": "Tedori Chuo",
+            "distance": 27
+          }
+        ]
+      },
+      {
+        "seq": 7,
+        "name_en": "Kita Tedori",
+        "name_jp": "北手取",
+        "ward": "Nagata",
+        "lat": -16.80108,
+        "lon": 158.19751,
+        "interchanges": []
+      },
+      {
+        "seq": 8,
+        "name_en": "Saki",
+        "name_jp": "左記",
+        "ward": "Nagata",
+        "lat": -16.78534,
+        "lon": 158.20365,
+        "interchanges": []
+      },
+      {
+        "seq": 9,
+        "name_en": "Hamagawa",
+        "name_jp": "濱川",
+        "ward": "Nagata",
+        "lat": -16.7699,
+        "lon": 158.20656,
+        "interchanges": []
+      },
+      {
+        "seq": 10,
+        "name_en": "National Stadium",
+        "name_jp": "国立競技場",
+        "ward": "Nagata",
+        "lat": -16.76268,
+        "lon": 158.21381,
+        "interchanges": []
+      },
+      {
+        "seq": 11,
+        "name_en": "Hino (B)",
+        "name_jp": "ひの",
+        "ward": "Nagata",
+        "lat": -16.75924,
+        "lon": 158.22368,
+        "interchanges": [
+          {
+            "line": "H",
+            "name": "Hino (H)",
+            "distance": 15
+          }
+        ]
+      },
+      {
+        "seq": 12,
+        "name_en": "Kasuganohara (B)",
+        "name_jp": "春日ノ原",
+        "ward": "Nagata",
+        "lat": -16.7571,
+        "lon": 158.23149,
+        "interchanges": [
+          {
+            "line": "T",
+            "name": "Kasuganohara (T)",
+            "distance": 5
+          }
+        ]
+      },
+      {
+        "seq": 13,
+        "name_en": "Tokachi",
+        "name_jp": "十勝",
+        "ward": "Chiyoda",
+        "lat": -16.75302,
+        "lon": 158.23873,
+        "interchanges": []
+      },
+      {
+        "seq": 14,
+        "name_en": "Koen-Minami (B)",
+        "name_jp": "公園南",
+        "ward": "Chiyoda",
+        "lat": -16.74629,
+        "lon": 158.23502,
+        "interchanges": [
+          {
+            "line": "A",
+            "name": "Koen-Minami (A)",
+            "distance": 46
+          }
+        ]
+      },
+      {
+        "seq": 15,
+        "name_en": "Otemachi (B)",
+        "name_jp": "大手町",
+        "ward": "Chiyoda",
+        "lat": -16.7419,
+        "lon": 158.23404,
+        "interchanges": [
+          {
+            "line": "M",
+            "name": "Otemachi (M)",
+            "distance": 7
+          }
+        ]
+      },
+      {
+        "seq": 16,
+        "name_en": "Naiki Mon",
+        "name_jp": "内記門",
+        "ward": "Chiyoda",
+        "lat": -16.73659,
+        "lon": 158.23774,
+        "interchanges": []
+      },
+      {
+        "seq": 17,
+        "name_en": "Aoyama Yagura (B)",
+        "name_jp": "青山櫓",
+        "ward": "Chiyoda",
+        "lat": -16.7354,
+        "lon": 158.24414,
+        "interchanges": [
+          {
+            "line": "S",
+            "name": "Aoyama Yagura (S)",
+            "distance": 120
+          }
+        ]
+      },
+      {
+        "seq": 18,
+        "name_en": "Aoyama (B)",
+        "name_jp": "青山",
+        "ward": "Chiyoda",
+        "lat": -16.73404,
+        "lon": 158.2486,
+        "interchanges": [
+          {
+            "line": "G",
+            "name": "Aoyama",
+            "distance": 25
+          }
+        ]
+      },
+      {
+        "seq": 19,
+        "name_en": "Nanboku Nagashima",
+        "name_jp": "南北長島",
+        "ward": "Chuo",
+        "lat": -16.73082,
+        "lon": 158.25969,
+        "interchanges": [
+          {
+            "line": "C",
+            "name": "Chuo Nagashima",
+            "distance": 139
+          }
+        ]
+      },
+      {
+        "seq": 20,
+        "name_en": "Suminoe (B)",
+        "name_jp": "住之江",
+        "ward": "Tamade",
+        "lat": -16.72703,
+        "lon": 158.27035,
+        "interchanges": [
+          {
+            "line": "K",
+            "name": "Suminoe (K)",
+            "distance": 52
+          }
+        ]
+      },
+      {
+        "seq": 21,
+        "name_en": "Chikanada",
+        "name_jp": "千賀灘",
+        "ward": "Rokumanji",
+        "lat": -16.71924,
+        "lon": 158.27687,
+        "interchanges": []
+      },
+      {
+        "seq": 22,
+        "name_en": "Tokushige (B)",
+        "name_jp": "徳重",
+        "ward": "Rokumanji",
+        "lat": -16.71431,
+        "lon": 158.28272,
+        "interchanges": [
+          {
+            "line": "N",
+            "name": "Tokushige (N)",
+            "distance": 20
+          },
+          {
+            "line": "D",
+            "name": "Tokushige (D)",
+            "distance": 296
+          }
+        ]
+      },
+      {
+        "seq": 23,
+        "name_en": "Kasumi",
+        "name_jp": "霞",
+        "ward": "Minato",
+        "lat": -16.70431,
+        "lon": 158.28896,
+        "interchanges": []
+      },
+      {
+        "seq": 24,
+        "name_en": "Kitanada (B)",
+        "name_jp": "きたなだ",
+        "ward": "Minato",
+        "lat": -16.69653,
+        "lon": 158.29286,
+        "interchanges": [
+          {
+            "line": "P",
+            "name": "Kitanada (P)",
+            "distance": 14
+          }
+        ]
+      }
+    ]
+  },
+  "K": {
+    "line_code": "K",
+    "name": "Tokuyama Line",
+    "name_jp": "徳山線",
+    "line_number": 6,
+    "color": "Purple",
+    "hex_color": "#910f91",
+    "text_color": "white",
+    "opened": 1969,
+    "train_length": "10 cars",
+    "train_type": "Type A",
+    "stations": 21,
+    "hubs": 10,
+    "length_km": 26.9,
+    "min_spacing": 520.0,
+    "max_spacing": 2710.0,
+    "avg_spacing": 1330.0,
+    "first_station": "Tokai",
+    "last_station": "Hikari-cho",
+    "station_list": [
+      {
+        "seq": 1,
+        "name_en": "Tokai",
+        "name_jp": "遠海",
+        "ward": "Nishi",
+        "lat": -16.70593,
+        "lon": 158.18168,
+        "interchanges": []
+      },
+      {
+        "seq": 2,
+        "name_en": "Makoya",
+        "name_jp": "眞子屋",
+        "ward": "Nishi",
+        "lat": -16.7083,
+        "lon": 158.19696,
+        "interchanges": []
+      },
+      {
+        "seq": 3,
+        "name_en": "Mitani",
+        "name_jp": "三谷",
+        "ward": "Sugamo",
+        "lat": -16.71242,
+        "lon": 158.20724,
+        "interchanges": []
+      },
+      {
+        "seq": 4,
+        "name_en": "Teruo (K)",
+        "name_jp": "輝夫",
+        "ward": "Aoi",
+        "lat": -16.72512,
+        "lon": 158.2242,
+        "interchanges": [
+          {
+            "line": "H",
+            "name": "Teruo (H)",
+            "distance": 83
+          }
+        ]
+      },
+      {
+        "seq": 5,
+        "name_en": "Hagoromo",
+        "name_jp": "羽衣",
+        "ward": "Aoi",
+        "lat": -16.72908,
+        "lon": 158.232,
+        "interchanges": []
+      },
+      {
+        "seq": 6,
+        "name_en": "Hanazono (K)",
+        "name_jp": "花園",
+        "ward": "Chiyoda",
+        "lat": -16.73117,
+        "lon": 158.23899,
+        "interchanges": [
+          {
+            "line": "I",
+            "name": "Hanazono (I)",
+            "distance": 196
+          }
+        ]
+      },
+      {
+        "seq": 7,
+        "name_en": "Yamabe (K)",
+        "name_jp": "山邉",
+        "ward": "Chiyoda",
+        "lat": -16.72877,
+        "lon": 158.24425,
+        "interchanges": [
+          {
+            "line": "S",
+            "name": "Yamabe (S)",
+            "distance": 7
+          },
+          {
+            "line": "G",
+            "name": "Yamabe",
+            "distance": 5
+          }
+        ]
+      },
+      {
+        "seq": 8,
+        "name_en": "Hokuto",
+        "name_jp": "北斗",
+        "ward": "Chiyoda",
+        "lat": -16.72595,
+        "lon": 158.24808,
+        "interchanges": []
+      },
+      {
+        "seq": 9,
+        "name_en": "Imamura",
+        "name_jp": "今村",
+        "ward": "Chiyoda",
+        "lat": -16.72437,
+        "lon": 158.25334,
+        "interchanges": []
+      },
+      {
+        "seq": 10,
+        "name_en": "Hamakura (K)",
+        "name_jp": "濱倉",
+        "ward": "Chuo",
+        "lat": -16.72432,
+        "lon": 158.26006,
+        "interchanges": [
+          {
+            "line": "C",
+            "name": "Hamakura (C)",
+            "distance": 8
+          }
+        ]
+      },
+      {
+        "seq": 11,
+        "name_en": "Suminoe (K)",
+        "name_jp": "住之江",
+        "ward": "Tamade",
+        "lat": -16.72656,
+        "lon": 158.27039,
+        "interchanges": [
+          {
+            "line": "B",
+            "name": "Suminoe (B)",
+            "distance": 52
+          }
+        ]
+      },
+      {
+        "seq": 12,
+        "name_en": "Yugawara (K)",
+        "name_jp": "湯河原",
+        "ward": "Tamade",
+        "lat": -16.73383,
+        "lon": 158.27759,
+        "interchanges": [
+          {
+            "line": "M",
+            "name": "Yugawara (M)",
+            "distance": 45
+          }
+        ]
+      },
+      {
+        "seq": 13,
+        "name_en": "Tamade",
+        "name_jp": "玉出",
+        "ward": "Tamade",
+        "lat": -16.73784,
+        "lon": 158.28,
+        "interchanges": []
+      },
+      {
+        "seq": 14,
+        "name_en": "Uramachi (K)",
+        "name_jp": "裏町",
+        "ward": "Tamade",
+        "lat": -16.74319,
+        "lon": 158.28257,
+        "interchanges": [
+          {
+            "line": "T",
+            "name": "Yuki Daigaku (T)",
+            "distance": 38
+          }
+        ]
+      },
+      {
+        "seq": 15,
+        "name_en": "Kuninushi (K)",
+        "name_jp": "国主",
+        "ward": "Higashi",
+        "lat": -16.75005,
+        "lon": 158.29378,
+        "interchanges": [
+          {
+            "line": "N",
+            "name": "Kuninushi (N)",
+            "distance": 6
+          }
+        ]
+      },
+      {
+        "seq": 16,
+        "name_en": "Shigemachi (K)",
+        "name_jp": "重町",
+        "ward": "Higashi",
+        "lat": -16.75293,
+        "lon": 158.30438,
+        "interchanges": [
+          {
+            "line": "A",
+            "name": "Shigemachi (A)",
+            "distance": 92
+          }
+        ]
+      },
+      {
+        "seq": 17,
+        "name_en": "Higashi Shigemachi (K)",
+        "name_jp": "漣町",
+        "ward": "Higashi",
+        "lat": -16.75505,
+        "lon": 158.31279,
+        "interchanges": [
+          {
+            "line": "T",
+            "name": "Higashi Shigemachi (T)",
+            "distance": 4
+          }
+        ]
+      },
+      {
+        "seq": 18,
+        "name_en": "Tobe-gawa",
+        "name_jp": "砥部川",
+        "ward": "Tobe",
+        "lat": -16.75968,
+        "lon": 158.32779,
+        "interchanges": []
+      },
+      {
+        "seq": 19,
+        "name_en": "Tobe-yama",
+        "name_jp": "砥部山",
+        "ward": "Tobe",
+        "lat": -16.76721,
+        "lon": 158.35102,
+        "interchanges": []
+      },
+      {
+        "seq": 20,
+        "name_en": "Tobe-cho",
+        "name_jp": "砥部町",
+        "ward": "Tobe",
+        "lat": -16.77504,
+        "lon": 158.37415,
+        "interchanges": []
+      },
+      {
+        "seq": 21,
+        "name_en": "Hikari-cho",
+        "name_jp": "光町",
+        "ward": "Masaki",
+        "lat": -16.78641,
+        "lon": 158.39572,
+        "interchanges": []
+      }
+    ]
+  },
+  "N": {
+    "line_code": "N",
+    "name": "Nagata Line",
+    "name_jp": "長田線",
+    "line_number": 7,
+    "color": "Pink",
+    "hex_color": "#ff0099",
+    "text_color": "white",
+    "opened": 1990,
+    "train_length": "8 cars",
+    "train_type": "Type B",
+    "stations": 38,
+    "hubs": 13,
+    "length_km": 62.3,
+    "min_spacing": 441.0,
+    "max_spacing": 3069.0,
+    "avg_spacing": 1666.0,
+    "first_station": "Toji-cho",
+    "last_station": "Komorebi-machi",
+    "station_list": [
+      {
+        "seq": 1,
+        "name_en": "Toji-cho",
+        "name_jp": "冬至町",
+        "ward": "Karasaki",
+        "lat": -16.58724,
+        "lon": 158.09012,
+        "interchanges": []
+      },
+      {
+        "seq": 2,
+        "name_en": "Arashiyama-cho",
+        "name_jp": "嵐山町",
+        "ward": "Karasaki",
+        "lat": -16.6065,
+        "lon": 158.10996,
+        "interchanges": []
+      },
+      {
+        "seq": 3,
+        "name_en": "Asakaze-machi",
+        "name_jp": "朝風町",
+        "ward": "Karasaki",
+        "lat": -16.62564,
+        "lon": 158.12991,
+        "interchanges": []
+      },
+      {
+        "seq": 4,
+        "name_en": "Iwagami",
+        "name_jp": "岩神",
+        "ward": "Mitsu-Minato",
+        "lat": -16.63997,
+        "lon": 158.15337,
+        "interchanges": []
+      },
+      {
+        "seq": 5,
+        "name_en": "Shippou-machi",
+        "name_jp": "七宝町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.64937,
+        "lon": 158.17929,
+        "interchanges": []
+      },
+      {
+        "seq": 6,
+        "name_en": "Mitsu-Minato",
+        "name_jp": "三津港",
+        "ward": "Mitsu-Minato",
+        "lat": -16.65608,
+        "lon": 158.20611,
+        "interchanges": []
+      },
+      {
+        "seq": 7,
+        "name_en": "Hana-cho (N)",
+        "name_jp": "花町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.66239,
+        "lon": 158.22005,
+        "interchanges": [
+          {
+            "line": "H",
+            "name": "Hana-cho (H)",
+            "distance": 39
+          }
+        ]
+      },
+      {
+        "seq": 8,
+        "name_en": "Hiryu-bashi",
+        "name_jp": "飛龍橋",
+        "ward": "Mitsu-Minato",
+        "lat": -16.6689,
+        "lon": 158.23045,
+        "interchanges": []
+      },
+      {
+        "seq": 9,
+        "name_en": "Amatsumara-machi (N)",
+        "name_jp": "天津麻羅町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.67509,
+        "lon": 158.23438,
+        "interchanges": [
+          {
+            "line": "I",
+            "name": "Amatsumara-machi (I)",
+            "distance": 94
+          },
+          {
+            "line": "D",
+            "name": "Amatsumara-machi (D)",
+            "distance": 11
+          }
+        ]
+      },
+      {
+        "seq": 10,
+        "name_en": "Iwakura",
+        "name_jp": "磐座",
+        "ward": "Sugamo",
+        "lat": -16.68835,
+        "lon": 158.23814,
+        "interchanges": []
+      },
+      {
+        "seq": 11,
+        "name_en": "Kashi (N)",
+        "name_jp": "樫",
+        "ward": "Sugamo",
+        "lat": -16.69916,
+        "lon": 158.24154,
+        "interchanges": [
+          {
+            "line": "S",
+            "name": "Kashi",
+            "distance": 27
+          }
+        ]
+      },
+      {
+        "seq": 12,
+        "name_en": "Asuka-jima",
+        "name_jp": "飛鳥",
+        "ward": "Sugamo",
+        "lat": -16.70042,
+        "lon": 158.25181,
+        "interchanges": []
+      },
+      {
+        "seq": 13,
+        "name_en": "Higan",
+        "name_jp": "彼岸",
+        "ward": "Minato",
+        "lat": -16.70118,
+        "lon": 158.26418,
+        "interchanges": []
+      },
+      {
+        "seq": 14,
+        "name_en": "Tochigi",
+        "name_jp": "栃木",
+        "ward": "Minato",
+        "lat": -16.70147,
+        "lon": 158.26836,
+        "interchanges": []
+      },
+      {
+        "seq": 15,
+        "name_en": "Shiokaze-machi (N)",
+        "name_jp": "潮風町",
+        "ward": "Minato",
+        "lat": -16.70183,
+        "lon": 158.27231,
+        "interchanges": [
+          {
+            "line": "C",
+            "name": "Shiokaze-machi (C)",
+            "distance": 12
+          }
+        ]
+      },
+      {
+        "seq": 16,
+        "name_en": "Hikari",
+        "name_jp": "光",
+        "ward": "Rokumanji",
+        "lat": -16.70983,
+        "lon": 158.28056,
+        "interchanges": []
+      },
+      {
+        "seq": 17,
+        "name_en": "Tokushige (N)",
+        "name_jp": "我龍橋",
+        "ward": "Rokumanji",
+        "lat": -16.71448,
+        "lon": 158.28267,
+        "interchanges": [
+          {
+            "line": "B",
+            "name": "Tokushige (B)",
+            "distance": 20
+          }
+        ]
+      },
+      {
+        "seq": 18,
+        "name_en": "Rokumanji (N)",
+        "name_jp": "六万寺",
+        "ward": "Rokumanji",
+        "lat": -16.71823,
+        "lon": 158.28672,
+        "interchanges": [
+          {
+            "line": "M",
+            "name": "Rokumanji (M)",
+            "distance": 15
+          },
+          {
+            "line": "T",
+            "name": "Rokumanji (T)",
+            "distance": 12
+          }
+        ]
+      },
+      {
+        "seq": 19,
+        "name_en": "Yamada",
+        "name_jp": "山田",
+        "ward": "Rokumanji",
+        "lat": -16.72343,
+        "lon": 158.28946,
+        "interchanges": []
+      },
+      {
+        "seq": 20,
+        "name_en": "Aigawa",
+        "name_jp": "合沢",
+        "ward": "Higashi",
+        "lat": -16.73165,
+        "lon": 158.29464,
+        "interchanges": []
+      },
+      {
+        "seq": 21,
+        "name_en": "Higashi-Yamada",
+        "name_jp": "東山田",
+        "ward": "Higashi",
+        "lat": -16.74409,
+        "lon": 158.30089,
+        "interchanges": []
+      },
+      {
+        "seq": 22,
+        "name_en": "Kuninushi (N)",
+        "name_jp": "国主",
+        "ward": "Higashi",
+        "lat": -16.75,
+        "lon": 158.29377,
+        "interchanges": [
+          {
+            "line": "K",
+            "name": "Kuninushi (K)",
+            "distance": 6
+          }
+        ]
+      },
+      {
+        "seq": 23,
+        "name_en": "Takagawa (N)",
+        "name_jp": "高川",
+        "ward": "Minami",
+        "lat": -16.75319,
+        "lon": 158.28881,
+        "interchanges": [
+          {
+            "line": "A",
+            "name": "Takagawa (A)",
+            "distance": 34
+          },
+          {
+            "line": "G",
+            "name": "Takagawa (G)",
+            "distance": 18
+          }
+        ]
+      },
+      {
+        "seq": 24,
+        "name_en": "Kagura",
+        "name_jp": "神楽",
+        "ward": "Minami",
+        "lat": -16.75831,
+        "lon": 158.28067,
+        "interchanges": []
+      },
+      {
+        "seq": 25,
+        "name_en": "Minami-Sasame (N)",
+        "name_jp": "南佐々目",
+        "ward": "Minami",
+        "lat": -16.76115,
+        "lon": 158.27449,
+        "interchanges": [
+          {
+            "line": "I",
+            "name": "Minami-Sasame",
+            "distance": 8
+          }
+        ]
+      },
+      {
+        "seq": 26,
+        "name_en": "Shou (N)",
+        "name_jp": "庄",
+        "ward": "Minami",
+        "lat": -16.76308,
+        "lon": 158.26825,
+        "interchanges": [
+          {
+            "line": "S",
+            "name": "Shou (S)",
+            "distance": 0
+          }
+        ]
+      },
+      {
+        "seq": 27,
+        "name_en": "Byakudou-cho (N)",
+        "name_jp": "白檀町",
+        "ward": "Tama",
+        "lat": -16.76235,
+        "lon": 158.26138,
+        "interchanges": [
+          {
+            "line": "S",
+            "name": "Byakudou-cho (S)",
+            "distance": 57
+          },
+          {
+            "line": "D",
+            "name": "Byakudou-cho (D)",
+            "distance": 22
+          }
+        ]
+      },
+      {
+        "seq": 28,
+        "name_en": "Ajisai-machi (N)",
+        "name_jp": "暁",
+        "ward": "Chiyoda",
+        "lat": -16.76523,
+        "lon": 158.24891,
+        "interchanges": [
+          {
+            "line": "C",
+            "name": "Ajisai-machi (C)",
+            "distance": 196
+          }
+        ]
+      },
+      {
+        "seq": 29,
+        "name_en": "Mokkou-machi (N)",
+        "name_jp": "木香町",
+        "ward": "Nagata",
+        "lat": -16.773,
+        "lon": 158.2335,
+        "interchanges": [
+          {
+            "line": "H",
+            "name": "Mokkou-machi (H)",
+            "distance": 14
+          }
+        ]
+      },
+      {
+        "seq": 30,
+        "name_en": "Nagata",
+        "name_jp": "永田",
+        "ward": "Nagata",
+        "lat": -16.78463,
+        "lon": 158.2228,
+        "interchanges": []
+      },
+      {
+        "seq": 31,
+        "name_en": "Suzuran",
+        "name_jp": "鈴蘭",
+        "ward": "Nagata",
+        "lat": -16.80025,
+        "lon": 158.21734,
+        "interchanges": []
+      },
+      {
+        "seq": 32,
+        "name_en": "Hamakaze",
+        "name_jp": "浜風",
+        "ward": "Nagata",
+        "lat": -16.81596,
+        "lon": 158.21207,
+        "interchanges": []
+      },
+      {
+        "seq": 33,
+        "name_en": "Asuka-yama",
+        "name_jp": "飛鳥山",
+        "ward": "Habu",
+        "lat": -16.83012,
+        "lon": 158.20345,
+        "interchanges": []
+      },
+      {
+        "seq": 34,
+        "name_en": "Habu",
+        "name_jp": "生首",
+        "ward": "Habu",
+        "lat": -16.85325,
+        "lon": 158.18833,
+        "interchanges": []
+      },
+      {
+        "seq": 35,
+        "name_en": "Houjou-machi",
+        "name_jp": "方丈町",
+        "ward": "Shigenobu",
+        "lat": -16.87891,
+        "lon": 158.17836,
+        "interchanges": []
+      },
+      {
+        "seq": 36,
+        "name_en": "Shigenobu",
+        "name_jp": "重信",
+        "ward": "Shigenobu",
+        "lat": -16.90454,
+        "lon": 158.1688,
+        "interchanges": []
+      },
+      {
+        "seq": 37,
+        "name_en": "Suzuran-cho",
+        "name_jp": "鈴蘭町",
+        "ward": "Shigenobu",
+        "lat": -16.91247,
+        "lon": 158.14279,
+        "interchanges": []
+      },
+      {
+        "seq": 38,
+        "name_en": "Komorebi-machi",
+        "name_jp": "木漏れ日町",
+        "ward": "Shigenobu",
+        "lat": -16.93165,
+        "lon": 158.12747,
+        "interchanges": []
+      }
+    ]
+  },
+  "I": {
+    "line_code": "I",
+    "name": "Imaichi Line",
+    "name_jp": "今市線",
+    "line_number": 8,
+    "color": "Light Brown",
+    "hex_color": "#d46f09",
+    "text_color": "white",
+    "opened": 2006,
+    "train_length": "5 cars",
+    "train_type": "Type D",
+    "stations": 23,
+    "hubs": 6,
+    "length_km": 18.2,
+    "min_spacing": 257.0,
+    "max_spacing": 1751.0,
+    "avg_spacing": 804.0,
+    "first_station": "Okami-Tobu Airport (Terminal 1)",
+    "last_station": "Minami-Sasame",
+    "station_list": [
+      {
+        "seq": 1,
+        "name_en": "Okami-Tobu Airport (Terminal 1)",
+        "name_jp": "岡見東部空港（第1ターミナル）",
+        "ward": "Mitsu-Minato",
+        "lat": -16.6673,
+        "lon": 158.26537,
+        "interchanges": []
+      },
+      {
+        "seq": 2,
+        "name_en": "Okami-Tobu Airport (Terminal 2)",
+        "name_jp": "貴船町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.66247,
+        "lon": 158.26094,
+        "interchanges": []
+      },
+      {
+        "seq": 3,
+        "name_en": "Kuchinashi-machi",
+        "name_jp": "梔子町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.66746,
+        "lon": 158.24597,
+        "interchanges": []
+      },
+      {
+        "seq": 4,
+        "name_en": "Mizu-cho (I)",
+        "name_jp": "水町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.67228,
+        "lon": 158.2381,
+        "interchanges": [
+          {
+            "line": "D",
+            "name": "Mizumachi (D)",
+            "distance": 12
+          }
+        ]
+      },
+      {
+        "seq": 5,
+        "name_en": "Amatsumara-machi (I)",
+        "name_jp": "向日葵町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.67566,
+        "lon": 158.23375,
+        "interchanges": [
+          {
+            "line": "N",
+            "name": "Amatsumara-machi (N)",
+            "distance": 94
+          },
+          {
+            "line": "D",
+            "name": "Amatsumara-machi (D)",
+            "distance": 89
+          }
+        ]
+      },
+      {
+        "seq": 6,
+        "name_en": "Kaikou-cho",
+        "name_jp": "海光町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.68129,
+        "lon": 158.23181,
+        "interchanges": []
+      },
+      {
+        "seq": 7,
+        "name_en": "Sugamo-onsen",
+        "name_jp": "温泉",
+        "ward": "Sugamo",
+        "lat": -16.69137,
+        "lon": 158.23386,
+        "interchanges": []
+      },
+      {
+        "seq": 8,
+        "name_en": "Kurama-machi",
+        "name_jp": "鞍馬町",
+        "ward": "Sugamo",
+        "lat": -16.69886,
+        "lon": 158.23477,
+        "interchanges": [
+          {
+            "line": "S",
+            "name": "Kurama-machi (S)",
+            "distance": 37
+          }
+        ]
+      },
+      {
+        "seq": 9,
+        "name_en": "Sugamo",
+        "name_jp": "巣鴨",
+        "ward": "Sugamo",
+        "lat": -16.70803,
+        "lon": 158.23595,
+        "interchanges": []
+      },
+      {
+        "seq": 10,
+        "name_en": "Shiga",
+        "name_jp": "滋賀",
+        "ward": "Sugamo",
+        "lat": -16.71828,
+        "lon": 158.23749,
+        "interchanges": []
+      },
+      {
+        "seq": 11,
+        "name_en": "Kami-cho",
+        "name_jp": "上町",
+        "ward": "Chiyoda",
+        "lat": -16.72642,
+        "lon": 158.24187,
+        "interchanges": [
+          {
+            "line": "G",
+            "name": "Kami-cho",
+            "distance": 0
+          }
+        ]
+      },
+      {
+        "seq": 12,
+        "name_en": "Hanazono (I)",
+        "name_jp": "蛤",
+        "ward": "Chiyoda",
+        "lat": -16.72975,
+        "lon": 158.24005,
+        "interchanges": [
+          {
+            "line": "K",
+            "name": "Hanazono (K)",
+            "distance": 196
+          }
+        ]
+      },
+      {
+        "seq": 13,
+        "name_en": "Kita-mon",
+        "name_jp": "北門",
+        "ward": "Chiyoda",
+        "lat": -16.73441,
+        "lon": 158.23499,
+        "interchanges": []
+      },
+      {
+        "seq": 14,
+        "name_en": "Geshi",
+        "name_jp": "夏至",
+        "ward": "Chiyoda",
+        "lat": -16.73771,
+        "lon": 158.22951,
+        "interchanges": []
+      },
+      {
+        "seq": 15,
+        "name_en": "National Diet of Okaiken - West",
+        "name_jp": "国会議事堂前西",
+        "ward": "Chiyoda",
+        "lat": -16.74424,
+        "lon": 158.23748,
+        "interchanges": [
+          {
+            "line": "C",
+            "name": "National Diet of Okaiken - East",
+            "distance": 210
+          }
+        ]
+      },
+      {
+        "seq": 16,
+        "name_en": "Asahimachi Chuo (I)",
+        "name_jp": "重友",
+        "ward": "Chiyoda",
+        "lat": -16.74745,
+        "lon": 158.23942,
+        "interchanges": [
+          {
+            "line": "A",
+            "name": "Asahimachi Chuo (A)",
+            "distance": 8
+          },
+          {
+            "line": "C",
+            "name": "Asahimachi Chuo (C)",
+            "distance": 7
+          }
+        ]
+      },
+      {
+        "seq": 17,
+        "name_en": "Saiki",
+        "name_jp": "佐伯",
+        "ward": "Chuo",
+        "lat": -16.7527,
+        "lon": 158.24634,
+        "interchanges": []
+      },
+      {
+        "seq": 18,
+        "name_en": "Kawabata Mon",
+        "name_jp": "川端門",
+        "ward": "Chuo",
+        "lat": -16.75358,
+        "lon": 158.24916,
+        "interchanges": []
+      },
+      {
+        "seq": 19,
+        "name_en": "Kusanaga (I)",
+        "name_jp": "極楽町",
+        "ward": "Tama",
+        "lat": -16.75601,
+        "lon": 158.25642,
+        "interchanges": [
+          {
+            "line": "T",
+            "name": "Kusanaga (T)",
+            "distance": 5
+          }
+        ]
+      },
+      {
+        "seq": 20,
+        "name_en": "Mashita",
+        "name_jp": "真下",
+        "ward": "Tama",
+        "lat": -16.75841,
+        "lon": 158.2595,
+        "interchanges": [
+          {
+            "line": "S",
+            "name": "Kachidoki (S)",
+            "distance": 26
+          },
+          {
+            "line": "D",
+            "name": "Kachidoki (D)",
+            "distance": 253
+          }
+        ]
+      },
+      {
+        "seq": 21,
+        "name_en": "Kachidoki (I)",
+        "name_jp": "風",
+        "ward": "Tama",
+        "lat": -16.75874,
+        "lon": 158.2618,
+        "interchanges": [
+          {
+            "line": "S",
+            "name": "Kachidoki (S)",
+            "distance": 233
+          },
+          {
+            "line": "D",
+            "name": "Kachidoki (D)",
+            "distance": 7
+          }
+        ]
+      },
+      {
+        "seq": 22,
+        "name_en": "Asahi Nishi Park",
+        "name_jp": "旭西公園",
+        "ward": "Tama",
+        "lat": -16.75898,
+        "lon": 158.2664,
+        "interchanges": []
+      },
+      {
+        "seq": 23,
+        "name_en": "Minami-Sasame",
+        "name_jp": "南佐々目",
+        "ward": "Minami",
+        "lat": -16.76117,
+        "lon": 158.27456,
+        "interchanges": [
+          {
+            "line": "N",
+            "name": "Minami-Sasame (N)",
+            "distance": 8
+          }
+        ]
+      }
+    ]
+  },
+  "S": {
+    "line_code": "S",
+    "name": "Shitayanagi Line",
+    "name_jp": "下柳線",
+    "line_number": 9,
+    "color": "Gold",
+    "hex_color": "#ffd700",
+    "text_color": "black",
+    "opened": 1974,
+    "train_length": "6 cars",
+    "train_type": "Type C",
+    "stations": 35,
+    "hubs": 12,
+    "length_km": 50.5,
+    "min_spacing": 343.0,
+    "max_spacing": 2504.0,
+    "avg_spacing": 1433.0,
+    "first_station": "Kita",
+    "last_station": "Kaido-cho",
+    "station_list": [
+      {
+        "seq": 1,
+        "name_en": "Kita",
+        "name_jp": "北",
+        "ward": "Kita",
+        "lat": -16.66401,
+        "lon": 158.13399,
+        "interchanges": []
+      },
+      {
+        "seq": 2,
+        "name_en": "Konishi",
+        "name_jp": "小西",
+        "ward": "Kita",
+        "lat": -16.66864,
+        "lon": 158.14396,
+        "interchanges": []
+      },
+      {
+        "seq": 3,
+        "name_en": "Nakamizu",
+        "name_jp": "中瑞",
+        "ward": "Kita",
+        "lat": -16.67407,
+        "lon": 158.15436,
+        "interchanges": []
+      },
+      {
+        "seq": 4,
+        "name_en": "Kita-Tatara",
+        "name_jp": "北多羅",
+        "ward": "Tatara",
+        "lat": -16.68587,
+        "lon": 158.16175,
+        "interchanges": []
+      },
+      {
+        "seq": 5,
+        "name_en": "Sogo-taiikukan-mae",
+        "name_jp": "総合体育館前",
+        "ward": "Nishi",
+        "lat": -16.69156,
+        "lon": 158.17868,
+        "interchanges": []
+      },
+      {
+        "seq": 6,
+        "name_en": "Imaichi-Nishi",
+        "name_jp": "今市西",
+        "ward": "Nishi",
+        "lat": -16.69389,
+        "lon": 158.18879,
+        "interchanges": []
+      },
+      {
+        "seq": 7,
+        "name_en": "Imaichi-Meimon",
+        "name_jp": "今市名門",
+        "ward": "Tatara",
+        "lat": -16.69522,
+        "lon": 158.19846,
+        "interchanges": []
+      },
+      {
+        "seq": 8,
+        "name_en": "Shikimi",
+        "name_jp": "樒",
+        "ward": "Sugamo",
+        "lat": -16.69702,
+        "lon": 158.21425,
+        "interchanges": []
+      },
+      {
+        "seq": 9,
+        "name_en": "Amadera-machi (S)",
+        "name_jp": "天寺町",
+        "ward": "Sugamo",
+        "lat": -16.69804,
+        "lon": 158.22358,
+        "interchanges": [
+          {
+            "line": "H",
+            "name": "Amadera-machi (H)",
+            "distance": 18
+          }
+        ]
+      },
+      {
+        "seq": 10,
+        "name_en": "Kurama-machi (S)",
+        "name_jp": "鞍馬町",
+        "ward": "Sugamo",
+        "lat": -16.69919,
+        "lon": 158.23481,
+        "interchanges": [
+          {
+            "line": "I",
+            "name": "Kurama-machi",
+            "distance": 37
+          }
+        ]
+      },
+      {
+        "seq": 11,
+        "name_en": "Kashi",
+        "name_jp": "樫",
+        "ward": "Sugamo",
+        "lat": -16.69939,
+        "lon": 158.24161,
+        "interchanges": [
+          {
+            "line": "N",
+            "name": "Kashi (N)",
+            "distance": 27
+          }
+        ]
+      },
+      {
+        "seq": 12,
+        "name_en": "Tenkyo-cho",
+        "name_jp": "天鏡町",
+        "ward": "Sugamo",
+        "lat": -16.70946,
+        "lon": 158.24715,
+        "interchanges": []
+      },
+      {
+        "seq": 13,
+        "name_en": "Yamabe (S)",
+        "name_jp": "山邉",
+        "ward": "Chiyoda",
+        "lat": -16.7288,
+        "lon": 158.2442,
+        "interchanges": [
+          {
+            "line": "K",
+            "name": "Yamabe (K)",
+            "distance": 7
+          },
+          {
+            "line": "G",
+            "name": "Yamabe",
+            "distance": 12
+          }
+        ]
+      },
+      {
+        "seq": 14,
+        "name_en": "Aoyama Yagura (S)",
+        "name_jp": "竜出",
+        "ward": "Chiyoda",
+        "lat": -16.73433,
+        "lon": 158.244,
+        "interchanges": [
+          {
+            "line": "B",
+            "name": "Aoyama Yagura (B)",
+            "distance": 120
+          }
+        ]
+      },
+      {
+        "seq": 15,
+        "name_en": "Okami Chuo (S)",
+        "name_jp": "春風町",
+        "ward": "Chiyoda",
+        "lat": -16.74219,
+        "lon": 158.23994,
+        "interchanges": [
+          {
+            "line": "M",
+            "name": "Okami Chuo (M)",
+            "distance": 53
+          },
+          {
+            "line": "C",
+            "name": "Okami Chuo (C)",
+            "distance": 0
+          },
+          {
+            "line": "C",
+            "name": "National Diet of Okaiken - East",
+            "distance": 265
+          }
+        ]
+      },
+      {
+        "seq": 16,
+        "name_en": "Nagashima-Honcho (S)",
+        "name_jp": "陸奥",
+        "ward": "Chuo",
+        "lat": -16.75107,
+        "lon": 158.25031,
+        "interchanges": [
+          {
+            "line": "A",
+            "name": "Nagashima-Honcho  (A)",
+            "distance": 3
+          }
+        ]
+      },
+      {
+        "seq": 17,
+        "name_en": "Tamashima Kitaguchi (S)",
+        "name_jp": "緩み",
+        "ward": "Tama",
+        "lat": -16.75231,
+        "lon": 158.25535,
+        "interchanges": [
+          {
+            "line": "A",
+            "name": "Tamashima Kitaguchi (A)",
+            "distance": 54
+          }
+        ]
+      },
+      {
+        "seq": 18,
+        "name_en": "Omi (S)",
+        "name_jp": "林城町",
+        "ward": "Tama",
+        "lat": -16.75543,
+        "lon": 158.2593,
+        "interchanges": [
+          {
+            "line": "T",
+            "name": "Omi (T)",
+            "distance": 1
+          }
+        ]
+      },
+      {
+        "seq": 19,
+        "name_en": "Kachidoki (S)",
+        "name_jp": "重忠",
+        "ward": "Tama",
+        "lat": -16.75849,
+        "lon": 158.25972,
+        "interchanges": [
+          {
+            "line": "I",
+            "name": "Kachidoki (I)",
+            "distance": 233
+          },
+          {
+            "line": "D",
+            "name": "Kachidoki (D)",
+            "distance": 228
+          },
+          {
+            "line": "I",
+            "name": "Mashita",
+            "distance": 26
+          }
+        ]
+      },
+      {
+        "seq": 20,
+        "name_en": "Byakudou-cho (S)",
+        "name_jp": "白檀町",
+        "ward": "Tama",
+        "lat": -16.76224,
+        "lon": 158.26087,
+        "interchanges": [
+          {
+            "line": "D",
+            "name": "Byakudou-cho (D)",
+            "distance": 78
+          },
+          {
+            "line": "N",
+            "name": "Byakudou-cho (N)",
+            "distance": 57
+          }
+        ]
+      },
+      {
+        "seq": 21,
+        "name_en": "Shou (S)",
+        "name_jp": "庄",
+        "ward": "Minami",
+        "lat": -16.76308,
+        "lon": 158.26825,
+        "interchanges": [
+          {
+            "line": "N",
+            "name": "Shou (N)",
+            "distance": 0
+          }
+        ]
+      },
+      {
+        "seq": 22,
+        "name_en": "Zenrin",
+        "name_jp": "禅林",
+        "ward": "Tama",
+        "lat": -16.76628,
+        "lon": 158.28196,
+        "interchanges": []
+      },
+      {
+        "seq": 23,
+        "name_en": "Nakamori",
+        "name_jp": "中森",
+        "ward": "Minami",
+        "lat": -16.767,
+        "lon": 158.28646,
+        "interchanges": []
+      },
+      {
+        "seq": 24,
+        "name_en": "Katsura",
+        "name_jp": "桂",
+        "ward": "Minami",
+        "lat": -16.77615,
+        "lon": 158.3064,
+        "interchanges": []
+      },
+      {
+        "seq": 25,
+        "name_en": "Shimo",
+        "name_jp": "下",
+        "ward": "Minami",
+        "lat": -16.79682,
+        "lon": 158.31517,
+        "interchanges": []
+      },
+      {
+        "seq": 26,
+        "name_en": "Dai",
+        "name_jp": "大",
+        "ward": "Terao",
+        "lat": -16.81314,
+        "lon": 158.33074,
+        "interchanges": []
+      },
+      {
+        "seq": 27,
+        "name_en": "Kitano",
+        "name_jp": "北野",
+        "ward": "Terao",
+        "lat": -16.8291,
+        "lon": 158.34264,
+        "interchanges": []
+      },
+      {
+        "seq": 28,
+        "name_en": "Terao",
+        "name_jp": "寺尾",
+        "ward": "Terao",
+        "lat": -16.84739,
+        "lon": 158.32996,
+        "interchanges": []
+      },
+      {
+        "seq": 29,
+        "name_en": "Byakudou-machi (S)",
+        "name_jp": "白檀町",
+        "ward": "Terao",
+        "lat": -16.86509,
+        "lon": 158.32138,
+        "interchanges": [
+          {
+            "line": "H",
+            "name": "Byakudou-machi (H)",
+            "distance": 0
+          }
+        ]
+      },
+      {
+        "seq": 30,
+        "name_en": "Noto",
+        "name_jp": "能登",
+        "ward": "Terao",
+        "lat": -16.87252,
+        "lon": 158.31448,
+        "interchanges": []
+      },
+      {
+        "seq": 31,
+        "name_en": "Mito",
+        "name_jp": "水戸",
+        "ward": "Hineno",
+        "lat": -16.88135,
+        "lon": 158.30122,
+        "interchanges": []
+      },
+      {
+        "seq": 32,
+        "name_en": "Kawauchi",
+        "name_jp": "川内",
+        "ward": "Kawauchi",
+        "lat": -16.89986,
+        "lon": 158.29925,
+        "interchanges": []
+      },
+      {
+        "seq": 33,
+        "name_en": "Koe-machi",
+        "name_jp": "声町",
+        "ward": "Kawauchi",
+        "lat": -16.91291,
+        "lon": 158.30243,
+        "interchanges": []
+      },
+      {
+        "seq": 34,
+        "name_en": "Seidou-machi",
+        "name_jp": "清澄町",
+        "ward": "Kawauchi",
+        "lat": -16.92552,
+        "lon": 158.31162,
+        "interchanges": []
+      },
+      {
+        "seq": 35,
+        "name_en": "Kaido-cho",
+        "name_jp": "街道町",
+        "ward": "Kawauchi",
+        "lat": -16.9414,
+        "lon": 158.31212,
+        "interchanges": []
+      }
+    ]
+  },
+  "D": {
+    "line_code": "D",
+    "name": "Tedorigawa Line",
+    "name_jp": "手取川線",
+    "line_number": 10,
+    "color": "Dark Brown",
+    "hex_color": "#663300",
+    "text_color": "white",
+    "opened": 1981,
+    "train_length": "6 cars",
+    "train_type": "Type C",
+    "stations": 37,
+    "hubs": 13,
+    "length_km": 53.2,
+    "min_spacing": 311.0,
+    "max_spacing": 3030.0,
+    "avg_spacing": 1458.0,
+    "first_station": "Nami-cho",
+    "last_station": "Hon-Karasaki",
+    "station_list": [
+      {
+        "seq": 1,
+        "name_en": "Nami-cho",
+        "name_jp": "波町",
+        "ward": "Kawauchi",
+        "lat": -16.89933,
+        "lon": 158.27968,
+        "interchanges": []
+      },
+      {
+        "seq": 2,
+        "name_en": "Hineno",
+        "name_jp": "日野野",
+        "ward": "Hineno",
+        "lat": -16.87913,
+        "lon": 158.2803,
+        "interchanges": []
+      },
+      {
+        "seq": 3,
+        "name_en": "Tenkyo",
+        "name_jp": "天鏡",
+        "ward": "Minami",
+        "lat": -16.86388,
+        "lon": 158.28455,
+        "interchanges": []
+      },
+      {
+        "seq": 4,
+        "name_en": "Hamada-machi (D)",
+        "name_jp": "浜田町",
+        "ward": "Minami",
+        "lat": -16.85288,
+        "lon": 158.28751,
+        "interchanges": [
+          {
+            "line": "H",
+            "name": "Hamada-machi (H)",
+            "distance": 0
+          }
+        ]
+      },
+      {
+        "seq": 5,
+        "name_en": "Kiso",
+        "name_jp": "木曽",
+        "ward": "Minami",
+        "lat": -16.8406,
+        "lon": 158.28986,
+        "interchanges": []
+      },
+      {
+        "seq": 6,
+        "name_en": "Hana",
+        "name_jp": "花",
+        "ward": "Minami",
+        "lat": -16.82441,
+        "lon": 158.29239,
+        "interchanges": []
+      },
+      {
+        "seq": 7,
+        "name_en": "Minami",
+        "name_jp": "南",
+        "ward": "Minami",
+        "lat": -16.80965,
+        "lon": 158.29846,
+        "interchanges": []
+      },
+      {
+        "seq": 8,
+        "name_en": "Kagemoto",
+        "name_jp": "影本",
+        "ward": "Minami",
+        "lat": -16.79351,
+        "lon": 158.29829,
+        "interchanges": []
+      },
+      {
+        "seq": 9,
+        "name_en": "Amadera",
+        "name_jp": "天寺",
+        "ward": "Tama",
+        "lat": -16.77984,
+        "lon": 158.28983,
+        "interchanges": []
+      },
+      {
+        "seq": 10,
+        "name_en": "Kogarashi",
+        "name_jp": "木枯らし",
+        "ward": "Tama",
+        "lat": -16.77508,
+        "lon": 158.27425,
+        "interchanges": []
+      },
+      {
+        "seq": 11,
+        "name_en": "Fukushima",
+        "name_jp": "福島",
+        "ward": "Tama",
+        "lat": -16.76593,
+        "lon": 158.26208,
+        "interchanges": []
+      },
+      {
+        "seq": 12,
+        "name_en": "Byakudou-cho (D)",
+        "name_jp": "百道町",
+        "ward": "Tama",
+        "lat": -16.7623,
+        "lon": 158.26157,
+        "interchanges": [
+          {
+            "line": "S",
+            "name": "Byakudou-cho (S)",
+            "distance": 78
+          },
+          {
+            "line": "N",
+            "name": "Byakudou-cho (N)",
+            "distance": 22
+          }
+        ]
+      },
+      {
+        "seq": 13,
+        "name_en": "Kachidoki (D)",
+        "name_jp": "勝どき",
+        "ward": "Tama",
+        "lat": -16.75869,
+        "lon": 158.26177,
+        "interchanges": [
+          {
+            "line": "I",
+            "name": "Kachidoki (I)",
+            "distance": 7
+          },
+          {
+            "line": "S",
+            "name": "Kachidoki (S)",
+            "distance": 228
+          },
+          {
+            "line": "I",
+            "name": "Mashita",
+            "distance": 253
+          }
+        ]
+      },
+      {
+        "seq": 14,
+        "name_en": "Nagisa-Cho (D)",
+        "name_jp": "なぎさ町",
+        "ward": "Tama",
+        "lat": -16.75585,
+        "lon": 158.2624,
+        "interchanges": [
+          {
+            "line": "T",
+            "name": "Nagisa-cho (T)",
+            "distance": 8
+          }
+        ]
+      },
+      {
+        "seq": 15,
+        "name_en": "Iroha (D)",
+        "name_jp": "彩華",
+        "ward": "Tama",
+        "lat": -16.75305,
+        "lon": 158.26242,
+        "interchanges": [
+          {
+            "line": "A",
+            "name": "Iroha (A)",
+            "distance": 19
+          }
+        ]
+      },
+      {
+        "seq": 16,
+        "name_en": "Kuroshio",
+        "name_jp": "黒潮",
+        "ward": "Tama",
+        "lat": -16.74999,
+        "lon": 158.2637,
+        "interchanges": []
+      },
+      {
+        "seq": 17,
+        "name_en": "Honmyoji (D)",
+        "name_jp": "本妙寺",
+        "ward": "Tama",
+        "lat": -16.7477,
+        "lon": 158.26545,
+        "interchanges": [
+          {
+            "line": "M",
+            "name": "Honmyoji (M)",
+            "distance": 16
+          }
+        ]
+      },
+      {
+        "seq": 18,
+        "name_en": "Shiba Park (D)",
+        "name_jp": "暁町",
+        "ward": "Tama",
+        "lat": -16.74101,
+        "lon": 158.26684,
+        "interchanges": [
+          {
+            "line": "G",
+            "name": "Shiba Park",
+            "distance": 13
+          }
+        ]
+      },
+      {
+        "seq": 19,
+        "name_en": "Renge",
+        "name_jp": "蓮華",
+        "ward": "Tama",
+        "lat": -16.73576,
+        "lon": 158.2702,
+        "interchanges": []
+      },
+      {
+        "seq": 20,
+        "name_en": "Koe-Tamade (D)",
+        "name_jp": "肥玉出",
+        "ward": "Tamade",
+        "lat": -16.7295,
+        "lon": 158.27421,
+        "interchanges": []
+      },
+      {
+        "seq": 21,
+        "name_en": "Tamashima",
+        "name_jp": "玉島",
+        "ward": "Rokumanji",
+        "lat": -16.72154,
+        "lon": 158.27916,
+        "interchanges": []
+      },
+      {
+        "seq": 22,
+        "name_en": "Tokushige (D)",
+        "name_jp": "徳重",
+        "ward": "Rokumanji",
+        "lat": -16.71177,
+        "lon": 158.28353,
+        "interchanges": [
+          {
+            "line": "B",
+            "name": "Tokushige (B)",
+            "distance": 296
+          }
+        ]
+      },
+      {
+        "seq": 23,
+        "name_en": "Minato",
+        "name_jp": "港",
+        "ward": "Minato",
+        "lat": -16.70203,
+        "lon": 158.28367,
+        "interchanges": []
+      },
+      {
+        "seq": 24,
+        "name_en": "Naka",
+        "name_jp": "中",
+        "ward": "Minato",
+        "lat": -16.6962,
+        "lon": 158.28322,
+        "interchanges": []
+      },
+      {
+        "seq": 25,
+        "name_en": "Nagatacho (D)",
+        "name_jp": "永田町",
+        "ward": "Minato",
+        "lat": -16.69458,
+        "lon": 158.27049,
+        "interchanges": [
+          {
+            "line": "C",
+            "name": "Nagatacho (C)",
+            "distance": 6
+          },
+          {
+            "line": "P",
+            "name": "Nagata-cho (P)",
+            "distance": 16
+          }
+        ]
+      },
+      {
+        "seq": 26,
+        "name_en": "Kumori",
+        "name_jp": "曇り",
+        "ward": "Minato",
+        "lat": -16.69397,
+        "lon": 158.26469,
+        "interchanges": []
+      },
+      {
+        "seq": 27,
+        "name_en": "Ushio-machi",
+        "name_jp": "潮町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.68189,
+        "lon": 158.25006,
+        "interchanges": []
+      },
+      {
+        "seq": 28,
+        "name_en": "Mizumachi (D)",
+        "name_jp": "水町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.67238,
+        "lon": 158.23815,
+        "interchanges": [
+          {
+            "line": "I",
+            "name": "Mizu-cho (I)",
+            "distance": 12
+          }
+        ]
+      },
+      {
+        "seq": 29,
+        "name_en": "Amatsumara-machi (D)",
+        "name_jp": "天津麻羅町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.67506,
+        "lon": 158.23428,
+        "interchanges": [
+          {
+            "line": "N",
+            "name": "Amatsumara-machi (N)",
+            "distance": 11
+          },
+          {
+            "line": "I",
+            "name": "Amatsumara-machi (I)",
+            "distance": 89
+          }
+        ]
+      },
+      {
+        "seq": 30,
+        "name_en": "Eikou-cho (D)",
+        "name_jp": "橋",
+        "ward": "Mitsu-Minato",
+        "lat": -16.67667,
+        "lon": 158.22078,
+        "interchanges": [
+          {
+            "line": "H",
+            "name": "Eikou-cho (H)",
+            "distance": 43
+          }
+        ]
+      },
+      {
+        "seq": 31,
+        "name_en": "Yurumi-cho",
+        "name_jp": "緩み町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.67165,
+        "lon": 158.20259,
+        "interchanges": []
+      },
+      {
+        "seq": 32,
+        "name_en": "Asuka-machi",
+        "name_jp": "飛鳥町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.66241,
+        "lon": 158.1769,
+        "interchanges": []
+      },
+      {
+        "seq": 33,
+        "name_en": "Tamashima-machi",
+        "name_jp": "玉島町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.6529,
+        "lon": 158.15131,
+        "interchanges": []
+      },
+      {
+        "seq": 34,
+        "name_en": "Mura-machi",
+        "name_jp": "村町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.64364,
+        "lon": 158.12563,
+        "interchanges": []
+      },
+      {
+        "seq": 35,
+        "name_en": "Shunbun-machi",
+        "name_jp": "春分町",
+        "ward": "Karasaki",
+        "lat": -16.63416,
+        "lon": 158.10011,
+        "interchanges": []
+      },
+      {
+        "seq": 36,
+        "name_en": "Karasaki",
+        "name_jp": "唐崎",
+        "ward": "Karasaki",
+        "lat": -16.61936,
+        "lon": 158.07717,
+        "interchanges": []
+      },
+      {
+        "seq": 37,
+        "name_en": "Hon-Karasaki",
+        "name_jp": "本唐崎",
+        "ward": "Karasaki",
+        "lat": -16.61103,
+        "lon": 158.06479,
+        "interchanges": []
+      }
+    ]
+  },
+  "H": {
+    "line_code": "H",
+    "name": "Hitotsubashi Line",
+    "name_jp": "一橋線",
+    "line_number": 11,
+    "color": "Crimson",
+    "hex_color": "#dc143c",
+    "text_color": "white",
+    "opened": 1988,
+    "train_length": "8 cars",
+    "train_type": "Type B",
+    "stations": 36,
+    "hubs": 13,
+    "length_km": 52.7,
+    "min_spacing": 445.0,
+    "max_spacing": 3085.0,
+    "avg_spacing": 1490.0,
+    "first_station": "Kifune",
+    "last_station": "Takahama",
+    "station_list": [
+      {
+        "seq": 1,
+        "name_en": "Kifune",
+        "name_jp": "貴船",
+        "ward": "Hojo",
+        "lat": -16.93177,
+        "lon": 158.44844,
+        "interchanges": []
+      },
+      {
+        "seq": 2,
+        "name_en": "Hojo",
+        "name_jp": "北条",
+        "ward": "Hojo",
+        "lat": -16.91816,
+        "lon": 158.42421,
+        "interchanges": []
+      },
+      {
+        "seq": 3,
+        "name_en": "Kumori-cho",
+        "name_jp": "曇り町",
+        "ward": "Hojo",
+        "lat": -16.90455,
+        "lon": 158.39998,
+        "interchanges": []
+      },
+      {
+        "seq": 4,
+        "name_en": "Garyu-machi",
+        "name_jp": "我龍町",
+        "ward": "Hojo",
+        "lat": -16.89033,
+        "lon": 158.37612,
+        "interchanges": []
+      },
+      {
+        "seq": 5,
+        "name_en": "Yodo",
+        "name_jp": "淀",
+        "ward": "Yodo",
+        "lat": -16.87926,
+        "lon": 158.36109,
+        "interchanges": []
+      },
+      {
+        "seq": 6,
+        "name_en": "Seiryou",
+        "name_jp": "清涼",
+        "ward": "Terao",
+        "lat": -16.87183,
+        "lon": 158.34033,
+        "interchanges": []
+      },
+      {
+        "seq": 7,
+        "name_en": "Byakudou-machi (H)",
+        "name_jp": "白檀町",
+        "ward": "Terao",
+        "lat": -16.86509,
+        "lon": 158.32138,
+        "interchanges": [
+          {
+            "line": "S",
+            "name": "Byakudou-machi (S)",
+            "distance": 0
+          }
+        ]
+      },
+      {
+        "seq": 8,
+        "name_en": "Tengai",
+        "name_jp": "天蓋",
+        "ward": "Hineno",
+        "lat": -16.86145,
+        "lon": 158.31118,
+        "interchanges": []
+      },
+      {
+        "seq": 9,
+        "name_en": "Gokuraku",
+        "name_jp": "極楽",
+        "ward": "Hineno",
+        "lat": -16.85583,
+        "lon": 158.29548,
+        "interchanges": []
+      },
+      {
+        "seq": 10,
+        "name_en": "Hamada-machi (H)",
+        "name_jp": "浜田町",
+        "ward": "Minami",
+        "lat": -16.85288,
+        "lon": 158.28751,
+        "interchanges": [
+          {
+            "line": "D",
+            "name": "Hamada-machi (D)",
+            "distance": 0
+          }
+        ]
+      },
+      {
+        "seq": 11,
+        "name_en": "Tamai",
+        "name_jp": "玉井",
+        "ward": "Minami",
+        "lat": -16.84973,
+        "lon": 158.27997,
+        "interchanges": []
+      },
+      {
+        "seq": 12,
+        "name_en": "Gunma",
+        "name_jp": "群馬",
+        "ward": "Minami",
+        "lat": -16.83657,
+        "lon": 158.27061,
+        "interchanges": []
+      },
+      {
+        "seq": 13,
+        "name_en": "Kinsuta-cho (H)",
+        "name_jp": "金鬢町",
+        "ward": "Yanagimoto",
+        "lat": -16.83295,
+        "lon": 158.26054,
+        "interchanges": [
+          {
+            "line": "C",
+            "name": "Kinsuta-cho (C)",
+            "distance": 30
+          }
+        ]
+      },
+      {
+        "seq": 14,
+        "name_en": "Fuyo",
+        "name_jp": "芙蓉",
+        "ward": "Yanagimoto",
+        "lat": -16.8211,
+        "lon": 158.2558,
+        "interchanges": []
+      },
+      {
+        "seq": 15,
+        "name_en": "Yanagimoto",
+        "name_jp": "柳本",
+        "ward": "Yanagimoto",
+        "lat": -16.80456,
+        "lon": 158.24844,
+        "interchanges": []
+      },
+      {
+        "seq": 16,
+        "name_en": "Inoko",
+        "name_jp": "亥の子",
+        "ward": "Yanagimoto",
+        "lat": -16.7943,
+        "lon": 158.24211,
+        "interchanges": []
+      },
+      {
+        "seq": 17,
+        "name_en": "Yama",
+        "name_jp": "山",
+        "ward": "Nagata",
+        "lat": -16.78258,
+        "lon": 158.23737,
+        "interchanges": []
+      },
+      {
+        "seq": 18,
+        "name_en": "Mokkou-machi (H)",
+        "name_jp": "榔",
+        "ward": "Nagata",
+        "lat": -16.77308,
+        "lon": 158.23341,
+        "interchanges": [
+          {
+            "line": "N",
+            "name": "Mokkou-machi (N)",
+            "distance": 14
+          }
+        ]
+      },
+      {
+        "seq": 19,
+        "name_en": "Sazanami",
+        "name_jp": "漣",
+        "ward": "Nagata",
+        "lat": -16.7658,
+        "lon": 158.22857,
+        "interchanges": []
+      },
+      {
+        "seq": 20,
+        "name_en": "Hino (H)",
+        "name_jp": "ひの",
+        "ward": "Nagata",
+        "lat": -16.75927,
+        "lon": 158.22355,
+        "interchanges": [
+          {
+            "line": "B",
+            "name": "Hino (B)",
+            "distance": 15
+          }
+        ]
+      },
+      {
+        "seq": 21,
+        "name_en": "Beni",
+        "name_jp": "紅",
+        "ward": "Nagata",
+        "lat": -16.75483,
+        "lon": 158.22069,
+        "interchanges": []
+      },
+      {
+        "seq": 22,
+        "name_en": "Hiiragi-cho (H)",
+        "name_jp": "柊町",
+        "ward": "Nagata",
+        "lat": -16.75088,
+        "lon": 158.21999,
+        "interchanges": [
+          {
+            "line": "T",
+            "name": "Hiiragi-cho (T)",
+            "distance": 4
+          }
+        ]
+      },
+      {
+        "seq": 24,
+        "name_en": "Hiyori-cho (H)",
+        "name_jp": "詩吟",
+        "ward": "Nagata",
+        "lat": -16.74558,
+        "lon": 158.22542,
+        "interchanges": [
+          {
+            "line": "A",
+            "name": "Hiyori-cho (A)",
+            "distance": 12
+          }
+        ]
+      },
+      {
+        "seq": 25,
+        "name_en": "Aoi (Gakushuin-mae) (H)",
+        "name_jp": "葵 (学習院前)",
+        "ward": "Aoi",
+        "lat": -16.74025,
+        "lon": 158.22367,
+        "interchanges": [
+          {
+            "line": "M",
+            "name": "Aoi (Gakushuin-mae) (M)",
+            "distance": 1
+          }
+        ]
+      },
+      {
+        "seq": 26,
+        "name_en": "Nami",
+        "name_jp": "波",
+        "ward": "Aoi",
+        "lat": -16.73263,
+        "lon": 158.22331,
+        "interchanges": []
+      },
+      {
+        "seq": 27,
+        "name_en": "Teruo (H)",
+        "name_jp": "輝夫",
+        "ward": "Aoi",
+        "lat": -16.72484,
+        "lon": 158.22351,
+        "interchanges": [
+          {
+            "line": "K",
+            "name": "Teruo (K)",
+            "distance": 83
+          }
+        ]
+      },
+      {
+        "seq": 28,
+        "name_en": "Higashi Sanno (H)",
+        "name_jp": "通町",
+        "ward": "Sugamo",
+        "lat": -16.713,
+        "lon": 158.22395,
+        "interchanges": [
+          {
+            "line": "G",
+            "name": "Higashi Sanno",
+            "distance": 44
+          }
+        ]
+      },
+      {
+        "seq": 29,
+        "name_en": "Uguisu",
+        "name_jp": "鶯",
+        "ward": "Sugamo",
+        "lat": -16.70514,
+        "lon": 158.2241,
+        "interchanges": []
+      },
+      {
+        "seq": 30,
+        "name_en": "Amadera-machi (H)",
+        "name_jp": "天寺町",
+        "ward": "Sugamo",
+        "lat": -16.69788,
+        "lon": 158.22356,
+        "interchanges": [
+          {
+            "line": "S",
+            "name": "Amadera-machi (S)",
+            "distance": 18
+          }
+        ]
+      },
+      {
+        "seq": 31,
+        "name_en": "Shin-cho",
+        "name_jp": "新町",
+        "ward": "Sugamo",
+        "lat": -16.68839,
+        "lon": 158.22181,
+        "interchanges": []
+      },
+      {
+        "seq": 32,
+        "name_en": "Eikou-cho (H)",
+        "name_jp": "栄光町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.67697,
+        "lon": 158.22102,
+        "interchanges": [
+          {
+            "line": "D",
+            "name": "Eikou-cho (D)",
+            "distance": 43
+          }
+        ]
+      },
+      {
+        "seq": 33,
+        "name_en": "Hana-cho (H)",
+        "name_jp": "花町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.66266,
+        "lon": 158.22028,
+        "interchanges": [
+          {
+            "line": "N",
+            "name": "Hana-cho (N)",
+            "distance": 39
+          }
+        ]
+      },
+      {
+        "seq": 34,
+        "name_en": "Shirakawa-machi",
+        "name_jp": "白川町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.64952,
+        "lon": 158.22135,
+        "interchanges": []
+      },
+      {
+        "seq": 35,
+        "name_en": "Karako-cho",
+        "name_jp": "唐子町",
+        "ward": "Mitsu-Minato",
+        "lat": -16.63296,
+        "lon": 158.22306,
+        "interchanges": []
+      },
+      {
+        "seq": 36,
+        "name_en": "Hotaru-machi",
+        "name_jp": "蛍町",
+        "ward": "Takahama",
+        "lat": -16.61525,
+        "lon": 158.23152,
+        "interchanges": []
+      },
+      {
+        "seq": 37,
+        "name_en": "Takahama",
+        "name_jp": "高浜",
+        "ward": "Takahama",
+        "lat": -16.59809,
+        "lon": 158.24512,
+        "interchanges": []
+      }
+    ]
+  },
+  "G": {
+    "line_code": "G",
+    "name": "Tokushige Line",
+    "name_jp": "徳重線",
+    "line_number": 12,
+    "color": "Teal",
+    "hex_color": "#008080",
+    "text_color": "white",
+    "opened": 1995,
+    "train_length": "10 cars",
+    "train_type": "Type A",
+    "stations": 35,
+    "hubs": 2,
+    "length_km": 40.6,
+    "min_spacing": 526.0,
+    "max_spacing": 2407.0,
+    "avg_spacing": 1241.0,
+    "first_station": "Tedori Chuo",
+    "last_station": "Tobe Museum",
+    "station_list": [
+      {
+        "seq": 1,
+        "name_en": "Tedori Chuo",
+        "name_jp": "手取中央",
+        "ward": "Nagata",
+        "lat": -16.80848,
+        "lon": 158.19111,
+        "interchanges": [
+          {
+            "line": "B",
+            "name": "Tedori Chuo (B)",
+            "distance": 27
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "name_en": "Tedori Hasaki",
+        "name_jp": "手取羽崎",
+        "ward": "Oka",
+        "lat": -16.80492,
+        "lon": 158.18256,
+        "interchanges": []
+      },
+      {
+        "seq": 3,
+        "name_en": "Matsubara-Senri",
+        "name_jp": "松原千里",
+        "ward": "Oka",
+        "lat": -16.79811,
+        "lon": 158.17487,
+        "interchanges": []
+      },
+      {
+        "seq": 4,
+        "name_en": "Minami Oka",
+        "name_jp": "南岡",
+        "ward": "Oka",
+        "lat": -16.78785,
+        "lon": 158.17353,
+        "interchanges": []
+      },
+      {
+        "seq": 5,
+        "name_en": "Oka Bancho",
+        "name_jp": "岡番町",
+        "ward": "Oka",
+        "lat": -16.7787,
+        "lon": 158.17101,
+        "interchanges": []
+      },
+      {
+        "seq": 6,
+        "name_en": "Kanaya",
+        "name_jp": "金屋",
+        "ward": "Oka",
+        "lat": -16.7707,
+        "lon": 158.16674,
+        "interchanges": []
+      },
+      {
+        "seq": 7,
+        "name_en": "Futaguchi",
+        "name_jp": "蓋口",
+        "ward": "",
+        "lat": -16.76353,
+        "lon": 158.16282,
+        "interchanges": []
+      },
+      {
+        "seq": 8,
+        "name_en": "Ibigawa",
+        "name_jp": "揖斐川",
+        "ward": "Uonuma",
+        "lat": -16.75276,
+        "lon": 158.16047,
+        "interchanges": []
+      },
+      {
+        "seq": 9,
+        "name_en": "Nishi Uonuma",
+        "name_jp": "西魚沼",
+        "ward": "Uonuma",
+        "lat": -16.74269,
+        "lon": 158.16011,
+        "interchanges": []
+      },
+      {
+        "seq": 10,
+        "name_en": "Kajiya Machi",
+        "name_jp": "鍛冶屋町",
+        "ward": "Sakura",
+        "lat": -16.73172,
+        "lon": 158.16005,
+        "interchanges": []
+      },
+      {
+        "seq": 11,
+        "name_en": "Kawabata-kyo",
+        "name_jp": "川端京",
+        "ward": "Sakura",
+        "lat": -16.72131,
+        "lon": 158.16032,
+        "interchanges": [
+          {
+            "line": "M",
+            "name": "Kawabata-kyo (M)",
+            "distance": 32
+          }
+        ]
+      },
+      {
+        "seq": 12,
+        "name_en": "Akitetsu-Tokai",
+        "name_jp": "秋鉄遠海",
+        "ward": "Nishi",
+        "lat": -16.70379,
+        "lon": 158.16875,
+        "interchanges": []
+      },
+      {
+        "seq": 13,
+        "name_en": "Hokuei",
+        "name_jp": "北栄",
+        "ward": "Nishi",
+        "lat": -16.6997,
+        "lon": 158.1868,
+        "interchanges": []
+      },
+      {
+        "seq": 14,
+        "name_en": "Tedori Meimon",
+        "name_jp": "手取名門",
+        "ward": "Nishi",
+        "lat": -16.70285,
+        "lon": 158.20251,
+        "interchanges": []
+      },
+      {
+        "seq": 15,
+        "name_en": "Sanno",
+        "name_jp": "山王",
+        "ward": "Sugamo",
+        "lat": -16.70679,
+        "lon": 158.21441,
+        "interchanges": []
+      },
+      {
+        "seq": 16,
+        "name_en": "Higashi Sanno",
+        "name_jp": "東山王",
+        "ward": "Sugamo",
+        "lat": -16.71321,
+        "lon": 158.22429,
+        "interchanges": [
+          {
+            "line": "H",
+            "name": "Higashi Sanno (H)",
+            "distance": 44
+          }
+        ]
+      },
+      {
+        "seq": 17,
+        "name_en": "Hinode",
+        "name_jp": "日之出",
+        "ward": "Aoi",
+        "lat": -16.71807,
+        "lon": 158.23294,
+        "interchanges": []
+      },
+      {
+        "seq": 18,
+        "name_en": "Kami-cho",
+        "name_jp": "上町",
+        "ward": "Chiyoda",
+        "lat": -16.72642,
+        "lon": 158.24187,
+        "interchanges": [
+          {
+            "line": "I",
+            "name": "Kami-cho",
+            "distance": 0
+          }
+        ]
+      },
+      {
+        "seq": 19,
+        "name_en": "Kawanakajima",
+        "name_jp": "川町",
+        "ward": "Chiyoda",
+        "lat": -16.71857,
+        "lon": 158.25015,
+        "interchanges": []
+      },
+      {
+        "seq": 20,
+        "name_en": "Yamabe",
+        "name_jp": "山邉",
+        "ward": "Chiyoda",
+        "lat": -16.72874,
+        "lon": 158.24429,
+        "interchanges": [
+          {
+            "line": "K",
+            "name": "Yamabe (K)",
+            "distance": 5
+          },
+          {
+            "line": "S",
+            "name": "Yamabe (S)",
+            "distance": 12
+          }
+        ]
+      },
+      {
+        "seq": 21,
+        "name_en": "Aoyama",
+        "name_jp": "青山",
+        "ward": "Chiyoda",
+        "lat": -16.73409,
+        "lon": 158.24838,
+        "interchanges": [
+          {
+            "line": "B",
+            "name": "Aoyama (B)",
+            "distance": 25
+          }
+        ]
+      },
+      {
+        "seq": 22,
+        "name_en": "City Hall",
+        "name_jp": "市役所前",
+        "ward": "Chiyoda",
+        "lat": -16.73665,
+        "lon": 158.25244,
+        "interchanges": [
+          {
+            "line": "C",
+            "name": "City Hall (C)",
+            "distance": 13
+          }
+        ]
+      },
+      {
+        "seq": 23,
+        "name_en": "Nagashima Park",
+        "name_jp": "長島公園",
+        "ward": "Chuo",
+        "lat": -16.73865,
+        "lon": 158.25856,
+        "interchanges": []
+      },
+      {
+        "seq": 24,
+        "name_en": "Shiba Park",
+        "name_jp": "芝公園",
+        "ward": "Tama",
+        "lat": -16.74098,
+        "lon": 158.26672,
+        "interchanges": [
+          {
+            "line": "D",
+            "name": "Shiba Park (D)",
+            "distance": 13
+          }
+        ]
+      },
+      {
+        "seq": 25,
+        "name_en": "Tama Center",
+        "name_jp": "多摩センター",
+        "ward": "Tama",
+        "lat": -16.74212,
+        "lon": 158.27187,
+        "interchanges": [
+          {
+            "line": "M",
+            "name": "Tama Center (M)",
+            "distance": 9
+          }
+        ]
+      },
+      {
+        "seq": 26,
+        "name_en": "Uwagome",
+        "name_jp": "宇和米",
+        "ward": "Tamade",
+        "lat": -16.74468,
+        "lon": 158.27585,
+        "interchanges": []
+      },
+      {
+        "seq": 27,
+        "name_en": "Bandaimachi",
+        "name_jp": "磐梯町",
+        "ward": "Tamade",
+        "lat": -16.74717,
+        "lon": 158.28049,
+        "interchanges": [
+          {
+            "line": "T",
+            "name": "Bandaimachi (T)",
+            "distance": 4
+          }
+        ]
+      },
+      {
+        "seq": 28,
+        "name_en": "Takagawa (G)",
+        "name_jp": "高川",
+        "ward": "Minami",
+        "lat": -16.7531,
+        "lon": 158.28894,
+        "interchanges": [
+          {
+            "line": "A",
+            "name": "Takagawa (A)",
+            "distance": 27
+          },
+          {
+            "line": "N",
+            "name": "Takagawa (N)",
+            "distance": 18
+          }
+        ]
+      },
+      {
+        "seq": 29,
+        "name_en": "Minami Isaniwa",
+        "name_jp": "南伊佐爾波",
+        "ward": "Minami",
+        "lat": -16.76086,
+        "lon": 158.2981,
+        "interchanges": []
+      },
+      {
+        "seq": 30,
+        "name_en": "Minami Okami (G)",
+        "name_jp": "天満",
+        "ward": "Minami",
+        "lat": -16.76555,
+        "lon": 158.31293,
+        "interchanges": [
+          {
+            "line": "T",
+            "name": "Minami Okami (T)",
+            "distance": 59
+          }
+        ]
+      },
+      {
+        "seq": 31,
+        "name_en": "Harado",
+        "name_jp": "原戸",
+        "ward": "Minami",
+        "lat": -16.77001,
+        "lon": 158.32526,
+        "interchanges": []
+      },
+      {
+        "seq": 32,
+        "name_en": "Hashida",
+        "name_jp": "橋田",
+        "ward": "Tobe",
+        "lat": -16.78102,
+        "lon": 158.32971,
+        "interchanges": []
+      },
+      {
+        "seq": 33,
+        "name_en": "Kawagiri",
+        "name_jp": "川桐",
+        "ward": "Tobe",
+        "lat": -16.79635,
+        "lon": 158.32983,
+        "interchanges": []
+      },
+      {
+        "seq": 34,
+        "name_en": "Ozai",
+        "name_jp": "大在",
+        "ward": "Tobe",
+        "lat": -16.80699,
+        "lon": 158.34163,
+        "interchanges": []
+      },
+      {
+        "seq": 35,
+        "name_en": "Tobe Museum",
+        "name_jp": "砥部博物館前",
+        "ward": "Tobe",
+        "lat": -16.81801,
+        "lon": 158.3603,
+        "interchanges": []
+      }
+    ]
+  },
+  "P": {
+    "line_code": "P",
+    "name": "Nankō Port Town Line",
+    "name_jp": "南港ポートタウン線",
+    "line_number": "New Tram",
+    "color": "Light Blue",
+    "hex_color": "#71a7d8",
+    "text_color": "white",
+    "opened": 1981,
+    "train_length": "4 cars (AGT)",
+    "train_type": "AGT",
+    "stations": 9,
+    "hubs": 3,
+    "length_km": 8.7,
+    "min_spacing": 889.0,
+    "max_spacing": 1071.0,
+    "avg_spacing": 955.0,
+    "first_station": "Minato-misaki",
+    "last_station": "Iyonada (P)",
+    "station_list": [
+      {
+        "seq": 1,
+        "name_en": "Minato-misaki",
+        "name_jp": "港岬",
+        "ward": "Minato",
+        "lat": -16.69843,
+        "lon": 158.26281,
+        "interchanges": []
+      },
+      {
+        "seq": 2,
+        "name_en": "Nagata-cho (P)",
+        "name_jp": "永田町",
+        "ward": "Minato",
+        "lat": -16.69465,
+        "lon": 158.27036,
+        "interchanges": [
+          {
+            "line": "C",
+            "name": "Nagatacho (C)",
+            "distance": 19
+          },
+          {
+            "line": "D",
+            "name": "Nagatacho (D)",
+            "distance": 16
+          }
+        ]
+      },
+      {
+        "seq": 3,
+        "name_en": "Funa-hashi",
+        "name_jp": "船橋",
+        "ward": "Minato",
+        "lat": -16.69128,
+        "lon": 158.2778,
+        "interchanges": []
+      },
+      {
+        "seq": 4,
+        "name_en": "Funamachi",
+        "name_jp": "船町",
+        "ward": "Minato",
+        "lat": -16.69237,
+        "lon": 158.28592,
+        "interchanges": []
+      },
+      {
+        "seq": 5,
+        "name_en": "Kitanada (P)",
+        "name_jp": "北潟",
+        "ward": "Minato",
+        "lat": -16.69653,
+        "lon": 158.29298,
+        "interchanges": [
+          {
+            "line": "B",
+            "name": "Kitanada (B)",
+            "distance": 14
+          }
+        ]
+      },
+      {
+        "seq": 6,
+        "name_en": "Kaisui-bashi",
+        "name_jp": "海水橋",
+        "ward": "Minato",
+        "lat": -16.69918,
+        "lon": 158.30226,
+        "interchanges": []
+      },
+      {
+        "seq": 7,
+        "name_en": "Hokko-machi",
+        "name_jp": "貿易港町",
+        "ward": "Minato",
+        "lat": -16.70414,
+        "lon": 158.31013,
+        "interchanges": []
+      },
+      {
+        "seq": 8,
+        "name_en": "Shio-machi",
+        "name_jp": "潮町",
+        "ward": "Minato",
+        "lat": -16.71115,
+        "lon": 158.31401,
+        "interchanges": []
+      },
+      {
+        "seq": 9,
+        "name_en": "Iyonada (P)",
+        "name_jp": "伊予灘",
+        "ward": "Minato",
+        "lat": -16.71893,
+        "lon": 158.31828,
+        "interchanges": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+-- Constant data used by [[Module:Political party]]
+
+local alternate = {
+	["Taisei Yokusankai"] = "Imperial Rule Assistance Association",
+}
+
+local full = {
+	["T Party"] = {abbrev = "", color = "#FF0000", shortname = "",},
+}
+
+return {
+	full = full,
+	alternate = alternate,
+}

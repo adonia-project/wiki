@@ -1,0 +1,9 @@
+return {
+    name = 'Balisca',
+    top = 60.0,
+    bottom = 18.5,
+    left = -121.0,
+    right = -63.0,
+    image = 'Balisca-wide region locator.svg',
+    defaultscale = 1
+}

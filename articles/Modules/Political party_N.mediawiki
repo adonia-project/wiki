@@ -1,0 +1,15 @@
+-- Constant data used by [[Module:Political party]]
+
+local alternate = {
+	["New Komeito"] = "New Komeito Party",
+}
+
+local full = {
+	["New Komeito Party"] = {abbrev = "NKP", color = "#E8BF19", shortname = "Komeito",}, 
+	["National Action Party (Potocsí)"] = {abbrev = "PAN", color = "#0277B9", shortname = "Nationalists",},
+}
+
+return {
+	full = full,
+	alternate = alternate,
+}

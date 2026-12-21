@@ -1,0 +1,8 @@
+local p = {
+	["system title"] = "[[Administrador de Infrastructuras Ferroviarias|adif]]",
+	["name format"] = "font-size: 180%; font-family:sans-serif; font-weight: bolder; color: #ffffff; background-color: #413f46;  border-left: 20px solid #3c6a50; padding: 0.6em 0 0.6em 0;",
+	["header background color"] = "EEEEEE",
+	["header text color"] = "000000"
+}
+
+return p

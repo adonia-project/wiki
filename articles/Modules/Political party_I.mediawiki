@@ -1,0 +1,14 @@
+-- Constant data used by [[Module:Political party]]
+
+local alternate = {
+	["Ilegalista"] = "Ilegalista",
+}
+
+local full = {
+	["Ilegalista"] = {abbrev = "IL", color = "#000000", shortname = "",},
+}
+
+return {
+	full = full,
+	alternate = alternate,
+}

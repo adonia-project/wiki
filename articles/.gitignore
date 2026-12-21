@@ -1,0 +1,20 @@
+# Python scripts (working tools, not wiki content)
+*.py
+
+# JSON data files (working data, not wiki content)
+_*.json
+
+# Pywikibot config
+pywikibot_config/
+
+# Archive directories
+_archive_old_pull/
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# IDE
+.vscode/
+.idea/

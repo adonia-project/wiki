@@ -1,0 +1,153 @@
+{{Infobox commission
+| name = Special Commission on Digital Infrastructure Accountability
+| image = Ikazaki Cabinet Signing.jpg
+| image_size = 250px
+| caption = Prime Minister Kousuke Ikazaki signs the executive order establishing the Commission, May 22, 2026
+| established = May 22, 2026
+| dissolved = 
+| jurisdiction = [[Okaiken]] (domestic); [[Dagit]] (international referral)
+| headquarters = Chiyoda Metropolis, [[Okami]]
+| chair = '''Chair:''' Yamamoto Kenji (former Board of Audit commissioner)<br>'''Vice-Chair:''' Ishikawa Fumiko (former Ministry of Trade official)
+| members = 7 commissioners
+| parent_agency = [[Cabinet of Okaiken|Ikazaki Cabinet]]
+| authority = Executive Order No. 2026-003
+| website = 
+}}
+
+The '''Special Commission on Digital Infrastructure Accountability''' ({{nihongo|デジタルインフラストラクチャー責任特別委員会|Dejitaru Infurasutorakuchā Sekinin Tokubetsu Iinkai}}), commonly known as the '''Kizan Commission''' or the '''Ikazaki Commission''', is a special investigative commission established by Prime Minister [[Kousuke Ikazaki]] on May 22, 2026, two days after the formation of the [[Ikazaki Cabinet|110th Cabinet]]. The Commission was tasked with conducting a comprehensive review of [[Kizan Systems]]' government contracts, the [[Satori AI]] platform's architectural failures, and the broader implications of Okaiken's dependence on a single technology provider for critical national infrastructure.
+
+The Commission's mandate expanded significantly in June 2026 when investigators discovered that Kizan Systems had exported Satori AI technology to the [[Dagiti National Police]] under a ₱890 million contract approved during the final months of the [[Rodrigo Tañada|Tañada administration]] in Dagit. The discovery—compounded by the [[Ronaldo Batot|Batot]] arrest crisis and the ₱10 billion corruption investigation into the [[Enrique Magalona|Magalona administration]]—transformed the Commission from a domestic infrastructure review into an international accountability investigation with profound diplomatic implications.
+
+==Background==
+
+===Honda's incomplete commission===
+
+On May 4, 2026, following the [[Satori AI Blackout Crisis]], outgoing Prime Minister [[Honda Shigetsuma]] announced the formation of an "independent commission" to investigate the collapse. However, the Honda commission was never formally constituted. The collapse of the Honda-Nakayama coalition on March 11 had left the government in a minority position, and the May 17 general election rendered the commission's status uncertain. By the time Ikazaki was sworn in on May 20, the Honda commission existed only as an unsigned executive order.
+
+===Ikazaki's expanded mandate===
+
+Ikazaki had been the most vocal critic of Kizan Systems in the Diet, having ordered the ¥340 billion audit that revealed systematic overbilling and blocked ¥89 billion in Satori expansion funding for the Self-Defense Forces. His election platform had included a pledge to "dismantle the architecture of corporate capture" in Okaiken's digital infrastructure.
+
+On May 22, 2026, Ikazaki signed Executive Order No. 2026-003, establishing the Special Commission on Digital Infrastructure Accountability with a broader mandate than Honda's proposed commission:
+
+* Review the technical failures that caused the Satori AI Blackout Crisis
+* Investigate Kizan Systems' ¥890 million in no-bid government contracts
+* Examine the 2016 Data-Gate scandal and its implications for current oversight
+* Assess the strategic vulnerability of Okaiken's dependence on a single AI provider
+* Review all international contracts and technology exports involving Satori AI and Kizan Systems
+
+The final mandate item—the review of international contracts—would prove to be the Commission's most consequential.
+
+==Composition==
+
+The Commission comprises seven commissioners appointed by the Prime Minister with Diet confirmation:
+
+{| class="wikitable"
+|-
+! Commissioner !! Background !! Role
+|-
+| Yamamoto Kenji || Former Board of Audit commissioner; led the 2023 Kizan overbilling investigation || Chair
+|-
+| Ishikawa Fumiko || Former Ministry of Trade official; specialist in technology export regulation || Vice-Chair
+|-
+| Matsuzaka Kenta || Technology journalist; author of the "bad software engineering" analysis of the blackout || Commissioner
+|-
+| Hoshino Kenta || Former Defense Minister; architect of the 2025 Defense Authorization Act provisions excluding Satori from classified systems || Commissioner
+|-
+| Tanaka Yuki || Professor of Computer Science, Okami Imperial University; neural architecture specialist || Commissioner
+|-
+| Nakamura Rei || Former Okaiken Railways safety engineer; union representative || Commissioner
+|-
+| Dela Cruz Maria || Adonian Criminal Court liaison; specialist in transnational corporate accountability || Commissioner
+|-
+|}
+
+The inclusion of Dela Cruz Maria—an ACC liaison officer—signaled the Commission's awareness that its findings might have implications beyond Okaiken's borders.
+
+==Investigation phases==
+
+===Phase 1: Technical review (May–June 2026)===
+
+The Commission's initial phase focused on the technical failures that caused the Satori AI Blackout Crisis. Building on the Digital Infrastructure Ministry's preliminary investigation, the Commission conducted extensive interviews with Kizan Systems engineers, OR Harujima safety officials, and Self-Defense Forces personnel.
+
+Key findings of Phase 1 included:
+* Kizan Systems had known about the lack of system isolation between production and backup environments since at least 2022, when an internal audit had flagged the vulnerability as "critical"
+* The optimization procedure that triggered the cascade had been deployed without the mandatory peer review required under Kizan's own development protocols
+* Staffing reductions had eliminated 40% of senior database administrator positions between 2020 and 2025, leaving insufficient expertise to review automated procedures
+* CEO [[Kizan Toshiaki]] had personally approved the decision to connect backup systems to the administrative interface in 2019, overriding the recommendation of the company's chief security architect
+
+===Phase 2: Financial review (June–July 2026)===
+
+The Commission's financial review expanded the Board of Audit's ongoing investigation into Kizan Systems' ¥890 million in no-bid contracts. Key findings included:
+* Kizan Systems had donated ¥500 million to the Liberal Democratic Party between 2015 and 2020, coinciding with the period of most intensive no-bid contract awards
+* The Emergency Procurement Act, invoked to justify the no-bid contracts, had been applied to purchases made years after the 2016 Data-Gate emergency had subsided
+* Kizan Systems' semiconductor prices were 23% higher than comparable offerings from Zong manufacturers, suggesting that the no-bid contracts had cost the government an estimated ¥204 million in overcharges
+* The company's amakudari network—former government officials serving on Kizan's board—had created a revolving door between the Digital Infrastructure Ministry and the company's executive suite
+
+===Phase 3: International review and the Dagit connection (July–August 2026)===
+
+The Commission's investigation took a dramatic turn in July 2026 when investigators reviewing Kizan Systems' international contracts discovered the ₱890 million contract between Kizan Systems and the Dagiti National Police, signed during the final months of the [[Rodrigo Tañada|Tañada administration]] in early 2023.
+
+The Dagit contract raised immediate alarm for several reasons:
+* Kizan Systems had exported Satori AI technology to a foreign law enforcement agency while under criminal investigation in Okaiken for the ¥890 million no-bid contracts and the Data-Gate scandal
+* The contract had been approved without standard security review, with Senator [[Ronaldo Batot]]—then chairing the Dagiti Senate Committee on Public Order—personally intervening to expedite its passage
+* ₱340 million of the contract had been diverted through shell companies linked to Tañada-era officials
+* The Dagiti National Police's Satori AI pilot had experienced cascading failures during the same 72-hour period as the Okaiken blackout, though no fatalities were reported in Dagit
+
+The Dagit connection compounded the Commission's findings in several ways:
+
+====The Magalona Triangle====
+
+The Commission's referral to the [[Adonian Criminal Court]] liaison revealed that the Kizan Systems contract in Dagit was at the center of the ₱10 billion corruption investigation into the [[Enrique Magalona|Magalona administration]]. The "Magalona Triangle"—the alleged three-way corruption network linking President Magalona, Vice President [[Corazon Magalona-Treñas]], and First Lady Isabella Yanson—had used the Kizan Systems contract as a vehicle for diverting public funds through the Yanson family's holding company and the Treñas family's municipal infrastructure.
+
+Commissioner Dela Cruz Maria noted that the Dagit dimension raised questions about whether Kizan Systems had knowingly facilitated corruption by exporting technology to a government under active ACC investigation without conducting due diligence on the contracting parties.
+
+====The Batot dimension====
+
+The Commission's discovery of the Dagit contract coincided with the [[Ronaldo Batot|Batot]] arrest crisis, which had seen the ACC-wanted senator evade arrest inside the Kongreso sang Dagit for three days before escaping on May 14, 2026. Batot's role in expediting the Kizan Systems contract—combined with his status as a fugitive from the ACC—created a direct link between the Commission's investigation and the ongoing political crisis in Dagit.
+
+====Architectural negligence as export risk====
+
+The Commission's technical review found that the same architectural failures that caused the Okaiken blackout—lack of system isolation, excessive permissions, and backup shortcuts—had been replicated in the Dagit Satori AI deployment. The Dagiti National Police's criminal database and surveillance network had been built on the same vulnerable architecture, meaning that the cascading failure that killed 23 people in Okaiken could have had even more severe consequences in Dagit, where the system was being used for law enforcement purposes.
+
+Commissioner Tanaka Yuki testified: "We exported a ticking time bomb. The same architecture that failed in Okaiken was deployed to coordinate criminal surveillance across an entire archipelago. If the DNP had been conducting a raid or a pursuit during the blackout, the consequences could have been catastrophic."
+
+===Phase 4: Policy recommendations (ongoing)===
+
+As of August 2026, the Commission is preparing its final report, which is expected to include recommendations on:
+* Mandatory architectural isolation requirements for AI systems deployed in critical infrastructure
+* Independent audit requirements for all technology exports involving AI systems used in law enforcement or defense
+* Restrictions on the export of AI technology to nations under ACC investigation
+* The breakup of Kizan Systems' monopoly on Okaiken's digital infrastructure
+* Criminal referrals for Kizan Systems executives who authorized the export of Satori AI to Dagit without due diligence
+
+==Political impact==
+
+===In Okaiken===
+
+The Commission's findings have strengthened Ikazaki's position and provided the political foundation for his executive orders on digital infrastructure reform. The discovery of the Dagit connection has broadened the Commission's significance beyond domestic policy, transforming it into a test case for whether Okaiken can hold its technology companies accountable for the consequences of their exports.
+
+===In Dagit===
+
+The Commission's investigation of the Kizan Systems contract has compounded the political crisis facing the Magalona administration. The [[Komisyon sa Pilipismo]]'s corruption investigation has cited the Commission's findings as evidence that the Kizan Systems contract was not merely a domestic procurement irregularity but part of an international scheme in which Kizan Systems knowingly facilitated corruption.
+
+The Magalona administration has dismissed the Commission's findings as "foreign interference in Dagiti sovereignty," while simultaneously attempting to distance itself from the Tañada-era contract. Opposition lawmakers have noted that the Magalona administration continued to approve Kizan Systems contracts after taking office, making the sovereignty defense untenable.
+
+===International implications===
+
+The Commission's investigation has raised questions about the accountability of technology companies that export AI systems to nations with weak governance or active corruption investigations. The Adonian Criminal Court has expressed interest in the Commission's findings as potential evidence in the crimes against humanity case against former President Tañada and the arrest warrant for Senator Batot.
+
+The Kingdom of Zong and the Confederation of Balisca have both cited the Commission's findings in calls for an international framework governing the export of AI systems for law enforcement and military applications.
+
+==See also==
+* [[Satori AI Blackout Crisis]]
+* [[Kizan Systems]]
+* [[Nakayama Station dragging incident]]
+* [[Yamamoto Hina Safety Commission]]
+* [[Enrique Magalona]]
+* [[Rodrigo Tañada]]
+* [[Ronaldo Batot]]
+* [[Adonian Criminal Court]]
+
+==References==
+{{Reflist}}

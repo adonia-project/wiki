@@ -1,0 +1,1811 @@
+{
+  "M01": {
+    "name_en": "Yuyama Chuo",
+    "name_jp": "友山中央",
+    "line_code": "M",
+    "sequence": 1.0,
+    "lat": -16.65498,
+    "lon": 158.01625,
+    "ward": "Yuyama"
+  },
+  "M04": {
+    "name_en": "Hon-Sugisawa",
+    "name_jp": "本杉沢",
+    "line_code": "M",
+    "sequence": 4.0,
+    "lat": -16.65889,
+    "lon": 158.08136,
+    "ward": "Sugisawa"
+  },
+  "M06": {
+    "name_en": "Iwaida",
+    "name_jp": "岩井田",
+    "line_code": "M",
+    "sequence": 6.0,
+    "lat": -16.68482,
+    "lon": 158.10457,
+    "ward": "Iwaida"
+  },
+  "M14": {
+    "name_en": "Kamiya-cho",
+    "name_jp": "紙屋町",
+    "line_code": "M",
+    "sequence": 14.0,
+    "lat": -16.73094,
+    "lon": 158.21009,
+    "ward": "Sugamo"
+  },
+  "M11": {
+    "name_en": "Kawabata-kyo",
+    "name_jp": "川端京",
+    "line_code": "M",
+    "sequence": 11.0,
+    "lat": -16.72152,
+    "lon": 158.16031,
+    "ward": "Kita"
+  },
+  "M08": {
+    "name_en": "Kandacho",
+    "name_jp": "神田町",
+    "line_code": "M",
+    "sequence": 8.0,
+    "lat": -16.70085,
+    "lon": 158.12618,
+    "ward": "Kanda"
+  },
+  "M15": {
+    "name_en": "Hozumi-Oiwake",
+    "name_jp": "穂積追分",
+    "line_code": "M",
+    "sequence": 15.0,
+    "lat": -16.73461,
+    "lon": 158.21494,
+    "ward": "Sugamo"
+  },
+  "M16": {
+    "name_en": "Sakaemachi",
+    "name_jp": "栄町",
+    "line_code": "M",
+    "sequence": 16.0,
+    "lat": -16.73957,
+    "lon": 158.21921,
+    "ward": "Sugamo"
+  },
+  "M17": {
+    "name_en": "Aoi (Gakushuin-mae)",
+    "name_jp": "葵 (学習院前)",
+    "line_code": "M",
+    "sequence": 17.0,
+    "lat": -16.74024,
+    "lon": 158.22367,
+    "ward": "Aoi"
+  },
+  "M10": {
+    "name_en": "Mizusawa",
+    "name_jp": "水沢",
+    "line_code": "M",
+    "sequence": 10.0,
+    "lat": -16.71691,
+    "lon": 158.14758,
+    "ward": "Kita"
+  },
+  "M09": {
+    "name_en": "Tatara",
+    "name_jp": "多々良",
+    "line_code": "M",
+    "sequence": 9.0,
+    "lat": -16.70848,
+    "lon": 158.14284,
+    "ward": "Tatara"
+  },
+  "M18": {
+    "name_en": "Tsubaki",
+    "name_jp": "椿",
+    "line_code": "M",
+    "sequence": 18.0,
+    "lat": -16.74108,
+    "lon": 158.2292,
+    "ward": "Nagata"
+  },
+  "Ｍ19": {
+    "name_en": "Otemachi",
+    "name_jp": "大手町",
+    "line_code": "M",
+    "sequence": 19.0,
+    "lat": -16.74184,
+    "lon": 158.23406,
+    "ward": "Nagata"
+  },
+  "M20": {
+    "name_en": "Okami Chuo",
+    "name_jp": "大紙中央",
+    "line_code": "M",
+    "sequence": 20.0,
+    "lat": -16.74237,
+    "lon": 158.24038,
+    "ward": "Chuo"
+  },
+  "M21": {
+    "name_en": "Mugishima",
+    "name_jp": "麦島",
+    "line_code": "M",
+    "sequence": 21.0,
+    "lat": -16.74526,
+    "lon": 158.24669,
+    "ward": "Chuo"
+  },
+  "M22": {
+    "name_en": "Miyoshi-Nagashima",
+    "name_jp": "三好長島",
+    "line_code": "M",
+    "sequence": 22.0,
+    "lat": -16.74705,
+    "lon": 158.25168,
+    "ward": "Shinjuku"
+  },
+  "M23": {
+    "name_en": "Motomachi",
+    "name_jp": "本町",
+    "line_code": "M",
+    "sequence": 23.0,
+    "lat": -16.74835,
+    "lon": 158.26025,
+    "ward": "Chuo"
+  },
+  "M24": {
+    "name_en": "Honmyoji",
+    "name_jp": "本妙寺",
+    "line_code": "M",
+    "sequence": 24.0,
+    "lat": -16.74771,
+    "lon": 158.2656,
+    "ward": "Chuo"
+  },
+  "M25": {
+    "name_en": "Taisho",
+    "name_jp": "大正",
+    "line_code": "M",
+    "sequence": 25.0,
+    "lat": -16.74486,
+    "lon": 158.26929,
+    "ward": "Chuo"
+  },
+  "M26": {
+    "name_en": "Tama Center",
+    "name_jp": "多摩センター",
+    "line_code": "M",
+    "sequence": 26.0,
+    "lat": -16.74212,
+    "lon": 158.27187,
+    "ward": "Tama"
+  },
+  "M27": {
+    "name_en": "Sozenji",
+    "name_jp": "崇禅寺",
+    "line_code": "M",
+    "sequence": 27.0,
+    "lat": -16.73869,
+    "lon": 158.27465,
+    "ward": "Chuo"
+  },
+  "M28": {
+    "name_en": "Tamade",
+    "name_jp": "玉出",
+    "line_code": "M",
+    "sequence": 28.0,
+    "lat": -16.73344,
+    "lon": 158.27772,
+    "ward": "Shibuya"
+  },
+  "M29": {
+    "name_en": "Tokuyama Hondori",
+    "name_jp": "徳山本通",
+    "line_code": "M",
+    "sequence": 29.0,
+    "lat": -16.72817,
+    "lon": 158.28076,
+    "ward": "Shibuya"
+  },
+  "M30": {
+    "name_en": "Rokumanji",
+    "name_jp": "六万寺",
+    "line_code": "M",
+    "sequence": 30.0,
+    "lat": -16.7181,
+    "lon": 158.28668,
+    "ward": "Higashi"
+  },
+  "M32": {
+    "name_en": "Komyoike",
+    "name_jp": "光明池",
+    "line_code": "M",
+    "sequence": 32.0,
+    "lat": -16.70742,
+    "lon": 158.2978,
+    "ward": "Higashi"
+  },
+  "M31": {
+    "name_en": "Fukaebashi",
+    "name_jp": "深江橋",
+    "line_code": "M",
+    "sequence": 31.0,
+    "lat": -16.71393,
+    "lon": 158.29087,
+    "ward": "Higashi"
+  },
+  "M33": {
+    "name_en": "Tsukimiyama",
+    "name_jp": "月見山",
+    "line_code": "M",
+    "sequence": 33.0,
+    "lat": -16.70361,
+    "lon": 158.30575,
+    "ward": "Higashi"
+  },
+  "M34": {
+    "name_en": "Otori",
+    "name_jp": "鳳",
+    "line_code": "M",
+    "sequence": 34.0,
+    "lat": -16.71314,
+    "lon": 158.31075,
+    "ward": "Higashi"
+  },
+  "M35": {
+    "name_en": "Iyonada",
+    "name_jp": "伊予灘",
+    "line_code": "M",
+    "sequence": 35.0,
+    "lat": -16.72556,
+    "lon": 158.31604,
+    "ward": "Higashi"
+  },
+  "M36": {
+    "name_en": "Nanko-guchi",
+    "name_jp": "南港口",
+    "line_code": "M",
+    "sequence": 36.0,
+    "lat": -16.73264,
+    "lon": 158.32744,
+    "ward": "Minato"
+  },
+  "M37": {
+    "name_en": "Takasago",
+    "name_jp": "高砂",
+    "line_code": "M",
+    "sequence": 37.0,
+    "lat": -16.74275,
+    "lon": 158.33632,
+    "ward": "Higashi"
+  },
+  "M38": {
+    "name_en": "Tobe Kaigan",
+    "name_jp": "砥部海岸",
+    "line_code": "M",
+    "sequence": 38.0,
+    "lat": -16.75016,
+    "lon": 158.35168,
+    "ward": "Tobe"
+  },
+  "M39": {
+    "name_en": "Koizumi",
+    "name_jp": "古泉",
+    "line_code": "M",
+    "sequence": 39.0,
+    "lat": -16.75699,
+    "lon": 158.37104,
+    "ward": "Tatara"
+  },
+  "M41": {
+    "name_en": "Masaki",
+    "name_jp": "松前",
+    "line_code": "M",
+    "sequence": 41.0,
+    "lat": -16.77437,
+    "lon": 158.40109,
+    "ward": "Masaki"
+  },
+  "M40": {
+    "name_en": "Nishi-Masaki",
+    "name_jp": "西松前",
+    "line_code": "M",
+    "sequence": 40.0,
+    "lat": -16.7651,
+    "lon": 158.38675,
+    "ward": "Masaki"
+  },
+  "M42": {
+    "name_en": "Okada",
+    "name_jp": "岡田",
+    "line_code": "M",
+    "sequence": 42.0,
+    "lat": -16.78271,
+    "lon": 158.41397,
+    "ward": "Shinagawa"
+  },
+  "M02": {
+    "name_en": "Higashi-Yuyama",
+    "name_jp": "東友山",
+    "line_code": "M",
+    "sequence": 2.0,
+    "lat": -16.65518,
+    "lon": 158.03488,
+    "ward": "Yuyama"
+  },
+  "M03": {
+    "name_en": "Nishi-Sugisawa",
+    "name_jp": "西杉沢",
+    "line_code": "M",
+    "sequence": 3.0,
+    "lat": -16.65547,
+    "lon": 158.06103,
+    "ward": "Sugisawa"
+  },
+  "M05": {
+    "name_en": "Sakura",
+    "name_jp": "佐倉",
+    "line_code": "M",
+    "sequence": 5.0,
+    "lat": -16.66991,
+    "lon": 158.09331,
+    "ward": "Sakura"
+  },
+  "M07": {
+    "name_en": "Kanda Park",
+    "name_jp": "神田公園",
+    "line_code": "M",
+    "sequence": 7.0,
+    "lat": -16.69535,
+    "lon": 158.11251,
+    "ward": "Kanda"
+  },
+  "M12": {
+    "name_en": "Misake",
+    "name_jp": "味酒",
+    "line_code": "M",
+    "sequence": 12.0,
+    "lat": -16.71876,
+    "lon": 158.1828,
+    "ward": "Kita"
+  },
+  "M13": {
+    "name_en": "Nishi-Kamiya",
+    "name_jp": "西紙屋",
+    "line_code": "M",
+    "sequence": 13.0,
+    "lat": -16.72364,
+    "lon": 158.19785,
+    "ward": "Kita"
+  },
+  "S04": {
+    "name_en": "Nakamizu",
+    "name_jp": "中瑞",
+    "line_code": "S",
+    "sequence": 4.0,
+    "lat": -16.66401,
+    "lon": 158.13399,
+    "ward": "Sakura"
+  },
+  "S05": {
+    "name_en": "Imaichi-Meimon",
+    "name_jp": "今市名門",
+    "line_code": "S",
+    "sequence": 5.0,
+    "lat": -16.6951,
+    "lon": 158.19751,
+    "ward": "Kita"
+  },
+  "A02": {
+    "name_en": "Hon-Kitahama",
+    "name_jp": "本北浜",
+    "line_code": "A",
+    "sequence": 2.0,
+    "lat": -16.74255,
+    "lon": 158.21846,
+    "ward": "Sugamo"
+  },
+  "A01": {
+    "name_en": "Hozumi-Oiwake",
+    "name_jp": "穂積追分",
+    "line_code": "A",
+    "sequence": 1.0,
+    "lat": -16.73405,
+    "lon": 158.21527,
+    "ward": "Sugamo"
+  },
+  "A03": {
+    "name_en": "Hiyori-cho",
+    "name_jp": "日和町",
+    "line_code": "A",
+    "sequence": 3.0,
+    "lat": -16.74568,
+    "lon": 158.22537,
+    "ward": "Aoi"
+  },
+  "I": {
+    "name_en": "Nishidori",
+    "name_jp": "西通",
+    "line_code": "Ⅰ",
+    "sequence": NaN,
+    "lat": -16.73413,
+    "lon": 158.23559,
+    "ward": "Nagata"
+  },
+  "A04": {
+    "name_en": "Koen-Minami",
+    "name_jp": "公園南",
+    "line_code": "A",
+    "sequence": 4.0,
+    "lat": -16.74631,
+    "lon": 158.23461,
+    "ward": "Aoi"
+  },
+  "A05": {
+    "name_en": "Asahimachi-chuo",
+    "name_jp": "旭町中央",
+    "line_code": "A",
+    "sequence": 5.0,
+    "lat": -16.74752,
+    "lon": 158.23944,
+    "ward": "Aoi"
+  },
+  "A06": {
+    "name_en": "Mugishima-guchi",
+    "name_jp": "麦島口",
+    "line_code": "A",
+    "sequence": 6.0,
+    "lat": -16.74923,
+    "lon": 158.2454,
+    "ward": "Aoi"
+  },
+  "A07": {
+    "name_en": "Nagashima-Honcho",
+    "name_jp": "長島本町",
+    "line_code": "A",
+    "sequence": 7.0,
+    "lat": -16.75075,
+    "lon": 158.24931,
+    "ward": "Chuo"
+  },
+  "UNK_53": {
+    "name_en": "Konishi",
+    "name_jp": "小西",
+    "line_code": "S",
+    "sequence": NaN,
+    "lat": -16.74627,
+    "lon": 158.2435,
+    "ward": "Aoi"
+  },
+  "A08": {
+    "name_en": "Tamashima Kitaguchi",
+    "name_jp": "玉島北口",
+    "line_code": "A",
+    "sequence": 8.0,
+    "lat": -16.7522,
+    "lon": 158.25487,
+    "ward": "Chuo"
+  },
+  "A09": {
+    "name_en": "Iroha",
+    "name_jp": "彩華",
+    "line_code": "A",
+    "sequence": 9.0,
+    "lat": -16.753,
+    "lon": 158.26226,
+    "ward": "Chuo"
+  },
+  "A10": {
+    "name_en": "Tomita",
+    "name_jp": "富田",
+    "line_code": "A",
+    "sequence": 10.0,
+    "lat": -16.75575,
+    "lon": 158.26646,
+    "ward": "Chuo"
+  },
+  "A11": {
+    "name_en": "Asahijima",
+    "name_jp": "旭島",
+    "line_code": "A",
+    "sequence": 11.0,
+    "lat": -16.75647,
+    "lon": 158.27147,
+    "ward": "Chuo"
+  },
+  "A12": {
+    "name_en": "Kairyugawa",
+    "name_jp": "海龍川",
+    "line_code": "A",
+    "sequence": 12.0,
+    "lat": -16.75462,
+    "lon": 158.27773,
+    "ward": "Chuo"
+  },
+  "A13": {
+    "name_en": "Takagawa",
+    "name_jp": "高川",
+    "line_code": "A",
+    "sequence": 13.0,
+    "lat": -16.75329,
+    "lon": 158.2891,
+    "ward": "Shinjuku"
+  },
+  "A14": {
+    "name_en": "Isaniwa",
+    "name_jp": "伊佐爾波",
+    "line_code": "A",
+    "sequence": 14.0,
+    "lat": -16.75706,
+    "lon": 158.29928,
+    "ward": "Nakano"
+  },
+  "A15": {
+    "name_en": "Shigemachi",
+    "name_jp": "重町",
+    "line_code": "A",
+    "sequence": 15.0,
+    "lat": -16.75277,
+    "lon": 158.30519,
+    "ward": "Nakano"
+  },
+  "A16": {
+    "name_en": "Asakayama",
+    "name_jp": "浅香山",
+    "line_code": "A",
+    "sequence": 16.0,
+    "lat": -16.74786,
+    "lon": 158.3079,
+    "ward": "Shibuya"
+  },
+  "A17": {
+    "name_en": "Tatsumi",
+    "name_jp": "巽",
+    "line_code": "A",
+    "sequence": 17.0,
+    "lat": -16.74637,
+    "lon": 158.31478,
+    "ward": "Nakano"
+  },
+  "B16": {
+    "name_en": "Naiki Mon",
+    "name_jp": "内記門",
+    "line_code": "B",
+    "sequence": 16.0,
+    "lat": -16.73659,
+    "lon": 158.23774,
+    "ward": "Nagata"
+  },
+  "B15": {
+    "name_en": "Otemachi",
+    "name_jp": "大手町",
+    "line_code": "B",
+    "sequence": 15.0,
+    "lat": -16.7419,
+    "lon": 158.23404,
+    "ward": "Nagata"
+  },
+  "A18": {
+    "name_en": "Tanabe",
+    "name_jp": "田辺",
+    "line_code": "A",
+    "sequence": 18.0,
+    "lat": -16.74769,
+    "lon": 158.32542,
+    "ward": "Higashi"
+  },
+  "A19": {
+    "name_en": "Tobe Honmachi",
+    "name_jp": "砥部本町",
+    "line_code": "A",
+    "sequence": 19.0,
+    "lat": -16.749,
+    "lon": 158.33659,
+    "ward": "Tobe"
+  },
+  "A20": {
+    "name_en": "Tobe Kaigan",
+    "name_jp": "砥部海岸",
+    "line_code": "A",
+    "sequence": 20.0,
+    "lat": -16.75024,
+    "lon": 158.35163,
+    "ward": "Tobe"
+  },
+  "C": {
+    "name_en": "Okami Chuo",
+    "name_jp": "大紙中央",
+    "line_code": "C",
+    "sequence": NaN,
+    "lat": -16.74216,
+    "lon": 158.23995,
+    "ward": "Chuo"
+  },
+  "S": {
+    "name_en": "Okami Chuo",
+    "name_jp": "大紙中央",
+    "line_code": "S",
+    "sequence": NaN,
+    "lat": -16.74201,
+    "lon": 158.23998,
+    "ward": "Chuo"
+  },
+  "T01": {
+    "name_en": "Tedori Chuo",
+    "name_jp": "手取中央",
+    "line_code": "T",
+    "sequence": 1.0,
+    "lat": -16.80848,
+    "lon": 158.19111,
+    "ward": "Kume"
+  },
+  "T02": {
+    "name_en": "Tedori Hasaki",
+    "name_jp": "手取羽崎",
+    "line_code": "T",
+    "sequence": 2.0,
+    "lat": -16.80492,
+    "lon": 158.18256,
+    "ward": "Kume"
+  },
+  "B01": {
+    "name_en": "Kume Chuo",
+    "name_jp": "久米中央",
+    "line_code": "B",
+    "sequence": 1.0,
+    "lat": -16.84354,
+    "lon": 158.14102,
+    "ward": "Asami"
+  },
+  "T03": {
+    "name_en": "Matsubara-Senri",
+    "name_jp": "松原千里",
+    "line_code": "T",
+    "sequence": 3.0,
+    "lat": -16.79811,
+    "lon": 158.17487,
+    "ward": "Minami"
+  },
+  "T04": {
+    "name_en": "Minami Oka",
+    "name_jp": "南岡",
+    "line_code": "T",
+    "sequence": 4.0,
+    "lat": -16.78785,
+    "lon": 158.17353,
+    "ward": "Minami"
+  },
+  "T05": {
+    "name_en": "Oka Bancho",
+    "name_jp": "岡番町",
+    "line_code": "T",
+    "sequence": 5.0,
+    "lat": -16.7787,
+    "lon": 158.17101,
+    "ward": "Nishi"
+  },
+  "T06": {
+    "name_en": "Kanaya",
+    "name_jp": "金屋",
+    "line_code": "T",
+    "sequence": 6.0,
+    "lat": -16.7707,
+    "lon": 158.16674,
+    "ward": "Nishi"
+  },
+  "T07": {
+    "name_en": "Futaguchi",
+    "name_jp": "蓋口",
+    "line_code": "T",
+    "sequence": 7.0,
+    "lat": -16.76327,
+    "lon": 158.16268,
+    "ward": "Nishi"
+  },
+  "B02": {
+    "name_en": "Gotenyama",
+    "name_jp": "御殿山",
+    "line_code": "B",
+    "sequence": 2.0,
+    "lat": -16.83809,
+    "lon": 158.14999,
+    "ward": "Asami"
+  },
+  "K01": {
+    "name_en": "Tokai",
+    "name_jp": "遠海",
+    "line_code": "K",
+    "sequence": 1.0,
+    "lat": -16.70593,
+    "lon": 158.18168,
+    "ward": "Kita"
+  },
+  "T08": {
+    "name_en": "Ibigawa",
+    "name_jp": "揖斐川",
+    "line_code": "T",
+    "sequence": 8.0,
+    "lat": -16.75276,
+    "lon": 158.16047,
+    "ward": "Nishi"
+  },
+  "Z01": {
+    "name_en": "Omoteyama",
+    "name_jp": "俵山",
+    "line_code": "Z",
+    "sequence": 1.0,
+    "lat": -16.89921,
+    "lon": 158.03568,
+    "ward": "Yuyama"
+  },
+  "Z02": {
+    "name_en": "Ishioka",
+    "name_jp": "石岡",
+    "line_code": "Z",
+    "sequence": 2.0,
+    "lat": -16.89048,
+    "lon": 158.04168,
+    "ward": "Yuyama"
+  },
+  "Z03": {
+    "name_en": "Otsuki",
+    "name_jp": "大月",
+    "line_code": "Z",
+    "sequence": 3.0,
+    "lat": -16.88284,
+    "lon": 158.04695,
+    "ward": "Yuyama"
+  },
+  "Z04": {
+    "name_en": "Higashi Takanoko",
+    "name_jp": "東高野子",
+    "line_code": "Z",
+    "sequence": 4.0,
+    "lat": -16.87545,
+    "lon": 158.05203,
+    "ward": "Yuyama"
+  },
+  "Z05": {
+    "name_en": "Sakuragi",
+    "name_jp": "桜木",
+    "line_code": "Z",
+    "sequence": 5.0,
+    "lat": -16.86788,
+    "lon": 158.05734,
+    "ward": "Yuyama"
+  },
+  "Z06": {
+    "name_en": "Yokogahara",
+    "name_jp": "横ヶ原",
+    "line_code": "Z",
+    "sequence": 6.0,
+    "lat": -16.85766,
+    "lon": 158.0663,
+    "ward": "Sugisawa"
+  },
+  "Z07": {
+    "name_en": "Takanohara",
+    "name_jp": "高ノ原",
+    "line_code": "Z",
+    "sequence": 7.0,
+    "lat": -16.84844,
+    "lon": 158.07811,
+    "ward": "Sugisawa"
+  },
+  "Z08": {
+    "name_en": "Kosaki",
+    "name_jp": "小咲",
+    "line_code": "Z",
+    "sequence": 8.0,
+    "lat": -16.8395,
+    "lon": 158.08948,
+    "ward": "Sugisawa"
+  },
+  "Z09": {
+    "name_en": "Akano",
+    "name_jp": "赤野",
+    "line_code": "Z",
+    "sequence": 9.0,
+    "lat": -16.82878,
+    "lon": 158.09719,
+    "ward": "Gomyo"
+  },
+  "Z10": {
+    "name_en": "Nishi Kashiwa",
+    "name_jp": "西柏",
+    "line_code": "Z",
+    "sequence": 10.0,
+    "lat": -16.82006,
+    "lon": 158.10768,
+    "ward": "Gomyo"
+  },
+  "Z11": {
+    "name_en": "Kashiwa Honmachi",
+    "name_jp": "柏本町",
+    "line_code": "Z",
+    "sequence": 11.0,
+    "lat": -16.8175,
+    "lon": 158.11847,
+    "ward": "Gomyo"
+  },
+  "Z12": {
+    "name_en": "Takenotsuka",
+    "name_jp": "竹ノ塚",
+    "line_code": "Z",
+    "sequence": 12.0,
+    "lat": -16.81555,
+    "lon": 158.12798,
+    "ward": "Gomyo"
+  },
+  "Z13": {
+    "name_en": "Hanami",
+    "name_jp": "花見",
+    "line_code": "Z",
+    "sequence": 13.0,
+    "lat": -16.81328,
+    "lon": 158.13936,
+    "ward": "Gomyo"
+  },
+  "Z14": {
+    "name_en": "Matsuno",
+    "name_jp": "松野",
+    "line_code": "Z",
+    "sequence": 14.0,
+    "lat": -16.80906,
+    "lon": 158.14611,
+    "ward": "Minami"
+  },
+  "Z15": {
+    "name_en": "Mikura",
+    "name_jp": "末蔵",
+    "line_code": "Z",
+    "sequence": 15.0,
+    "lat": -16.79983,
+    "lon": 158.14977,
+    "ward": "Minami"
+  },
+  "Z16": {
+    "name_en": "Okaichi",
+    "name_jp": "岡市",
+    "line_code": "Z",
+    "sequence": 16.0,
+    "lat": -16.78962,
+    "lon": 158.15333,
+    "ward": "Minami"
+  },
+  "Z17": {
+    "name_en": "Nishioka",
+    "name_jp": "西岡",
+    "line_code": "Z",
+    "sequence": 17.0,
+    "lat": -16.78017,
+    "lon": 158.15663,
+    "ward": "Minami"
+  },
+  "Z19": {
+    "name_en": "Futaguchi",
+    "name_jp": "蓋口",
+    "line_code": "Z",
+    "sequence": 19.0,
+    "lat": -16.76347,
+    "lon": 158.16285,
+    "ward": "Nishi"
+  },
+  "Z18": {
+    "name_en": "Nishi Kanaya",
+    "name_jp": "西金屋",
+    "line_code": "Z",
+    "sequence": 18.0,
+    "lat": -16.77101,
+    "lon": 158.15986,
+    "ward": "Nishi"
+  },
+  "Z20": {
+    "name_en": "Minami Uonuma",
+    "name_jp": "南魚沼",
+    "line_code": "Z",
+    "sequence": 20.0,
+    "lat": -16.75475,
+    "lon": 158.1685,
+    "ward": "Nishi"
+  },
+  "Z21": {
+    "name_en": "Uonumacho",
+    "name_jp": "魚沼町",
+    "line_code": "Z",
+    "sequence": 21.0,
+    "lat": -16.74873,
+    "lon": 158.17129,
+    "ward": "Nishi"
+  },
+  "Z22": {
+    "name_en": "Hon-Uonuma",
+    "name_jp": "本魚沼",
+    "line_code": "Z",
+    "sequence": 22.0,
+    "lat": -16.74324,
+    "lon": 158.17357,
+    "ward": "Nishi"
+  },
+  "Z23": {
+    "name_en": "Uonuma Sanchome",
+    "name_jp": "魚沼三丁目",
+    "line_code": "Z",
+    "sequence": 23.0,
+    "lat": -16.73756,
+    "lon": 158.17614,
+    "ward": "Nishi"
+  },
+  "Z24": {
+    "name_en": "Minami Misake",
+    "name_jp": "南味酒",
+    "line_code": "Z",
+    "sequence": 24.0,
+    "lat": -16.73096,
+    "lon": 158.18586,
+    "ward": "Nishi"
+  },
+  "Z25": {
+    "name_en": "Kamiya Gochome",
+    "name_jp": "紙屋五丁目",
+    "line_code": "Z",
+    "sequence": 25.0,
+    "lat": -16.73024,
+    "lon": 158.19732,
+    "ward": "Nishi"
+  },
+  "Z26": {
+    "name_en": "Kamiya-cho",
+    "name_jp": "紙屋町",
+    "line_code": "Z",
+    "sequence": 26.0,
+    "lat": -16.73102,
+    "lon": 158.20998,
+    "ward": "Sugamo"
+  },
+  "Z27": {
+    "name_en": "Hozumi-Oiwake",
+    "name_jp": "穂積追分",
+    "line_code": "Z",
+    "sequence": 27.0,
+    "lat": -16.73518,
+    "lon": 158.21502,
+    "ward": "Sugamo"
+  },
+  "Z28": {
+    "name_en": "Matsubaraguchi",
+    "name_jp": "松原口",
+    "line_code": "Z",
+    "sequence": 28.0,
+    "lat": -16.74449,
+    "lon": 158.21453,
+    "ward": "Sugamo"
+  },
+  "Z29": {
+    "name_en": "Matsubayashi",
+    "name_jp": "松林",
+    "line_code": "Z",
+    "sequence": 29.0,
+    "lat": -16.75091,
+    "lon": 158.22,
+    "ward": "Sugamo"
+  },
+  "Z30": {
+    "name_en": "Kasuga",
+    "name_jp": "春日",
+    "line_code": "Z",
+    "sequence": 30.0,
+    "lat": -16.75229,
+    "lon": 158.22629,
+    "ward": "Aoi"
+  },
+  "Z31": {
+    "name_en": "Kasuganohara",
+    "name_jp": "春日ノ原",
+    "line_code": "Z",
+    "sequence": 31.0,
+    "lat": -16.75707,
+    "lon": 158.23142,
+    "ward": "Chuo"
+  },
+  "Z32": {
+    "name_en": "Itobashi",
+    "name_jp": "糸橋",
+    "line_code": "Z",
+    "sequence": 32.0,
+    "lat": -16.75886,
+    "lon": 158.239,
+    "ward": "Chuo"
+  },
+  "Z33": {
+    "name_en": "Kayabashi",
+    "name_jp": "萱橋",
+    "line_code": "Z",
+    "sequence": 33.0,
+    "lat": -16.75887,
+    "lon": 158.24564,
+    "ward": "Chuo"
+  },
+  "Z34": {
+    "name_en": "Minami Nagashima (Spa World Mae)",
+    "name_jp": "南長島 (スパーワルド前)",
+    "line_code": "Z",
+    "sequence": 34.0,
+    "lat": -16.75737,
+    "lon": 158.25258,
+    "ward": "Chuo"
+  },
+  "Z35": {
+    "name_en": "Kusanaga",
+    "name_jp": "草永",
+    "line_code": "Z",
+    "sequence": 35.0,
+    "lat": -16.756,
+    "lon": 158.25637,
+    "ward": "Chuo"
+  },
+  "Z36": {
+    "name_en": "Omi",
+    "name_jp": "近江",
+    "line_code": "Z",
+    "sequence": 36.0,
+    "lat": -16.75545,
+    "lon": 158.25945,
+    "ward": "Chuo"
+  },
+  "Z37": {
+    "name_en": "Shiraishi",
+    "name_jp": "白石",
+    "line_code": "Z",
+    "sequence": 37.0,
+    "lat": -16.7558,
+    "lon": 158.26246,
+    "ward": "Chuo"
+  },
+  "Z38": {
+    "name_en": "Tomita",
+    "name_jp": "富田",
+    "line_code": "Z",
+    "sequence": 38.0,
+    "lat": -16.75571,
+    "lon": 158.26643,
+    "ward": "Chuo"
+  },
+  "Z39": {
+    "name_en": " Kawasaki",
+    "name_jp": "川崎",
+    "line_code": "Z",
+    "sequence": 39.0,
+    "lat": -16.75268,
+    "lon": 158.2728,
+    "ward": "Chuo"
+  },
+  "Z40": {
+    "name_en": "Ikuno",
+    "name_jp": "生野",
+    "line_code": "Z",
+    "sequence": 40.0,
+    "lat": -16.74996,
+    "lon": 158.27646,
+    "ward": "Chuo"
+  },
+  "Z41": {
+    "name_en": "Bandaimachi",
+    "name_jp": "磐梯町",
+    "line_code": "Z",
+    "sequence": 41.0,
+    "lat": -16.74722,
+    "lon": 158.28045,
+    "ward": "Shinjuku"
+  },
+  "Z42": {
+    "name_en": "Uramachi",
+    "name_jp": "裏町",
+    "line_code": "Z",
+    "sequence": 42.0,
+    "lat": -16.74289,
+    "lon": 158.28242,
+    "ward": "Shinjuku"
+  },
+  "Z43": {
+    "name_en": "Yogo",
+    "name_jp": "余郷",
+    "line_code": "Z",
+    "sequence": 43.0,
+    "lat": -16.74037,
+    "lon": 158.28678,
+    "ward": "Shinjuku"
+  },
+  "Z44": {
+    "name_en": "Hatano",
+    "name_jp": "羽田野",
+    "line_code": "Z",
+    "sequence": 44.0,
+    "lat": -16.73416,
+    "lon": 158.28402,
+    "ward": "Shibuya"
+  },
+  "Z45": {
+    "name_en": "Tokuyama Hondori",
+    "name_jp": "徳山本通",
+    "line_code": "Z",
+    "sequence": 45.0,
+    "lat": -16.72838,
+    "lon": 158.28098,
+    "ward": "Shibuya"
+  },
+  "Z46": {
+    "name_en": "Rokumanji",
+    "name_jp": "六万寺",
+    "line_code": "Z",
+    "sequence": 46.0,
+    "lat": -16.71826,
+    "lon": 158.28683,
+    "ward": "Higashi"
+  },
+  "Z47": {
+    "name_en": "Fukaebashi",
+    "name_jp": "深江橋",
+    "line_code": "Z",
+    "sequence": 47.0,
+    "lat": -16.71401,
+    "lon": 158.29094,
+    "ward": "Higashi"
+  },
+  "Z48": {
+    "name_en": "Sugimoto",
+    "name_jp": "杉本",
+    "line_code": "Z",
+    "sequence": 48.0,
+    "lat": -16.71036,
+    "lon": 158.29938,
+    "ward": "Higashi"
+  },
+  "Z49": {
+    "name_en": "Minami Otori",
+    "name_jp": "南鳳",
+    "line_code": "Z",
+    "sequence": 49.0,
+    "lat": -16.72146,
+    "lon": 158.30376,
+    "ward": "Higashi"
+  },
+  "Z50": {
+    "name_en": "Atsuta",
+    "name_jp": "熱田",
+    "line_code": "Z",
+    "sequence": 50.0,
+    "lat": -16.73386,
+    "lon": 158.30875,
+    "ward": "Shibuya"
+  },
+  "Z51": {
+    "name_en": "Tatsumi",
+    "name_jp": "巽",
+    "line_code": "Z",
+    "sequence": 51.0,
+    "lat": -16.74624,
+    "lon": 158.31439,
+    "ward": "Nakano"
+  },
+  "Z52": {
+    "name_en": "Higashi Shigemachi",
+    "name_jp": "東重町",
+    "line_code": "Z",
+    "sequence": 52.0,
+    "lat": -16.75503,
+    "lon": 158.31277,
+    "ward": "Nakano"
+  },
+  "Z53": {
+    "name_en": "Minami Okami",
+    "name_jp": "南大紙",
+    "line_code": "Z",
+    "sequence": 53.0,
+    "lat": -16.76506,
+    "lon": 158.31315,
+    "ward": "Higashi"
+  },
+  "Z54": {
+    "name_en": "Tobeguchi",
+    "name_jp": "砥部口",
+    "line_code": "Z",
+    "sequence": 54.0,
+    "lat": -16.77009,
+    "lon": 158.32995,
+    "ward": "Tobe"
+  },
+  "Z55": {
+    "name_en": "Satomura",
+    "name_jp": "里村",
+    "line_code": "Z",
+    "sequence": 55.0,
+    "lat": -16.78058,
+    "lon": 158.34088,
+    "ward": "Tatara"
+  },
+  "Z56": {
+    "name_en": "Sekiya",
+    "name_jp": "関谷",
+    "line_code": "Z",
+    "sequence": 56.0,
+    "lat": -16.79133,
+    "lon": 158.35097,
+    "ward": "Shinagawa"
+  },
+  "Z57": {
+    "name_en": "Amano",
+    "name_jp": "天野",
+    "line_code": "Z",
+    "sequence": 57.0,
+    "lat": -16.80106,
+    "lon": 158.36108,
+    "ward": "Shinagawa"
+  },
+  "Z58": {
+    "name_en": "Yatomura",
+    "name_jp": "谷戸村",
+    "line_code": "Z",
+    "sequence": 58.0,
+    "lat": -16.81176,
+    "lon": 158.37129,
+    "ward": "Minami"
+  },
+  "Z59": {
+    "name_en": "Kawaei",
+    "name_jp": "川栄",
+    "line_code": "Z",
+    "sequence": 59.0,
+    "lat": -16.82589,
+    "lon": 158.38081,
+    "ward": "Minami"
+  },
+  "Z60": {
+    "name_en": "Hojo Daigaku-mae",
+    "name_jp": "北条大学前",
+    "line_code": "Z",
+    "sequence": 60.0,
+    "lat": -16.83939,
+    "lon": 158.39225,
+    "ward": "Hojo"
+  },
+  "B03": {
+    "name_en": "Kume Gakuin-mae",
+    "name_jp": "久米学院前",
+    "line_code": "B",
+    "sequence": 3.0,
+    "lat": -16.83085,
+    "lon": 158.16189,
+    "ward": "Asami"
+  },
+  "B04": {
+    "name_en": "Hanamaki Koen",
+    "name_jp": "花巻公園",
+    "line_code": "B",
+    "sequence": 4.0,
+    "lat": -16.82327,
+    "lon": 158.17457,
+    "ward": "Takanoko"
+  },
+  "B05": {
+    "name_en": "Koga",
+    "name_jp": "甲賀",
+    "line_code": "B",
+    "sequence": 5.0,
+    "lat": -16.81773,
+    "lon": 158.18564,
+    "ward": "Minami"
+  },
+  "B06": {
+    "name_en": "Tedori Chuo",
+    "name_jp": "手取中央",
+    "line_code": "B",
+    "sequence": 6.0,
+    "lat": -16.80868,
+    "lon": 158.19126,
+    "ward": "Kume"
+  },
+  "B07": {
+    "name_en": "Kita Tedori",
+    "name_jp": "北手取",
+    "line_code": "B",
+    "sequence": 7.0,
+    "lat": -16.80108,
+    "lon": 158.19751,
+    "ward": "Kume"
+  },
+  "B08": {
+    "name_en": "Saki",
+    "name_jp": "左記",
+    "line_code": "B",
+    "sequence": 8.0,
+    "lat": -16.78534,
+    "lon": 158.20365,
+    "ward": "Minami"
+  },
+  "B09": {
+    "name_en": "Hamagawa",
+    "name_jp": "濱川",
+    "line_code": "B",
+    "sequence": 9.0,
+    "lat": -16.7699,
+    "lon": 158.20656,
+    "ward": "Nishi"
+  },
+  "B10": {
+    "name_en": "National Stadium",
+    "name_jp": "国立競技場",
+    "line_code": "B",
+    "sequence": 10.0,
+    "lat": -16.76268,
+    "lon": 158.21381,
+    "ward": "Nishi"
+  },
+  "B11": {
+    "name_en": "Hino",
+    "name_jp": "ひの",
+    "line_code": "B",
+    "sequence": 11.0,
+    "lat": -16.75924,
+    "lon": 158.22368,
+    "ward": "Sugamo"
+  },
+  "B12": {
+    "name_en": "Kasuganohara",
+    "name_jp": "春日ノ原",
+    "line_code": "B",
+    "sequence": 12.0,
+    "lat": -16.7571,
+    "lon": 158.23149,
+    "ward": "Chuo"
+  },
+  "B13": {
+    "name_en": "Tokachi",
+    "name_jp": "十勝",
+    "line_code": "B",
+    "sequence": 13.0,
+    "lat": -16.75302,
+    "lon": 158.23873,
+    "ward": "Chuo"
+  },
+  "B14": {
+    "name_en": "Kinoshita Park",
+    "name_jp": "木下公園",
+    "line_code": "B",
+    "sequence": 14.0,
+    "lat": -16.74562,
+    "lon": 158.23479,
+    "ward": "Aoi"
+  },
+  "B17": {
+    "name_en": "Aoyama Yagura",
+    "name_jp": "青山櫓",
+    "line_code": "B",
+    "sequence": 17.0,
+    "lat": -16.7354,
+    "lon": 158.24414,
+    "ward": "Aoi"
+  },
+  "B18": {
+    "name_en": "Aoyama",
+    "name_jp": "青山",
+    "line_code": "B",
+    "sequence": 18.0,
+    "lat": -16.73404,
+    "lon": 158.2486,
+    "ward": "Aoi"
+  },
+  "B19": {
+    "name_en": "Nanboku Nagashima",
+    "name_jp": "南北長島",
+    "line_code": "B",
+    "sequence": 19.0,
+    "lat": -16.73082,
+    "lon": 158.25969,
+    "ward": "Aoi"
+  },
+  "B20": {
+    "name_en": "Suminoe",
+    "name_jp": "住之江",
+    "line_code": "B",
+    "sequence": 20.0,
+    "lat": -16.72703,
+    "lon": 158.27035,
+    "ward": "Shibuya"
+  },
+  "B21": {
+    "name_en": "Chikanada",
+    "name_jp": "千賀灘",
+    "line_code": "B",
+    "sequence": 21.0,
+    "lat": -16.71924,
+    "lon": 158.27687,
+    "ward": "Shibuya"
+  },
+  "B22": {
+    "name_en": "Tokushige",
+    "name_jp": "徳重",
+    "line_code": "B",
+    "sequence": 22.0,
+    "lat": -16.71431,
+    "lon": 158.28272,
+    "ward": "Shibuya"
+  },
+  "B23": {
+    "name_en": "Kasumi",
+    "name_jp": "霞",
+    "line_code": "B",
+    "sequence": 23.0,
+    "lat": -16.70653,
+    "lon": 158.28785,
+    "ward": "Higashi"
+  },
+  "B24": {
+    "name_en": "Kitanada",
+    "name_jp": "きたなだ",
+    "line_code": "B",
+    "sequence": 24.0,
+    "lat": -16.69653,
+    "lon": 158.29286,
+    "ward": "Higashi"
+  },
+  "T09": {
+    "name_en": "Nishi Uonuma",
+    "name_jp": "西魚沼",
+    "line_code": "T",
+    "sequence": 9.0,
+    "lat": -16.74269,
+    "lon": 158.16011,
+    "ward": "Nishi"
+  },
+  "T10": {
+    "name_en": "Kajiya Machi",
+    "name_jp": "鍛冶屋町",
+    "line_code": "T",
+    "sequence": 10.0,
+    "lat": -16.73172,
+    "lon": 158.16005,
+    "ward": "Nishi"
+  },
+  "T11": {
+    "name_en": "Kawabata-kyo",
+    "name_jp": "川端京",
+    "line_code": "T",
+    "sequence": 11.0,
+    "lat": -16.72152,
+    "lon": 158.16031,
+    "ward": "Kita"
+  },
+  "T12": {
+    "name_en": "Akitetsu-Tokai",
+    "name_jp": "秋鉄遠海",
+    "line_code": "T",
+    "sequence": 12.0,
+    "lat": -16.70379,
+    "lon": 158.16875,
+    "ward": "Kanda"
+  },
+  "T13": {
+    "name_en": "Hokuei",
+    "name_jp": "北栄",
+    "line_code": "T",
+    "sequence": 13.0,
+    "lat": -16.6997,
+    "lon": 158.1868,
+    "ward": "Kita"
+  },
+  "T14": {
+    "name_en": "Tedori Meimon",
+    "name_jp": "手取名門",
+    "line_code": "T",
+    "sequence": 14.0,
+    "lat": -16.70285,
+    "lon": 158.20251,
+    "ward": "Kume"
+  },
+  "T15": {
+    "name_en": "Sanno",
+    "name_jp": "山王",
+    "line_code": "T",
+    "sequence": 15.0,
+    "lat": -16.70679,
+    "lon": 158.21441,
+    "ward": "Ueno"
+  },
+  "T16": {
+    "name_en": "Higashi Sanno",
+    "name_jp": "東山王",
+    "line_code": "T",
+    "sequence": 16.0,
+    "lat": -16.71321,
+    "lon": 158.22429,
+    "ward": "Ueno"
+  },
+  "T17": {
+    "name_en": "Hinode",
+    "name_jp": "日之出",
+    "line_code": "T",
+    "sequence": 17.0,
+    "lat": -16.71807,
+    "lon": 158.23294,
+    "ward": "Ueno"
+  },
+  "T18": {
+    "name_en": "Motojima",
+    "name_jp": "本島",
+    "line_code": "T",
+    "sequence": 18.0,
+    "lat": -16.72593,
+    "lon": 158.24135,
+    "ward": "Nagata"
+  },
+  "T19": {
+    "name_en": "Sakuradori",
+    "name_jp": "さくらどおり",
+    "line_code": "T",
+    "sequence": 19.0,
+    "lat": -16.72881,
+    "lon": 158.24437,
+    "ward": "Nagata"
+  },
+  "T20": {
+    "name_en": "Aoyama",
+    "name_jp": "青山",
+    "line_code": "T",
+    "sequence": 20.0,
+    "lat": -16.73409,
+    "lon": 158.24838,
+    "ward": "Aoi"
+  },
+  "T21": {
+    "name_en": "City Hall",
+    "name_jp": "市役所前",
+    "line_code": "T",
+    "sequence": 21.0,
+    "lat": -16.73665,
+    "lon": 158.25244,
+    "ward": "Aoi"
+  },
+  "T22": {
+    "name_en": "Nagashima Park",
+    "name_jp": "長島公園",
+    "line_code": "T",
+    "sequence": 22.0,
+    "lat": -16.73865,
+    "lon": 158.25856,
+    "ward": "Aoi"
+  },
+  "T23": {
+    "name_en": "Shiba Park",
+    "name_jp": "芝公園",
+    "line_code": "T",
+    "sequence": 23.0,
+    "lat": -16.74098,
+    "lon": 158.26672,
+    "ward": "Chuo"
+  },
+  "T24": {
+    "name_en": "Tama Center",
+    "name_jp": "多摩センター",
+    "line_code": "T",
+    "sequence": 24.0,
+    "lat": -16.74214,
+    "lon": 158.2719,
+    "ward": "Tama"
+  },
+  "T25": {
+    "name_en": "Uwagome",
+    "name_jp": "宇和米",
+    "line_code": "T",
+    "sequence": 25.0,
+    "lat": -16.74468,
+    "lon": 158.27585,
+    "ward": "Chuo"
+  },
+  "T26": {
+    "name_en": "Bandaimachi",
+    "name_jp": "磐梯町",
+    "line_code": "T",
+    "sequence": 26.0,
+    "lat": -16.74725,
+    "lon": 158.28062,
+    "ward": "Shinjuku"
+  },
+  "K02": {
+    "name_en": "Makoya",
+    "name_jp": "眞子屋",
+    "line_code": "K",
+    "sequence": 2.0,
+    "lat": -16.7083,
+    "lon": 158.19696,
+    "ward": "Kita"
+  },
+  "K03": {
+    "name_en": "Teruo",
+    "name_jp": "輝夫",
+    "line_code": "K",
+    "sequence": 3.0,
+    "lat": -16.72073,
+    "lon": 158.21315,
+    "ward": "Ueno"
+  },
+  "K04": {
+    "name_en": "Hagoromo",
+    "name_jp": "羽衣",
+    "line_code": "K",
+    "sequence": 4.0,
+    "lat": -16.72512,
+    "lon": 158.2242,
+    "ward": "Nagata"
+  },
+  "K05": {
+    "name_en": "Hanazono",
+    "name_jp": "花園",
+    "line_code": "K",
+    "sequence": 5.0,
+    "lat": -16.72908,
+    "lon": 158.232,
+    "ward": "Nagata"
+  },
+  "K06": {
+    "name_en": "Yamabe",
+    "name_jp": "山邉",
+    "line_code": "K",
+    "sequence": 6.0,
+    "lat": -16.73117,
+    "lon": 158.23899,
+    "ward": "Nagata"
+  },
+  "K07": {
+    "name_en": "Sakuradori",
+    "name_jp": "さくらどおり",
+    "line_code": "K",
+    "sequence": 7.0,
+    "lat": -16.72877,
+    "lon": 158.24425,
+    "ward": "Nagata"
+  },
+  "K08": {
+    "name_en": "Imamura",
+    "name_jp": "今村",
+    "line_code": "K",
+    "sequence": 8.0,
+    "lat": -16.72595,
+    "lon": 158.24808,
+    "ward": "Nagata"
+  },
+  "K09": {
+    "name_en": "Hamakura",
+    "name_jp": "濱倉",
+    "line_code": "K",
+    "sequence": 9.0,
+    "lat": -16.72437,
+    "lon": 158.25334,
+    "ward": "Ueno"
+  },
+  "K10": {
+    "name_en": "Tashiro",
+    "name_jp": "田代",
+    "line_code": "K",
+    "sequence": 10.0,
+    "lat": -16.72432,
+    "lon": 158.26006,
+    "ward": "Ueno"
+  },
+  "K11": {
+    "name_en": "Suminoe",
+    "name_jp": "住之江",
+    "line_code": "K",
+    "sequence": 11.0,
+    "lat": -16.72656,
+    "lon": 158.27039,
+    "ward": "Shibuya"
+  },
+  "K12": {
+    "name_en": "Yugawara",
+    "name_jp": "湯河原",
+    "line_code": "K",
+    "sequence": 12.0,
+    "lat": -16.72944,
+    "lon": 158.27415,
+    "ward": "Shibuya"
+  },
+  "K14": {
+    "name_en": "Tamade",
+    "name_jp": "玉出",
+    "line_code": "K",
+    "sequence": 14.0,
+    "lat": -16.73383,
+    "lon": 158.27759,
+    "ward": "Shibuya"
+  },
+  "K15": {
+    "name_en": "Yuki University",
+    "name_jp": "由紀大学前",
+    "line_code": "K",
+    "sequence": 15.0,
+    "lat": -16.73784,
+    "lon": 158.28,
+    "ward": "Tama"
+  },
+  "K16": {
+    "name_en": "Uramachi",
+    "name_jp": "裏町",
+    "line_code": "K",
+    "sequence": 16.0,
+    "lat": -16.74319,
+    "lon": 158.28257,
+    "ward": "Shinjuku"
+  },
+  "T27": {
+    "name_en": "Takagawa",
+    "name_jp": "高川",
+    "line_code": "T",
+    "sequence": 27.0,
+    "lat": -16.7531,
+    "lon": 158.28894,
+    "ward": "Shinjuku"
+  },
+  "T28": {
+    "name_en": "Minami Isaniwa",
+    "name_jp": "南伊佐爾波",
+    "line_code": "T",
+    "sequence": 28.0,
+    "lat": -16.76086,
+    "lon": 158.2981,
+    "ward": "Higashi"
+  },
+  "T29": {
+    "name_en": "Minami-Okami",
+    "name_jp": "南大紙",
+    "line_code": "T",
+    "sequence": 29.0,
+    "lat": -16.76555,
+    "lon": 158.31293,
+    "ward": "Higashi"
+  },
+  "T30": {
+    "name_en": "Harado",
+    "name_jp": "原戸",
+    "line_code": "T",
+    "sequence": 30.0,
+    "lat": -16.77001,
+    "lon": 158.32526,
+    "ward": "Minato"
+  },
+  "T31": {
+    "name_en": "Hashida",
+    "name_jp": "橋田",
+    "line_code": "T",
+    "sequence": 31.0,
+    "lat": -16.78102,
+    "lon": 158.32971,
+    "ward": "Tatara"
+  },
+  "T32": {
+    "name_en": "Kawagiri",
+    "name_jp": "川桐",
+    "line_code": "T",
+    "sequence": 32.0,
+    "lat": -16.79635,
+    "lon": 158.32983,
+    "ward": "Shinagawa"
+  },
+  "T33": {
+    "name_en": "Ozai",
+    "name_jp": "大在",
+    "line_code": "T",
+    "sequence": 33.0,
+    "lat": -16.80699,
+    "lon": 158.34163,
+    "ward": "Shinagawa"
+  },
+  "T34": {
+    "name_en": "Tobe Museum",
+    "name_jp": "砥部博物館前",
+    "line_code": "T",
+    "sequence": 34.0,
+    "lat": -16.81801,
+    "lon": 158.3603,
+    "ward": "Tobe"
+  }
+}

@@ -1,0 +1,17 @@
+-- Constant data used by [[Module:Political party]]
+
+local alternate = {
+	["Communist Party of Okaiken"] = "Sanese Communist Party",
+}
+
+local full = {
+	["Sanese Communist Party"] = {abbrev = "SCP", color = "#FF0000", shortname = "Communist",}, 
+	["Social Democratic Party (Okaiken)"] = {abbrev = "SDP", color = "#0029A3", shortname = "Social Democratic",},
+	["Sin Kadenas"] = {abbrev = "SK", color = "#9C0D99", shortname = "",},
+	["Sumar"] = {abbrev = "", color = "#00604d", shortname = "Sumar",},
+}
+
+return {
+	full = full,
+	alternate = alternate,
+}

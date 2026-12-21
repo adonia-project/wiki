@@ -1,0 +1,15 @@
+-- Constant data used by [[Module:Political party]]
+
+local alternate = {
+	["L Placeholder"] = "L PLaceholder",
+}
+
+local full = {
+	["Liberal Democratic Party (Okaiken)"] = {abbrev = "LDP", color = "#b01717", shortname = "Liberal Democratic",},
+	["Libertarian Left"] = {abbrev = "EL", color = "#451255", shortname = "Libertarian Left",},
+}
+
+return {
+	full = full,
+	alternate = alternate,
+}

@@ -1,0 +1,41 @@
+<!-- Add categories where indicated at the bottom of this page and interwikis at Wikidata -->
+{{Lua|Module:Arguments|Module:Citation/CS1/Identifiers|Module:Citation/CS1/Utilities|Module:Citation/CS1/Configuration}}
+{{Uses TemplateStyles|Module:Citation/CS1/styles.css}}
+
+Implements:
+{{div col}}
+* {{tl|arxiv}}
+* <s>{{tl|asin}}</s>
+* {{tl|bibcode}}
+* {{tl|biorxiv}}
+* <s>{{tl|citeseerx}}</s>
+* {{tl|doi}}
+* {{tl|hdl}}
+* {{tl|isbn}}
+* {{tl|ismn}}
+* {{tl|issn}}
+* {{tl|jfm}}
+* <s>{{tl|jstor}}</s>
+* <s>{{tl|lccn}}</s>
+* {{tl|medrxiv}}
+* {{tl|mr}}
+* <s>{{tl|oclc}}</s>
+* <s>{{tl|ol}}</s>
+* {{tl|osti}}
+* {{tl|pmc}}
+* {{tl|pmid}}
+* <s>{{tl|IETF RFC}}</s>
+* {{tl|sbn}}
+* {{tl|ssrn}}
+* {{tl|s2cid}}
+* {{tl|zbl}}
+{{div col end}}
+
+<includeonly>{{Sandbox other||
+<!-- Categories below this line; interwikis at Wikidata -->
+
+}}</includeonly>
+
+<noinclude>
+[[Category:Module documentation pages]]
+</noinclude>

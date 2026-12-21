@@ -1,0 +1,15 @@
+-- Constant data used by [[Module:Political party]]
+
+local alternate = {
+	["A test"] = {main = "Business and Professional Group", abbrev = "AT", shortname = "atest"}
+}
+
+local full = {
+	["A test no values"] = {abbrev = "", color = "", shortname = "",},
+	["Mozbayana Existe"] = {abbrev = "ME", color = "#037252", shortname = "Mozbayana Exists",},
+}
+
+return {
+	full = full,
+	alternate = alternate,
+}

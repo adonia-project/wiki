@@ -1,0 +1,3 @@
+{{<includeonly>safesubst:</includeonly>ifsubst | 1=<span style="font-variant:small-caps;">{{{1}}}</span> | 2=<templatestyles src="smallcaps/styles.css"/><span class="smallcaps {{<includeonly>safesubst:</includeonly>#if:{{yesno|{{{small|}}}}}|smallcaps-smaller}}">{{{1<noinclude>|Lorem ipsum dolor sit amet.</noinclude>}}}</span> }}<noinclude>
+{{documentation}}
+</noinclude>

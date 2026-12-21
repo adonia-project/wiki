@@ -1,0 +1,12 @@
+<!-- Categories go at the bottom of this page and interwikis go in Wikidata. -->
+{{module rating|release}}
+{{Bot use warning|bots=<br>
+* [[User:RMCD bot|RMCD bot]]
+* {{Wikipedia:Article alerts/Bot use warning|short=yes}}
+}}
+
+This module implements {{tl|requested move}}. Please see the template pages for documentation.
+<includeonly>{{#ifeq:{{SUBPAGENAME}}|sandbox||
+<!-- Categories go here and interwikis go in Wikidata. -->
+
+}}</includeonly>

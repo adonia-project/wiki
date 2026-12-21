@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="660" viewBox="0 0 600 660">
+  <!-- Coat of arms of Monsora: the Lanterna on a green mount, azure field -->
+  <defs>
+    <clipPath id="shield">
+      <path d="M60 60 H540 V340 C540 500 420 600 300 630 C180 600 60 500 60 340 Z"/>
+    </clipPath>
+  </defs>
+  <!-- shield field -->
+  <path d="M60 60 H540 V340 C540 500 420 600 300 630 C180 600 60 500 60 340 Z" fill="#003399"/>
+  <g clip-path="url(#shield)">
+    <!-- light beams from the lantern -->
+    <g fill="#FFD700" opacity="0.9">
+      <path d="M300 150 L60 100 L60 130 Z"/>
+      <path d="M300 150 L540 100 L540 130 Z"/>
+      <path d="M300 150 L150 60 L180 60 Z"/>
+      <path d="M300 150 L420 60 L450 60 Z"/>
+    </g>
+    <!-- sea -->
+    <path d="M60 470 C160 440 240 500 330 470 C420 440 480 500 540 470 L540 660 L60 660 Z" fill="#FFFFFF" opacity="0.85"/>
+    <!-- green mount -->
+    <path d="M140 660 C170 540 230 500 300 500 C370 500 430 540 460 660 Z" fill="#007A33"/>
+    <!-- the Lanterna: tower -->
+    <g fill="#F5F5F5" stroke="#333333" stroke-width="4">
+      <path d="M262 500 L268 260 L332 260 L338 500 Z"/>
+      <!-- gallery -->
+      <rect x="252" y="230" width="96" height="34" rx="4"/>
+      <!-- crenellations -->
+      <path d="M252 230 v-12 h14 v12 h12 v-12 h14 v12 h12 v-12 h14 v12 h12 v-12 h14 v12 h12 v-12 h14 v12 z"/>
+      <!-- lantern room -->
+      <rect x="272" y="176" width="56" height="42"/>
+      <!-- dome -->
+      <path d="M270 176 C270 150 330 150 330 176 Z"/>
+      <rect x="296" y="140" width="8" height="14"/>
+      <circle cx="300" cy="136" r="6"/>
+      <!-- door -->
+      <path d="M288 500 v-40 a12 12 0 0 1 24 0 v40 z"/>
+      <!-- windows -->
+      <rect x="292" y="300" width="16" height="26" rx="6"/>
+      <rect x="292" y="370" width="16" height="26" rx="6"/>
+    </g>
+    <!-- light in lantern -->
+    <rect x="280" y="184" width="40" height="26" fill="#FFD700"/>
+  </g>
+  <!-- bordure -->
+  <path d="M60 60 H540 V340 C540 500 420 600 300 630 C180 600 60 500 60 340 Z" fill="none" stroke="#FFD700" stroke-width="14"/>
+  <path d="M60 60 H540 V340 C540 500 420 600 300 630 C180 600 60 500 60 340 Z" fill="none" stroke="#333333" stroke-width="3"/>
+</svg>

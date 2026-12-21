@@ -1,0 +1,144 @@
+--[==[
+To inspect the content of this data module, use [[Special:ExpandTemplates]]
+and enter the following input text:
+  {{#invoke:Road data/dump|dump|module=Module:Road data/strings/BAL}}
+
+To inspect the content of this data module when editing, enter the following
+into the Debug console:
+  local util = require("Module:Road data/util")
+  print(util.arrayToString(p))
+To inspect a particular route type, change `p` above to include the route type,
+e.g., `p.A` and `p["RC-Spur"]`.
+]==]
+
+-- Balisca
+local BAL = {}
+
+local util = require("Module:Road data/util")
+
+-- Autopista (confederal motorway)
+BAL.A = {
+	base = "Autopista %route% (Balisca)",
+	shield = "Balisca A%route%.svg",
+	name = "Autopista %route%",
+	link = "Autopista %route% (Balisca)",
+	abbr = "A&nbsp;%route%",
+	bannersuffix = "Balisca",
+	maint = "[[Confederal Secretariat of Transport (Balisca)|Confederal Secretariat of Transport]]"
+}
+
+-- Ruta confederal (confederal trunk highway)
+BAL.RC = {
+	base = "Ruta confederal %route% (Balisca)",
+	shield = "Balisca RC%route%.svg",
+	name = "Ruta confederal %route%",
+	link = "Ruta confederal %route% (Balisca)",
+	abbr = "RC&nbsp;%route%",
+	bannersuffix = "Balisca",
+	maint = "[[Confederal Secretariat of Transport (Balisca)|Confederal Secretariat of Transport]]"
+}
+
+-- Spur routes
+for _,type in ipairs({"A", "RC"}) do
+	BAL[type .. "-Spur"] = {
+		shield = BAL[type].shield,
+		name = BAL[type].name .. " Spur",
+		link = BAL[type].base .. " Spur",
+		abbr = BAL[type].abbr .. " Spur",
+		banner = "Spur plate Balisca.svg",
+		bannersuffix = "Balisca",
+		aux = "Spur",
+		width = "expand"
+	}
+end
+
+-- Business routes
+for _,type in ipairs({"A", "RC"}) do
+	BAL[type .. "-Bus"] = {
+		shield = BAL[type].shield,
+		name = BAL[type].name .. " Business",
+		link = BAL[type].base .. " Business",
+		abbr = BAL[type].abbr .. " Bus",
+		banner = "Business plate Balisca.svg",
+		bannersuffix = "Balisca",
+		aux = "Bus",
+		width = "expand"
+	}
+end
+
+-- Alternate routes
+for _,type in ipairs({"A", "RC"}) do
+	BAL[type .. "-Alt"] = {
+		shield = BAL[type].shield,
+		name = BAL[type].name .. " Alternate",
+		link = BAL[type].base .. " Alternate",
+		abbr = BAL[type].abbr .. " Alt",
+		banner = "Alternate plate Balisca.svg",
+		bannersuffix = "Balisca",
+		aux = "Alt",
+		width = "expand"
+	}
+end
+
+-- Bypass routes
+for _,type in ipairs({"A", "RC"}) do
+	BAL[type .. "-Byp"] = {
+		shield = BAL[type].shield,
+		name = BAL[type].name .. " Bypass",
+		link = BAL[type].base .. " Bypass",
+		abbr = BAL[type].abbr .. " Byp",
+		banner = "Bypass plate Balisca.svg",
+		bannersuffix = "Balisca",
+		aux = "Byp",
+		width = "expand"
+	}
+end
+
+-- Truck routes
+for _,type in ipairs({"A", "RC"}) do
+	BAL[type .. "-Truck"] = {
+		shield = BAL[type].shield,
+		name = BAL[type].name .. " Truck",
+		link = BAL[type].base .. " Truck",
+		abbr = BAL[type].abbr .. " Truck",
+		banner = "Truck plate Balisca.svg",
+		bannersuffix = "Balisca",
+		aux = "Truck",
+		width = "expand"
+	}
+end
+
+-- Toll routes
+for _,type in ipairs({"A", "RC"}) do
+	BAL[type .. "-Toll"] = {
+		shield = BAL[type].shield,
+		name = BAL[type].name .. " Toll",
+		link = BAL[type].base .. " Toll",
+		abbr = BAL[type].abbr .. " Toll",
+		banner = "Toll plate Balisca.svg",
+		bannersuffix = "Balisca",
+		aux = "Toll",
+		width = "expand"
+	}
+end
+
+-- Historical routes
+BAL["A-Hist"] = {
+	shield = BAL.A.shield,
+	name = "Historic Autopista %route%",
+	link = "Historic Autopista %route% (Balisca)",
+	abbr = "Historic A&nbsp;%route%",
+	banner = "Historic plate Balisca.svg",
+	bannersuffix = "Balisca"
+}
+
+BAL["RC-Hist"] = {
+	shield = BAL.RC.shield,
+	name = "Historic Ruta confederal %route%",
+	link = "Historic Ruta confederal %route% (Balisca)",
+	abbr = "Historic RC&nbsp;%route%",
+	banner = "Historic plate Balisca.svg",
+	bannersuffix = "Balisca"
+}
+
+return BAL

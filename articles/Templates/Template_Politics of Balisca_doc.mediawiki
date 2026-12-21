@@ -1,0 +1,15 @@
+{{Documentation subpage}}
+
+{{tl|Politics of Balisca}} is a collapsible sidebar linking articles about the government, political institutions, elections, and political history of [[Balisca]].
+
+== Usage ==
+Place the sidebar near the top of a relevant article, below any short description and before the lead:
+
+<syntaxhighlight lang="wikitext">
+{{Politics of Balisca}}
+</syntaxhighlight>
+
+The template takes no parameters. Its headings and links are maintained in [[Template:Politics of Balisca]], rather than in individual articles.
+
+== Maintenance ==
+The sidebar is built with {{tl|Sidebar with collapsible lists}}. Edit [[Template:Politics of Balisca]] to change its sections, links, image, or [[Portal:Balisca|portal]] link. The footer uses {{tl|Politics sidebar below}}.

@@ -1,0 +1,90 @@
+<!-- Categories go at the bottom of this page. -->
+{{Module:Location map/data/doc
+|image=
+|examples=
+=== Location map, using default map (image) ===
+{{Location map | Balisca Castejón
+| width   = 250
+| lat_deg = -31.5
+| lon_deg = -60.70
+| label   = Navassa
+}}
+<pre style="width:30em">
+{{Location map | Estuaria
+| width   = 250
+| lat_deg = -39.95
+| lon_deg = -60.70
+| label   = Navassa
+}}
+</pre>
+{{clear}}
+
+=== Location map many, using relief map (image1) ===
+{{Location map many | Estuaria
+| relief   = yes
+| width    = 250
+| caption  = Two locations in Estuaria
+| lat1_deg = -28.21
+| lon1_deg = -37.26
+| label    = Banyalbufar
+| lat2_deg = -31.04
+| lon2_deg = -36.22
+| label2   = Aigües
+}}
+<pre style="width:30em">
+{{Location map many | Estuaria
+| relief   = yes
+| width    = 250
+| caption  = Two locations in Estuaria
+| lat1_deg = -28.21
+| lon1_deg = -37.26
+| label    = Banyalbufar
+| lat2_deg = -31.04
+| lon2_deg = -36.22
+| label2   = Aigües
+}}
+</pre>
+{{clear}}
+
+=== Location map+, using AlternativeMap ===
+{{Location map+ | Balisca Castejón
+| AlternativeMap = Castejón borough map.svg
+| width   = 250
+| caption = Two locations in Estuaria
+| places  =
+  {{Location map~ | Balisca Castejón
+  | lat_deg = -40.620631
+  | lon_deg = -35.932908
+  | label   = Misión Santiago
+  }}
+  {{Location map~ | Balisca Castejón
+  | lat_deg = -31.04
+  | lon_deg = -36.22
+  | label   = Aigües
+  }}
+}}
+<pre style="width:35em">
+{{Location map+ | Balisca Castejón
+| AlternativeMap = Castejón borough map.svg
+| width   = 200
+| caption = Two locations in Castejón
+| places  =
+  {{Location map~ | Balisca Castejón
+  | lat_deg = -40.620631
+  | lon_deg = -35.932908
+  | label   = Misión Santiago
+  }}
+  {{Location map~ | Balisca Castejón
+  | lat_deg = -31.04
+  | lon_deg = -36.22
+  | label   = Aigües
+  }}
+}}
+</pre>
+{{clear}}
+|see also=
+}}
+<includeonly>
+<!-- Categories go here, and interwikis go in Wikidata -->
+[[Category:Balisca location map modules| ]]
+</includeonly>

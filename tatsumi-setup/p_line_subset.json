@@ -1,0 +1,101 @@
+{
+  "stations": [
+    {
+      "code": "P01",
+      "name_en": "Minato-misaki",
+      "name_jp": "港岬",
+      "sequence": 1,
+      "ward": "Minato"
+    },
+    {
+      "code": "P02",
+      "name_en": "Nagata-cho",
+      "name_jp": "永田町",
+      "sequence": 2,
+      "ward": "Minato"
+    },
+    {
+      "code": "P03",
+      "name_en": "Funa-hashi",
+      "name_jp": "船橋",
+      "sequence": 3,
+      "ward": "Minato"
+    },
+    {
+      "code": "P04",
+      "name_en": "Funamachi",
+      "name_jp": "船町",
+      "sequence": 4,
+      "ward": "Minato"
+    },
+    {
+      "code": "P05",
+      "name_en": "Kitanada",
+      "name_jp": "北潟",
+      "sequence": 5,
+      "ward": "Minato"
+    },
+    {
+      "code": "P06",
+      "name_en": "Kaisui-bashi",
+      "name_jp": "海水橋",
+      "sequence": 6,
+      "ward": "Minato"
+    },
+    {
+      "code": "P07",
+      "name_en": "Hokko-machi",
+      "name_jp": "貿易港町",
+      "sequence": 7,
+      "ward": "Minato"
+    },
+    {
+      "code": "P08",
+      "name_en": "Shio-machi",
+      "name_jp": "潮町",
+      "sequence": 8,
+      "ward": "Minato"
+    },
+    {
+      "code": "P09",
+      "name_en": "Iyonada",
+      "name_jp": "伊予灘",
+      "sequence": 9,
+      "ward": "Minato"
+    }
+  ],
+  "transfers": {
+    "1": [],
+    "2": [
+      {
+        "type": "metro",
+        "code": "C",
+        "seq": 26,
+        "wiki_title": "Chūō Line (Okami)",
+        "display": "Chūō Line"
+      },
+      {
+        "type": "metro",
+        "code": "D",
+        "seq": 25,
+        "wiki_title": "Tedorigawa Line",
+        "display": "Tedorigawa Line"
+      }
+    ],
+    "3": [],
+    "4": [],
+    "5": [
+      {
+        "type": "metro",
+        "code": "B",
+        "seq": 24,
+        "wiki_title": "Nanboku Line",
+        "display": "Nanboku Line"
+      }
+    ],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": []
+  }
+}

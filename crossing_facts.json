@@ -1,0 +1,712 @@
+{
+ "naruto": {
+  "segments": 13,
+  "total_km": 11.74,
+  "types": {
+   "Strait Bridge": 8,
+   "Mountain Tunnel": 4,
+   "River / Harbor Bridge": 1
+  },
+  "routes": [
+   "O-1"
+  ],
+  "aadt": [
+   79700,
+   72500,
+   77300,
+   84900
+  ],
+  "shinkansen": "True",
+  "lanes": [
+   6
+  ],
+  "status": {
+   "Completed": 13
+  },
+  "centroid": [
+   159.683,
+   -18.641
+  ],
+  "names": [
+   "Harujima-Naruto Strait Bridge",
+   "Hirogawa Shinkansen Portal Tunnel",
+   "Otoyo JCT–Naruto-Shoto Portal Strait Bridge",
+   "Otoyo JCT Bridge"
+  ],
+  "prefectures": [
+   "",
+   "OK-37"
+  ]
+ },
+ "sanzu_kochi": {
+  "segments": 8,
+  "total_km": 19.359,
+  "types": {
+   "Strait Bridge": 5,
+   "Mountain Tunnel": 2,
+   "River / Harbor Bridge": 1
+  },
+  "routes": [
+   "O-1"
+  ],
+  "aadt": [
+   107200,
+   88400,
+   82600,
+   90500,
+   79700
+  ],
+  "shinkansen": "True",
+  "lanes": [
+   6
+  ],
+  "status": {
+   "Completed": 8
+  },
+  "centroid": [
+   160.952,
+   -19.725
+  ],
+  "names": [
+   "Sanzu-Kochi West Portal Bridge",
+   "Sanzu-Kochi Link Bridge",
+   "Sanzu-Kochi Link Tunnel"
+  ],
+  "prefectures": [
+   "OK-31",
+   "",
+   "OK-29"
+  ]
+ },
+ "suzuka_kaikyo": {
+  "segments": 7,
+  "total_km": 37.987,
+  "types": {
+   "Mountain Tunnel": 5,
+   "Strait Bridge": 2
+  },
+  "routes": [
+   "O-5"
+  ],
+  "aadt": [
+   94000,
+   96600,
+   88000
+  ],
+  "shinkansen": "True",
+  "lanes": [
+   6
+  ],
+  "status": {
+   "Completed": 7
+  },
+  "centroid": [
+   163.647,
+   -18.586
+  ],
+  "names": [
+   "Suzuka-Urayasu Portal–Urayasu Strait Bridge",
+   "Suzuka Island Crossing Tunnel",
+   "Suzuka Kaikyo Bridge",
+   "Takagi PA Tunnel"
+  ],
+  "prefectures": [
+   "OK-32",
+   "OK-27"
+  ]
+ },
+ "tosa": {
+  "segments": 5,
+  "total_km": 3.013,
+  "types": {
+   "Elevated Viaduct": 3,
+   "River / Harbor Bridge": 2
+  },
+  "routes": [
+   "O-51"
+  ],
+  "aadt": [
+   37400,
+   37700,
+   26700,
+   29600,
+   27700
+  ],
+  "shinkansen": "False",
+  "lanes": [
+   4
+  ],
+  "status": {
+   "Completed": 5
+  },
+  "centroid": [
+   160.182,
+   -19.301
+  ],
+  "names": [
+   "Tosa PA Bridge",
+   "Tosa Bridge",
+   "Sanzu Perimeter & Tosa Expressway Elevated Viaduct"
+  ],
+  "prefectures": [
+   "OK-33"
+  ]
+ },
+ "aqualine": {
+  "segments": 9,
+  "total_km": 24.913,
+  "types": {
+   "Undersea Tunnel": 4,
+   "Strait Bridge": 4,
+   "Elevated Viaduct": 1
+  },
+  "routes": [
+   "K-2"
+  ],
+  "aadt": [
+   60800,
+   56700,
+   44000,
+   69800,
+   61400
+  ],
+  "shinkansen": "False",
+  "lanes": [
+   6,
+   4
+  ],
+  "status": {
+   "Completed": 9
+  },
+  "centroid": [
+   158.341,
+   -16.723
+  ],
+  "names": [
+   "Okami-Nanto JCT Undersea Tunnel",
+   "Okami-Nanto JCT–Masaki Aqua-Line Bridgehead Strait Bridge",
+   "Masaki Aqua-Line Bridgehead Undersea Tunnel",
+   "Masaki Aqua-Line Bridgehead–Kaisaki Ventilation Island (PA) Strait Bridge",
+   "Kaisaki Ventilation Island (PA) Undersea Tunnel",
+   "Kaisaki Ventilation Island (PA)–Okami-Tobu Aqua-Line Tunnel Portal Strait Bridge",
+   "Okami-Tobu Aqua-Line Tunnel Portal Undersea Tunnel",
+   "Okami-Tobu Aqua-Line Tunnel Portal–Okami-Tobu International Airport Strait Bridge",
+   "Okami Bay Aqua-Line & Bayshore Expressway Elevated Viaduct"
+  ],
+  "prefectures": [
+   "OK-01",
+   ""
+  ]
+ },
+ "minatojima": {
+  "segments": 3,
+  "total_km": 5.576,
+  "types": {
+   "Mountain Tunnel": 3
+  },
+  "routes": [
+   "O-5"
+  ],
+  "aadt": [
+   75100
+  ],
+  "shinkansen": "False",
+  "lanes": [
+   6
+  ],
+  "status": {
+   "Completed": 3
+  },
+  "centroid": [
+   164.265,
+   -19.514
+  ],
+  "names": [
+   "Minatojima Tunnel"
+  ],
+  "prefectures": [
+   "OK-27"
+  ]
+ },
+ "shiogami_system": {
+  "segments": 9,
+  "total_km": 19.479,
+  "types": {
+   "River / Harbor Bridge": 4,
+   "Strait Bridge": 3,
+   "Elevated Viaduct": 1,
+   "Mountain Tunnel": 1
+  },
+  "routes": [
+   "O-4"
+  ],
+  "aadt": [
+   26700,
+   29300,
+   30800,
+   31600,
+   18000
+  ],
+  "shinkansen": "False",
+  "lanes": [
+   4
+  ],
+  "status": {
+   "Completed": 6,
+   "Planned": 3
+  },
+  "centroid": [
+   161.807,
+   -19.12
+  ],
+  "names": [
+   "Shiogami Tunnel",
+   "Shiogami Bridge & Island Expressway Elevated Viaduct",
+   "Shiogami Bridgehead Bridge",
+   "Shiogami South Islet Bridge",
+   "Oshima Stepping Island (PA) Bridge",
+   "Kesennuma-Soma Bridgehead Bridge",
+   "Shodoshima SIC–Shiogamishima Strait Bridge Crossing",
+   "Shiogamishima Strait Bridge–Shiogamishima SA Crossing",
+   "Shiogamishima-O-53 PA–Sekinan Strait Bridge Crossing"
+  ],
+  "prefectures": [
+   "OK-38",
+   "",
+   "OK-28",
+   "OK-06"
+  ]
+ },
+ "harujima_shiogami": {
+  "segments": 81,
+  "total_km": 677.13,
+  "types": {
+   "At-Grade / Cut-and-Fill": 57,
+   "Strait Bridge": 14,
+   "River / Harbor Bridge": 8,
+   "Mountain Tunnel": 2
+  },
+  "routes": [
+   "O-4"
+  ],
+  "aadt": [
+   18000,
+   28000
+  ],
+  "shinkansen": "False",
+  "lanes": [
+   4
+  ],
+  "status": {
+   "Planned": 81
+  },
+  "centroid": [
+   160.159,
+   -17.962
+  ],
+  "names": [
+   "",
+   "Kinjo SIC–Okada Strait Bridge Crossing",
+   "Okada Strait Bridge–Okada SIC Crossing",
+   "Okada Strait Bridge–Okada SIC Tunnel",
+   "Okada PA–Shodoshima SIC Crossing",
+   "Shodoshima SIC–Shiogamishima Strait Bridge Crossing",
+   "Shiogamishima Strait Bridge–Shiogamishima SA Crossing",
+   "Shiogamishima-O-53 PA–Sekinan Strait Bridge Crossing",
+   "Sekinan Strait Bridge–Sekinan SA Crossing",
+   "Sekinan SA–Sekinan SIC Bridge",
+   "Cut-and-Fill Section",
+   "Okami-Hokuto JCT–Tachikawa-Minami IC Crossing",
+   "Tachikawa-Minami JCT–Kurose-Higashi JCT Crossing",
+   "Kurose-Higashi JCT Bridge",
+   "Kurose-Higashi JCT–Toei-Kita IC Tunnel",
+   "Shitara-Higashi JCT Bridge",
+   "Kaiyo-Minami JCT Bridge",
+   "Kita-Bunki-Minami JCT–Kita-Bunki IC Crossing",
+   "Kita-Bunki-Minami JCT Bridge",
+   "Kita-Bunki IC Bridge",
+   "Futami-Higashi SA–Minamimisaki Crossing"
+  ],
+  "prefectures": [
+   "OK-38",
+   "OK-06",
+   "OK-01",
+   "OK-01, OK-10"
+  ]
+ },
+ "nodes": [
+  {
+   "name": "Hirogawa Shinkansen Portal",
+   "type": "Bridge/Tunnel Portal",
+   "routes": "O-1",
+   "iso": "OK-05",
+   "muni": "Hirogawa",
+   "coord": [
+    159.554,
+    -18.304
+   ]
+  },
+  {
+   "name": "Naruto-Shoto Portal",
+   "type": "Bridge/Tunnel Portal",
+   "routes": "O-1",
+   "iso": "OK-37",
+   "muni": "Sakawa ",
+   "coord": [
+    159.687,
+    -18.736
+   ]
+  },
+  {
+   "name": "Sanzu-Kochi West Portal",
+   "type": "Bridge/Tunnel Portal",
+   "routes": "O-1",
+   "iso": "OK-31",
+   "muni": "Kamiyama",
+   "coord": [
+    160.687,
+    -19.593
+   ]
+  },
+  {
+   "name": "Sanzu-Kochi East Portal",
+   "type": "Bridge/Tunnel Portal",
+   "routes": "O-1",
+   "iso": "OK-29",
+   "muni": "Sakurabe",
+   "coord": [
+    161.324,
+    -19.755
+   ]
+  },
+  {
+   "name": "Tajima Shinkansen Tie-In",
+   "type": "JCT",
+   "routes": "O-32, O-5",
+   "iso": "OK-32",
+   "muni": "Tajima",
+   "coord": [
+    163.505,
+    -18.328
+   ]
+  },
+  {
+   "name": "Suzuka Island Crossing",
+   "type": "Bridge/Tunnel Portal",
+   "routes": "O-5",
+   "iso": "OK-32",
+   "muni": "Suzuka",
+   "coord": [
+    163.611,
+    -18.556
+   ]
+  },
+  {
+   "name": "Kaisaki Ventilation Island (PA)",
+   "type": "PA (Stepping Island)",
+   "routes": "K-2",
+   "iso": "OK-01",
+   "muni": "Tobe",
+   "coord": [
+    158.352,
+    -16.723
+   ]
+  },
+  {
+   "name": "Shiogami Bridgehead",
+   "type": "Bridge/Tunnel Portal",
+   "routes": "O-4",
+   "iso": "OK-38",
+   "muni": "Ushimado",
+   "coord": [
+    162.442,
+    -19.636
+   ]
+  },
+  {
+   "name": "Shiogamishima IC",
+   "type": "Regional IC",
+   "routes": "O-4",
+   "iso": "OK-06",
+   "muni": "Shiogamishima",
+   "coord": [
+    161.017,
+    -18.63
+   ]
+  },
+  {
+   "name": "Shiogamishima Strait Bridge",
+   "type": "Bridge",
+   "routes": "O-4",
+   "iso": "OK-06",
+   "muni": "Shiogamishima",
+   "coord": [
+    161.261,
+    -18.657
+   ]
+  },
+  {
+   "name": "Shiogamishima SA",
+   "type": "SA",
+   "routes": "O-4",
+   "iso": "OK-06",
+   "muni": "Shiogamishima",
+   "coord": [
+    161.204,
+    -18.656
+   ]
+  },
+  {
+   "name": "Shiogamishima PA",
+   "type": "PA",
+   "routes": "O-4",
+   "iso": "OK-06",
+   "muni": "Shiogamishima",
+   "coord": [
+    161.149,
+    -18.659
+   ]
+  },
+  {
+   "name": "Shiogamishima-O-53 PA",
+   "type": "PA",
+   "routes": "O-4",
+   "iso": "OK-06",
+   "muni": "Shiogamishima",
+   "coord": [
+    160.889,
+    -18.494
+   ]
+  }
+ ],
+ "strait_bridges_by_name": [
+  {
+   "structure_name": "Suzuka Kaikyo Bridge",
+   "km": 14.238,
+   "routes": "O-5",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Kita-Bunki-Minami JCT–Kita-Bunki IC Crossing",
+   "km": 11.82,
+   "routes": "O-4",
+   "status": "Planned"
+  },
+  {
+   "structure_name": "Sanzu-Kochi Link Bridge",
+   "km": 6.044,
+   "routes": "O-1",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Harujima-Naruto Strait Bridge",
+   "km": 5.746,
+   "routes": "O-1",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Ishiwara SA–Ishiwara Strait Bridge",
+   "km": 5.274,
+   "routes": "O-16",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Kaisaki Ventilation Island (PA)–Okami-Tobu Aqua-Line Tunnel Portal Strait Bridge",
+   "km": 4.483,
+   "routes": "K-2",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Futami-Higashi SA–Minamimisaki Crossing",
+   "km": 4.29,
+   "routes": "O-4",
+   "status": "Planned"
+  },
+  {
+   "structure_name": "Shodoshima SIC–Shiogamishima Strait Bridge Crossing",
+   "km": 3.53,
+   "routes": "O-4",
+   "status": "Planned"
+  },
+  {
+   "structure_name": "Shiogamishima Strait Bridge–Shiogamishima SA Crossing",
+   "km": 3.3,
+   "routes": "O-4",
+   "status": "Planned"
+  },
+  {
+   "structure_name": "Masaki Aqua-Line Bridgehead–Kaisaki Ventilation Island (PA) Strait Bridge",
+   "km": 3.052,
+   "routes": "K-2",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Shiogamishima-O-53 PA–Sekinan Strait Bridge Crossing",
+   "km": 2.77,
+   "routes": "O-4",
+   "status": "Planned"
+  },
+  {
+   "structure_name": "Noto (Wajima)–Notojima Bridgehead Strait Bridge",
+   "km": 2.629,
+   "routes": "O-33X",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Sekinan Strait Bridge–Sekinan SA Crossing",
+   "km": 2.58,
+   "routes": "O-4",
+   "status": "Planned"
+  },
+  {
+   "structure_name": "Toyozawa–Suminoe Strait Bridge",
+   "km": 2.326,
+   "routes": "M-14",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Otoyo JCT–Naruto-Shoto Portal Strait Bridge",
+   "km": 2.308,
+   "routes": "O-1",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Okami-Nanto JCT–Masaki Aqua-Line Bridgehead Strait Bridge",
+   "km": 2.035,
+   "routes": "K-2",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Mii PA–Kosakamoto Strait Bridge",
+   "km": 1.798,
+   "routes": "O-5",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Obara PA–Nanao JCT Strait Bridge",
+   "km": 1.791,
+   "routes": "O-9",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Tachikawa-Minami JCT–Kurose-Higashi JCT Crossing",
+   "km": 1.4,
+   "routes": "O-4",
+   "status": "Planned"
+  },
+  {
+   "structure_name": "Kinjo SIC–Okada Strait Bridge Crossing",
+   "km": 1.31,
+   "routes": "O-4",
+   "status": "Planned"
+  },
+  {
+   "structure_name": "Okazaki–Hazu SA Strait Bridge",
+   "km": 1.27,
+   "routes": "O-18",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Okada Strait Bridge–Okada SIC Crossing",
+   "km": 1.13,
+   "routes": "O-4",
+   "status": "Planned"
+  },
+  {
+   "structure_name": "Okada PA–Shodoshima SIC Crossing",
+   "km": 0.94,
+   "routes": "O-4",
+   "status": "Planned"
+  },
+  {
+   "structure_name": "Okami-Hokuto JCT–Mitsu-Minato-Aqua JCT Crossing",
+   "km": 0.82,
+   "routes": "K-1",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Tobe–Tokuyama JCT Strait Bridge",
+   "km": 0.553,
+   "routes": "O-106",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Tabuse-Minami IC–Aizawa-Minami IC Crossing",
+   "km": 0.44,
+   "routes": "O-37",
+   "status": "Under Construction"
+  },
+  {
+   "structure_name": "Okami-Hokuto JCT–Tachikawa-Minami IC Crossing",
+   "km": 0.44,
+   "routes": "O-4",
+   "status": "Planned"
+  },
+  {
+   "structure_name": "Tatara-Minami JCT–Kasumigaseki JCT Crossing",
+   "km": 0.39,
+   "routes": "K-1",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Iwahori PA–Morimoto JCT Strait Bridge",
+   "km": 0.367,
+   "routes": "O-8",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Osaki SA–Mii PA Strait Bridge",
+   "km": 0.357,
+   "routes": "O-5",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Sananami–Uminami Strait Bridge",
+   "km": 0.32,
+   "routes": "O-20S",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Okami-Tobu Aqua-Line Tunnel Portal–Okami-Tobu International Airport Strait Bridge",
+   "km": 0.252,
+   "routes": "K-2",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Isshinji–Kurosaki JCT Strait Bridge",
+   "km": 0.185,
+   "routes": "O-5",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Anjo-Saikawa–Sakurai SA Strait Bridge",
+   "km": 0.162,
+   "routes": "O-1",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Kasaoka PA–Ushimado SA Strait Bridge",
+   "km": 0.147,
+   "routes": "O-4",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Mizuno JCT–Kawagoe PA Strait Bridge",
+   "km": 0.142,
+   "routes": "O-6",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Sanda–Isshinji Strait Bridge",
+   "km": 0.141,
+   "routes": "O-5",
+   "status": "Completed"
+  },
+  {
+   "structure_name": "Suzuka-Urayasu Portal–Urayasu Strait Bridge",
+   "km": 0.091,
+   "routes": "O-5",
+   "status": "Completed"
+  }
+ ]
+}

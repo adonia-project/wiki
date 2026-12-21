@@ -1,0 +1,10 @@
+return {
+	name = 'Cerdanya',
+	top = -42,
+	bottom = -61,
+	left = -55,
+	right = -33,
+	image = 'Cerdanya location map.png',
+	image1 = 'Cerdanya relief map.svg',
+	defaultscale = 0.59
+}

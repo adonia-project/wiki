@@ -1,0 +1,35 @@
+{{Documentation subpage}}
+<!-- Categories go where indicated at the bottom of this page, please; interwikis go to Wikidata (see also: [[Wikipedia:Wikidata]]). -->
+{{subst only}}
+
+=== Usage ===
+<code><nowiki>{{subst:RM top|'''RESULT.'''</nowiki><span class="anonymous-show extendedconfirmed-show">{{!}}<span class="extendedmover-show">pm</span>nac=yes</span><nowiki>}}</nowiki></code><br />
+
+You can set {{para|nac}} and {{para|pmnac}} to any value to indicate non-admin and page mover closures. For page mover closures, only set the "pmnac" parameter. The "nac" parameter is unneeded.
+
+This template is for closing move request discussions listed at [[Wikipedia:Requested moves]].
+
+;Notes
+# Please use '''<nowiki>{{subst:...}}</nowiki>''' when using {{tl|RM top}} as well as {{tl|RM bottom}}.
+# The template will automatically sign with the closing user's signature; so do not add <nowiki>~~~~</nowiki>.
+# Place this template below the header, as shown below.
+
+=== Example ===
+ <nowiki>== Header ==
+{{subst:RM top|'''moved'''.}}
+Discussion
+{{subst:RM bottom}}</nowiki>
+
+=== See also ===
+* {{tls|RM bottom}}
+* {{tl|RMnac}}
+* {{tl|RMpmc}}
+
+{{Warchivenav}}
+
+<includeonly>{{Sandbox other||
+<!-- Categories go below this line, please; interwikis go to Wikidata, thank you! -->
+[[Category:Wikipedia archived wrapper templates]]
+[[Category:Wikipedia page-name maintenance templates]]
+
+}}</includeonly>

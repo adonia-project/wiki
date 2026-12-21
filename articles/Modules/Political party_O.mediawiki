@@ -1,0 +1,16 @@
+-- Constant data used by [[Module:Political party]]
+
+local alternate = {
+	["OI-P"] = "Okaiken Innovation Party",
+	["OS-P"] = "Okaiken Socialist Party",
+}
+
+local full = {
+	["Okaiken Innovation Party"] = {abbrev = "OIP{", color = "#87CEEB", shortname = "Innovation",},
+	["Okaiken Socialist Party"] = {abbrev = "OSP", color = "#FF4719", shortname = "Socialist",},
+}
+
+return {
+	full = full,
+	alternate = alternate,
+}

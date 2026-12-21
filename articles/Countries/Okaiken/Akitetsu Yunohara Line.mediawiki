@@ -9,17 +9,17 @@
 | system            = [[Akitetsu]]
 | status            = Operational
 | locale            = [[Okami]], [[Okaiken]]
-| start             = [[Akita Station|Akita]] (AY01)
-| end               = [[Toyohashi Station|Toyohashi]] (AY16)
+| start             = [[Akitetsu Akita Station|Akitetsu Akita]] (AY01)
+| end               = [[Toyohashi Station|Toyohashi]] (AY11)
 | stations          = 11
 | open              = {{start date and age|1932|df=y}}
 | owner             = [[Akitetsu]]
-| linelength        = {{cvt|48.0|km|mi|abbr=on}}
+| linelength        = {{cvt|38.2|km|mi|abbr=on}}
 | gauge             = {{RailGauge|sg|allk=on}}
 | electrification   = {{1500 V DC|conductor=y}} (Overhead catenary)
 }}
 
-The {{nihongo|'''Akitetsu Yunohara Line'''|湯野原線|Akitetsu Yunohara-sen}} is a commuter rail line in [[Okami]], [[Okaiken]], operated by [[Akitetsu]]. Spanning 48.0 kilometers from [[Akita Station|Akita]] to [[Toyohashi Station|Toyohashi]], it serves as a private railway line serving the Okami metropolitan area.
+The {{nihongo|'''Akitetsu Yunohara Line'''|湯野原線|Akitetsu Yunohara-sen}} is a commuter rail line in [[Okami]], [[Okaiken]], operated by [[Akitetsu]]. Spanning 38.2 kilometers from [[Akita Station|Akita]] to [[Toyohashi Station|Toyohashi]], it serves as a private railway line serving the Okami metropolitan area.
 
 ==History==
 
@@ -42,13 +42,13 @@ All stations are located in the [[Okami]] metropolitan area.
 ! style="border-bottom:3px solid #00A0DB;" | Total
 |-
 | AY01
-| [[Akita Station|Akita]]
+| [[Akitetsu Akita Station|Akitetsu Akita]]
 | 林原
 | -
 | 0.0
 | 
 | —
-| {{coord|-16.61118378601857|157.48181489440555|display=inline}}
+| {{coord|-16.611314|157.481951|display=inline}}
 |-
 | AY02
 | [[Urahama Station|Urahama]]
@@ -57,89 +57,95 @@ All stations are located in the [[Okami]] metropolitan area.
 | 2.9
 | 
 | —
-| {{coord|-16.621986390822624|157.45676673873308|display=inline}}
+| {{coord|-16.621835|157.456724|display=inline}}
 |-
 | AY03
 | [[Takasugi Station|Takasugi]]
 | 琴美場
-| 3.0
-| 5.9
+| 2.5
+| 5.4
 | 
 | —
-| {{coord|-16.61362984636985|157.43028184573075|display=inline}}
+| {{coord|-16.613506|157.430372|display=inline}}
 |-
 | AY04
 | [[Obihiro Station|Obihiro]]
 | 琴美原
-| 3.0
-| 8.9
+| 2.5
+| 7.8
 | 
 | —
-| {{coord|-16.59663923391193|157.4086251208601|display=inline}}
+| {{coord|-16.596623|157.408648|display=inline}}
 |-
 | AY05
 | [[Hitoyoshi Station|Hitoyoshi]]
 | 結原
-| 3.0
-| 11.9
+| 2.5
+| 10.3
 | 
 | —
-| {{coord|-16.576063574892547|157.3903617440253|display=inline}}
+| {{coord|-16.576115|157.390271|display=inline}}
+|-
+| AY06
+| [[Niigataba Station|Niigataba]]
+| 水月崎
+| 5.0
+| 15.4
+| 
+| —
+| {{coord|-16.561235|157.337598|display=inline}}
 |-
 | AY07
-| [[Niigata-ba Station|Niigata-ba]]
-| 水月崎
-| 5.9
-| 17.8
-| 
-| —
-| {{coord|-16.561235336504364|157.3375975486066|display=inline}}
-|-
-| AY09
 | [[Nohechi Station|Nohechi]]
 | 司場
-| 6.0
-| 23.8
+| 5.0
+| 20.3
 | 
 | —
-| {{coord|-16.54417468068804|157.2845160696054|display=inline}}
+| {{coord|-16.544175|157.284516|display=inline}}
 |-
-| AY11
+| AY08
 | [[Uchihara Station|Uchihara]]
 | 蛍谷
-| 6.0
-| 29.8
+| 5.0
+| 25.3
 | 
 | —
-| {{coord|-16.52765068208664|157.23091343320687|display=inline}}
+| {{coord|-16.527651|157.230913|display=inline}}
 |-
-| AY13
-| [[Shimonoseki-kita Station|Shimonoseki-kita]]
+| AY09
+| [[Shimonosekikita Station|Shimonosekikita]]
 | 紫苑山
-| 5.6
-| 35.4
+| 5.1
+| 30.4
 | 
 | —
-| {{coord|-16.492889555060724|157.1931664362826|display=inline}}
+| {{coord|-16.492967|157.193386|display=inline}}
 |-
-| AY14
+| AY10
 | [[Ayabe Station|Ayabe]]
 | 秋原
-| 2.9
-| 38.3
+| 3.0
+| 33.4
 | 
 | —
-| {{coord|-16.473220550848264|157.2117184771236|display=inline}}
+| {{coord|-16.473221|157.211718|display=inline}}
 |-
-| AY16
+| AY11
 | [[Toyohashi Station|Toyohashi]]
 | 秋座
-| 4.5
-| 42.8
+| 4.8
+| 38.2
 | 
 | —
-| {{coord|-16.43971138401387|157.2354773947231|display=inline}}
+| {{coord|-16.439711|157.235477|display=inline}}
 |}
+
+==Services and fares==
+
+All commuter services on this {{RailGauge|sg}} standard-gauge line—including '''Local''' (''Futsū''), '''Semi-Express''' (''Junkyū''), '''Express''' (''Kyūkō''), and '''Rapid''' (''Kaisoku'') trains—run at '''base fare only (¥0 surcharge)'''. Where optional reserved-seat '''Limited Express''' (''Tokkyū'') trains operate, a flat distance-tiered seat surcharge (+¥500 for <35 km, +¥800 for 35–70 km, +¥1,100 for 70+ km) applies on top of the base fare.
+
+Fares follow Okami's private tapered distance scale (¥160 base for 1–3 km, tapering from ~¥12/km to ~¥9/km), and [[Oka-Pass]] automatically applies '''−¥100 through-service discounts''' (on Metro–private connections) and '''−¥70 hub transfer discounts''' within 30 minutes at interchange gates. See [[Urban transport in Okami#Fare integration and ticketing]].
 
 ==See also==
 

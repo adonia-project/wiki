@@ -1,0 +1,10 @@
+{{ {{{|safesubst:}}}#invoke:Unsubst||$B=
+{{mbox
+| subst= <includeonly>{{subst:</includeonly><includeonly>substcheck}}</includeonly>
+| type = move
+| small = {{{small|}}}
+| text = <b>A request that this {{main other|article|page}} title be changed{{#ifeq:{{{1|?}}}|?||&nbsp;to ''{{no redirect|{{{1}}}}}''}} is {{#if:{{{2|}}}|[[{{{2}}}|under discussion]]|[[:{{NAMESPACE}} talk:{{PAGENAME}}#{{{section|}}}|under discussion]]}}</b>. Please <em>do not move</em> this {{main other|article|page}} until the discussion is closed.
+}}
+}}<noinclude>
+{{documentation}}
+</noinclude>

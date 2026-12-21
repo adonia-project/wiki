@@ -10,16 +10,16 @@
 | status            = Operational
 | locale            = [[Okami]], [[Okaiken]]
 | start             = [[Okami Chuo Station|Okami Chuo]] (FK01)
-| end               = [[Hana-saki Station|Hana-saki]] (FK38)
-| stations          = 27
+| end               = [[Hanasaki Station|Hanasaki]] (FK29)
+| stations          = 29
 | open              = {{start date and age|1925|df=y}}
 | owner             = [[Fukukyu]]
-| linelength        = {{cvt|78.0|km|mi|abbr=on}}
+| linelength        = {{cvt|86.0|km|mi|abbr=on}}
 | gauge             = {{RailGauge|sg|allk=on}}
 | electrification   = {{1500 V DC|conductor=y}} (Overhead catenary)
 }}
 
-The {{nihongo|'''Fukukyu Fukushima Line'''|福急福島線|Fukukyu Fukushima-sen}} is a commuter rail line in [[Okami]], [[Okaiken]], operated by [[Fukukyu]]. Spanning 78.0 kilometers from [[Okami Chuo Station|Okami Chuo]] to [[Hana-saki Station|Hana-saki]], it serves as one of the major private railway corridors in the Okami metropolitan area.
+The {{nihongo|'''Fukukyu Fukushima Line'''|福急福島線|Fukukyu Fukushima-sen}} is a commuter rail line in [[Okami]], [[Okaiken]], operated by [[Fukukyu]]. Spanning 86.0 kilometers from [[Okami Chuo Station|Okami Chuo]] to [[Hana-saki Station|Hana-saki]], it serves as one of the major private railway corridors in the Okami metropolitan area.
 
 ==History==
 
@@ -54,244 +54,270 @@ All stations are located in the [[Okami]] metropolitan area.
 | 大紙中央
 | -
 | 0.0
-| {{rint|okami|M}} [[Miyoshi Line]]<br>[[OR Okami Loop Line]]
+| {{rint|okami|C}} [[Chūō Line (Okami)|Chūō Line]]<br>{{rint|okami|M}} [[Miyoshi Line]]<br>{{rint|okami|S}} [[Shitayanagi Line]]<br>[[OR Main Line]]<br>[[OR Okami Loop Line]]<br>[[Matsubara Electric Railway Senri Line]]
 | Chiyoda
-| {{coord|-16.742480997212613|158.24052865963242|display=inline}}
+| {{coord|-16.742481|158.240529|display=inline}}
 |-
 | FK02
 | [[Hanamaki Station|Hanamaki]]
 | 結谷
-| 1.3
-| 1.3
+| 1.5
+| 1.5
 | 
 | Nagata
-| {{coord|-16.75153261179875|158.2323478834779|display=inline}}
+| {{coord|-16.75146|158.232303|display=inline}}
 |-
 | FK03
-| [[Hiiragi-cho Station|Hiiragi-cho]]
-| 柊町
-| 1.5
-| 2.8
-| {{rint|okami|T}} [[Tozai Line (Okami)|Tozai Line]]<br>{{rint|okami|H}} [[Hitotsubashi Line]]
+| [[Kasuga Station|Kasuga]]
+| 春日
+| 0.6
+| 2.0
+| {{rint|okami|T}} [[Tozai Line (Okami)|Tozai Line]]<br>[[Tokuden Sakae Line]]
 | Nagata
-| {{coord|-16.752636294412483|158.21834981867124|display=inline}}
+| {{coord|-16.752192|158.226261|display=inline}}
 |-
 | FK04
-| [[Oya-da Station|Oya-da]]
-| 安住浜
-| 1.5
-| 4.3
-| 
-| Uonuma
-| {{coord|-16.756312371770576|158.20514616517548|display=inline}}
+| [[Hiiragicho Station|Hiiragicho]]
+| 柊町
+| 0.6
+| 2.7
+| {{rint|okami|H}} [[Hitotsubashi Line]]<br>{{rint|okami|T}} [[Tozai Line (Okami)|Tozai Line]]
+| Nagata
+| {{coord|-16.752619|158.219714|display=inline}}
 |-
 | FK05
-| [[Kada-minami Station|Kada-minami]]
-| 水月木
-| 1.5
-| 5.8
-| 
+| [[Fukukyu Oyamada Station|Fukukyu Oyamada]]
+| 安住浜
+| 1.2
+| 3.9
+| [[OR Okami Loop Line]]
 | Uonuma
-| {{coord|-16.763525089137172|158.19336662464727|display=inline}}
+| {{coord|-16.754799|158.207633|display=inline}}
 |-
 | FK06
+| [[Kadaminami Station|Kadaminami]]
+| 水月木
+| 1.8
+| 5.7
+| 
+| Uonuma
+| {{coord|-16.763538|158.193379|display=inline}}
+|-
+| FK07
 | [[Sumoto Station|Sumoto]]
 | 琴美沢
 | 1.5
-| 7.3
+| 7.2
 | 
 | —
-| {{coord|-16.773183048556383|158.18385440344827|display=inline}}
-|-
-| FK07
-| [[Yoshikawa-nishi Station|Yoshikawa-nishi]]
-| 秋谷
-| 1.5
-| 8.8
-| 
-| —
-| {{coord|-16.78369638995864|158.17565315321622|display=inline}}
+| {{coord|-16.773216|158.183893|display=inline}}
 |-
 | FK08
+| [[Yoshikawanishi Station|Yoshikawanishi]]
+| 秋谷
+| 1.5
+| 8.7
+| 
+| —
+| {{coord|-16.7838|158.175859|display=inline}}
+|-
+| FK09
 | [[Abiko Station|Abiko]]
 | 明浜
 | 1.5
 | 10.3
 | 
 | —
-| {{coord|-16.793942687852972|158.1668398361532|display=inline}}
-|-
-| FK09
-| [[Tamano Station|Tamano]]
-| 椿谷
-| 1.4
-| 11.7
-| 
-| —
-| {{coord|-16.805560828751986|158.1610768259332|display=inline}}
+| {{coord|-16.793912|158.166802|display=inline}}
 |-
 | FK10
-| [[Hakone Station|Hakone]]
-| 司橋
-| 1.9
-| 13.6
+| [[Tamano Station|Tamano]]
+| 椿谷
+| 1.5
+| 11.8
 | 
 | —
-| {{coord|-16.81853549696197|158.14888451897272|display=inline}}
+| {{coord|-16.805499|158.160899|display=inline}}
 |-
 | FK11
-| [[Iwade Station|Iwade]]
-| 牡丹原
-| 1.9
-| 15.5
+| [[Hakone Station|Hakone]]
+| 司橋
+| 2.0
+| 13.8
 | 
 | —
-| {{coord|-16.831611101742595|158.13720723262853|display=inline}}
+| {{coord|-16.818626|158.148984|display=inline}}
 |-
 | FK12
-| [[Fukaya Station|Fukaya]]
-| 花木
+| [[Iwade Station|Iwade]]
+| 牡丹原
 | 2.0
-| 17.5
+| 15.8
 | 
 | —
-| {{coord|-16.838804815449944|158.12008849507745|display=inline}}
+| {{coord|-16.831513|158.137113|display=inline}}
 |-
 | FK13
+| [[Fukaya Station|Fukaya]]
+| 花木
+| 1.9
+| 17.7
+| 
+| —
+| {{coord|-16.838906|158.120158|display=inline}}
+|-
+| FK14
 | [[Iwamura Station|Iwamura]]
 | 琴美野
 | 2.0
-| 19.5
+| 19.7
 | 
 | —
-| {{coord|-16.848780431117827|158.10480605878428|display=inline}}
+| {{coord|-16.84878|158.104806|display=inline}}
 |-
-| FK14
+| FK15
 | [[Naha Station|Naha]]
 | 若葉原
 | 2.0
-| 21.5
+| 21.7
 | 
 | —
-| {{coord|-16.859710658851828|158.08987674225645|display=inline}}
+| {{coord|-16.859711|158.089877|display=inline}}
 |-
-| FK15
+| FK16
 | [[Hamada Station|Hamada]]
 | 椿木
-| 2.5
-| 24.0
+| 2.6
+| 24.3
 | 
 | —
-| {{coord|-16.878833395501736|158.0782148976478|display=inline}}
+| {{coord|-16.878882|158.078294|display=inline}}
 |-
 | FK17
 | [[Mishima Station|Mishima]]
 | 星野
-| 4.7
-| 28.7
+| 5.0
+| 29.3
 | 
 | —
-| {{coord|-16.906079838391282|158.04418986498536|display=inline}}
+| {{coord|-16.9061|158.044191|display=inline}}
 |-
-| FK22
+| FK18
+| [[Fukukyu Takanoko Station|Fukukyu Takanoko]]
+| 福急鷹子
+| 1.0
+| 30.3
+| [[OR Fukushima Line]]
+| —
+| {{coord|-16.904663|158.033102|display=inline}}
+|-
+| FK19
 | [[Yonabaru Station|Yonabaru]]
 | 菊浜
-| 12.1
-| 40.8
+| 10.9
+| 41.2
 | 
 | —
-| {{coord|-16.94561398264224|157.93820118277452|display=inline}}
+| {{coord|-16.945583|157.938189|display=inline}}
 |-
-| FK24
-| [[Iide Station|Iide]]
+| FK20
+| [[Fukukyu Iide Station|Fukukyu Iide]]
 | 水月沢
-| 5.5
-| 46.3
+| 5.0
+| 46.2
 | 
 | —
-| {{coord|-16.953272961621934|157.88743587592114|display=inline}}
+| {{coord|-16.953273|157.887436|display=inline}}
 |-
-| FK26
-| [[Oko-shi Station|Oko-shi]]
+| FK21
+| [[Okoshi Station|Okoshi]]
 | 林谷
-| 6.0
-| 52.3
+| 5.5
+| 51.7
 | 
 | —
-| {{coord|-16.962927391127526|157.83200373483064|display=inline}}
+| {{coord|-16.962927|157.832004|display=inline}}
 |-
-| FK28
+| FK22
 | [[Kiyama Station|Kiyama]]
 | 蛍座
-| 5.9
-| 58.2
+| 6.0
+| 57.7
 | 
 | —
-| {{coord|-16.994599155015553|157.7872710833943|display=inline}}
+| {{coord|-16.994599|157.787271|display=inline}}
 |-
-| FK29
+| FK23
 | [[Hirakata Station|Hirakata]]
 | 佐奈場
-| 3.0
-| 61.2
+| 3.1
+| 60.8
 | 
 | —
-| {{coord|-17.0167971187337|157.7715282917928|display=inline}}
+| {{coord|-17.016797|157.771528|display=inline}}
 |-
-| FK31
+| FK24
 | [[Onuma Station|Onuma]]
 | 空野
-| 5.9
-| 67.1
+| 6.1
+| 66.9
 | 
 | —
-| {{coord|-17.058024432796593|157.73711963608483|display=inline}}
+| {{coord|-17.058024|157.73712|display=inline}}
 |-
-| FK33
-| [[Shiroshishiyama-cho Station|Shiroshishiyama-cho]]
+| FK25
+| [[Shiroshishiyamacho Station|Shiroshishiyamacho]]
 | 白獅子山
 | 6.0
-| 73.1
+| 73.0
 | 
 | —
-| {{coord|-17.090852229271064|157.69257554240247|display=inline}}
+| {{coord|-17.090852|157.692576|display=inline}}
 |-
-| FK34
+| FK26
 | [[Shiroshishiyama Station|Shiroshishiyama]]
 | 白獅子山
 | 3.0
-| 76.1
+| 76.0
 | 
 | —
-| {{coord|-17.105848917844323|157.6696068964515|display=inline}}
+| {{coord|-17.105852|157.66961|display=inline}}
 |-
-| FK36
-| [[Fukushima-shi Station|Fukushima-shi]]
+| FK27
+| [[Fukushimashi Station|Fukushimashi]]
 | 小春浜
-| 3.9
-| 80.0
+| 5.6
+| 81.5
 | 
 | —
-| {{coord|-17.140995351111965|157.6680031498844|display=inline}}
+| {{coord|-17.141033|157.667952|display=inline}}
 |-
-| FK37
-| [[Fukushima Station|Fukushima]]
+| FK28
+| [[Fukukyu Fukushima Station|Fukukyu Fukushima]]
 | 花原
-| 3.0
-| 83.0
+| 2.7
+| 84.3
 | 
 | —
-| {{coord|-17.166223761455655|157.67693025805298|display=inline}}
+| {{coord|-17.166229|157.676874|display=inline}}
 |-
-| FK38
-| [[Hana-saki Station|Hana-saki]]
+| FK29
+| [[Hanasaki Station|Hanasaki]]
 | 花崎
-| 1.9
-| 84.9
+| 1.7
+| 86.0
 | [[OR Fukushima Line]]
 | —
-| {{coord|-17.18087585938679|157.68686606097825|display=inline}}
+| {{coord|-17.180876|157.686866|display=inline}}
 |}
+
+==Services and fares==
+
+The Fukukyu Fukushima Line is a major {{RailGauge|sg}} standard-gauge trunk connecting central Okami with Fukushima Prefecture and [[Fukushima Airport]]. Passengers may ride '''Local''' (''Futsū''), '''Express''' (''Kyūkō''), and '''Rapid''' (''Kaisoku'') services along the entire corridor for '''base fare only (¥0 surcharge)'''. Optional reserved-seat '''Limited Express''' (''Tokkyū'') trains—including the flagship ''Fukukyu Limited Express'' between [[Okami Chuo Station|Okami Chūō]] and Fukushimashi (~53.7 min simulated from the Imperial Palace)—add a flat reserved-seat surcharge (+¥500 / ¥800 / ¥1,100; e.g., ~¥1,980 total vs. ~¥880 base-fare Local).
+
+Physical through-running connects directly with the Okami Metro [[Tozai Line (Okami)|Tozai Line]] via the '''Fukukyu–Tozai Connector (Takanoko)''' (2.50 km) and the Toukai–Fukukyu Connecting Link, supporting both commuter through-trains and the dual-mode ''Tobu Express'' corridor linking Fukushima Airport to [[Okami-Tobu Airport]] Terminal 2 via [[Tokuden Sakae Line|Tokuden Sakae]] and [[Imaichi Line]] (I02). At [[Iwamura Station|Iwamura]] (FK14), passengers transfer cross-platform to the independent {{RailGauge|1067mm}} narrow-gauge [[Gomyo Railway Gomyo Line]] (no physical track-sharing).
+
+Fares follow Okami's private tapered scale (¥160 base, ~¥12 → ¥10 → ¥9/km), with [[Oka-Pass]] granting a '''−¥100 through-service discount''' on Metro–Fukukyu trips and a '''−¥70 hub transfer discount''' at designated interchanges. See [[Urban transport in Okami#Fare integration and ticketing]].
 
 ==See also==
 

@@ -1,0 +1,30 @@
+{{Infobox software
+| name = Depesha<!--Technical ID; must not be changed. Use "title" to change what is displayed instead.-->
+| title = Depesha
+| logo = [[File:Depesha logo.png|70px]]
+| screenshot = [[File:Depesha_screenshot.jpg|220px]]
+| caption = Depesha running on [[wikipedia:Android|Android]] in [[wikipedia:German language|Breislandic]]
+| developer = [[Depesha AK]]
+| released = {{Start date and age|df=yes|2013|8}}
+| ver layout = stacked
+| platform = [[Zuhause OS]], [[PomaOS]], [[Fisch (operating system)|Fisch]], [[Kseli app|Kseli platform]], [[wikipedia:Web app|Web platform]]
+| language count = 15
+| language footnote = 
+| language = [[wikipedia:Greek language|Aetolian]], [[wikipedia:Occitan language|Beron]], [[wikipedia:German language|Breislandic]], [[wikipedia:Somali language|Burawi]], [[wikipedia:Neapolitan language|Echian]], [[wikipedia:Ukrainian language|Kalinovan]], [[wikipedia:Aramhaic language|Lagashi]], [[wikipedia:Javanese language|Nusarayan]], [[wikipedia:Oromo language|Orman]], [[wikipedia:Arabic language|Parani]], [[wikipedia:Turkish language|Kandari]], [[wikipedia:Georgian language|Varkan]], [[wikipedia:Persian language|Vasari]], [[wikipedia:Catalan language|Volisan]], [[wikipedia:Hokkien|Zong]]
+| genre = [[wikipedia:Instant messaging|Instant messaging]]
+| license = [[wikipedia:GNU General Public License|GNU GPLv2 or GPLv3]] (clients), proprietary (server)
+| website = 
+}}
+
+'''Depesha''' ([[wikipedia:Georgian language|Varkan]]: დეპეშა; literally ''Telegram'') is a cloud-based instant messaging and voice over IP and [[Intranet (Varkana)|Intranet]] service developed by [[Depesha AK]], a privately held company registered in [[Kojori]], [[Varkana]] founded by the Varkan entrepreneur [[Nugzar Kurashvili]]. Depesha client apps are available for Android, iOS, Fenster Telefon, Fenster NT, macOS and Gauner. Users can send messages and exchange photos, videos, stickers, audio and files of any type.
+
+Depesha's client-side code is open-source software but the source code for recent versions is not always immediately published, whereas its server-side code is closed-source and proprietary. The service also provides APIs to independent developers. In March 2018, Depesha stated that it had 250 million monthly active users. Messages and media in Depesha are only client-server encrypted and stored on the servers by default. The service provides end-to-end encryption for voice calls, and optional end-to-end encrypted "secret" chats between two online users, and for groups or channels. 
+
+Depesha's security model has received notable criticism by cryptography experts. They criticized the general security model of permanently storing all contacts, messages and media together with their decryption keys on its servers by default and by not enabling end-to-end encryption for messages by default. [[Nugzar Kurashvili]] has argued that this is because it helps to avoid third-party insecure backups, and to allow users to access messages and files from any device. Cryptography experts have furthermore criticized Depesha's use of a custom-designed encryption protocol that has not been proven reliable and secure. 
+
+Depesha has faced censorship or outright bans in some countries over accusations that the app's services have been used to facilitate illegal activities, such as protests and terrorism, as well as declining demands to facilitate government access to user data and communications. In terms of instant messaging penetration, Depesha is the most used messaging app in [[Varkana]] with a reported 27 million users from that country. 
+
+[[Category:Varkana]]
+[[Category:Communication software]]
+[[Category:Cross-platform software]]
+[[Category:Instant messaging clients]]

@@ -1,0 +1,281 @@
+{
+  "stations": [
+    {
+      "code": "K01",
+      "name_en": "Tokai",
+      "name_jp": "遠海",
+      "sequence": 1,
+      "ward": "Nishi"
+    },
+    {
+      "code": "K02",
+      "name_en": "Makoya",
+      "name_jp": "眞子屋",
+      "sequence": 2,
+      "ward": "Nishi"
+    },
+    {
+      "code": "K03",
+      "name_en": "Mitani",
+      "name_jp": "三谷",
+      "sequence": 3,
+      "ward": "Sugamo"
+    },
+    {
+      "code": "K04",
+      "name_en": "Teruo",
+      "name_jp": "輝夫",
+      "sequence": 4,
+      "ward": "Aoi"
+    },
+    {
+      "code": "K05",
+      "name_en": "Hagoromo",
+      "name_jp": "羽衣",
+      "sequence": 5,
+      "ward": "Aoi"
+    },
+    {
+      "code": "K06",
+      "name_en": "Hanazono",
+      "name_jp": "花園",
+      "sequence": 6,
+      "ward": "Chiyoda"
+    },
+    {
+      "code": "K07",
+      "name_en": "Yamabe",
+      "name_jp": "山邉",
+      "sequence": 7,
+      "ward": "Chiyoda"
+    },
+    {
+      "code": "K08",
+      "name_en": "Hokuto",
+      "name_jp": "北斗",
+      "sequence": 8,
+      "ward": "Chiyoda"
+    },
+    {
+      "code": "K09",
+      "name_en": "Imamura",
+      "name_jp": "今村",
+      "sequence": 9,
+      "ward": "Chiyoda"
+    },
+    {
+      "code": "K10",
+      "name_en": "Hamakura",
+      "name_jp": "濱倉",
+      "sequence": 10,
+      "ward": "Chuo"
+    },
+    {
+      "code": "K11",
+      "name_en": "Suminoe",
+      "name_jp": "住之江",
+      "sequence": 11,
+      "ward": "Tamade"
+    },
+    {
+      "code": "K12",
+      "name_en": "Yugawara",
+      "name_jp": "湯河原",
+      "sequence": 12,
+      "ward": "Tamade"
+    },
+    {
+      "code": "K13",
+      "name_en": "Tamade",
+      "name_jp": "玉出",
+      "sequence": 13,
+      "ward": "Tamade"
+    },
+    {
+      "code": "K14",
+      "name_en": "Yuki Daigaku",
+      "name_jp": "裏町",
+      "sequence": 14,
+      "ward": "Tamade"
+    },
+    {
+      "code": "K15",
+      "name_en": "Kuninushi",
+      "name_jp": "国主",
+      "sequence": 15,
+      "ward": "Higashi"
+    },
+    {
+      "code": "K16",
+      "name_en": "Shigemachi",
+      "name_jp": "重町",
+      "sequence": 16,
+      "ward": "Higashi"
+    },
+    {
+      "code": "K17",
+      "name_en": "Higashi Shigemachi",
+      "name_jp": "東重町",
+      "sequence": 17,
+      "ward": "Higashi"
+    },
+    {
+      "code": "K18",
+      "name_en": "Tobe-gawa",
+      "name_jp": "砥部川",
+      "sequence": 18,
+      "ward": "Tobe"
+    },
+    {
+      "code": "K19",
+      "name_en": "Tobe-yama",
+      "name_jp": "砥部山",
+      "sequence": 19,
+      "ward": "Tobe"
+    },
+    {
+      "code": "K20",
+      "name_en": "Tobe-cho",
+      "name_jp": "砥部町",
+      "sequence": 20,
+      "ward": "Tobe"
+    },
+    {
+      "code": "K21",
+      "name_en": "Hikari-cho",
+      "name_jp": "光町",
+      "sequence": 21,
+      "ward": "Masaki"
+    }
+  ],
+  "transfers": {
+    "1": [],
+    "2": [
+      {
+        "type": "or",
+        "wiki": "OR Iwashi Line"
+      }
+    ],
+    "3": [
+      {
+        "type": "private",
+        "wiki": "Sanshi Main Line"
+      }
+    ],
+    "4": [
+      {
+        "type": "metro",
+        "code": "H",
+        "seq": 27,
+        "wiki_title": "Hitotsubashi Line",
+        "display": "Hitotsubashi Line"
+      }
+    ],
+    "5": [],
+    "6": [],
+    "7": [
+      {
+        "type": "metro",
+        "code": "G",
+        "seq": 20,
+        "wiki_title": "Tokushige Line",
+        "display": "Tokushige Line"
+      },
+      {
+        "type": "metro",
+        "code": "S",
+        "seq": 13,
+        "wiki_title": "Shitayanagi Line",
+        "display": "Shitayanagi Line"
+      }
+    ],
+    "8": [],
+    "9": [],
+    "10": [
+      {
+        "type": "metro",
+        "code": "C",
+        "seq": 22,
+        "wiki_title": "Chūō Line (Okami)",
+        "display": "Chūō Line"
+      }
+    ],
+    "11": [
+      {
+        "type": "metro",
+        "code": "B",
+        "seq": 20,
+        "wiki_title": "Nanboku Line",
+        "display": "Nanboku Line"
+      }
+    ],
+    "12": [
+      {
+        "type": "metro",
+        "code": "M",
+        "seq": 28,
+        "wiki_title": "Miyoshi Line",
+        "display": "Miyoshi Line"
+      },
+      {
+        "type": "private",
+        "wiki": "Tokuden Sakae Line"
+      }
+    ],
+    "13": [
+      {
+        "type": "private",
+        "wiki": "Tokuden Main Line"
+      },
+      {
+        "type": "private",
+        "wiki": "Toukai Main Line"
+      }
+    ],
+    "14": [
+      {
+        "type": "metro",
+        "code": "T",
+        "seq": 45,
+        "wiki_title": "Tozai Line (Okami)",
+        "display": "Tozai Line"
+      }
+    ],
+    "15": [
+      {
+        "type": "metro",
+        "code": "N",
+        "seq": 22,
+        "wiki_title": "Nagata Line",
+        "display": "Nagata Line"
+      }
+    ],
+    "16": [
+      {
+        "type": "metro",
+        "code": "A",
+        "seq": 16,
+        "wiki_title": "Asahi Line",
+        "display": "Asahi Line"
+      }
+    ],
+    "17": [
+      {
+        "type": "metro",
+        "code": "T",
+        "seq": 56,
+        "wiki_title": "Tozai Line (Okami)",
+        "display": "Tozai Line"
+      }
+    ],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [
+      {
+        "type": "or",
+        "wiki": "OR Main Line"
+      }
+    ]
+  }
+}

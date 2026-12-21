@@ -1,0 +1,9 @@
+return {
+	name = 'Okaiken',
+	top = -11.0,
+	bottom = -27.5,
+	left = 155.5,
+	right = 173.0,
+	image = 'Okaiken location map.svg',
+	image1 = 'Okaiken relief location map.png'
+}

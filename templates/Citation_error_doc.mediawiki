@@ -1,0 +1,28 @@
+{{Documentation subpage}}
+<!-- PLEASE ADD CATEGORIES AND INTERWIKIS AT THE BOTTOM OF THIS PAGE -->
+
+=== Usage ===
+This template produces an error message to be displayed in citation templates, and categorizes the citation as broken.
+
+This template uses two unnamed parameters:
+
+* The first is the message
+* The second is optional and is the template name; it will automatically be wikilinked
+
+The {{tl|para}} template can be used to show parameters.
+
+All pages will show the error message. Main, help and template pages will be placed into [[:Category:Articles with incorrect citation syntax]] unless {{para|nocat|true}}.
+
+=== Example ===
+
+{{markup
+|<nowiki>{{Citation error|no {{para|title}} specified|Cite web}}</nowiki>
+|{{Citation error|no {{para|title}} specified|Cite web|nocat=true}}
+}}
+
+=== See also ===
+* {{tl|error}}
+<includeonly>{{Sandbox other||
+<!-- CATEGORIES AND INTERWIKIS HERE, THANKS -->
+[[Category:Error-message templates]]
+}}</includeonly>

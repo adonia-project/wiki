@@ -1,0 +1,5 @@
+{{safesubst:<noinclude />#invoke: Unsubst||$B=
+{{Always substitute|yesnomaybe=never|nocat={{{nocat|}}}|actualtemplate={{{actualtemplate|{{template other|{{Tl|{{#switch:{{SUBPAGENAME}}|doc|sandbox={{BASEPAGENAME}}|#default=<includeonly>{{PAGENAME}}</includeonly><noinclude>Example</noinclude>}}}}|{{Tlu|{{FULLPAGENAME}}}}}}}}}}}
+}}<noinclude>
+{{Documentation}}
+</noinclude>
