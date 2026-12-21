@@ -10,16 +10,16 @@
 | status            = Operational
 | locale            = [[Okami]], [[Okaiken]]
 | start             = [[Tamade Station|Tamade]] (TK01)
-| end               = [[Wakaba-saki Station|Wakaba-saki]] (TK29)
-| stations          = 28
+| end               = [[Tachikawa Station|Tachikawa]] (TK30)
+| stations          = 30
 | open              = {{start date and age|1922|df=y}}
 | owner             = [[Toukai]]
-| linelength        = {{cvt|75.0|km|mi|abbr=on}}
+| linelength        = {{cvt|58.0|km|mi|abbr=on}}
 | gauge             = {{RailGauge|sg|allk=on}}
 | electrification   = {{1500 V DC|conductor=y}} (Overhead catenary)
 }}
 
-The {{nihongo|'''Toukai Main Line'''|東海本線|Toukai Main-sen}} is a commuter rail line in [[Okami]], [[Okaiken]], operated by [[Toukai]]. Spanning 75.0 kilometers from [[Tamade Station|Tamade]] to [[Wakaba-saki Station|Wakaba-saki]], it serves as one of the major private railway corridors in the Okami metropolitan area.
+The {{nihongo|'''Toukai Main Line'''|東海本線|Toukai Main-sen}} is a commuter rail line in [[Okami]], [[Okaiken]], operated by [[Toukai]]. Spanning 58.0 kilometers from [[Tamade Station|Tamade]] to [[Tachikawa Station|Tachikawa]], it serves as one of the major private railway corridors in the Okami metropolitan area.
 
 ==History==
 
@@ -54,253 +54,277 @@ All stations are located in the [[Okami]] metropolitan area.
 | 玉出
 | -
 | 0.0
-| {{rint|okami|K}} [[Tokuyama Line]]
+| {{rint|okami|K}} [[Tokuyama Line]]<br>[[Tokuden Main Line]]
 | Tamade
-| {{coord|-16.7376671121919|158.28003495110752|display=inline}}
+| {{coord|-16.737667|158.280035|display=inline}}
+|-
+| TK02
+| [[Higashi-Yamada Station|Higashi-Yamada]]
+| 東山田
+| 1.8
+| 1.8
+| {{rint|okami|N}} [[Nagata Line]]
+| Higashi
+| {{coord|-16.741891|158.299687|display=inline}}
 |-
 | TK03
-| [[Tobe Station|Tobe]]
+| [[Toukai Tobe Station|Toukai Tobe]]
 | 皐月木
-| 2.9
-| 2.9
+| 0.8
+| 2.6
 | 
 | Higashi
-| {{coord|-16.740396639897085|158.30722876043217|display=inline}}
+| {{coord|-16.740099|158.307066|display=inline}}
 |-
 | TK04
-| [[Tobe-machi Station|Tobe-machi]]
+| [[Tobemachi Station|Tobemachi]]
 | 林森
-| 1.5
-| 4.4
+| 1.4
+| 4.0
 | 
 | —
-| {{coord|-16.73640388414302|158.3206631168317|display=inline}}
+| {{coord|-16.736404|158.320663|display=inline}}
 |-
 | TK05
-| [[Tobe-hara Station|Tobe-hara]]
-| 林浜
-| 1.5
-| 5.9
-| 
+| [[Nankoguchi Station|Nankoguchi]]
+| 南港口
+| 0.8
+| 4.8
+| {{rint|okami|M}} [[Miyoshi Line]]
 | —
-| {{coord|-16.73234827308911|158.33388468611324|display=inline}}
+| {{coord|-16.733273|158.327914|display=inline}}
 |-
 | TK06
-| [[Tobe-no Station|Tobe-no]]
-| 菫浜
-| 2.0
-| 7.9
+| [[Tobehara Station|Tobehara]]
+| 林浜
+| 0.6
+| 5.4
 | 
 | —
-| {{coord|-16.738574414613648|158.3512594644783|display=inline}}
+| {{coord|-16.732357|158.333887|display=inline}}
 |-
 | TK07
-| [[Tendo Station|Tendo]]
-| 司座
-| 2.0
-| 9.9
+| [[Tobeno Station|Tobeno]]
+| 菫浜
+| 1.6
+| 7.1
 | 
 | —
-| {{coord|-16.747097843035448|158.3677987723233|display=inline}}
+| {{coord|-16.738574|158.351259|display=inline}}
 |-
 | TK08
-| [[Obama Station|Obama]]
-| 凪岡
-| 2.0
-| 11.9
+| [[Tendo Station|Tendo]]
+| 司座
+| 1.6
+| 8.7
 | 
 | —
-| {{coord|-16.755869006376304|158.38420278545834|display=inline}}
+| {{coord|-16.747098|158.367799|display=inline}}
 |-
 | TK09
-| [[Tsubata Station|Tsubata]]
-| 菊沢
-| 2.0
-| 13.9
+| [[Obama Station|Obama]]
+| 凪岡
+| 1.6
+| 10.3
 | 
 | —
-| {{coord|-16.766328833719633|158.39942121103778|display=inline}}
+| {{coord|-16.755869|158.384203|display=inline}}
 |-
 | TK10
-| [[Masaki-machi Station|Masaki-machi]]
-| 菫岡
-| 2.0
-| 15.9
+| [[Tsubata Station|Tsubata]]
+| 菊沢
+| 1.6
+| 12.0
 | 
 | —
-| {{coord|-16.776687052777156|158.41473185273526|display=inline}}
+| {{coord|-16.766329|158.399421|display=inline}}
 |-
 | TK11
-| [[Hekinan Station|Hekinan]]
-| 司沢
-| 2.0
-| 17.9
+| [[Masakimachi Station|Masakimachi]]
+| 菫岡
+| 1.6
+| 13.6
 | 
 | —
-| {{coord|-16.785994134799008|158.4307853396831|display=inline}}
+| {{coord|-16.776639|158.414762|display=inline}}
 |-
 | TK12
-| [[Sora-hara Station|Sora-hara]]
-| 空原
-| 2.5
-| 20.4
-| [[OR Main Line]]
+| [[Hekinan Station|Hekinan]]
+| 司沢
+| 1.6
+| 15.2
+| 
 | —
-| {{coord|-16.803148123810928|158.44596527637583|display=inline}}
+| {{coord|-16.786003|158.430775|display=inline}}
 |-
 | TK13
-| [[Kurose-no Station|Kurose-no]]
-| 司森
-| 2.5
-| 22.9
+| [[Sorahara Station|Sorahara]]
+| 空原
+| 2.1
+| 17.3
 | 
 | —
-| {{coord|-16.819625405272156|158.46180856816088|display=inline}}
+| {{coord|-16.803199|158.445867|display=inline}}
 |-
 | TK14
-| [[Kurose-kita Station|Kurose-kita]]
-| 凪浦
-| 2.5
-| 25.4
+| [[Kuroseno Station|Kuroseno]]
+| 司森
+| 2.1
+| 19.4
 | 
 | —
-| {{coord|-16.829709196091603|158.48278599870957|display=inline}}
+| {{coord|-16.81957|158.461852|display=inline}}
 |-
 | TK15
-| [[Uma Station|Uma]]
-| 若葉郷
-| 2.5
-| 27.9
+| [[Kurosekita Station|Kurosekita]]
+| 凪浦
+| 2.0
+| 21.4
 | 
 | —
-| {{coord|-16.833230637023206|158.50582298276828|display=inline}}
+| {{coord|-16.829704|158.482788|display=inline}}
 |-
 | TK16
-| [[Shobara Station|Shobara]]
-| 結崎
-| 2.4
-| 30.3
+| [[Uma Station|Uma]]
+| 若葉郷
+| 2.1
+| 23.6
 | 
 | —
-| {{coord|-16.822476548077667|158.5259034316818|display=inline}}
+| {{coord|-16.833231|158.505823|display=inline}}
 |-
 | TK17
-| [[Iwakuni-hara Station|Iwakuni-hara]]
-| 凪座
-| 2.4
-| 32.7
+| [[Shobara Station|Shobara]]
+| 結崎
+| 2.5
+| 26.0
 | 
 | —
-| {{coord|-16.80227624510447|158.53339823112185|display=inline}}
+| {{coord|-16.822412|158.525827|display=inline}}
 |-
 | TK18
-| [[Echigo Station|Echigo]]
-| 秋橋
-| 2.4
-| 35.1
+| [[Iwakunihara Station|Iwakunihara]]
+| 凪座
+| 2.5
+| 28.5
 | 
 | —
-| {{coord|-16.79737150224969|158.5554985758763|display=inline}}
+| {{coord|-16.802277|158.533399|display=inline}}
 |-
 | TK19
-| [[Iwakuni-kita Station|Iwakuni-kita]]
-| 佐奈野
-| 2.5
-| 37.6
+| [[Echigo Station|Echigo]]
+| 秋橋
+| 2.3
+| 30.8
 | 
 | —
-| {{coord|-16.804323631394002|158.5777477224264|display=inline}}
+| {{coord|-16.797372|158.555499|display=inline}}
 |-
 | TK20
-| [[Iwakuni-minami Station|Iwakuni-minami]]
-| 佐奈崎
-| 2.5
-| 40.1
+| [[Iwakunikita Station|Iwakunikita]]
+| 佐奈野
+| 2.1
+| 32.9
 | 
 | —
-| {{coord|-16.80687613130763|158.60096300526973|display=inline}}
+| {{coord|-16.804366|158.577744|display=inline}}
 |-
 | TK21
-| [[Kakegawa Station|Kakegawa]]
-| 琴美岡
-| 2.5
-| 42.6
+| [[Iwakuniminami Station|Iwakuniminami]]
+| 佐奈崎
+| 2.1
+| 35.0
 | 
 | —
-| {{coord|-16.811893830682745|158.62381392811267|display=inline}}
+| {{coord|-16.806876|158.600963|display=inline}}
 |-
 | TK22
-| [[Iwakuni-higashi Station|Iwakuni-higashi]]
-| 皐月山
-| 3.0
-| 45.6
+| [[Kakegawa Station|Kakegawa]]
+| 琴美岡
+| 2.1
+| 37.1
 | 
 | —
-| {{coord|-16.819317536737735|158.65089359421714|display=inline}}
+| {{coord|-16.811839|158.623824|display=inline}}
 |-
 | TK23
-| [[Toyota Station|Toyota]]
-| 菫場
-| 3.0
-| 48.6
+| [[Iwakunihigashi Station|Iwakunihigashi]]
+| 皐月山
+| 2.5
+| 39.6
 | 
 | —
-| {{coord|-16.824093039847643|158.67854203794056|display=inline}}
+| {{coord|-16.819233|158.650903|display=inline}}
 |-
 | TK24
-| [[Hikari Station|Hikari]]
-| 佐奈谷
-| 3.0
-| 51.6
+| [[Toyota Station|Toyota]]
+| 菫場
+| 2.5
+| 42.1
 | 
 | —
-| {{coord|-16.83543095670065|158.7038619813944|display=inline}}
+| {{coord|-16.824115|158.678539|display=inline}}
 |-
 | TK25
-| [[Toyosaka Station|Toyosaka]]
-| 安住沢
-| 3.0
-| 54.6
+| [[Toukai Hikari Station|Toukai Hikari]]
+| 佐奈谷
+| 2.5
+| 44.6
 | 
 | —
-| {{coord|-16.852536574873735|158.72557498299093|display=inline}}
+| {{coord|-16.835431|158.703862|display=inline}}
 |-
 | TK26
-| [[Kanonji Station|Kanonji]]
-| 匠谷
-| 3.0
-| 57.6
+| [[Toyosaka Station|Toyosaka]]
+| 安住沢
+| 2.5
+| 47.0
 | 
 | —
-| {{coord|-16.87060076306063|158.74628261075478|display=inline}}
+| {{coord|-16.852537|158.725575|display=inline}}
 |-
 | TK27
-| [[Hon-Tachikawa Station|Hon-Tachikawa]]
-| 明野
-| 2.8
-| 60.4
+| [[Kanonji Station|Kanonji]]
+| 匠谷
+| 2.5
+| 49.5
 | 
 | —
-| {{coord|-16.89596715676435|158.746180352353|display=inline}}
+| {{coord|-16.870601|158.746283|display=inline}}
 |-
 | TK28
-| [[Tachikawa Station|Tachikawa]]
-| 牡丹山
-| 3.0
-| 63.4
+| [[Hon-Tachikawa Station|Hon-Tachikawa]]
+| 明野
+| 2.9
+| 52.4
 | 
 | —
-| {{coord|-16.921446004918433|158.73715461168865|display=inline}}
+| {{coord|-16.895971|158.746187|display=inline}}
 |-
 | TK29
-| [[Wakaba-saki Station|Wakaba-saki]]
-| 若葉崎
-| 2.4
-| 65.8
+| [[Tsubakihara Station|Tsubakihara]]
+| 椿原
+| 3.1
+| 55.5
+| 
+| —
+| {{coord|-16.921446|158.737154|display=inline}}
+|-
+| TK30
+| [[Tachikawa Station|Tachikawa]]
+| 立川
+| 2.5
+| 58.0
 | [[OR Main Line]]
 | —
-| {{coord|-16.939706566601796|158.7255635056678|display=inline}}
+| {{coord|-16.939707|158.725564|display=inline}}
 |}
+
+==Services and fares==
+
+The Toukai Main Line is a key southeastern {{RailGauge|sg}} standard-gauge trunk connecting to central Okami via two physical Metro links: the '''Toukai–Imaichi Rail Link''' (0.86 km, supporting dual-mode Type D ''Hirao Express'' through-running onto the [[Imaichi Line]]) and the '''Toukai–Miyoshi Connector (Okada)''' (2.37 km, linking directly onto the [[Miyoshi Line]] at Okada).
+
+'''Local''', '''Express''', and '''Rapid''' trains run for '''base fare only (¥0 surcharge)''', while optional reserved-seat '''Limited Express''' services add +¥500 / ¥800 / ¥1,100. [[Oka-Pass]] applies '''−¥100''' through-service discounts on Metro–Toukai trips and '''−¥70''' hub transfer discounts within 30 minutes. See [[Urban transport in Okami#Fare integration and ticketing]].
 
 ==See also==
 
